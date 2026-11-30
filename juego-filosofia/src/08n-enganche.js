@@ -56,7 +56,7 @@ openTravel = function (from) { if (from === 'title' && Rapido.first()) return Ra
 // ---------------------------------------------------------------- 2. dilema del día
 const Dilema = {
   KEY: 'odisea-razon.dilema', L: 'abc',
-  today() { const L = typeof DILEMAS !== 'undefined' ? DILEMAS : []; if (!L.length) return null; const d = Math.floor(Date.now() / 864e5); return L[d % L.length]; },
+  today() { const L = typeof DILEMAS_DIA !== 'undefined' ? DILEMAS_DIA : []; if (!L.length) return null; const d = Math.floor(Date.now() / 864e5); return L[d % L.length]; },
   mine() { const v = store.get(this.KEY, null); const t = this.today(); return v && t && v.id === t.id && v.day === Math.floor(Date.now() / 864e5) ? v.k : -1; },
   async counts(t) {
     try { if (typeof CUENTA_CFG === 'undefined') return null; const r = await fetch(CUENTA_CFG.url + '/rest/v1/rpc/odisea_metricas_ver', { method: 'POST', headers: { apikey: CUENTA_CFG.key, Authorization: 'Bearer ' + CUENTA_CFG.key, 'Content-Type': 'application/json' }, body: JSON.stringify({ p_dias: 1 }) });
