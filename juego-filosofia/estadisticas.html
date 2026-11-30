@@ -45,6 +45,9 @@
   <h2 class="h2">¿Qué opinan los jugadores?</h2>
   <p class="sub">Votos anónimos en los debates entre pensadores, las mesas redondas, «Debate tú» y el juicio de Sócrates. Sirven para empezar una conversación en clase. Las fichas para imprimir de cada debate están en <a href="fichas.html">fichas.html</a>.</p>
   <div id="opina"></div>
+  <h2 class="h2">Avisos de errores</h2>
+  <p class="sub">«Reportes» son los avisos que mandan los jugadores con el botón ⚠️ (en qué pensador o lugar, y de qué tipo). «Fallos» son errores técnicos que ocurrieron en algún dispositivo (el comienzo del mensaje). Nadie aparece aquí.</p>
+  <div id="errs"></div>
 </main>
 <script src="aula-datos.js"></script>
 <script>
@@ -63,7 +66,7 @@ async function load() {
     const g = (tot.guia_fin || 0) + (tot.guia_salta || 0);
     const hrs = (tot.minuto || 0) / 60; const jd = tot.jugador_dia || 0; document.getElementById('kpis').innerHTML = [[fmt(dias <= 7 ? tot.jugador_semana : jd), dias <= 7 ? 'Jugadores distintos (aprox.)' : 'Jugadores por día (suma)'], [fmt(tot.jugador_nuevo), 'Jugadores nuevos'], [fmt(tot.jugador_vuelve), 'Vuelven otro día'], [hrs >= 10 ? fmt(Math.round(hrs)) + ' h' : (Math.round(hrs * 10) / 10).toLocaleString('es-ES') + ' h', 'Tiempo jugado'], [jd ? Math.round((tot.minuto || 0) / jd) + ' min' : '—', 'Minutos por jugador y día'], [fmt(tot.minuto_recorrido), 'Minutos de recorrido narrado'], [fmt(tot.sesion), 'Partidas abiertas'], [fmt(tot.entra), 'Entradas en épocas'], [fmt((tot.vence || 0) + (tot.maestro || 0)), 'Debates ganados'], [g ? Math.round((tot.guia_fin || 0) / g * 100) + ' %' : '—', 'Terminan la guía inicial'], [fmt(tot.torneo), 'Torneos de trivia']].map(([v, k]) => `<div class="kpi"><b>${v}</b><span>${k}</span></div>`).join('');
     document.getElementById('msg').textContent = rows.length ? '' : 'Todavía no hay datos en este periodo.';
-    paint(); opina(data);
+    paint(); opina(data); errs(data);
   } catch (e) { document.getElementById('msg').textContent = e.message; }
 }
 function paint() {
@@ -94,6 +97,13 @@ function opina(data) {
   const ju = [['Fueron Sócrates', g('juicio_fiel', '')], ['A medias', g('juicio_medio', '')], ['No fueron Sócrates', g('juicio_lejos', '')]];
   h += bar(ju, 'El juicio de Sócrates', '«Fueron Sócrates» = eligieron siempre lo que dijo Sócrates según Platón, aunque eso los llevara a la cicuta.');
   box.innerHTML = h || '<p class="sub">Todavía no hay votos en este periodo.</p>';
+}
+function errs(data) {
+  const box = document.getElementById('errs'); const T = { rep_dato: '📚 Dato o cita incorrecta', rep_falla: '🛠️ No funciona / atrapado', rep_texto: '✏️ Redacción o traducción', rep_otro: '💬 Otra cosa' };
+  const rep = data.filter((x) => T[x.evento]).sort((a, b) => b.n - a.n); const err = data.filter((x) => x.evento === 'error').sort((a, b) => b.n - a.n);
+  let h = '<h3>Reportes de jugadores</h3>' + (rep.length ? '<ul>' + rep.map((x) => `<li><b>${x.era}</b> · ${T[x.evento]} · ${fmt(x.n)}</li>`).join('') + '</ul>' : '<p class="sub">Sin reportes en este periodo.</p>');
+  h += '<h3>Fallos técnicos</h3>' + (err.length ? '<ul>' + err.map((x) => `<li><code>${x.era}</code> · ${fmt(x.n)}</li>`).join('') + '</ul>' : '<p class="sub">Sin fallos en este periodo.</p>');
+  box.innerHTML = h;
 }
 document.querySelectorAll('#dias button').forEach((b) => b.onclick = () => { dias = +b.dataset.d; document.querySelectorAll('#dias button').forEach((x) => x.classList.toggle('on', x === b)); load(); });
 load();
