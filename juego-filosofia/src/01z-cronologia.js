@@ -10,7 +10,7 @@ const CHRONO = ['sumer', 'africa', 'india', 'persia', 'presocraticos', 'china', 
 ERAS.forEach((e, i) => { if (!CHRONO.includes(i)) CHRONO.push(i); });
 // el botón principal dice cuántas épocas y pensadores hay (se calcula, para que no quede viejo)
 if (typeof document !== 'undefined') { const f = () => { const el = document.getElementById('b-play-s'); if (el) el.textContent = `${ERAS.length} épocas · ${ERAS.reduce((a, e) => a + e.sages.length, 0)} pensadoras y pensadores`; }; if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', f); else f(); }
-const ROMANO = (n) => [[10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']].reduce((acc, [v, s]) => { while (n >= v) { acc += s; n -= v; } return acc; }, '');
+const ROMANO = (n) => [[50, 'L'], [40, 'XL'], [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']].reduce((acc, [v, s]) => { while (n >= v) { acc += s; n -= v; } return acc; }, '');
 CHRONO.forEach((ei, k) => { ERAS[ei].num = ROMANO(k + 1); ERAS[ei].pos = k; });
 // lema corto de cada época para la pantalla de elección
 const ERA_HOOK = {
