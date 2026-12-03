@@ -83,6 +83,8 @@ const SONGS = [
   { bpm: 72, root: 50, scale: [0, 2, 4, 6, 7, 9, 11], prog: [0, 4, 5, 3], pad: 'warm', arp: 'lyre', arpPat: [0, 2, 4, 6, 4, 2, 1, 3], lead: 'flute', kit: 'none', seed: 401 },
   // XXXIX · La plaza de las decisiones: mayor sereno, cuerdas y arpa, paso tranquilo
   { bpm: 76, root: 55, scale: [0, 2, 4, 5, 7, 9, 11], prog: [0, 5, 3, 4], pad: 'strings', arp: 'lyre', arpPat: [0, 2, 4, 2, 5, 4, 2, 1], lead: 'flute', kit: 'soft', seed: 411 },
+  // XL · El árbol de la filosofía: dórico pensativo, laúd y flauta
+  { bpm: 70, root: 52, scale: [0, 2, 3, 5, 7, 9, 10], prog: [0, 3, 5, 4], pad: 'warm', arp: 'lute', arpPat: [0, 2, 4, 5, 4, 2, 1, 2], lead: 'flute', kit: 'none', seed: 421 },
 ];
 // volumen de cada capa según el modo
 const MIX = {
