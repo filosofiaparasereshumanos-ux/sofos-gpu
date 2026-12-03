@@ -389,6 +389,8 @@ function newWorld(idx) {
   };
 }
 // El camino: los pensadores esperan uno tras otro sobre la vía central, en orden cronológico
+// algunos mundos reparten a sus pensadores a su manera (mundo abierto): { idEra: [[x, z], ...] }
+const ERA_LAYOUT = {};
 function stationPositions(n) {
   // los pensadores esperan repartidos por la plaza, cada uno junto a su escenario
   if (n === 3) return [[-12, 16], [12, 2], [-12, -12]];
@@ -2154,7 +2156,7 @@ const ERA_BUILDERS = [
 function buildWorld(idx) {
   const W = newWorld(idx); const th = W.theme; const era = ERAS[idx];
   const regs = era.sages.filter((s) => !s.boss);
-  const sp = stationPositions(regs.length);
+  const sp = (ERA_LAYOUT[era.id] && ERA_LAYOUT[era.id].length >= regs.length) ? ERA_LAYOUT[era.id].slice(0, regs.length) : stationPositions(regs.length);
   const npcPts = (NPCS[idx] || []).flatMap((n) => [0, 0.5, 1].map((k) => [n.at[0] + n.path[0] * k, n.at[1] + n.path[1] * k]));
   const bookPts = (BOOKS[idx] || []).map((b) => b.at);
   W._near = (x, z, d) => bookPts.some(([bx, bz]) => Math.hypot(bx - x, bz - z) < d + 1.5) || npcPts.some(([nx, nz]) => Math.hypot(nx - x, nz - z) < d + 1) || sp.some(([sx, sz]) => Math.hypot(sx - x, sz - z) < d + 3) || Math.hypot(x, z - W.bossPos.z) < d + 5 || (POIS[idx] || []).some((p) => Math.hypot(p.at[0] - x, p.at[1] - z) < d + 1.5);

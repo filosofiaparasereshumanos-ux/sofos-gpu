@@ -21,7 +21,27 @@ function treeSign(text, col) {
   x.fillStyle = '#fff6e0'; x.font = '600 52px "Marcellus SC", Georgia, serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(text, 256, 68);
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
 }
+// mundo abierto: los pensadores esperan repartidos por toda la plaza, cada uno en su rincón
+ERA_LAYOUT.conceptos = [[-16, 25], [16, 19], [-17, 5], [17, -5], [-13, -19], [13, -21]];
+// el laberinto del fondo (en su centro espera el maestro): 7 × 5 celdas
+const MAZE = { cols: 7, rows: 5, cw: 4, cd: 3.6, x0: -14, z0: -27.4, in: 3, goal: [4, 3] };
+function mazeCells(seed) { // laberinto perfecto (siempre hay camino), igual para todos
+  const { cols, rows } = MAZE; const R = mulberry32(seed); const open = new Set(); const seen = new Set(); const key = (r, c) => r * cols + c;
+  const st = [[0, MAZE.in]]; seen.add(key(0, MAZE.in));
+  while (st.length) { const [r, c] = st[st.length - 1]; const nb = [[r - 1, c], [r + 1, c], [r, c - 1], [r, c + 1]].filter(([a, b]) => a >= 0 && b >= 0 && a < rows && b < cols && !seen.has(key(a, b)));
+    if (!nb.length) { st.pop(); continue; } const [a, b] = nb[Math.floor(R() * nb.length)]; open.add([key(r, c), key(a, b)].sort((x, y) => x - y).join('-')); seen.add(key(a, b)); st.push([a, b]); }
+  return open;
+}
+function mazeCenter(r, c) { return [MAZE.x0 + (c + 0.5) * MAZE.cw, MAZE.z0 - (r + 0.5) * MAZE.cd]; }
+function mazeCellAt(x, z) { const c = Math.floor((x - MAZE.x0) / MAZE.cw), r = Math.floor((MAZE.z0 - z) / MAZE.cd); return r >= 0 && c >= 0 && r < MAZE.rows && c < MAZE.cols ? [r, c] : null; }
+function mazePath(from, open) { // camino más corto de una celda a la meta (búsqueda en anchura)
+  const { cols } = MAZE; const key = (r, c) => r * cols + c; const goal = key(...MAZE.goal); const prev = new Map([[key(...from), -1]]); const q = [key(...from)];
+  while (q.length) { const k = q.shift(); if (k === goal) break; const r = Math.floor(k / cols), c = k % cols;
+    for (const [a, b] of [[r - 1, c], [r + 1, c], [r, c - 1], [r, c + 1]]) { const kk = key(a, b); if (a < 0 || b < 0 || a >= MAZE.rows || b >= cols || prev.has(kk)) continue; if (!open.has([k, kk].sort((x, y) => x - y).join('-'))) continue; prev.set(kk, k); q.push(kk); } }
+  const out = []; let k = goal; if (!prev.has(k)) return out; while (k !== -1) { out.unshift([Math.floor(k / cols), k % cols]); k = prev.get(k); } return out;
+}
 ERA_BUILDERS.push(function (W) {
+  W.bossPos.set(...(() => { const [x, z] = mazeCenter(...MAZE.goal); return [x, 0, z]; })()); W.portalPos.set(19, 0, -42);
   const floor = treeFloorTexture(); floor.repeat.set(6, 10); ground(W, floor, [80, 120], 0.7, false);
   const R = mulberry32(40); const bark = std(0x5a3a22, { roughness: 0.95 }), wood = std(0x6a4426, { roughness: 0.8 }), gold = std(0xd8a84a, { roughness: 0.3, metalness: 0.7 });
   // ---------- el árbol de la filosofía
@@ -67,4 +87,46 @@ ERA_BUILDERS.push(function (W) {
     const ring = mesh(new THREE.RingGeometry(2.6, 2.9, 48), glow(0xd8a84a, 1.2), 0, 0, 0, false, false); ring.rotation.x = -Math.PI / 2; g.add(ring);
     for (let k = 0; k < 8; k++) { const a = (k / 8) * Math.PI * 2; const p = mesh(new THREE.ConeGeometry(0.3, k % 2 ? 1.4 : 2.4, 4), glow(k % 2 ? 0x8ad0a0 : 0xffd36a, 1.4), Math.cos(a) * (k % 2 ? 1.1 : 1.6), 0.02, Math.sin(a) * (k % 2 ? 1.1 : 1.6), false, false); p.rotation.x = -Math.PI / 2; p.rotation.z = -a + Math.PI / 2; g.add(p); }
     W.group.add(g); }
+  // ---------- el laberinto de setos y libros
+  { const open = mazeCells(4040); W.maze = { open }; const hedge = std(0x2f5a34, { roughness: 0.95 }), cap = std(0x3e7a44, { roughness: 0.9 });
+    const { cols, rows, cw, cd, x0, z0 } = MAZE; const H = 2.6, T = 0.5; const key = (r, c) => r * cols + c; const isOpen = (a, b) => open.has([a, b].sort((x, y) => x - y).join('-'));
+    const wall = (cx, cz, w, d) => { W.group.add(mesh(new THREE.BoxGeometry(w, H, d), hedge, cx, H / 2, cz)); W.group.add(mesh(new THREE.BoxGeometry(w + 0.08, 0.22, d + 0.08), cap, cx, H + 0.1, cz, false, false)); W.colliders.push({ t: 0, x0: cx - w / 2, x1: cx + w / 2, z0: cz - d / 2, z1: cz + d / 2 }); };
+    for (let c = 0; c < cols; c++) if (c !== MAZE.in) wall(x0 + (c + 0.5) * cw, z0, cw + T, T); // borde norte (entrada en el centro)
+    for (let c = 0; c < cols; c++) wall(x0 + (c + 0.5) * cw, z0 - rows * cd, cw + T, T); // borde sur
+    for (let r = 0; r < rows; r++) { wall(x0, z0 - (r + 0.5) * cd, T, cd + T); wall(x0 + cols * cw, z0 - (r + 0.5) * cd, T, cd + T); } // bordes oeste y este
+    for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
+      if (c < cols - 1 && !isOpen(key(r, c), key(r, c + 1))) wall(x0 + (c + 1) * cw, z0 - (r + 0.5) * cd, T, cd + T);
+      if (r < rows - 1 && !isOpen(key(r, c), key(r + 1, c))) wall(x0 + (c + 0.5) * cw, z0 - (r + 1) * cd, cw + T, T); }
+    // arco de entrada con su letrero y farolillos en las esquinas
+    const ax = x0 + (MAZE.in + 0.5) * cw; for (const sx of [-1, 1]) { W.group.add(mesh(new THREE.CylinderGeometry(0.22, 0.26, 4, 10), gold, ax + sx * 2, 2, z0 + 0.1)); W.group.add(mesh(new THREE.SphereGeometry(0.28, 12, 10), glow(0x8ad0a0, 2.6), ax + sx * 2, 4.2, z0 + 0.1, false, false)); }
+    const sign = new THREE.Sprite(new THREE.SpriteMaterial({ map: treeSign('🗝️ El laberinto del ser', '#8ad0a0'), transparent: true, depthWrite: false, toneMapped: false })); sign.scale.set(4.2, 1.05, 1); sign.position.set(ax, 4.9, z0 + 0.1); W.group.add(sign);
+    for (let r = 0; r <= rows; r++) for (let c = 0; c <= cols; c++) if ((r + c) % 2 === 0) W.group.add(mesh(new THREE.SphereGeometry(0.12, 8, 6), glow(0xfff0c0, 2), x0 + c * cw, H + 0.35, z0 - r * cd, false, false));
+  }
+  // ---------- frutos del conocimiento escondidos por el mundo
+  { const spots = [[-21, 33], [21, 33], [-21, 12], [21, 2], [0, 18], [-20, -14], [20, -16]]; const L = mazeCells(4040); const dead = [];
+    for (let r = 0; r < MAZE.rows; r++) for (let c = 0; c < MAZE.cols; c++) { if (r === MAZE.goal[0] && c === MAZE.goal[1]) continue; let n = 0; for (const [a, b] of [[r - 1, c], [r + 1, c], [r, c - 1], [r, c + 1]]) if (a >= 0 && b >= 0 && a < MAZE.rows && b < MAZE.cols && L.has([r * MAZE.cols + c, a * MAZE.cols + b].sort((x, y) => x - y).join('-'))) n++; if (n === 1 && !(r === 0 && c === MAZE.in)) dead.push(mazeCenter(r, c)); }
+    const pts = [...spots, ...dead.slice(0, 3)]; const ids = typeof DICC !== 'undefined' ? DICC.filter((d) => d.t !== 'rama').map((d) => d.id) : []; const got = new Set(store.get('odisea-razon.frutos', []) || []); W.fruits = [];
+    pts.forEach(([x, z], k) => { const id = ids[(k * 7 + 3) % Math.max(1, ids.length)] || 'f' + k; const g = new THREE.Group(); g.position.set(x, 1.3, z);
+      g.add(mesh(new THREE.SphereGeometry(0.32, 16, 12), glow(0xff8a6a, 2.2), 0, 0, 0, false, false)); g.add(mesh(new THREE.ConeGeometry(0.08, 0.25, 6), std(0x3a7a3a), 0, 0.38, 0, false, false));
+      g.add(mesh(new THREE.TorusGeometry(0.5, 0.03, 6, 24), glow(0xffd36a, 2), 0, 0, 0, false, false)); g.visible = !got.has(k + ':' + id); W.group.add(g); W.fruits.push({ g, k, id, x, z, key: k + ':' + id }); });
+    W.anim.push((t) => { if (typeof player === 'undefined' || G.state !== 'play') return; for (const f of W.fruits) { if (!f.g.visible) continue; f.g.position.y = 1.3 + Math.sin(t * 2 + f.k) * 0.15; f.g.rotation.y = t;
+      if (Math.hypot(player.pos.x - f.x, player.pos.z - f.z) < 1.3) { f.g.visible = false; const s = new Set(store.get('odisea-razon.frutos', []) || []); s.add(f.key); store.set('odisea-razon.frutos', [...s]);
+        const d = typeof DIC !== 'undefined' && DIC.by(f.id); try { addScore(25); Audio.pickup && Audio.pickup(); } catch (e) { /* nada */ } if (d) DIC.markRead(d.id);
+        const n = W.fruits.filter((x) => !x.g.visible).length; toast(`🍎 Fruto del conocimiento (${n} de ${W.fruits.length})${d ? ' · ' + d.n + ': ' + d.def : ''}`); if (n >= W.fruits.length) try { achieve('frutos'); } catch (e) { /* nada */ } } } }); }
 });
+ACH.push({ id: 'frutos', i: '🍎', n: 'Los frutos del árbol', d: 'Encuentra los diez frutos del conocimiento escondidos en el árbol de la filosofía.' });
+// «Ir a…» hacia el maestro: el camino atraviesa el laberinto, celda por celda
+{
+  const ct0 = currentTarget; let via = null;
+  currentTarget = function () {
+    const t = ct0(); via = null; if (!t || !world || !world.maze || !t.sage || !t.sage.boss) return t;
+    const ax = MAZE.x0 + (MAZE.in + 0.5) * MAZE.cw; const cell = mazeCellAt(player.pos.x, player.pos.z);
+    if (!cell) { if (player.pos.z > MAZE.z0) { const ez = MAZE.z0 + 1.2; if (Math.hypot(player.pos.x - ax, player.pos.z - ez) < 1.3) { const [cx, cz] = mazeCenter(0, MAZE.in); via = new THREE.Vector3(cx, 0, cz); } else via = new THREE.Vector3(ax, 0, ez); return { ...t, sage: null, pos: via, reach: 0.7, via: true }; } return t; }
+    const path = mazePath(cell, world.maze.open); if (path.length <= 1) return t;
+    const [x, z] = mazeCenter(...path[1]); via = new THREE.Vector3(x, 0, z); return { ...t, sage: null, pos: via, reach: 0.7, via: true };
+  };
+  setInterval(() => { // al llegar a un punto del camino, sigue andando solo hasta el siguiente
+    if (!world || !world.maze || G.state !== 'play' || input.auto || !via) return;
+    if (Math.hypot(player.pos.x - via.x, player.pos.z - via.z) < 0.9) input.auto = true;
+  }, 120);
+}

@@ -54,7 +54,7 @@ const Vista = {
 const MapaMundo = {
   T: {
     title: 'Mapa de este mundo', hint: 'Toca un lugar o un pensador para ir allí.', out: 'Estás dentro de un experimento: al elegir un destino sales a la plaza y vas allí.', sages: 'Pensadores', places: 'Lugares', books: 'Libros', people: 'Ciudadanos', portal: 'El portal',
-    go: 'Aparecer aquí', walk: 'Ir caminando', you: 'Tú', done: '✓', close: 'Cerrar', boss: 'maestro',
+    maze: '🗝️ Para llegar hay que cruzar el laberinto: estás en su entrada.', go: 'Aparecer aquí', walk: 'Ir caminando', you: 'Tú', done: '✓', close: 'Cerrar', boss: 'maestro',
   },
   items() {
     const out = [];
@@ -88,7 +88,9 @@ const MapaMundo = {
     c.fillStyle = '#120e09'; c.fillRect(0, 0, W, H);
     c.fillStyle = 'rgba(214,168,74,0.08)'; c.strokeStyle = 'rgba(214,168,74,0.6)'; c.lineWidth = 2 * dpr; c.beginPath(); c.roundRect ? c.roundRect(X(B.x0), Y(B.z0), (B.x1 - B.x0) * s, (B.z1 - B.z0) * s, 14 * dpr) : c.rect(X(B.x0), Y(B.z0), (B.x1 - B.x0) * s, (B.z1 - B.z0) * s); c.fill(); c.stroke();
     // el camino central
-    c.strokeStyle = acc; c.globalAlpha = 0.35; c.lineWidth = 10 * dpr; c.setLineDash([]); c.beginPath(); c.moveTo(X(0), Y(B.z1 - 1)); c.lineTo(X(0), Y(B.z0 + 3)); c.stroke(); c.globalAlpha = 1;
+    if (!world.maze) { c.strokeStyle = acc; c.globalAlpha = 0.35; c.lineWidth = 10 * dpr; c.setLineDash([]); c.beginPath(); c.moveTo(X(0), Y(B.z1 - 1)); c.lineTo(X(0), Y(B.z0 + 3)); c.stroke(); c.globalAlpha = 1; }
+    // los muros (setos del laberinto, estanterías…) también se ven en el mapa
+    if (world.maze) { c.fillStyle = '#3e7a44'; for (const k of world.colliders || []) if (k.t === 0 && k.z1 < -26 && k.x0 > -15 && k.x1 < 15) c.fillRect(X(k.x0), Y(k.z0), Math.max(2, (k.x1 - k.x0) * s), Math.max(2, (k.z1 - k.z0) * s)); }
     const R = Math.max(9, 11 * dpr);
     for (const it of this.list) {
       const x = X(it.x), y = Y(it.z); c.lineWidth = 2.5 * dpr;
@@ -129,7 +131,9 @@ const MapaMundo = {
     Audio.click && Audio.click(); this.close();
     if (world.zoneIn && typeof zoneExit === 'function') zoneExit(world, world.zoneIn); else if (world.cave && world.cave.in && typeof caveExit === 'function') caveExit(world);
     const off = 2.6; let dx = Math.abs(it.x) < 1.5 ? 0 : (it.x > 0 ? -off : off), dz = Math.abs(it.x) < 1.5 ? off : 0.6;
-    const tx = clamp(it.x + dx, ARENA.x0 + 1, ARENA.x1 - 1), tz = clamp(it.z + dz, ARENA.z0 + 1, ARENA.z1 - 1);
+    let tx = clamp(it.x + dx, ARENA.x0 + 1, ARENA.x1 - 1), tz = clamp(it.z + dz, ARENA.z0 + 1, ARENA.z1 - 1);
+    // en un mundo con laberinto, lo que está dentro se alcanza cruzándolo: el mapa te deja en la entrada
+    if (world.maze && typeof mazeCellAt === 'function' && mazeCellAt(it.x, it.z)) { tx = MAZE.x0 + (MAZE.in + 0.5) * MAZE.cw; tz = MAZE.z0 + 2; it = { ...it, x: tx, z: MAZE.z0 - 3 }; setTimeout(() => toast(this.T.maze), 700); }
     if (walk) { setTimeout(() => { input.walk = { x: tx, z: tz, t: 40 }; input.auto = false; }, 120); return; }
     const fade = document.createElement('div'); fade.className = 'wm-fade'; document.body.appendChild(fade);
     setTimeout(() => {

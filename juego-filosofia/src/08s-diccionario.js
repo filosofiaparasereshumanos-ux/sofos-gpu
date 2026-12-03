@@ -79,14 +79,14 @@ const DIC = {
   opuestos() {
     const P = PARES[Math.floor(Math.random() * PARES.length)]; const A = this.by(P.a), B = this.by(P.b); const body = this.game(this.T.oH, this.T.oI(A.n, B.n)); const L = shuffle([...P.s]); let i = 0, ok = 0;
     const step = () => { body.innerHTML = ''; document.querySelector('#dcj .dc-btns').innerHTML = ''; if (i >= L.length) return this.end('opuestos', 40, `${this.T.oEnd(ok, L.length)} ${A.n}: ${A.def} ${B.n}: ${B.def}`);
-      const [t, side] = L[i++]; this.ask(body, '«' + t + '»', [A.n, B.n], side === 'a' ? 0 : 1, (side === 'a' ? A : B).def, (good) => { if (good) ok++; step(); }); };
+      const [t, side] = L[i++]; this.ask(body, /^«/.test(t) ? t : '«' + t + '»', [A.n, B.n], side === 'a' ? 0 : 1, (side === 'a' ? A : B).def, (good) => { if (good) ok++; step(); }); };
     step();
   },
   corrientes() {
     const body = this.game(this.T.cH, this.T.cI); const L = shuffle([...CORR_Q]).slice(0, 8); let i = 0, ok = 0;
     const step = () => { body.innerHTML = ''; document.querySelector('#dcj .dc-btns').innerHTML = ''; if (i >= L.length) return this.end('corrientes', 40, this.T.cEnd(ok, L.length));
       const it = L[i++]; const opts = shuffle([it.ok, ...it.no]).map((id) => this.by(id)).filter(Boolean); const right = this.by(it.ok);
-      this.ask(body, '«' + it.q + '»', opts.map((d) => d.n), opts.indexOf(right), `${right.n}: ${right.def}`, (good) => { if (good) ok++; step(); }); };
+      this.ask(body, /^«/.test(it.q) ? it.q : '«' + it.q + '»', opts.map((d) => d.n), opts.indexOf(right), `${right.n}: ${right.def}`, (good) => { if (good) ok++; step(); }); };
     step();
   },
   parejas() {
