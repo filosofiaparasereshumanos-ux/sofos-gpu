@@ -17,7 +17,7 @@ const DIC = {
     rH: '¿Qué rama de la filosofía es?', rI: 'Cada pregunta pertenece a una rama del árbol. Elige cuál.', rEnd: (a, b) => `Acertaste ${a} de ${b}. Toda pregunta filosófica cae en alguna rama: saber cuál ayuda a pensar con orden.`,
     oH: 'Los opuestos', oI: (a, b) => `Dos corrientes que responden lo contrario: ${a} y ${b}. ¿A cuál pertenece cada idea?`, oEnd: (a, b) => `Acertaste ${a} de ${b}.`,
     cH: '¿De qué corriente es?', cI: 'Lee la idea y elige la corriente filosófica que la defiende.', cEnd: (a, b) => `Acertaste ${a} de ${b}.`,
-    pH: 'Parejas de conceptos', pI: 'Toca un concepto y luego su definición. Une las cinco parejas.', pEnd: (e) => `¡Completado! ${e ? `Te equivocaste ${e} ${e === 1 ? 'vez' : 'veces'}.` : 'Sin un solo error.'}`,
+    pH: 'Parejas de conceptos', pI: 'Toca un concepto y luego su definición. Une las cinco parejas.', pEnd: (e) => `¡Completado! ${e ? `Te equivocaste ${e} ${document.documentElement.lang === 'en' ? (e === 1 ? 'time' : 'times') : (e === 1 ? 'vez' : 'veces')}.` : 'Sin un solo error.'}`,
   },
   by(id) { return DICC.find((x) => x.id === id); },
   rama(id) { return RAMAS.find((x) => x.id === id) || { n: id, c: '#d6a84a', i: '' }; },
