@@ -51,7 +51,10 @@
         let want = player.yaw; if (Math.hypot(mvx, mvz) > 0.004) want = Math.atan2(-mvx, -mvz);
         if (this.by === undefined) this.by = want; let d = want - this.by; while (d > Math.PI) d -= Math.PI * 2; while (d < -Math.PI) d += Math.PI * 2; this.by += d * Math.min(1, dt * 8);
       } else { lx = lz = null; }
-      return b0();
+      const r = b0();
+      // durante el recorrido, la cámara va un poco por encima del hombro: el personaje no tapa a quien habla
+      if (r && Recorrido.on) { const k = 0.95; camera.position.x += Math.cos(player.yaw) * k; camera.position.z -= Math.sin(player.yaw) * k; }
+      return r;
     };
   }
   // mientras habla, la vista se mantiene centrada en quien habla (o en la obra)
