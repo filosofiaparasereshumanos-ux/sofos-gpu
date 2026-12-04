@@ -58,7 +58,7 @@ const Recorrido = {
     const wait = () => { if (g !== this.gen || !this.on) return;
       if (G.state === 'intro') { const b = document.getElementById('b-enter'); if (b) b.click(); }
       if (G.state === 'play' && G.eraIdx === idx) return setTimeout(() => this.arrive(g), 1200);
-      if (performance.now() - t0 > 60000) return this.stop(); setTimeout(wait, 400); };
+      if (performance.now() - t0 > 150000) return this.stop(); setTimeout(wait, 400); };
     setTimeout(wait, 600);
   },
   arrive(g) {
