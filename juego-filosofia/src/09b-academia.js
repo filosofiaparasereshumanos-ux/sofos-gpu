@@ -237,9 +237,14 @@ const Academia = {
 
   // ---------------------------------------------------------------- entradas: portada y pausa
   card() {
-    if (document.getElementById('ac-card')) return; const top = document.querySelector('#title .td-h'), anchor = document.getElementById('bv-card') || document.getElementById('rc-tcard'); if (!top && !anchor) return;
-    const c = document.createElement('button'); c.id = 'ac-card'; c.innerHTML = '<b>🎓</b><span><strong>Academia de Filosofía para Seres Humanos</strong><small>Curso completo en 8 semestres, con certificado final</small></span><i>›</i>';
-    c.addEventListener('click', () => { this.click(); this.open(); }); if (top) top.before(c); else anchor.after(c);
+    const play = document.getElementById('b-play'); if (!play) return; const ex = document.getElementById('ac-hero'); if (ex) { const cn = document.getElementById('b-continue'), ref = cn && cn.previousElementSibling === play ? cn : play; if (ref.nextElementSibling !== ex) ref.after(ex); return; }
+    const c = document.createElement('button'); c.id = 'ac-hero'; c.setAttribute('aria-label', 'Academia de Filosofía para Seres Humanos');
+    c.innerHTML = '<span class="ah-img"></span><span class="ah-shade"></span><span class="ah-motes">' + '<i></i>'.repeat(14) + '</span><span class="ah-shine"></span>' +
+      '<span class="ah-badge">✨ NUEVO</span><span class="ah-body"><span class="ah-cap">🎓</span><span class="ah-eye">Academia de Filosofía</span><strong class="ah-t">para Seres Humanos</strong>' +
+      '<span class="ah-s">El curso completo de filosofía: de Sumer a hoy</span><span class="ah-chips"><em>8 semestres</em><em>80 lecciones narradas</em><em>Certificado</em></span>' +
+      '<span class="ah-go">Empezar el curso <b>›</b></span></span>';
+    c.addEventListener('click', () => { this.click(); this.hit('academia_portada'); this.open(); });
+    const cont = document.getElementById('b-continue'); (cont && !cont.hidden && cont.previousElementSibling === play ? cont : play).after(c);
   },
   pause() {
     if (document.getElementById('b-pacad')) return; const ref = document.getElementById('b-pcodex'); if (!ref) return;
@@ -308,8 +313,28 @@ ACH.push({ id: 'graduado', i: '🎓', n: 'Graduado de la Academia', d: 'Aprueba 
 #ac .ac-world{text-align:center;padding:10px}#ac .ac-world>b{font-size:1.3rem;color:#ffe6a8}#ac .ac-world .ac-row{justify-content:center}#ac .ac-world small{color:#a99673}
 #ac .ac-nav{display:flex;justify-content:space-between;gap:8px;margin-top:22px;padding-top:12px;border-top:1px solid rgba(216,178,90,.2)}
 #ac .shake{animation:acsh .4s}@keyframes acsh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
-#ac-card{display:flex;align-items:center;gap:10px;width:100%;margin:8px auto 4px;padding:9px 12px 9px 14px;border-radius:12px;border:1px solid #e9bb5c;background:linear-gradient(150deg,rgba(40,60,90,.9),rgba(14,18,34,.94));color:#fff4dc;font-family:var(--body,Georgia);text-align:left;cursor:pointer;box-sizing:border-box;max-width:100%}
-#ac-card>b{font-size:1.5rem}#ac-card span{display:flex;flex-direction:column;flex:1;min-width:0}#ac-card small{color:#c9d6ee;font-size:.78rem}#ac-card i{font-style:normal;font-size:1.4rem;color:#e9bb5c}
+#ac-hero{position:relative;display:block;width:min(440px,100%);height:236px;margin:12px auto 6px;padding:0;border:0;border-radius:18px;overflow:hidden;cursor:pointer;text-align:left;color:#fff4dc;font-family:var(--body,Georgia);isolation:isolate;box-sizing:border-box;box-shadow:0 0 0 2px #e9bb5c,0 0 26px rgba(233,187,92,.55),0 14px 30px rgba(0,0,0,.5);animation:ahglow 2.6s ease-in-out infinite}
+#ac-hero .ah-img{position:absolute;inset:-6%;background:url(img/academia.jpg) center 40%/cover;animation:ahkb 16s ease-in-out infinite alternate;z-index:-3}
+#ac-hero .ah-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,6,2,.05) 0%,rgba(10,6,2,.35) 40%,rgba(10,6,2,.92) 100%);z-index:-2}
+#ac-hero .ah-shine{position:absolute;top:0;left:-60%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,236,170,.45),transparent);transform:skewX(-18deg);animation:ahshine 3.8s ease-in-out infinite;z-index:-1;pointer-events:none}
+#ac-hero .ah-motes i{position:absolute;bottom:-6px;width:4px;height:4px;border-radius:50%;background:#ffd98a;box-shadow:0 0 8px #ffd98a;opacity:0;animation:ahmote 6s linear infinite;z-index:-1}
+#ac-hero .ah-motes i:nth-child(1){left:4%;animation-delay:0.0s;animation-duration:5.0s}#ac-hero .ah-motes i:nth-child(2){left:11%;animation-delay:0.4s;animation-duration:6.0s}#ac-hero .ah-motes i:nth-child(3){left:18%;animation-delay:0.9s;animation-duration:7.0s}#ac-hero .ah-motes i:nth-child(4){left:25%;animation-delay:1.3s;animation-duration:8.0s}#ac-hero .ah-motes i:nth-child(5){left:32%;animation-delay:1.7s;animation-duration:5.0s}#ac-hero .ah-motes i:nth-child(6){left:39%;animation-delay:2.1s;animation-duration:6.0s}#ac-hero .ah-motes i:nth-child(7){left:46%;animation-delay:2.6s;animation-duration:7.0s}#ac-hero .ah-motes i:nth-child(8){left:53%;animation-delay:3.0s;animation-duration:8.0s}#ac-hero .ah-motes i:nth-child(9){left:60%;animation-delay:3.4s;animation-duration:5.0s}#ac-hero .ah-motes i:nth-child(10){left:67%;animation-delay:3.9s;animation-duration:6.0s}#ac-hero .ah-motes i:nth-child(11){left:74%;animation-delay:4.3s;animation-duration:7.0s}#ac-hero .ah-motes i:nth-child(12){left:81%;animation-delay:4.7s;animation-duration:8.0s}#ac-hero .ah-motes i:nth-child(13){left:88%;animation-delay:5.2s;animation-duration:5.0s}#ac-hero .ah-motes i:nth-child(14){left:95%;animation-delay:5.6s;animation-duration:6.0s}
+#ac-hero .ah-badge{position:absolute;top:12px;right:12px;padding:5px 10px;border-radius:999px;background:linear-gradient(180deg,#ff5a5a,#c81e3c);color:#fff;font:bold .74rem/1 var(--body,Georgia);letter-spacing:.08em;box-shadow:0 0 14px rgba(255,80,80,.8);animation:ahpulse 1.4s ease-in-out infinite}
+#ac-hero .ah-body{position:absolute;left:0;right:0;bottom:0;padding:14px 16px 14px;display:flex;flex-direction:column;gap:3px}
+#ac-hero .ah-cap{position:absolute;top:-30px;left:14px;font-size:2.4rem;filter:drop-shadow(0 4px 8px rgba(0,0,0,.6));animation:ahfloat 3s ease-in-out infinite}
+#ac-hero .ah-eye{font:600 .78rem/1 var(--body,Georgia);letter-spacing:.2em;text-transform:uppercase;color:#ffd98a}
+#ac-hero .ah-t{font-family:var(--display,Georgia);font-size:1.62rem;line-height:1.05;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.8),0 0 20px rgba(233,187,92,.5)}
+#ac-hero .ah-s{font-size:.86rem;color:#f1dfb8;text-shadow:0 1px 4px #000}
+#ac-hero .ah-chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}#ac-hero .ah-chips em{font-style:normal;font-size:.72rem;padding:3px 8px;border-radius:999px;background:rgba(233,187,92,.22);border:1px solid rgba(255,217,138,.6)}
+#ac-hero .ah-go{position:absolute;right:14px;bottom:14px;padding:9px 14px;border-radius:12px;background:linear-gradient(180deg,#ffe08a,#d39b35);color:#2a1d0c;font-weight:bold;font-size:.9rem;box-shadow:0 4px 14px rgba(0,0,0,.5)}#ac-hero .ah-go b{display:inline-block;animation:ahnudge 1.2s ease-in-out infinite}
+#ac-hero:hover .ah-img{animation-duration:6s}#ac-hero:active{transform:scale(.985)}
+@keyframes ahglow{50%{box-shadow:0 0 0 2px #ffe08a,0 0 42px rgba(255,210,120,.85),0 14px 30px rgba(0,0,0,.5)}}
+@keyframes ahkb{from{transform:scale(1) translate(0,0)}to{transform:scale(1.12) translate(-2%,-2%)}}
+@keyframes ahshine{0%{left:-60%}55%,100%{left:130%}}
+@keyframes ahmote{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-240px);opacity:0}}
+@keyframes ahpulse{50%{transform:scale(1.08)}}@keyframes ahfloat{50%{transform:translateY(-6px) rotate(-6deg)}}@keyframes ahnudge{50%{transform:translateX(4px)}}
+@media (max-width:420px){#ac-hero{height:224px}#ac-hero .ah-t{font-size:1.4rem}#ac-hero .ah-go{position:static;align-self:flex-start;margin-top:6px;padding:8px 12px}#ac-hero .ah-cap{top:-26px;font-size:2rem}}
+@media (prefers-reduced-motion:reduce){#ac-hero,#ac-hero *{animation:none!important}}
 body.ac-on #guia,body.ac-on .gpop{display:none!important}
 @media (max-width:520px){#ac{padding:0}#ac .ac-box{height:100%;border-radius:0}#ac .ac-body{padding:14px 14px 28px}#ac-card small{font-size:.72rem}}`;
   document.head.appendChild(css);

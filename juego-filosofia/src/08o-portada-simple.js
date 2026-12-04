@@ -18,7 +18,7 @@ const PortadaSimple = {
       mb.before(btn); mb.before(box);
     }
     // todo lo que esté entre los destacados y el botón, salvo «Continuar», va al desplegable
-    const keep = new Set(['b-play', 'b-continue', 't-dest', 't-oeste', 't-extra-b', 't-extra', 'b-lang2', 't-timeline', 'inst-card']);
+    const keep = new Set(['b-play', 'b-continue', 't-dest', 't-oeste', 't-extra-b', 't-extra', 'b-lang2', 't-timeline', 'inst-card', 'ac-hero']);
     let n = play.nextElementSibling;
     while (n && n !== document.getElementById('t-extra-b')) { const nx = n.nextElementSibling; if (!keep.has(n.id)) box.appendChild(n); n = nx; }
   },
