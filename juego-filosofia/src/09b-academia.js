@@ -230,7 +230,7 @@ const Academia = {
   // ---------------------------------------------------------------- audio
   sound(src, cb) {
     let a = this.a; if (!a) { a = this.a = document.createElement('audio'); a.preload = 'auto'; }
-    a.onended = () => cb && cb(); a.onerror = () => { this.playing = false; const b = document.querySelector('#ac .ac-play'); if (b) b.textContent = '▶ Escuchar al Guía'; const pi = document.querySelector('#ac .ac-pinfo'); if (pi) pi.textContent = 'La narración aún no está disponible; puedes leer la lección.'; };
+    a.onended = () => { this.miss = 0; cb && cb(); }; a.onerror = () => { if (!this.playing) return; this.miss = (this.miss || 0) + 1; if (this.miss < 3 && cb) return cb(); this.miss = 0; this.playing = false; const b = document.querySelector('#ac .ac-play'); if (b) b.textContent = '▶ Escuchar al Guía'; const pi = document.querySelector('#ac .ac-pinfo'); if (pi) pi.textContent = 'La narración de esta semana estará disponible pronto; mientras tanto, puedes leer la lección.'; };
     a.src = src; a.currentTime = 0; this.playing = true; const p = a.play(); if (p && p.catch) p.catch(() => { this.playing = false; });
   },
   hush() { this.playing = false; const a = this.a; if (a) try { a.onended = null; a.pause(); } catch (e) { /* nada */ } },
