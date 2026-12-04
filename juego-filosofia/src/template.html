@@ -845,6 +845,18 @@ body.touch .gm.boss { width: 30px; height: 30px; }
 
 #fade { position: absolute; inset: 0; background: #000; z-index: 50; pointer-events: none; opacity: 0; transition: opacity .8s; }
 #fade.on { opacity: 1; pointer-events: auto; }
+#lang-first { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; padding: 20px; background: radial-gradient(ellipse at 50% 35%, #3f2b10, #0d0c12 70%); color: var(--parchment); text-align: center; }
+#lang-first[hidden] { display: none; }
+#lang-first .lf-box { width: min(420px, 100%); }
+#lang-first .lf-t { font-family: var(--display); font-size: clamp(1.6rem, 7vw, 2.3rem); color: var(--gold-bright); margin-top: 10px; line-height: 1.15; }
+#lang-first .lf-t small { display: block; font-size: 0.55em; color: var(--parchment-dim); letter-spacing: 0.08em; margin-top: 4px; }
+#lang-first .lf-q { margin: 18px 0 14px; font-size: 1.05rem; }
+#lang-first .lf-b { display: grid; gap: 12px; }
+#lang-first button { display: flex; flex-direction: column; align-items: center; gap: 2px; width: 100%; box-sizing: border-box; padding: 16px 14px; border-radius: 16px; border: 1.5px solid var(--gold); background: rgba(20,16,10,0.75); color: var(--parchment); font-family: var(--body); cursor: pointer; }
+#lang-first button b { font-family: var(--display); font-weight: normal; font-size: 1.5rem; letter-spacing: 0.08em; color: var(--gold-bright); }
+#lang-first button small { font-size: 0.9rem; color: var(--parchment-dim); }
+#lang-first button.on { background: linear-gradient(180deg, #ffe9a8, #e2b04e 55%, #b8822c); border-color: transparent; box-shadow: 0 8px 30px rgba(226,176,78,0.45); }
+#lang-first button.on b, #lang-first button.on small { color: #1a1206; }
 #loading { position: absolute; inset: 0; z-index: 60; display: grid; place-items: center; background: var(--ink); font-family: var(--display); letter-spacing: 0.3em; color: var(--gold); font-size: 0.9rem; text-align: center; padding: 20px; }
 #loading .err { font-family: var(--body); letter-spacing: 0; color: var(--parchment); font-size: 1rem; max-width: 40ch; margin-top: 12px; }
 #lockhint { position: absolute; left: 50%; bottom: 22%; transform: translateX(-50%); z-index: 15; font-family: var(--display); letter-spacing: 0.16em; font-size: 0.85rem; background: rgba(13,12,18,0.75); padding: 10px 16px; border: 1px solid var(--line); pointer-events: none; text-align: center; }
@@ -1689,6 +1701,21 @@ body.touch .gm.boss { width: 30px; height: 30px; }
   </div>
   <div id="fade"></div>
   <div id="loading"><div><img class="load-logo" src="img/logo-fpsh.png" alt="Filosofía para Seres Humanos" width="86" height="122"><br>PREPARANDO EL ÁGORA…<div class="err" id="load-err"></div></div></div>
+<div id="lang-first" hidden><div class="lf-box"><img src="img/logo-fpsh.png" alt="" width="64" height="91"><div class="lf-t">Odisea de la Razón<small>Odyssey of Reason</small></div><p class="lf-q">Elige tu idioma · Choose your language</p><div class="lf-b"><button type="button" data-l="es"><b>Español</b><small>Jugar en español</small></button><button type="button" data-l="en"><b>English</b><small>Play in English</small></button></div></div></div>
+<script>
+(function () {
+  var K = 'odisea-razon.lang', el = document.getElementById('lang-first'), L = document.documentElement.lang === 'en' ? 'en' : 'es';
+  try { if (localStorage.getItem(K) || /debug/.test(location.hash)) return; } catch (e) { return; }
+  var nav = location.search ? L : ((navigator.language || 'es').toLowerCase().indexOf('en') === 0 ? 'en' : 'es');
+  var bs = el.querySelectorAll('button'); if (nav === 'en') bs[1].parentNode.insertBefore(bs[1], bs[0]);
+  el.querySelector('[data-l="' + nav + '"]').className = 'on'; el.querySelector('.lf-t').firstChild.nodeValue = 'Odisea de la Raz\u00f3n';
+  el.hidden = false;
+  el.addEventListener('click', function (ev) { var b = ev.target.closest('button'); if (!b) return; var v = b.getAttribute('data-l');
+    try { localStorage.setItem(K, v); } catch (e) {}
+    if (v !== L) { location.replace((v === 'en' ? 'index-en.html' : 'index.html') + location.search + location.hash); return; }
+    el.hidden = true; });
+})();
+</script>
 </div>
 
 <script type="importmap">
