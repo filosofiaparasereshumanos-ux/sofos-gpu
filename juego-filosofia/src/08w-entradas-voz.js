@@ -31,7 +31,7 @@ const IntroVoz = {
 };
 {
   const se0 = startEra; // eslint-disable-line no-undef
-  startEra = function (idx, fresh) { const r = se0(idx, fresh); IntroVoz.stop(); IntroVoz.paint(); setTimeout(() => { if (G.state === 'intro' && G.eraIdx === idx && !document.getElementById('intro').hidden) IntroVoz.play(idx); }, 650); return r; }; // eslint-disable-line no-global-assign
+  startEra = function (idx, fresh) { const r = se0(idx, fresh); IntroVoz.t0 = performance.now(); IntroVoz.stop(); IntroVoz.paint(); setTimeout(() => { if (G.state === 'intro' && G.eraIdx === idx && !document.getElementById('intro').hidden) IntroVoz.play(idx); }, 650); return r; }; // eslint-disable-line no-global-assign
   const ee0 = enterEra; // eslint-disable-line no-undef
   enterEra = function () { IntroVoz.stop(); return ee0(); }; // eslint-disable-line no-global-assign
   // cualquier otra salida de la entrada (volver al menú, viajar) también la calla
@@ -40,6 +40,6 @@ const IntroVoz = {
   if (typeof Track !== 'undefined') { const tu0 = Track.update.bind(Track); Track.update = function () { tu0(); if (!IntroVoz.playing) return; try { if (this.gain) this.gain.gain.value *= 0.3; else if (this.el) this.el.volume *= 0.3; } catch (e) { /* nada */ } }; }
   // en el recorrido narrado, la entrada se escucha entera antes de entrar: el recorrido pulsa «Entrar»
   // cada poco; mientras habla el narrador, esa pulsación automática espera (la del jugador, no)
-  { const b = document.getElementById('b-enter'); if (b) { const c0 = HTMLElement.prototype.click; b.click = function () { if (typeof Recorrido !== 'undefined' && Recorrido.on && G.state === 'intro' && IntroVoz.a) return; c0.call(b); }; } }
+  { const b = document.getElementById('b-enter'); if (b) { const c0 = HTMLElement.prototype.click; b.click = function () { if (typeof Recorrido !== 'undefined' && Recorrido.on && G.state === 'intro' && (IntroVoz.a || (IntroVoz.on() && performance.now() - (IntroVoz.t0 || 0) < 1600))) return; c0.call(b); }; } }
 }
 if (location.hash === '#debug') window.__introvoz = IntroVoz;
