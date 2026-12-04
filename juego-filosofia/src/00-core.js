@@ -238,17 +238,30 @@ function texBooks(seed) {
 function labelTexture(title, sub, color = '#f3e6c4') {
   const c = document.createElement('canvas'); c.width = 1024; c.height = 256; const ctx = c.getContext('2d');
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-  // placa oscura detrás del texto, para que se lea también con mucha luz
-  ctx.font = '600 92px "Marcellus SC", "Marcellus", Georgia, serif'; const w1 = ctx.measureText(title.toUpperCase()).width;
-  ctx.font = 'italic 54px "EB Garamond", Georgia, serif'; const w2 = sub ? ctx.measureText(sub).width : 0;
+  // el texto se achica hasta caber; si un título es muy largo, se parte en dos líneas
+  const MAXW = 930, T = title.toUpperCase();
+  const tf = (n) => `600 ${n}px "Marcellus SC", "Marcellus", Georgia, serif`, sf = (n) => `italic ${n}px "EB Garamond", Georgia, serif`;
+  const fit = (txt, f, big, small) => { let n = big; ctx.font = f(n); while (n > small && ctx.measureText(txt).width > MAXW) { n -= 2; ctx.font = f(n); } return n; };
+  let lines = [T], tn = fit(T, tf, 92, 60);
+  ctx.font = tf(tn);
+  if (ctx.measureText(T).width > MAXW) {
+    const ws = T.split(' '); let best = [T], bw = Infinity;
+    for (let i = 1; i < ws.length; i++) { const l = [ws.slice(0, i).join(' '), ws.slice(i).join(' ')]; ctx.font = tf(60); const w = Math.max(...l.map((x) => ctx.measureText(x).width)); if (w < bw) { bw = w; best = l; } }
+    lines = best; tn = Math.min(...lines.map((l) => fit(l, tf, 64, 30)));
+  }
+  let sn = sub ? fit(sub, sf, 54, 30) : 0;
+  if (lines.length > 1 && sn > 44) sn = sub ? Math.min(sn, 44) : 0;
+  ctx.font = tf(tn); const w1 = Math.max(...lines.map((l) => ctx.measureText(l).width));
+  ctx.font = sf(sn || 54); const w2 = sub ? ctx.measureText(sub).width : 0;
   const pw = Math.min(1010, Math.max(w1, w2) + 70), ph = sub ? 222 : 130, px = 512 - pw / 2, py = sub ? 22 : 36;
   ctx.fillStyle = 'rgba(12,10,16,0.62)'; ctx.strokeStyle = 'rgba(214,168,74,0.75)'; ctx.lineWidth = 4;
   ctx.beginPath(); if (ctx.roundRect) ctx.roundRect(px, py, pw, ph, 40); else ctx.rect(px, py, pw, ph); ctx.fill(); ctx.stroke();
   ctx.shadowColor = 'rgba(0,0,0,0.9)'; ctx.shadowBlur = 18;
-  ctx.fillStyle = color; ctx.font = '600 92px "Marcellus SC", "Marcellus", Georgia, serif';
-  ctx.fillText(title.toUpperCase(), 512, 100);
-  ctx.font = 'italic 54px "EB Garamond", Georgia, serif'; ctx.fillStyle = 'rgba(243,230,196,0.85)';
-  ctx.fillText(sub, 512, 190);
+  ctx.fillStyle = color; ctx.font = tf(tn);
+  const top = sub ? 100 : 101;
+  if (lines.length === 1) ctx.fillText(lines[0], 512, top);
+  else { const lh = tn * 1.05, y0 = (sub ? (lines.length > 1 ? 92 : 100) : 101) - lh / 2; lines.forEach((l, k) => ctx.fillText(l, 512, y0 + k * lh)); }
+  if (sub) { ctx.font = sf(sn); ctx.fillStyle = 'rgba(243,230,196,0.85)'; ctx.fillText(sub, 512, lines.length > 1 ? 196 : 190); }
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
 }
 

@@ -23,7 +23,7 @@ function ethicsFloorTexture() {
 function ethicsSign(text, col) {
   const c = document.createElement('canvas'); c.width = 512; c.height = 128; const x = c.getContext('2d');
   x.fillStyle = col; x.fillRect(0, 0, 512, 128); x.strokeStyle = 'rgba(0,0,0,0.35)'; x.lineWidth = 8; x.strokeRect(4, 4, 504, 120);
-  x.fillStyle = '#fffaf0'; x.font = '600 58px "Marcellus SC", Georgia, serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(text.toUpperCase(), 256, 68);
+  x.fillStyle = '#fffaf0'; x.font = '600 58px "Marcellus SC", Georgia, serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(text.toUpperCase(), 256, 68, 480);
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
 }
 ERA_BUILDERS.push(function (W) {

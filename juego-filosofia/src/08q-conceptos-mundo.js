@@ -18,7 +18,7 @@ function treeSign(text, col) {
   const c = document.createElement('canvas'); c.width = 512; c.height = 128; const x = c.getContext('2d');
   x.fillStyle = 'rgba(20,14,8,0.82)'; x.beginPath(); if (x.roundRect) x.roundRect(4, 4, 504, 120, 30); else x.rect(4, 4, 504, 120); x.fill();
   x.strokeStyle = col; x.lineWidth = 8; x.stroke();
-  x.fillStyle = '#fff6e0'; x.font = '600 52px "Marcellus SC", Georgia, serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(text, 256, 68);
+  x.fillStyle = '#fff6e0'; x.font = '600 52px "Marcellus SC", Georgia, serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(text, 256, 68, 480);
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
 }
 // mundo abierto: los pensadores esperan repartidos por toda la plaza, cada uno en su rincón
