@@ -218,7 +218,10 @@ function setupTouch() {
   window.addEventListener('touchmove', (e) => {
     for (const t of e.changedTouches) {
       if (t.identifier === joyId) {
-        let dx = t.clientX - cx, dy = t.clientY - cy; const l = Math.hypot(dx, dy); if (l > R) { dx *= R / l; dy *= R / l; }
+        let dx = t.clientX - cx, dy = t.clientY - cy; const l = Math.hypot(dx, dy);
+        // si el pulgar se va lejos, la base lo sigue (como en los juegos de celular): nunca se «pierde» el control
+        if (l > R * 1.35) { const k2 = (l - R * 1.35) / l; cx += dx * k2; cy += dy * k2; const r2 = app.getBoundingClientRect(); joy.style.left = (cx - r2.left - 66) + 'px'; joy.style.top = (cy - r2.top - 66) + 'px'; dx = t.clientX - cx; dy = t.clientY - cy; }
+        { const l2 = Math.hypot(dx, dy); if (l2 > R) { dx *= R / l2; dy *= R / l2; } }
         knob.style.transform = `translate(${dx}px, ${dy}px)`;
         // zona muerta pequeña y respuesta progresiva
         const k = Math.hypot(dx, dy) / R; const f = k < 0.12 ? 0 : (k - 0.12) / 0.88 / (k || 1);
@@ -226,7 +229,7 @@ function setupTouch() {
       } else if (lookTouches.has(t.identifier)) {
         const p = lookTouches.get(t.identifier); const dx = t.clientX - p.x, dy = t.clientY - p.y;
         const acc = 1 + Math.min(1.2, Math.hypot(dx, dy) / 40); // aceleración suave en giros rápidos
-        input.lookDX += dx * acc; input.lookDY += dy * acc; p.x = t.clientX; p.y = t.clientY;
+        input.lookDX += dx * acc; input.lookDY += dy * acc; p.x = t.clientX; p.y = t.clientY; if (Math.abs(dx) + Math.abs(dy) > 1) input.lastLook = performance.now();
       }
     }
     if (G.state === 'play') e.preventDefault();
@@ -317,6 +320,12 @@ function updatePlayer(dt) {
   let mx = 0, mz = 0;
   if (k.KeyW || k.ArrowUp) mz -= 1; if (k.KeyS || k.ArrowDown) mz += 1; if (k.KeyA) mx -= 1; if (k.KeyD) mx += 1;
   mx += input.joy.x; mz += input.joy.y;
+  // en el celular, la cámara sigue al personaje como en un juego de verdad: si empujas el joystick hacia un lado,
+  // el personaje gira y camina hacia allá (sin tener que girar la vista con el otro dedo). Hacia atrás, retrocede.
+  if (IS_TOUCH && (Math.abs(input.joy.x) + Math.abs(input.joy.y)) > 0.12 && performance.now() - (input.lastLook || 0) > 700) {
+    const a = Math.atan2(input.joy.x, -input.joy.y);
+    if (Math.abs(a) < 2.4) { const turn = a * Math.min(1, dt * 2.4) * Math.min(1, Math.hypot(input.joy.x, input.joy.y) * 1.3); player.yaw -= turn; mx -= input.joy.x * 0.55; mz -= Math.abs(input.joy.x) * 0.55 * (input.joy.y <= 0.05 ? 1 : 0); }
+  }
   if (Math.abs(mx) + Math.abs(mz) > 0.05 || Math.abs(lx) + Math.abs(ly) > 0.02) { input.auto = false; if (Math.abs(mx) + Math.abs(mz) > 0.05) input.walk = null; } // el control manual cancela el paseo
   const aw = autoWalkDir(dt); if (aw) { mx = aw.mx; mz = aw.mz; }
   const ml = Math.hypot(mx, mz); if (ml > 1) { mx /= ml; mz /= ml; }
