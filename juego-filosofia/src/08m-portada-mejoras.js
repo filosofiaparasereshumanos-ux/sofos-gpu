@@ -65,7 +65,7 @@ const Portada2 = {
   const st = document.createElement('style');
   st.textContent = '#t-dest{width:min(440px,92vw);margin:12px auto 0;display:flex;flex-direction:column;gap:10px}'
     + '.td-h{font-family:var(--display);color:#ffe2a0;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem;text-align:left;margin-top:4px}'
-    + '.td-strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px;-webkit-overflow-scrolling:touch}'
+    + '#title{grid-template-columns:minmax(0,1fr);overflow-x:hidden}#title .title-panel{min-width:0;max-width:100%;box-sizing:border-box}#title .title-panel>*{max-width:100%;box-sizing:border-box}.td-strip{width:100%;min-width:0;max-width:100%;box-sizing:border-box;display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px;-webkit-overflow-scrolling:touch}'
     + '.td-card{flex:0 0 66%;scroll-snap-align:start;position:relative;height:150px;border-radius:16px;border:1.5px solid rgba(232,176,74,.7);background:#1a140c center/cover;overflow:hidden;text-align:left;padding:0;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.45)}'
     + '.td-card::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(8,5,2,.92))}'
     + '.td-card b,.td-card small,.td-card i{position:absolute;z-index:1;left:12px;right:12px}.td-card b{bottom:30px;font-family:var(--display);font-weight:normal;color:#fff;font-size:1.08rem}.td-card small{bottom:10px;color:#f0dfb8;font-size:.78rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}'
