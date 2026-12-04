@@ -33,7 +33,7 @@ const Academia = {
   },
   open() { this.hit('academia_abre'); const el = this.el(); el.hidden = false; document.body.classList.add('ac-on'); try { document.exitPointerLock && document.exitPointerLock(); } catch (e) { /* nada */ } this.home(); },
   close() { this.hush(); const el = document.getElementById('ac'); if (el) el.hidden = true; document.body.classList.remove('ac-on'); },
-  back() { this.hush(); const v = this.view; if (!v || v.k === 'home') return this.close(); if (v.k === 'sem') return this.home(); if (v.k === 'week' || v.k === 'exam') return this.sem(v.n); this.home(); },
+  back() { this.hush(); const v = this.view; if (!v || v.k === 'home') return this.close(); if (v.k === 'sem') return this.home(); if (v.k === 'final' || v.k === 'essay') return this.home(); if (v.k === 'week' || v.k === 'exam') return this.sem(v.n); this.home(); },
   page(crumb, html, view) {
     const el = this.el(); this.view = view; el.querySelector('.ac-crumb').textContent = crumb;
     const b = el.querySelector('.ac-body'); b.innerHTML = html; b.scrollTop = 0; return b;
@@ -44,7 +44,7 @@ const Academia = {
     this.hush(); const A = ACADEMIA, e = this.esc;
     let h = '<div class="ac-hero"><div class="ac-eye">🎓 Academia</div><h1>Academia de Filosofía para Seres Humanos</h1><p>Un curso completo de filosofía en <b>8 semestres</b>, desde las tablillas de Sumer hasta hoy, con el Guía como profesor. Énfasis en la <b>metafísica</b> y la <b>escolástica</b>, y luego la modernidad y el pensamiento contemporáneo.</p></div>';
     if (this.EN) h += '<p class="ac-note">The Academy is in Spanish for now. An English version is on the way.</p>';
-    if (!A.cobro) h += '<p class="ac-note">✨ <b>Acceso anticipado:</b> el semestre 1 está abierto completo mientras lo revisamos. Tu progreso queda guardado en este dispositivo.</p>';
+    if (!A.cobro) h += '<p class="ac-note">✨ <b>Acceso anticipado:</b> todo el programa está abierto mientras lo revisamos. Tu progreso queda guardado en este dispositivo.</p>';
     h += '<h3>Cómo funciona</h3><div class="ac-how"><div><b>🎧 Lección</b><small>El Guía explica el tema con su voz.</small></div><div><b>📜 Lectura</b><small>Fragmentos de las fuentes, con su referencia.</small></div><div><b>✅ Cuestionario</b><small>5 preguntas: apruebas con 4.</small></div><div><b>✍️ Reflexión</b><small>Tu cuaderno de filosofía.</small></div><div><b>🌍 Mundo</b><small>Visita la época en el juego.</small></div><div><b>🏅 Examen</b><small>Al final del semestre: 70 % para aprobar.</small></div></div>';
     h += '<h3>Los 8 semestres</h3><div class="ac-sems">';
     for (const s of A.semestres) {
@@ -52,10 +52,14 @@ const Academia = {
       h += '<button class="ac-sem' + (W ? '' : ' soon') + '" data-n="' + s.n + '"><span class="ac-num">' + s.n + '</span><span class="ac-st"><b>' + e(s.t) + '</b><small>' + e(s.d) + '</small>' +
         (W ? '<span class="ac-bar"><i style="width:' + Math.round(d / W.length * 100) + '%"></i></span><em>' + (ex && ex.ok ? '🏅 Aprobado · ' : '') + d + ' de ' + W.length + ' semanas</em>' : '<em>Próximamente</em>') + '</span></button>';
     }
-    h += '</div><h3>Planes</h3><div class="ac-plans">';
+    const nx = A.semestres.filter((s) => (this.load().ex['s' + s.n] || {}).ok).length, fin = this.load().fin || {};
+    h += '</div><h3>Certificado final</h3><div class="ac-exam' + (nx >= 8 ? '' : ' off') + '"><b>🎓 Certificado de finalización</b><small>Para obtenerlo: aprobar los exámenes de los 8 semestres (' + nx + '/8), el examen integral (' + (fin.ok ? '✓ aprobado' : '50 preguntas, 70 %') + ') y un ensayo final (' + (fin.essayOk ? '✓ entregado' : 'mínimo 1.500 palabras') + '). Lleva un código verificable.</small><div class="ac-row"><button class="ac-btn ac-essay">✍️ Ensayo final</button><button class="ac-btn pri ac-final"' + (nx >= 8 ? '' : ' disabled') + '>Examen integral</button></div></div>';
+    h += '<h3>Planes</h3><div class="ac-plans">';
     for (const p of A.planes) h += '<div class="ac-plan' + (p.id === 'academia' ? ' best' : '') + '"><b>' + e(p.n) + '</b><span>' + e(p.p) + '</span><small>' + e(p.d) + '</small></div>';
     h += '</div><p class="ac-fine">' + e(A.aviso) + ' Los pagos se habilitarán pronto con Mercado Pago.</p>';
     const b = this.page('Academia', h, { k: 'home' });
+    b.querySelector('.ac-final').addEventListener('click', () => { this.click(); this.finalExam(); });
+    b.querySelector('.ac-essay').addEventListener('click', () => { this.click(); this.essay(); });
     b.querySelectorAll('.ac-sem').forEach((x) => x.addEventListener('click', () => { this.click(); const n = +x.dataset.n; if (this.weeks(n)) this.sem(n); else this.soon(x); }));
   },
   soon(x) { x.classList.add('shake'); setTimeout(() => x.classList.remove('shake'), 500); },
@@ -171,6 +175,30 @@ const Academia = {
       if (ok) { this.hit('academia_aprueba_' + n); try { achieve('semestre' + n); } catch (er) { /* nada */ } }
     }, (ok) => ok ? [['🏅 Descargar constancia', () => this.cert(n)], ['Volver al semestre', () => this.sem(n)]] : [['Volver al semestre', () => this.sem(n)], ['Intentar de nuevo', () => this.exam(n)]]);
   },
+  finalExam() {
+    this.hush(); const all = []; for (const s of ACADEMIA.semestres) { const W = this.weeks(s.n); if (!W) continue; all.push(...this.shuffle([...W.flatMap((w) => w.q), ...(ACADEMIA['s' + s.n + 'x'] || [])]).slice(0, 6)); }
+    const Q = this.shuffle(all).slice(0, 50), need = Math.ceil(Q.length * 0.7);
+    const b = this.page('Academia › Examen integral', '<div class="ac-wh"><div class="ac-eye">Examen integral</div><h2>Los 8 semestres</h2><p class="ac-tip">' + Q.length + ' preguntas de todo el programa. Apruebas con ' + need + '.</p></div><div class="ac-pane"></div>', { k: 'final' });
+    this.hit('academia_integral');
+    this.quiz(b.querySelector('.ac-pane'), Q, need, (s) => { const f = this.load().fin = this.load().fin || {}; if (s >= need && (!f.ok || s > f.s)) { f.ok = 1; f.s = s; f.n = Q.length; f.d = f.d || Date.now(); this.save(); this.hit('academia_integral_ok'); } if (s >= need) try { achieve('graduado'); } catch (er) { /* nada */ } },
+      (ok) => ok ? [['✍️ Ir al ensayo final', () => this.essay()], ['Volver', () => this.home()]] : [['Volver', () => this.home()], ['Intentar de nuevo', () => this.finalExam()]]);
+  },
+  essay() {
+    this.hush(); const f = this.load().fin = this.load().fin || {}, MIN = 1500;
+    const temas = ['¿Por qué hay algo y no más bien nada? Recorre tres respuestas del programa y defiende la tuya.', '¿Es posible la metafísica después de Kant? Discute con al menos un autor medieval y uno contemporáneo.', 'Esencia y existencia: de Avicena y Tomás de Aquino a Heidegger y Zubiri.', 'El problema de los universales: ¿existen las naturalezas comunes o solo los nombres?', 'Tema libre, acordado con tu docente, que dialogue con al menos tres semestres del programa.'];
+    const b = this.page('Academia › Ensayo final', '<div class="ac-wh"><div class="ac-eye">Ensayo final</div><h2>Tu ensayo filosófico</h2></div><p class="ac-tip">Elige un tema. Mínimo ' + MIN + ' palabras: plantea una tesis, argumenta con los autores estudiados (cita la fuente), considera objeciones y concluye. Se guarda solo en este dispositivo.</p><div class="ac-temas">' + temas.map((t, i) => '<label><input type="radio" name="actema" value="' + i + '"> ' + this.esc(t) + '</label>').join('') + '</div><textarea class="ac-ta" rows="16" placeholder="Escribe aquí tu ensayo…"></textarea><div class="ac-row"><small class="ac-saved"></small><button class="ac-btn ac-copy">Copiar</button><button class="ac-btn pri ac-send">Entregar</button></div><p class="ac-fine">Con el pago del certificado (US$30, próximamente) el ensayo será leído por un evaluador antes de emitir el certificado de finalización.</p>', { k: 'essay' });
+    const ta = b.querySelector('textarea'), sv = b.querySelector('.ac-saved'); ta.value = f.essay || '';
+    if (f.tema != null) { const r = b.querySelector('input[value="' + f.tema + '"]'); if (r) r.checked = true; }
+    b.querySelectorAll('input[name=actema]').forEach((r) => r.addEventListener('change', () => { f.tema = +r.value; this.save(); }));
+    const words = () => (ta.value.trim() ? ta.value.trim().split(/\s+/).length : 0);
+    const cnt = () => { const n = words(); sv.textContent = n + ' / ' + MIN + ' palabras' + (f.essayOk ? ' · ✓ entregado' : ''); }; cnt();
+    let t = 0; ta.addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => { f.essay = ta.value; this.save(); cnt(); }, 400); });
+    b.querySelector('.ac-copy').addEventListener('click', (ev) => { try { navigator.clipboard.writeText(ta.value); ev.target.textContent = '✓ Copiado'; } catch (er) { /* nada */ } });
+    b.querySelector('.ac-send').addEventListener('click', (ev) => {
+      f.essay = ta.value; if (f.tema == null) { sv.textContent = 'Elige un tema primero.'; return; } if (words() < MIN) { sv.textContent = 'Te faltan ' + (MIN - words()) + ' palabras.'; return; }
+      f.essayOk = 1; f.essayD = Date.now(); this.save(); this.hit('academia_ensayo'); cnt(); ev.target.textContent = '✓ Entregado';
+    });
+  },
   checkAch() { if (this.nDone(1) >= 1) try { achieve('academico'); } catch (e) { /* nada */ } },
 
   // ---------------------------------------------------------------- constancia del semestre (gratis)
@@ -210,7 +238,7 @@ const Academia = {
   // ---------------------------------------------------------------- entradas: portada y pausa
   card() {
     if (document.getElementById('ac-card')) return; const top = document.querySelector('#title .td-h'), anchor = document.getElementById('bv-card') || document.getElementById('rc-tcard'); if (!top && !anchor) return;
-    const c = document.createElement('button'); c.id = 'ac-card'; c.innerHTML = '<b>🎓</b><span><strong>Academia de Filosofía para Seres Humanos</strong><small>Curso completo en 8 semestres · Semestre 1 abierto</small></span><i>›</i>';
+    const c = document.createElement('button'); c.id = 'ac-card'; c.innerHTML = '<b>🎓</b><span><strong>Academia de Filosofía para Seres Humanos</strong><small>Curso completo en 8 semestres, con certificado final</small></span><i>›</i>';
     c.addEventListener('click', () => { this.click(); this.open(); }); if (top) top.before(c); else anchor.after(c);
   },
   pause() {
@@ -223,7 +251,8 @@ const Academia = {
   },
 };
 ACH.push({ id: 'academico', i: '📚', n: 'Estudiante de la Academia', d: 'Aprueba tu primer cuestionario en la Academia de Filosofía.' });
-ACH.push({ id: 'semestre1', i: '🏅', n: 'Semestre 1 aprobado', d: 'Aprueba el examen del semestre «Los orígenes del pensar».' });
+for (const S of ACADEMIA.semestres) ACH.push({ id: 'semestre' + S.n, i: '🏅', n: 'Semestre ' + S.n + ' aprobado', d: 'Aprueba el examen del semestre «' + S.t + '».' });
+ACH.push({ id: 'graduado', i: '🎓', n: 'Graduado de la Academia', d: 'Aprueba el examen integral de los 8 semestres.' });
 {
   if (typeof Track !== 'undefined') { const tu0 = Track.update.bind(Track); Track.update = function () { tu0(); if (!Academia.playing) return; try { if (this.gain) this.gain.gain.value *= 0.25; else if (this.el) this.el.volume *= 0.25; } catch (e) { /* nada */ } }; }
   const css = document.createElement('style'); css.textContent = `
@@ -254,6 +283,7 @@ ACH.push({ id: 'semestre1', i: '🏅', n: 'Semestre 1 aprobado', d: 'Aprueba el 
 #ac .ac-plans{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}
 #ac .ac-plan{padding:12px;border-radius:12px;border:1px solid rgba(216,178,90,.35);background:rgba(0,0,0,.25);display:flex;flex-direction:column;gap:4px}
 #ac .ac-plan.best{border-color:#e9bb5c;background:rgba(233,187,92,.12)}#ac .ac-plan span{color:#ffe6a8;font-weight:bold}#ac .ac-plan small{color:#cdb98f;font-size:.82rem;line-height:1.4}
+#ac .ac-temas{display:flex;flex-direction:column;gap:6px;margin:10px 0}#ac .ac-temas label{display:flex;gap:8px;align-items:flex-start;padding:8px 10px;border-radius:8px;background:rgba(255,255,255,.05);cursor:pointer;line-height:1.4;font-size:.92rem}#ac .ac-btn[disabled]{opacity:.45;cursor:default}
 #ac .ac-fine{font-size:.78rem;color:#a99673;margin-top:14px}
 #ac .ac-exam{margin-top:16px;padding:14px;border-radius:12px;border:1px solid #e9bb5c;background:rgba(233,187,92,.12);display:flex;flex-direction:column;gap:6px}#ac .ac-exam.off{opacity:.65;border-color:rgba(216,178,90,.35)}#ac .ac-exam small{color:#d9c49a}
 #ac .ac-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:flex-end;margin-top:12px}
