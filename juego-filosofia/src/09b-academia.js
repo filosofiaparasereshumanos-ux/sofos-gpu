@@ -42,7 +42,7 @@ const Academia = {
   // ---------------------------------------------------------------- inicio: planes y semestres
   home() {
     this.hush(); const A = ACADEMIA, e = this.esc;
-    let h = '<div class="ac-hero"><div class="ac-eye">🎓 Academia</div><h1>Academia de Filosofía para Seres Humanos</h1><p>Un curso completo de filosofía en <b>8 semestres</b>, desde las tablillas de Sumer hasta hoy, con el Guía como profesor. Énfasis en la <b>metafísica</b> y la <b>escolástica</b>, y luego la modernidad y el pensamiento contemporáneo.</p></div>';
+    let h = '<div class="ac-hero"><div class="ac-eye">🎓 Academia</div><h1>Academia de Filosofía para Seres Humanos</h1><p>Un curso completo de filosofía en <b>8 semestres</b>, desde las tablillas de Sumer hasta hoy, con el Guía como profesor. Énfasis en la <b>metafísica</b> y la <b>escolástica</b>, y luego la modernidad y el pensamiento contemporáneo, desde el <b>realismo filosófico</b> de Aristóteles y Tomás de Aquino.</p></div>';
     if (this.EN) h += '<p class="ac-note">The Academy is in Spanish for now. An English version is on the way.</p>';
     if (!A.cobro) h += '<p class="ac-note">✨ <b>Acceso anticipado:</b> todo el programa está abierto mientras lo revisamos. Tu progreso queda guardado en este dispositivo.</p>';
     h += '<h3>Cómo funciona</h3><div class="ac-how"><div><b>🎧 Lección</b><small>El Guía explica el tema con su voz.</small></div><div><b>📜 Lectura</b><small>Fragmentos de las fuentes, con su referencia.</small></div><div><b>✅ Cuestionario</b><small>5 preguntas: apruebas con 4.</small></div><div><b>✍️ Reflexión</b><small>Tu cuaderno de filosofía.</small></div><div><b>🌍 Mundo</b><small>Visita la época en el juego.</small></div><div><b>🏅 Examen</b><small>Al final del semestre: 70 % para aprobar.</small></div></div>';
@@ -238,10 +238,9 @@ const Academia = {
   // ---------------------------------------------------------------- entradas: portada y pausa
   card() {
     const play = document.getElementById('b-play'); if (!play) return; const ex = document.getElementById('ac-hero'); if (ex) { const cn = document.getElementById('b-continue'), ref = cn && cn.previousElementSibling === play ? cn : play; if (ref.nextElementSibling !== ex) ref.after(ex); return; }
-    const c = document.createElement('button'); c.id = 'ac-hero'; c.setAttribute('aria-label', 'Academia de Filosofía para Seres Humanos');
+    const c = document.createElement('button'); c.id = 'ac-hero'; c.setAttribute('aria-label', 'Curso de Filosofía');
     c.innerHTML = '<span class="ah-img"></span><span class="ah-shade"></span><span class="ah-motes">' + '<i></i>'.repeat(14) + '</span><span class="ah-shine"></span>' +
-      '<span class="ah-badge">✨ NUEVO</span><span class="ah-body"><span class="ah-cap">🎓</span><span class="ah-eye">Academia de Filosofía</span><strong class="ah-t">para Seres Humanos</strong>' +
-      '<span class="ah-s">El curso completo de filosofía: de Sumer a hoy</span><span class="ah-chips"><em>8 semestres</em><em>80 lecciones narradas</em><em>Certificado</em></span>' +
+      '<span class="ah-badge">✨ NUEVO</span><span class="ah-body"><span class="ah-cap">🎓</span><span class="ah-eye">Académico · 8 semestres · 400 horas</span><strong class="ah-t">Curso de Filosofía</strong>' +
       '<span class="ah-go">Empezar el curso <b>›</b></span></span>';
     c.addEventListener('click', () => { this.click(); this.hit('academia_portada'); this.open(); });
     const cont = document.getElementById('b-continue'); (cont && !cont.hidden && cont.previousElementSibling === play ? cont : play).after(c);
@@ -323,7 +322,7 @@ ACH.push({ id: 'graduado', i: '🎓', n: 'Graduado de la Academia', d: 'Aprueba 
 #ac-hero .ah-body{position:absolute;left:0;right:0;bottom:0;padding:14px 16px 14px;display:flex;flex-direction:column;gap:3px}
 #ac-hero .ah-cap{position:absolute;top:-30px;left:14px;font-size:2.4rem;filter:drop-shadow(0 4px 8px rgba(0,0,0,.6));animation:ahfloat 3s ease-in-out infinite}
 #ac-hero .ah-eye{font:600 .78rem/1 var(--body,Georgia);letter-spacing:.2em;text-transform:uppercase;color:#ffd98a}
-#ac-hero .ah-t{font-family:var(--display,Georgia);font-size:1.62rem;line-height:1.05;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.8),0 0 20px rgba(233,187,92,.5)}
+#ac-hero .ah-t{font-family:var(--display,Georgia);font-size:2.5rem;line-height:1;letter-spacing:.02em;text-transform:uppercase;margin-bottom:46px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.8),0 0 20px rgba(233,187,92,.5)}
 #ac-hero .ah-s{font-size:.86rem;color:#f1dfb8;text-shadow:0 1px 4px #000}
 #ac-hero .ah-chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}#ac-hero .ah-chips em{font-style:normal;font-size:.72rem;padding:3px 8px;border-radius:999px;background:rgba(233,187,92,.22);border:1px solid rgba(255,217,138,.6)}
 #ac-hero .ah-go{position:absolute;right:14px;bottom:14px;padding:9px 14px;border-radius:12px;background:linear-gradient(180deg,#ffe08a,#d39b35);color:#2a1d0c;font-weight:bold;font-size:.9rem;box-shadow:0 4px 14px rgba(0,0,0,.5)}#ac-hero .ah-go b{display:inline-block;animation:ahnudge 1.2s ease-in-out infinite}
@@ -333,7 +332,7 @@ ACH.push({ id: 'graduado', i: '🎓', n: 'Graduado de la Academia', d: 'Aprueba 
 @keyframes ahshine{0%{left:-60%}55%,100%{left:130%}}
 @keyframes ahmote{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(-240px);opacity:0}}
 @keyframes ahpulse{50%{transform:scale(1.08)}}@keyframes ahfloat{50%{transform:translateY(-6px) rotate(-6deg)}}@keyframes ahnudge{50%{transform:translateX(4px)}}
-@media (max-width:420px){#ac-hero{height:224px}#ac-hero .ah-t{font-size:1.4rem}#ac-hero .ah-go{position:static;align-self:flex-start;margin-top:6px;padding:8px 12px}#ac-hero .ah-cap{top:-26px;font-size:2rem}}
+@media (max-width:420px){#ac-hero{height:224px}#ac-hero .ah-t{font-size:2.15rem}#ac-hero .ah-cap{top:-26px;font-size:2rem}}
 @media (prefers-reduced-motion:reduce){#ac-hero,#ac-hero *{animation:none!important}}
 body.ac-on #guia,body.ac-on .gpop{display:none!important}
 @media (max-width:520px){#ac{padding:0}#ac .ac-box{height:100%;border-radius:0}#ac .ac-body{padding:14px 14px 28px}#ac-card small{font-size:.72rem}}`;
