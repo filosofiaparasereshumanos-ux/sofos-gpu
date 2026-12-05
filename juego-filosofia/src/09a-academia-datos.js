@@ -13,7 +13,7 @@ const ACADEMIA = {
     { id: 'gratis', n: 'Juego', p: 'Gratis', d: 'Los 40 mundos, los pensadores y las dos primeras semanas de cada semestre.' },
     { id: 'academia', n: 'Academia', p: 'US$5 al mes · US$45 al año', d: 'Los 8 semestres completos: lecciones narradas, lecturas, cuestionarios, exámenes, cuaderno e insignias.' },
     { id: 'docente', n: 'Docente / Aula', p: 'US$20 al mes', d: 'Todo lo de la Academia y un aula de hasta 40 estudiantes con panel de notas y seguimiento.' },
-    { id: 'cert', n: 'Certificado final', p: 'US$30, una sola vez', d: 'Al aprobar los 8 semestres, el examen integral y el ensayo final: certificado de finalización con código verificable.' },
+    { id: 'cert', n: 'Certificado final', p: 'Gratis al completar el curso', d: 'Al aprobar los 8 semestres, el examen integral y el ensayo final: certificado de finalización de 400 horas con código verificable, sin costo.' },
   ],
   aviso: 'Programa de formación libre. El certificado acredita la finalización del programa de la Academia; no es un título universitario ni está reconocido por un ministerio de educación.',
   semestres: [

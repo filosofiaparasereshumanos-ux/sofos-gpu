@@ -9,12 +9,12 @@
 const PADDLE_CFG = {
   env: 'production',          // 'sandbox' para probar con tarjetas de prueba
   token: '',                  // token del lado del cliente (live_… o test_…): es público por diseño
-  precios: { academia_mes: '', academia_anio: '', docente: '', cert: '' }, // pri_…
+  precios: { academia_mes: '', academia_anio: '', docente: '' }, // pri_…
 };
 if (PADDLE_CFG.token && PADDLE_CFG.precios.academia_mes) ACADEMIA.cobro = true;
 
 Object.assign(Academia, {
-  pago: null, // { plan, estado, vence, gestionar, actualizar_pago, cert }
+  pago: null, // { plan, estado, vence, gestionar, actualizar_pago }
   async pullPlan() {
     if (!this.ses()) { this.pago = null; return null; }
     try { const r = await this.rpc('odisea_acad_plan', {}); this.pago = r || null; } catch (e) { /* sin servidor: sin cambios */ }
@@ -105,24 +105,57 @@ Object.assign(Academia, {
       } else s.innerHTML = '<small class="ac-paymsg">' + (this.ses() ? 'La compra queda ligada a tu cuenta «' + e(this.ses().usuario) + '».' : 'Para comprar necesitas una cuenta del juego: así tu plan te acompaña en cualquier aparato.') + ' Puedes cancelar cuando quieras.</small>';
       plans.after(s);
     }
-    // certificado final pagado
-    const cx = b.querySelector('.ac-exam .ac-final'), fin = this.load().fin || {};
-    if (cx && PADDLE_CFG.precios.cert) {
-      const row = cx.parentElement, d = document.createElement('small'); d.className = 'ac-certpay';
-      if (P && P.cert) d.textContent = '✓ Certificado pagado. ' + (fin.ok && fin.essayOk ? 'Tu ensayo está en revisión; recibirás el certificado con su código.' : 'Cuando apruebes el examen integral y entregues el ensayo, se emitirá tu certificado.');
-      else if (fin.ok && fin.essayOk) { row.insertAdjacentHTML('beforeend', btn('cert', '🎓 Solicitar certificado · US$30', true)); d.textContent = 'Un evaluador lee tu ensayo y emite el certificado de finalización con código verificable.'; }
-      if (d.textContent) row.after(d);
-    }
     b.querySelectorAll('.ac-buy').forEach((x) => x.addEventListener('click', (ev) => { ev.stopPropagation(); this.click(); this.buy(x.dataset.k); }));
   };
-  // ensayo: texto del pago
-  const es1 = A.essay.bind(A);
-  A.essay = function () { es1(); const f = [...document.querySelectorAll('#ac .ac-fine')].find((x) => /próximamente/.test(x.textContent)); if (f && PADDLE_CFG.token && PADDLE_CFG.precios.cert) f.textContent = 'Con el certificado final (US$30) un evaluador lee tu ensayo antes de emitir el certificado de finalización con código verificable. Tu ensayo se guarda en tu cuenta.'; };
   const css = document.createElement('style'); css.textContent = `
 #ac .ac-buys{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}#ac .ac-buys .ac-btn{padding:8px 10px;font-size:.85rem}
 #ac .ac-have{color:#9fe0a0;font-style:normal;font-weight:bold;margin-top:6px}
 #ac .ac-sub{margin-top:10px;padding:12px;border-radius:12px;background:rgba(0,0,0,.25);border:1px solid rgba(216,178,90,.3);display:flex;flex-direction:column;gap:6px}#ac .ac-sub small{color:#cdb98f}
 #ac a.ac-btn{text-decoration:none;display:inline-block}
-#ac .ac-certpay{display:block;margin-top:8px;color:#cdb98f}`;
+#ac .ac-certok{display:block;margin-top:8px;color:#9fe0a0}`;
   document.head.appendChild(css);
+}
+
+// ---------------------------------------------------------------- certificado final (gratis al completar el curso)
+Object.assign(Academia, {
+  certFinal() {
+    const st = this.load(), f = st.fin || {}, nx = ACADEMIA.semestres.filter((s) => (st.ex['s' + s.n] || {}).ok).length;
+    if (nx < 8 || !f.ok || !f.essayOk) return;
+    let name = st.name || ''; name = (prompt('¿Qué nombre quieres que aparezca en el certificado?', name) || '').trim().slice(0, 48); if (!name) return; st.name = name; this.save();
+    const F = ACADEMIA.ficha, dt = Math.max(f.d || 0, f.essayD || 0) || Date.now(), fecha = new Date(dt).toLocaleDateString('es', { day: 'numeric', month: 'long', year: 'numeric' }), code = this.code('F', name, dt).replace('OR-SF', 'OR-CF');
+    const c = document.createElement('canvas'); c.width = 1600; c.height = 1130; const g = c.getContext('2d');
+    const bg = g.createLinearGradient(0, 0, 1600, 1130); bg.addColorStop(0, '#fbf3df'); bg.addColorStop(1, '#ead6a6'); g.fillStyle = bg; g.fillRect(0, 0, 1600, 1130);
+    g.strokeStyle = '#7a5410'; g.lineWidth = 14; g.strokeRect(36, 36, 1528, 1058); g.lineWidth = 3; g.strokeRect(62, 62, 1476, 1006); g.lineWidth = 1; g.strokeRect(76, 76, 1448, 978);
+    g.textAlign = 'center'; g.fillStyle = '#6a4a14'; g.font = '600 34px Georgia'; g.fillText('ACADEMIA DE FILOSOFÍA PARA SERES HUMANOS', 800, 160);
+    g.fillStyle = '#2b1d08'; g.font = 'bold 78px Georgia'; g.fillText('Certificado de finalización', 800, 275);
+    g.font = '30px Georgia'; g.fillStyle = '#4a3512'; g.fillText('Se certifica que', 800, 365);
+    let fz = 80; do { g.font = 'bold ' + fz + 'px Georgia'; fz -= 4; } while (g.measureText(name).width > 1300 && fz > 36); g.fillStyle = '#1d1405'; g.fillText(name, 800, 465);
+    g.strokeStyle = '#b08a3a'; g.lineWidth = 2; g.beginPath(); g.moveTo(360, 495); g.lineTo(1240, 495); g.stroke();
+    g.font = '32px Georgia'; g.fillStyle = '#4a3512'; g.fillText('completó y aprobó el', 800, 565);
+    g.font = 'italic bold 56px Georgia'; g.fillStyle = '#6a4a14'; g.fillText(F.titulo, 800, 640);
+    g.font = '28px Georgia'; g.fillStyle = '#4a3512';
+    g.fillText('8 semestres · ' + F.horas + ' horas cronológicas · 80 lecciones · 8 exámenes semestrales', 800, 705);
+    g.fillText('Examen integral aprobado con ' + (f.s || 0) + ' de ' + (f.n || 50) + ' respuestas correctas y ensayo filosófico final.', 800, 750);
+    g.fillText('De Sumer a la filosofía contemporánea, desde el realismo de Aristóteles y Tomás de Aquino.', 800, 795);
+    g.font = 'bold 30px Georgia'; g.fillText(fecha, 800, 855);
+    g.font = 'italic 28px Georgia'; g.textAlign = 'left'; g.fillText('El Guía', 190, 950); g.textAlign = 'right'; g.fillText('Filosofía para Seres Humanos', 1410, 950);
+    g.strokeStyle = '#8a6420'; g.lineWidth = 1.5; g.beginPath(); g.moveTo(170, 912); g.lineTo(470, 912); g.moveTo(1110, 912); g.lineTo(1430, 912); g.stroke();
+    g.beginPath(); g.arc(800, 945, 52, 0, Math.PI * 2); g.fillStyle = '#9b1c1c'; g.fill(); g.fillStyle = '#f6e1b0'; g.font = 'bold 30px Georgia'; g.textAlign = 'center'; g.fillText('ΦΣ', 800, 956);
+    g.font = '21px Georgia'; g.fillStyle = '#7a6236'; g.fillText('Código ' + code + ' · ' + ACADEMIA.aviso.split('.')[0] + '. No es un título universitario oficial.', 800, 1030);
+    c.toBlob((b) => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'certificado-curso-de-filosofia.png'; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 2000); }, 'image/png');
+    this.hit('academia_certificado');
+  },
+});
+{
+  const A = Academia, hm2 = A.home.bind(A);
+  A.home = function () {
+    hm2(); const b = document.querySelector('#ac .ac-body'); const cx = b && b.querySelector('.ac-exam .ac-final'); if (!cx) return;
+    const st = this.load(), f = st.fin || {}, nx = ACADEMIA.semestres.filter((s) => (st.ex['s' + s.n] || {}).ok).length, row = cx.parentElement;
+    const sm = row.parentElement.querySelector('small'); if (sm) sm.textContent = sm.textContent.replace('Lleva un código verificable.', 'Es gratis y lleva un código verificable.');
+    if (nx >= 8 && f.ok && f.essayOk) {
+      row.insertAdjacentHTML('beforeend', '<button class="ac-btn pri ac-getcert">🎓 Descargar certificado</button>');
+      row.querySelector('.ac-getcert').addEventListener('click', () => { this.click(); this.certFinal(); });
+      const d = document.createElement('small'); d.className = 'ac-certok'; d.textContent = '✓ ¡Completaste el curso! Tu certificado de ' + ACADEMIA.ficha.horas + ' horas está listo.'; row.after(d);
+    }
+  };
 }

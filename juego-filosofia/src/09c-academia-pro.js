@@ -29,7 +29,7 @@ ACADEMIA.ficha = {
     'Cuestionario semanal: requisito para avanzar (4 de 5).',
     'Examen de semestre: 20 preguntas sobre las diez semanas; se aprueba con el 70 %.',
     'Examen integral: preguntas de los ocho semestres; se aprueba con el 70 %.',
-    'Ensayo final: mínimo 1.500 palabras sobre un tema del programa, leído por un evaluador.',
+    'Ensayo final: mínimo 1.500 palabras sobre un tema del programa; en el plan Institución lo lee y corrige el docente.',
   ],
   carga: [['Lecciones narradas y su texto', 10], ['Lectura y comentario de fuentes', 15], ['Cuestionarios y repaso', 5], ['Reflexiones escritas', 10], ['Preparación y examen del semestre', 5]],
 };

@@ -3,7 +3,7 @@
 Paddle cobra (tarjeta, PayPal, Apple Pay, Google Pay), emite las facturas y paga los impuestos de cada país como «comerciante registrado». El juego solo abre la ventana de pago de Paddle; **ninguna clave secreta va en el juego**.
 
 ## Cómo funciona
-1. El estudiante entra con su cuenta del juego y toca «Mensual · US$5», «Anual · US$45», «Suscribirme · US$20» o «Solicitar certificado · US$30».
+1. El estudiante entra con su cuenta del juego y toca «Mensual · US$5», «Anual · US$45», o «Suscribirme · US$20». El certificado final es gratis al completar el curso.
 2. Se abre la ventana de Paddle. La compra lleva el usuario del juego (`customData.usuario`).
 3. Paddle avisa a la función `paddle-webhook` de Supabase. La función comprueba la firma de Paddle y guarda el pago en `odisea_pagos`.
 4. El juego consulta el plan (`odisea_acad_plan`) y desbloquea los 8 semestres. La cancelación y el cambio de tarjeta se hacen con los enlaces de Paddle que aparecen en la Academia.
@@ -18,7 +18,6 @@ En **Paddle → Catalog → Products** crea:
 | Academia | US$5 al mes | recurrente mensual |
 | Academia | US$45 al año | recurrente anual (mismo producto) |
 | Docente / Aula | US$20 al mes | recurrente mensual |
-| Certificado final | US$30 | pago único |
 
 Cada precio tiene un ID que empieza por `pri_`.
 
@@ -26,10 +25,10 @@ Cada precio tiene un ID que empieza por `pri_`.
 - **Checkout → Website approval** (o *Checkout settings*): agrega `filosofiaparasereshumanos-ux.github.io`, más tu dominio propio si lo usas. En modo real, Paddle debe aprobarlo.
 - **Developer tools → Authentication → Client-side tokens**: crea un token. Empieza por `live_` y es **público por diseño**, por lo que puede ir en el juego. No es la API key, que empieza por `pdl_` y nunca se comparte.
 
-Envía a quien mantiene el juego los 4 `pri_…` y el token `live_…`. Con eso se activa el cobro.
+Envía a quien mantiene el juego los 3 `pri_…` y el token `live_…`. Con eso se activa el cobro.
 
 ### 3. Supabase: tablas y funciones
-**SQL Editor**: pega entero `tools/cuentas6.sql` y pulsa **Run**. Luego ejecuta el `insert` del final de ese archivo con tus 4 `pri_…`.
+**SQL Editor**: pega entero `tools/cuentas6.sql` y pulsa **Run**. Luego ejecuta el `insert` del final de ese archivo con tus 3 `pri_…`.
 
 ### 4. Supabase: la función que recibe los avisos
 1. **Edge Functions → Deploy a new function → Via Editor**. Nombre: `paddle-webhook`.

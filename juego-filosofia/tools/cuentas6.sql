@@ -109,6 +109,5 @@ grant execute on function public.odisea_acad_plan(text, text) to anon, authentic
 -- insert into odisea_paddle_precios (price_id, plan) values
 --   ('pri_ACADEMIA_MENSUAL', 'academia'),
 --   ('pri_ACADEMIA_ANUAL',   'academia'),
---   ('pri_DOCENTE_MENSUAL',  'docente'),
---   ('pri_CERTIFICADO',      'cert')
+--   ('pri_DOCENTE_MENSUAL',  'docente')
 -- on conflict (price_id) do update set plan = excluded.plan;
