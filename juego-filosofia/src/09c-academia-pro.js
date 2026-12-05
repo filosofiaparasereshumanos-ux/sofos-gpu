@@ -8,7 +8,7 @@
 // ============================================================================
 ACADEMIA.ficha = {
   titulo: 'Curso Académico de Filosofía',
-  horas: 400, horasSem: 45, horasFinal: 40, ects: 16,
+  horas: 80, horasSem: 9, horasFinal: 8, ects: 3,
   enfoque: 'El curso sigue la tradición del realismo filosófico: de Aristóteles a Tomás de Aquino y sus grandes continuadores (Suárez, Gilson, Fabro, Maritain, Millán-Puelles). La realidad existe con independencia de nosotros y la inteligencia humana puede conocerla y alcanzar la verdad. Desde ese punto de vista se expone cada autor y cada corriente con fidelidad a sus propios textos, y luego se la examina críticamente.',
   objetivos: [
     'Conocer el desarrollo histórico de la filosofía, desde las sabidurías de Sumer, Egipto, la India, China y Persia hasta el pensamiento contemporáneo, incluido el latinoamericano.',
@@ -31,7 +31,7 @@ ACADEMIA.ficha = {
     'Examen integral: preguntas de los ocho semestres; se aprueba con el 70 %.',
     'Ensayo final: mínimo 1.500 palabras sobre un tema del programa; en el plan Institución lo lee y corrige el docente.',
   ],
-  carga: [['Lecciones narradas y su texto', 10], ['Lectura y comentario de fuentes', 15], ['Cuestionarios y repaso', 5], ['Reflexiones escritas', 10], ['Preparación y examen del semestre', 5]],
+  carga: [['Lecciones narradas y su texto', 1.5], ['Lectura y comentario de fuentes', 1.5], ['Cuestionarios y repaso', 1], ['Reflexiones escritas', 3], ['Preparación y examen del semestre', 2]],
 };
 ACADEMIA.biblioGeneral = [
   'Guillermo Fraile, Historia de la Filosofía (BAC, varios tomos).',
@@ -89,7 +89,7 @@ Object.assign(Academia, {
     let h = '<div class="ac-hero"><div class="ac-eye">Programa</div><h1>' + e(F.titulo) + '</h1><p>Academia de Filosofía para Seres Humanos · Programa de estudios</p></div>' + this.fichaHTML();
     h += '<h3>Enfoque</h3><p>' + e(F.enfoque) + '</p><h3>Objetivos</h3><ul class="ac-ul">' + F.objetivos.map((x) => '<li>' + e(x) + '</li>').join('') + '</ul>';
     h += '<h3>Metodología</h3><div class="ac-how">' + F.metodo.map(([t, d]) => '<div><b>' + e(t) + '</b><small>' + e(d) + '</small></div>').join('') + '</div>';
-    h += '<h3>Carga de trabajo por semestre</h3><table class="ac-tab"><tbody>' + F.carga.map(([t, n]) => '<tr><td>' + e(t) + '</td><td>' + n + ' h</td></tr>').join('') + '<tr class="tot"><td>Total por semestre (10 semanas, unas 4,5 h por semana)</td><td>' + F.horasSem + ' h</td></tr></tbody></table>';
+    h += '<h3>Carga de trabajo por semestre</h3><table class="ac-tab"><tbody>' + F.carga.map(([t, n]) => '<tr><td>' + e(t) + '</td><td>' + n + ' h</td></tr>').join('') + '<tr class="tot"><td>Total por semestre (10 semanas, cerca de 1 h por semana)</td><td>' + F.horasSem + ' h</td></tr></tbody></table>';
     h += '<h3>Plan de estudios</h3><table class="ac-tab"><thead><tr><th>Semestre</th><th>Horas</th></tr></thead><tbody>' + ACADEMIA.semestres.map((s) => '<tr><td><b>' + s.n + '. ' + e(s.t) + '</b><br><small>' + e(s.d) + '</small></td><td>' + F.horasSem + ' h</td></tr>').join('') +
       '<tr><td><b>Trabajo final</b><br><small>Examen integral y ensayo final</small></td><td>' + F.horasFinal + ' h</td></tr><tr class="tot"><td>Total del programa</td><td>' + F.horas + ' h</td></tr></tbody></table><p class="ac-fine">Horas cronológicas de dedicación estimada. Equivalencia orientativa: ' + F.ects + ' créditos ECTS (25 horas por crédito).</p>';
     h += '<h3>Evaluación y certificación</h3><ul class="ac-ul">' + F.evaluacion.map((x) => '<li>' + e(x) + '</li>').join('') + '</ul><p class="ac-fine">' + e(ACADEMIA.aviso) + '</p>';

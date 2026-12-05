@@ -77,7 +77,7 @@ Object.assign(Academia, {
   // ------------------------------------------------------------ invitar
   async invitar() {
     this.hit('academia_invitar');
-    const t = 'Estoy estudiando el Curso de Filosofía de Filosofía para Seres Humanos: 8 semestres, 400 horas, de Sumer a hoy, con lecciones narradas y certificado. Las primeras semanas de cada semestre son gratis. Empieza aquí: ' + ACAD_URL;
+    const t = 'Estoy estudiando el Curso de Filosofía de Filosofía para Seres Humanos: 8 semestres y 80 lecciones, de Sumer a hoy, con lecciones narradas y certificado. Las primeras semanas de cada semestre son gratis. Empieza aquí: ' + ACAD_URL;
     try { if (navigator.share) { await navigator.share({ title: 'Curso de Filosofía', text: t }); return; } } catch (e) { if (e && e.name === 'AbortError') return; }
     window.open('https://wa.me/?text=' + encodeURIComponent(t), '_blank', 'noopener');
   },
@@ -144,7 +144,7 @@ Object.assign(Academia, {
       g.font = 'italic 32px Georgia'; g.fillStyle = '#e8d6ad';
       const words = ('«' + (r.mensaje || 'Para que nunca dejes de preguntar por el ser.') + '»').split(' '); let line = '', y = 525;
       for (const wd of words) { if (g.measureText(line + wd).width > 820) { g.fillText(line, 110, y); line = ''; y += 44; if (y > 640) break; } line += wd + ' '; } if (y <= 640) g.fillText(line, 110, y);
-      g.fillStyle = '#e9c77a'; g.font = '30px Georgia'; g.fillText('Curso de Filosofía · ' + r.meses + ' meses · 8 semestres · 400 horas', 110, 730);
+      g.fillStyle = '#e9c77a'; g.font = '30px Georgia'; g.fillText('Curso de Filosofía · ' + r.meses + ' meses · 8 semestres · 80 lecciones', 110, 730);
       g.fillStyle = 'rgba(0,0,0,.45)'; g.fillRect(104, 760, 760, 110); g.strokeStyle = '#d9b35a'; g.lineWidth = 2; g.strokeRect(104, 760, 760, 110);
       g.fillStyle = '#ffe8a8'; g.font = 'bold 64px "Courier New", monospace'; g.fillText(r.codigo, 130, 838);
       g.fillStyle = '#d8c79f'; g.font = '24px Georgia'; g.fillText('Canjéalo en ' + ACAD_URL.replace('https://', '').replace(/\/$/, '') + ' → Academia → Canjear un regalo', 110, 920);
