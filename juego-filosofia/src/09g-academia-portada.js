@@ -24,7 +24,6 @@
       (empezo && nx ? '<button class="acp-btn gold acp-go">▶ Continuar · semestre ' + nx.n + ', semana ' + (nx.i + 1) + '</button>' : '<button class="acp-btn gold acp-go">▶ ' + (conPlan ? 'Empezar el curso' : 'Empezar gratis') + '</button>') +
       (this.hasGift() ? '<button class="acp-btn ghost acp-gift">🎁 Regalar</button>' : '') +
       '</div></div></section>';
-    if (this.EN) h += '<p class="acp-note">The Academy is in Spanish for now. An English version is on the way.</p>';
     if (inst) h += '<p class="acp-note">🎓 Estudias con ' + e(inst.nombre) + '. Tu avance se comparte con tu institución.</p>';
 
     // 2 · el programa

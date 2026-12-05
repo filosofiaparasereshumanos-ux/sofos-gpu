@@ -48,15 +48,27 @@ console.log(`cartas.html (duelo de cartas): ${(c.full.length / 1024).toFixed(0)}
 }
 
 // --- Curso ampliado: lista de semanas con audio de profundización y versión de los archivos amp (se genera aquí)
+// En inglés: src/amp-en y audio/academia/amp/en, y además la lista de lecciones base con audio inglés (audio/academia/en)
 {
   const { existsSync } = await import('node:fs'); const { createHash } = await import('node:crypto');
-  const amp = readdirSync(join(here, 'src/amp')).filter((f) => f.endsWith('.js')).sort();
-  const g = { amp: {} }; const src = amp.map((f) => readFileSync(join(here, 'src/amp', f), 'utf8')).join('\n');
+  const AD = EN ? 'src/amp-en' : 'src/amp', AU = EN ? 'audio/academia/amp/en' : 'audio/academia/amp';
+  // solo archivos que compilan (en inglés, los que aún se están traduciendo pueden estar a medias)
+  const parses = (f) => { try { new Function('ACADEMIA', readFileSync(join(here, AD, f), 'utf8')); return true; } catch (e) { console.log('(se omite ' + AD + '/' + f + ': ' + e.message + ')'); return false; } };
+  const amp = existsSync(join(here, AD)) ? readdirSync(join(here, AD)).filter((f) => f.endsWith('.js') && parses(f)).sort() : [];
+  const g = { amp: {} }; const src = amp.map((f) => readFileSync(join(here, AD, f), 'utf8')).join('\n');
   new Function('ACADEMIA', src)(g);
-  const ok = Object.entries(g.amp).filter(([id, X]) => X.prof.every((_, j) => existsSync(join(here, 'audio/academia/amp', id + '-' + (j + 1) + '.mp3')))).map(([id]) => id).sort();
+  const ok = Object.entries(g.amp).filter(([id, X]) => X.prof.every((_, j) => existsSync(join(here, AU, id + '-' + (j + 1) + '.mp3')))).map(([id]) => id).sort();
   const v = createHash('sha1').update(src).digest('hex').slice(0, 8);
-  writeFileSync(join(here, 'src/09a-academia-z-ampaudio.js'), '// generado por build.mjs: no editar\nACADEMIA.ampAudio = ' + JSON.stringify(ok) + ';\nACADEMIA.ampV = ' + JSON.stringify(v) + ';\n');
-  console.log(`curso ampliado: ${Object.keys(g.amp).length} semanas, ${ok.length} con audio`);
+  let out = '// generado por build.mjs: no editar\nACADEMIA.ampAudio = ' + JSON.stringify(ok) + ';\nACADEMIA.ampV = ' + JSON.stringify(v) + ';\n';
+  if (EN) {
+    const A = {}; const base = ['09a-academia-datos.js', ...[2, 3, 4, 5, 6, 7, 8].map((n) => '09a-academia-s' + n + '.js')];
+    new Function('ACADEMIA', base.map((f) => read('src/' + f).replace(/^const ACADEMIA\s*=/m, 'ACADEMIA =')).join('\n'))(A);
+    const lec = []; for (let n = 1; n <= 8; n++) (A['s' + n] || []).forEach((w, i) => { const k = String(i + 1).padStart(2, '0'); if (w.leccion && w.leccion.every((_, j) => existsSync(join(here, 'audio/academia/en/s' + n + '-' + k + '-' + (j + 1) + '.mp3')))) lec.push(w.id); });
+    out += 'ACADEMIA.lecAudio = ' + JSON.stringify(lec) + ';\n';
+    console.log(`curso en inglés: ${lec.length} lecciones con audio`);
+  }
+  writeFileSync(join(here, (EN ? 'tools/i18n/build-en/' : '') + 'src/09a-academia-z-ampaudio.js'), out);
+  console.log(`curso ampliado${EN ? ' (inglés)' : ''}: ${Object.keys(g.amp).length} semanas, ${ok.length} con audio`);
 }
 
 // --- Aventura 3D (versión anterior)
@@ -90,16 +102,18 @@ writeFileSync(join(here, EN ? 'index-en.html' : 'index.html'), full);
 console.log(`${EN ? 'index-en.html' : 'index.html'} (viaje 3D): ${(full.length / 1024).toFixed(0)} KB`);
 
 // --- Curso ampliado: un archivo por semestre (academia/amp-sN.js), que se descarga al abrir una semana
-if (!EN) {
-  const { mkdirSync } = await import('node:fs');
-  mkdirSync(join(here, 'academia'), { recursive: true });
-  const amp = readdirSync(join(here, 'src/amp')).filter((f) => f.endsWith('.js')).sort();
+{
+  const { mkdirSync, existsSync } = await import('node:fs');
+  const AD = EN ? 'src/amp-en' : 'src/amp', OD = EN ? 'academia/en' : 'academia';
+  mkdirSync(join(here, OD), { recursive: true });
+  const parses = (f) => { try { new Function('ACADEMIA', readFileSync(join(here, AD, f), 'utf8')); return true; } catch (e) { return false; } };
+  const amp = existsSync(join(here, AD)) ? readdirSync(join(here, AD)).filter((f) => f.endsWith('.js') && parses(f)).sort() : [];
   for (let n = 1; n <= 8; n++) {
     const fs_ = amp.filter((f) => f.startsWith('s' + n)); if (!fs_.length) continue;
-    const code = '(function (ACADEMIA) {\n' + fs_.map((f) => read('src/amp/' + f)).join('\n') + '\n})(window.__ACAD);\n';
+    const code = '(function (ACADEMIA) {\n' + fs_.map((f) => read(AD + '/' + f)).join('\n') + '\n})(window.__ACAD);\n';
     let out = code; if (terser) out = (await terser.minify(code, { ecma: 2020, compress: { passes: 1 }, mangle: true, format: { comments: false, ascii_only: false } })).code;
-    writeFileSync(join(here, 'academia/amp-s' + n + '.js'), out);
-    console.log(`academia/amp-s${n}.js: ${(out.length / 1024).toFixed(0)} KB`);
+    writeFileSync(join(here, OD + '/amp-s' + n + '.js'), out);
+    console.log(`${OD}/amp-s${n}.js: ${(out.length / 1024).toFixed(0)} KB`);
   }
 }
 

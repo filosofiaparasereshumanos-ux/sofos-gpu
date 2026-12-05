@@ -6,6 +6,8 @@ import { ROOT, srcFiles, scan, scanHtml } from './common.mjs';
 const D = join(ROOT, 'tools', 'i18n'); const OUT = join(D, 'build-en');
 const EN = JSON.parse(readFileSync(join(D, 'en.json'), 'utf8'));
 const FIX = existsSync(join(D, 'en-fix.json')) ? JSON.parse(readFileSync(join(D, 'en-fix.json'), 'utf8')) : {};
+// la interfaz de la Academia (acad-ui-en.json) se suma a las correcciones manuales
+if (existsSync(join(D, 'acad-ui-en.json'))) for (const [k, v] of Object.entries(JSON.parse(readFileSync(join(D, 'acad-ui-en.json'), 'utf8')))) if (FIX[k] == null) FIX[k] = v;
 const GLOSS = JSON.parse(readFileSync(join(D, 'glosario.json'), 'utf8')).map(([a, b]) => [new RegExp(a, 'g'), b]);
 const gloss = (t) => (t == null ? t : GLOSS.reduce((x, [re, b]) => x.replace(re, b), t));
 const tr = (s) => (FIX[s] != null ? FIX[s] : gloss(EN[s]));
@@ -30,7 +32,16 @@ function render(code, items, a, b) {
   return out + code.slice(pos, b);
 }
 mkdirSync(join(OUT, 'src'), { recursive: true });
+// textos del curso traducidos a mano (tools/i18n/en-src/): reemplazan al archivo entero
+const ENSRC = join(D, 'en-src'); const ok = (f) => { try { new Function('ACADEMIA', readFileSync(f, 'utf8').replace(/^const ACADEMIA\s*=/m, 'ACADEMIA =')); return true; } catch (e) { console.log('en-src inválido:', f, e.message); return false; } };
+const hand = {};
+for (const f of srcFiles()) if (existsSync(join(ENSRC, f)) && ok(join(ENSRC, f))) hand[f] = readFileSync(join(ENSRC, f), 'utf8');
+if (['did-1.json', 'did-2.json'].every((f) => existsSync(join(ENSRC, f)))) {
+  try { const d = Object.assign({}, ...['did-1.json', 'did-2.json'].map((f) => JSON.parse(readFileSync(join(ENSRC, f), 'utf8')))); hand['09a-academia-did.js'] = '// Review material for each week (English).\nACADEMIA.did = ' + JSON.stringify(d) + ';\n'; } catch (e) { console.log('did inválido:', e.message); }
+}
+console.log('curso en inglés a mano:', Object.keys(hand).join(', ') || 'ninguno');
 for (const f of srcFiles()) {
+  if (hand[f]) { writeFileSync(join(OUT, 'src', f), hand[f]); continue; }
   let code = readFileSync(join(ROOT, 'src', f), 'utf8'); const items = scan(code);
   code = render(code, items, 0, code.length);
   // voz, números y fechas en inglés

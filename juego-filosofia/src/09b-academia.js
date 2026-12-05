@@ -12,13 +12,15 @@ const Academia = {
   wk(id) { const s = this.load(); return (s.w[id] = s.w[id] || {}); },
   // aprobado: 8 de 10 en el cuestionario ampliado (q10), o 4 de 5 en el antiguo (q), que se respeta
   done(w) { const p = this.load().w[w.id]; return !!(p && (p.q10 >= 8 || p.q >= 4)); },
-  amp(id) { const X = (ACADEMIA.amp && ACADEMIA.amp[id]) || null; if (X && !X.audio && ACADEMIA.ampAudio && ACADEMIA.ampAudio.includes(id)) X.audio = true; return X; },
+  amp(id) { const X = (ACADEMIA.amp && ACADEMIA.amp[id]) || null, has = !!(ACADEMIA.ampAudio && ACADEMIA.ampAudio.includes(id)); if (X && (this.EN || has)) X.audio = has; return X; },
+  // en la versión inglesa, la lección base tiene voz grabada solo si su audio ya está (ACADEMIA.lecAudio); si no, la lee el dispositivo
+  lecRec(id) { return !this.EN || !!(ACADEMIA.lecAudio && ACADEMIA.lecAudio.includes(id)); },
   // el curso ampliado de cada semestre se descarga aparte (academia/amp-sN.js) al abrir una de sus semanas
   ampLoad(n, cb) {
     const L = this.ampOk = this.ampOk || {}; if (L[n]) return cb();
     window.__ACAD = ACADEMIA; ACADEMIA.amp = ACADEMIA.amp || {};
     const sc = document.createElement('script'); let done = 0; const fin = (ok) => { if (done++) return; if (ok) L[n] = 1; cb(); };
-    sc.src = 'academia/amp-s' + n + '.js?v=' + (ACADEMIA.ampV || 1); sc.onload = () => fin(1); sc.onerror = () => fin(0); setTimeout(() => fin(0), 15000); document.head.appendChild(sc);
+    sc.src = 'academia/' + (this.EN ? 'en/' : '') + 'amp-s' + n + '.js?v=' + (ACADEMIA.ampV || 1); sc.onload = () => fin(1); sc.onerror = () => fin(0); setTimeout(() => fin(0), 15000); document.head.appendChild(sc);
   },
   need(id) { return this.amp(id) ? 8 : 4; },
   weeks(n) { return ACADEMIA['s' + n] || null; },
@@ -53,7 +55,6 @@ const Academia = {
   home() {
     this.hush(); const A = ACADEMIA, e = this.esc;
     let h = '<div class="ac-hero"><div class="ac-eye">🎓 Academia</div><h1>Academia de Filosofía para Seres Humanos</h1><p>Un curso completo de filosofía en <b>8 semestres</b>, desde las tablillas de Sumer hasta hoy, con el Guía como profesor. Énfasis en la <b>metafísica</b> y la <b>escolástica</b>, y luego la modernidad y el pensamiento contemporáneo, desde el <b>realismo filosófico</b> de Aristóteles y Tomás de Aquino.</p></div>';
-    if (this.EN) h += '<p class="ac-note">The Academy is in Spanish for now. An English version is on the way.</p>';
     if (!A.cobro) h += '<p class="ac-note">✨ <b>Acceso anticipado:</b> todo el programa está abierto mientras lo revisamos. Tu progreso queda guardado en este dispositivo.</p>';
     h += '<h3>Cómo funciona</h3><div class="ac-how"><div><b>🎧 Lección</b><small>El Guía explica el tema y lo profundiza con su voz.</small></div><div><b>📜 Lectura</b><small>Fragmentos de las fuentes, con su referencia.</small></div><div><b>📖 Fuente</b><small>Un texto primario largo con guía de lectura.</small></div><div><b>✅ Cuestionario</b><small>10 preguntas: apruebas con 8.</small></div><div><b>🖋️ Comentario</b><small>Comentario de texto guiado, con rúbrica.</small></div><div><b>⚖️ Caso</b><small>Un dilema actual para pensar.</small></div><div><b>✍️ Reflexión</b><small>Tu cuaderno de filosofía.</small></div><div><b>🌍 Mundo</b><small>Visita la época en el juego.</small></div><div><b>🏅 Examen</b><small>Al final del semestre: 70 % para aprobar.</small></div></div>';
     h += '<h3>Los 8 semestres</h3><div class="ac-sems">';
@@ -108,15 +109,16 @@ const Academia = {
   },
   t_lec(p, w, n, i) {
     const e = this.esc, k = String(i + 1).padStart(2, '0'), X = this.amp(w.id), PR = (X && X.prof) || [], L = w.leccion.length, all = w.leccion.concat(PR);
-    p.innerHTML = '<div class="ac-player"><button class="ac-btn pri ac-play">▶ Escuchar al Guía</button><span class="ac-pinfo">' + all.length + ' partes · unos ' + Math.round(all.join(' ').split(/\s+/).length / 140) + ' minutos' + (PR.length && !X.audio ? ' · la profundización la lee la voz de tu dispositivo' : '') + '</span></div><div class="ac-text">' + all.map((t, j) => (j === L ? '<h3 class="ac-proh">📚 Profundización</h3>' : '') + '<p data-j="' + j + '">' + e(t) + '</p>').join('') + '</div><div class="ac-concepts"><b>Conceptos clave</b>' + w.conceptos.map((c) => '<span>' + e(c) + '</span>').join('') + '</div><div class="ac-row"><button class="ac-btn ac-readok">Marcar como leída</button><button class="ac-btn pri ac-tolect">Ir a la lectura ›</button></div>';
+    p.innerHTML = '<div class="ac-player"><button class="ac-btn pri ac-play">▶ Escuchar al Guía</button><span class="ac-pinfo">' + all.length + ' partes · unos ' + Math.round(all.join(' ').split(/\s+/).length / 140) + ' minutos' + (!this.lecRec(w.id) ? ' · la lee la voz de tu dispositivo' : PR.length && !X.audio ? ' · la profundización la lee la voz de tu dispositivo' : '') + '</span></div><div class="ac-text">' + all.map((t, j) => (j === L ? '<h3 class="ac-proh">📚 Profundización</h3>' : '') + '<p data-j="' + j + '">' + e(t) + '</p>').join('') + '</div><div class="ac-concepts"><b>Conceptos clave</b>' + w.conceptos.map((c) => '<span>' + e(c) + '</span>').join('') + '</div><div class="ac-row"><button class="ac-btn ac-readok">Marcar como leída</button><button class="ac-btn pri ac-tolect">Ir a la lectura ›</button></div>';
     const btn = p.querySelector('.ac-play'), ps = p.querySelectorAll('.ac-text p');
     const mark = () => { this.wk(w.id).lec = 1; this.save(); };
     const play = (j) => {
       ps.forEach((x) => x.classList.toggle('now', +x.dataset.j === j));
       if (j >= ps.length) { this.hush(); mark(); btn.textContent = '↺ Escuchar de nuevo'; return; }
       try { ps[j].scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (er) { /* nada */ }
-      if (j >= L && !X.audio) return this.speak(all[j], () => play(j + 1));
-      this.sound(j < L ? 'audio/academia/s' + n + '-' + k + '-' + (j + 1) + '.mp3' : 'audio/academia/amp/' + w.id + '-' + (j - L + 1) + '.mp3', () => play(j + 1), j);
+      if (j >= L ? !X.audio : !this.lecRec(w.id)) return this.speak(all[j], () => play(j + 1));
+      const L2 = this.EN ? 'en/' : '';
+      this.sound(j < L ? 'audio/academia/' + L2 + 's' + n + '-' + k + '-' + (j + 1) + '.mp3' : 'audio/academia/amp/' + L2 + w.id + '-' + (j - L + 1) + '.mp3', () => play(j + 1), j);
     };
     btn.addEventListener('click', () => { this.click(); if (this.playing) { this.hush(); btn.textContent = '▶ Continuar'; return; } btn.textContent = '❚❚ Pausa'; const cur = [...ps].findIndex((x) => x.classList.contains('now')); play(cur >= 0 ? cur : 0); });
     ps.forEach((x) => x.addEventListener('click', () => { if (!this.playing) return; play(+x.dataset.j); }));
