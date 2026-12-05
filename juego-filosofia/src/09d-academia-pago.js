@@ -8,10 +8,12 @@
 // ============================================================================
 const PADDLE_CFG = {
   env: 'production',          // 'sandbox' para probar con tarjetas de prueba
-  token: '',                  // token del lado del cliente (live_… o test_…): es público por diseño
-  precios: { academia_mes: '', academia_anio: '', docente: '' }, // pri_…
+  token: 'live_06d4f9921e2f563cbf21b57e373',                  // token del lado del cliente (live_… o test_…): es público por diseño
+  precios: { academia_mes: 'pri_01m91xesr31hqr5qgwf3600ecw', academia_anio: '', docente: 'pri_01m91xdfyv3rx47je71wt0t4bn' },
+  // false: se puede comprar, pero nada se bloquea todavía (mientras se prueba el primer pago real). true: semanas 3-10 solo con plan.
+  bloquear: false,
 };
-if (PADDLE_CFG.token && PADDLE_CFG.precios.academia_mes) ACADEMIA.cobro = true;
+if (PADDLE_CFG.token && PADDLE_CFG.precios.academia_mes && PADDLE_CFG.bloquear) ACADEMIA.cobro = true;
 
 Object.assign(Academia, {
   pago: null, // { plan, estado, vence, gestionar, actualizar_pago }
@@ -84,7 +86,7 @@ Object.assign(Academia, {
     const fine = [...b.querySelectorAll('.ac-fine')].find((x) => /Mercado Pago/.test(x.textContent));
     if (fine) fine.textContent = ACADEMIA.aviso + (on ? ' Pagos seguros con Paddle (tarjeta, PayPal, Apple Pay o Google Pay). Puedes cancelar cuando quieras.' : ' Los pagos se habilitarán pronto.');
     if (!on) return;
-    const note = [...b.querySelectorAll('.ac-note')].find((x) => /Acceso anticipado/.test(x.textContent)); if (note) note.remove();
+    const note = [...b.querySelectorAll('.ac-note')].find((x) => /Acceso anticipado/.test(x.textContent)); if (note && PADDLE_CFG.bloquear) note.remove();
     const btn = (clave, txt, pri) => '<button class="ac-btn' + (pri ? ' pri' : '') + ' ac-buy" data-k="' + clave + '">' + txt + '</button>';
     for (const card of b.querySelectorAll('.ac-plan')) {
       const t = card.querySelector('b').textContent; let h = '';
