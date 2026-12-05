@@ -133,7 +133,7 @@ Object.assign(Academia, {
     box.querySelector('.ac-ijoin').addEventListener('click', async () => { try { const i = await this.rpc('odisea_inst_unirse', { p_codigo: box.querySelector('.ac-icode').value, p_nombre: box.querySelector('.ac-iyou').value }); msg.textContent = '✓ Te uniste a ' + i.nombre + '.'; this.pull(); } catch (er) { msg.textContent = this.err(er); } });
   },
   resumen(p) {
-    let sem = 0, wk = 0; for (const [, v] of Object.entries(p.w || {})) if (v.q >= 4) wk++;
+    let sem = 0, wk = 0; for (const [id, v] of Object.entries(p.w || {})) if (v.q >= (ACADEMIA.amp && ACADEMIA.amp[id] ? 8 : 4)) wk++;
     for (const [, v] of Object.entries(p.ex || {})) if (v.ok) sem++;
     return { wk, sem, fin: p.fin && p.fin.ok };
   },

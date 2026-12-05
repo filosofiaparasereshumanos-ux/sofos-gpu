@@ -10,7 +10,9 @@ const Academia = {
   load() { if (this.st) return this.st; try { this.st = JSON.parse(localStorage.getItem(this.K) || '{}'); } catch (e) { this.st = {}; } this.st.w = this.st.w || {}; this.st.ex = this.st.ex || {}; return this.st; },
   save() { try { localStorage.setItem(this.K, JSON.stringify(this.st)); } catch (e) { /* nada */ } },
   wk(id) { const s = this.load(); return (s.w[id] = s.w[id] || {}); },
-  done(w) { const p = this.load().w[w.id]; return !!(p && p.q >= 4); },
+  done(w) { const p = this.load().w[w.id]; return !!(p && p.q >= this.need(w.id)); },
+  amp(id) { return (ACADEMIA.amp && ACADEMIA.amp[id]) || null; },
+  need(id) { return this.amp(id) ? 8 : 4; },
   weeks(n) { return ACADEMIA['s' + n] || null; },
   nDone(n) { const W = this.weeks(n) || []; return W.filter((w) => this.done(w)).length; },
   locked(i) { return ACADEMIA.cobro && i >= ACADEMIA.gratis && !this.load().plan; },
@@ -84,8 +86,9 @@ const Academia = {
   // ---------------------------------------------------------------- semana
   week(n, i, tab) {
     this.hush(); const w = this.weeks(n)[i], e = this.esc; this.hit('academia_semana_' + w.id);
-    const tabs = [['lec', '🎧 Lección'], ...(ACADEMIA.did && ACADEMIA.did[w.id] ? [['rep', '🧠 Repaso']] : []), ['lect', '📜 Lectura'], ['q', '✅ Cuestionario'], ['ref', '✍️ Reflexión'], ['mundo', '🌍 Mundo']];
-    let h = '<div class="ac-wh"><div class="ac-eye">Semestre ' + n + ' · Semana ' + (i + 1) + '</div><h2>' + e(w.t) + '</h2></div><div class="ac-tabs">' + tabs.map(([k, t]) => '<button data-t="' + k + '">' + t + '</button>').join('') + '</div><div class="ac-pane"></div><div class="ac-nav"></div>';
+    const X = this.amp(w.id);
+    const tabs = [['lec', '🎧 Lección'], ...(ACADEMIA.did && ACADEMIA.did[w.id] ? [['rep', '🧠 Repaso']] : []), ['lect', '📜 Lectura'], ...(X ? [['fuente', '📖 Fuente']] : []), ['q', '✅ Cuestionario'], ...(X ? [['com', '🖋️ Comentario'], ['caso', '⚖️ Caso']] : []), ['ref', '✍️ Reflexión'], ['mundo', '🌍 Mundo']];
+    let h = '<div class="ac-wh"><div class="ac-eye">Semestre ' + n + ' · Semana ' + (i + 1) + '</div><h2>' + e(w.t) + '</h2>' + (X && X.horas ? '<details class="ac-horas"><summary>⏱ Esta semana: unas ' + (Math.round(X.horas.reduce((a, b) => a + b[1], 0) / 6) / 10).toString().replace('.', ',') + ' horas de estudio</summary>' + X.horas.map(([t, m]) => '<span>' + e(t) + ' · ' + m + ' min</span>').join('') + '</details>' : '') + '</div><div class="ac-tabs">' + tabs.map(([k, t]) => '<button data-t="' + k + '">' + t + '</button>').join('') + '</div><div class="ac-pane"></div><div class="ac-nav"></div>';
     const b = this.page('Semestre ' + n + ' › Semana ' + (i + 1), h, { k: 'week', n, i });
     const show = (k) => { this.hush(); b.querySelectorAll('.ac-tabs button').forEach((x) => x.classList.toggle('on', x.dataset.t === k)); this[('t_' + k)](b.querySelector('.ac-pane'), w, n, i); };
     b.querySelectorAll('.ac-tabs button').forEach((x) => x.addEventListener('click', () => { this.click(); show(x.dataset.t); }));
@@ -95,15 +98,15 @@ const Academia = {
     show(tab || 'lec');
   },
   t_lec(p, w, n, i) {
-    const e = this.esc, k = String(i + 1).padStart(2, '0');
-    p.innerHTML = '<div class="ac-player"><button class="ac-btn pri ac-play">▶ Escuchar al Guía</button><span class="ac-pinfo">' + w.leccion.length + ' partes · unos ' + Math.round(w.leccion.join(' ').split(/\s+/).length / 140) + ' minutos</span></div><div class="ac-text">' + w.leccion.map((t, j) => '<p data-j="' + j + '">' + e(t) + '</p>').join('') + '</div><div class="ac-concepts"><b>Conceptos clave</b>' + w.conceptos.map((c) => '<span>' + e(c) + '</span>').join('') + '</div><div class="ac-row"><button class="ac-btn ac-readok">Marcar como leída</button><button class="ac-btn pri ac-tolect">Ir a la lectura ›</button></div>';
+    const e = this.esc, k = String(i + 1).padStart(2, '0'), X = this.amp(w.id), PR = (X && X.prof) || [], L = w.leccion.length, all = w.leccion.concat(PR);
+    p.innerHTML = '<div class="ac-player"><button class="ac-btn pri ac-play">▶ Escuchar al Guía</button><span class="ac-pinfo">' + all.length + ' partes · unos ' + Math.round(all.join(' ').split(/\s+/).length / 140) + ' minutos</span></div><div class="ac-text">' + all.map((t, j) => (j === L ? '<h3 class="ac-proh">📚 Profundización</h3>' : '') + '<p data-j="' + j + '">' + e(t) + '</p>').join('') + '</div><div class="ac-concepts"><b>Conceptos clave</b>' + w.conceptos.map((c) => '<span>' + e(c) + '</span>').join('') + '</div><div class="ac-row"><button class="ac-btn ac-readok">Marcar como leída</button><button class="ac-btn pri ac-tolect">Ir a la lectura ›</button></div>';
     const btn = p.querySelector('.ac-play'), ps = p.querySelectorAll('.ac-text p');
     const mark = () => { this.wk(w.id).lec = 1; this.save(); };
     const play = (j) => {
       ps.forEach((x) => x.classList.toggle('now', +x.dataset.j === j));
       if (j >= ps.length) { this.hush(); mark(); btn.textContent = '↺ Escuchar de nuevo'; return; }
       try { ps[j].scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (er) { /* nada */ }
-      this.sound('audio/academia/s' + n + '-' + k + '-' + (j + 1) + '.mp3', () => play(j + 1), j);
+      this.sound(j < L ? 'audio/academia/s' + n + '-' + k + '-' + (j + 1) + '.mp3' : 'audio/academia/amp/' + w.id + '-' + (j - L + 1) + '.mp3', () => play(j + 1), j);
     };
     btn.addEventListener('click', () => { this.click(); if (this.playing) { this.hush(); btn.textContent = '▶ Continuar'; return; } btn.textContent = '❚❚ Pausa'; const cur = [...ps].findIndex((x) => x.classList.contains('now')); play(cur >= 0 ? cur : 0); });
     ps.forEach((x) => x.addEventListener('click', () => { if (!this.playing) return; play(+x.dataset.j); }));
@@ -112,13 +115,43 @@ const Academia = {
   },
   t_lect(p, w, n, i) {
     const e = this.esc, L = w.lectura;
-    p.innerHTML = '<div class="ac-read">' + L.texto.map((t) => '<blockquote>' + e(t) + '</blockquote>').join('') + '<cite>' + e(L.fuente) + '</cite></div><p class="ac-tip">Lee despacio, dos veces. Subraya mentalmente la frase que te parezca más importante: la necesitarás en la reflexión.</p><div class="ac-row"><button class="ac-btn pri">Ir al cuestionario ›</button></div>';
+    p.innerHTML = '<div class="ac-read">' + L.texto.map((t) => '<blockquote>' + e(t) + '</blockquote>').join('') + '<cite>' + e(L.fuente) + '</cite></div><p class="ac-tip">Lee despacio, dos veces. Subraya mentalmente la frase que te parezca más importante: la necesitarás en la reflexión.</p><div class="ac-row"><button class="ac-btn pri">' + (this.amp(w.id) ? 'Ir a la fuente completa ›' : 'Ir al cuestionario ›') + '</button></div>';
     this.wk(w.id).lect = 1; this.save();
-    p.querySelector('.ac-btn').addEventListener('click', () => this.week(n, i, 'q'));
+    p.querySelector('.ac-btn').addEventListener('click', () => this.week(n, i, this.amp(w.id) ? 'fuente' : 'q'));
   },
   t_q(p, w, n, i) {
-    this.quiz(p, w.q, 4, (s) => { const r = this.wk(w.id); r.q = Math.max(r.q || 0, s); this.save(); this.hit('academia_q_' + w.id + '_' + s); if (s >= 4) this.checkAch(); },
-      (ok) => ok ? [['Ir a la reflexión ›', () => this.week(n, i, 'ref')]] : [['Repasar la lección', () => this.week(n, i, 'lec')], ['Intentar de nuevo', () => this.week(n, i, 'q')]]);
+    const X = this.amp(w.id), need = this.need(w.id);
+    this.quiz(p, X ? w.q.concat(X.q || []) : w.q, need, (s) => { const r = this.wk(w.id); r.q = Math.max(r.q || 0, s); this.save(); this.hit('academia_q_' + w.id + '_' + s); if (s >= need) this.checkAch(); },
+      (ok) => ok ? [[X ? 'Ir al comentario de texto ›' : 'Ir a la reflexión ›', () => this.week(n, i, X ? 'com' : 'ref')]] : [['Repasar la lección', () => this.week(n, i, 'lec')], ['Intentar de nuevo', () => this.week(n, i, 'q')]]);
+  },
+  t_fuente(p, w, n, i) {
+    const e = this.esc, F = this.amp(w.id).fuente, words = F.partes.reduce((a, x) => a + x.p.join(' ').split(/\s+/).length, 0);
+    p.innerHTML = '<div class="ac-src"><div class="ac-srch"><b>' + e(F.titulo) + '</b><span>' + e(F.ref) + ' · ' + words.toLocaleString('es') + ' palabras · unos ' + Math.round(words / 180) + ' minutos de lectura atenta</span><small>' + e(F.nota) + '</small></div>' +
+      '<div class="ac-guia"><b>🧭 Guía de lectura</b><p>Lee primero estas preguntas, luego el texto completo, y vuelve a ellas al terminar. Puedes responderlas por escrito en tu cuaderno.</p><ol>' + F.guia.map((g) => '<li>' + e(g) + '</li>').join('') + '</ol></div>' +
+      F.partes.map((x) => '<h3>' + e(x.h) + '</h3>' + x.p.map((t) => '<p>' + e(t).replace(/\[(\d+[a-e])\]/g, '<sup>$1</sup>').replace(/^(SÓCRATES|GLAUCÓN)\. —/, '<b>$1.</b> —') + '</p>').join('')).join('') +
+      '<cite>' + e(F.ref) + '</cite></div><div class="ac-row"><button class="ac-btn pri">Ir al cuestionario ›</button></div>';
+    this.wk(w.id).fuente = 1; this.save();
+    p.querySelector('.ac-row .ac-btn').addEventListener('click', () => this.week(n, i, 'q'));
+  },
+  writer(p, key, min, label, copyHead) {
+    const r = this.wk(key.id), f = key.f;
+    p.insertAdjacentHTML('beforeend', '<textarea class="ac-ta" rows="14" placeholder="' + label + ' Se guarda solo en este dispositivo."></textarea><div class="ac-row"><small class="ac-saved"></small><button class="ac-btn ac-copy">Copiar</button></div>');
+    const ta = p.querySelector('textarea'), sv = p.querySelector('.ac-saved'); ta.value = r[f] || '';
+    const cnt = () => { const n = ta.value.trim() ? ta.value.trim().split(/\s+/).length : 0; sv.textContent = n + (min ? ' / ' + min : '') + ' palabras' + (n ? ' · guardado ✓' : '') + (min && n >= min ? ' · ¡extensión lograda!' : ''); if (min && n >= min && !r[f + 'Ok']) { r[f + 'Ok'] = 1; this.save(); this.hit('academia_' + f + '_' + key.id); } }; cnt();
+    let t = 0; ta.addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => { r[f] = ta.value; this.save(); cnt(); }, 400); });
+    p.querySelector('.ac-copy').addEventListener('click', (ev) => { try { navigator.clipboard.writeText(copyHead + '\n\n' + ta.value); ev.target.textContent = '✓ Copiado'; } catch (er) { /* nada */ } });
+  },
+  t_com(p, w, n, i) {
+    const e = this.esc, C = this.amp(w.id).com;
+    p.innerHTML = '<div class="ac-com"><p class="ac-prompt">🖋️ Comentario de texto guiado</p><blockquote class="ac-pas">' + e(C.pasaje) + '<cite>' + e(C.ref) + '</cite></blockquote><p>' + e(C.consigna) + '</p>' +
+      '<div class="ac-steps">' + C.pasos.map(([t, d]) => '<details><summary>' + e(t) + '</summary><p>' + e(d) + '</p></details>').join('') + '</div>' +
+      '<details class="ac-rub"><summary>📋 Cómo se evalúa (rúbrica)</summary><table>' + C.rubrica.map(([t, d]) => '<tr><th>' + e(t) + '</th><td>' + e(d) + '</td></tr>').join('') + '</table><small>Usa la rúbrica para corregirte a ti mismo, o entrégalo a tu docente.</small></details></div>';
+    this.writer(p, { id: w.id, f: 'com' }, C.min, 'Escribe aquí tu comentario de texto.', w.t + ' · Comentario de ' + C.ref);
+  },
+  t_caso(p, w) {
+    const e = this.esc, K = this.amp(w.id).caso;
+    p.innerHTML = '<div class="ac-caso"><p class="ac-prompt">⚖️ ' + e(K.t) + '</p>' + K.texto.map((t) => '<p>' + e(t) + '</p>').join('') + '<ol>' + K.preguntas.map((q) => '<li>' + e(q) + '</li>').join('') + '</ol><p class="ac-tip">Responde con argumentos: toma una posición, da razones, usa los conceptos de la semana y considera una objeción.</p></div>';
+    this.writer(p, { id: w.id, f: 'caso' }, 0, 'Escribe aquí tus respuestas.', w.t + ' · Caso: ' + K.t);
   },
   t_ref(p, w) {
     const r = this.wk(w.id);
@@ -298,6 +331,14 @@ ACH.push({ id: 'graduado', i: '🎓', n: 'Graduado de la Academia', d: 'Aprueba 
 #ac .ac-player{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px}#ac .ac-pinfo{font-size:.84rem;color:#cdb98f}
 #ac .ac-text p{padding:6px 10px;border-left:3px solid transparent;border-radius:6px;transition:background .3s}#ac .ac-text p.now{background:rgba(233,187,92,.13);border-left-color:#e9bb5c}
 #ac .ac-concepts{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px}#ac .ac-concepts span{padding:4px 10px;border-radius:999px;background:rgba(233,187,92,.16);border:1px solid rgba(233,187,92,.4);font-size:.84rem}
+#ac .ac-horas{margin-top:8px;font-size:.86rem;color:#d9c79c}#ac .ac-horas summary{cursor:pointer}#ac .ac-horas span{display:inline-block;margin:6px 6px 0 0;padding:3px 9px;border-radius:999px;background:rgba(233,187,92,.12);border:1px solid rgba(233,187,92,.3)}
+#ac .ac-proh{margin:22px 0 10px;color:#e9bb5c;font-size:1.05rem;border-top:1px solid rgba(233,187,92,.35);padding-top:14px}
+#ac .ac-src{line-height:1.7}#ac .ac-srch{display:flex;flex-direction:column;gap:4px;margin-bottom:12px}#ac .ac-srch b{font-size:1.2rem;color:#f3d48c}#ac .ac-srch span{font-size:.86rem;color:#cdb98f}#ac .ac-srch small{font-size:.8rem;color:#b9a679;font-style:italic}
+#ac .ac-src h3{margin:20px 0 8px;color:#e9bb5c;font-size:1rem}#ac .ac-src p{margin:0 0 9px}#ac .ac-src sup{color:#e9bb5c;font-size:.7rem;margin-right:3px}#ac .ac-src cite{display:block;font-size:.84rem;color:#cdb98f;text-align:right;margin-top:10px}
+#ac .ac-guia,#ac .ac-rub,#ac .ac-caso{padding:12px 16px;border-radius:12px;background:rgba(255,240,200,.06);border:1px solid rgba(233,187,92,.3);margin:10px 0}#ac .ac-guia ol,#ac .ac-caso ol{padding-left:20px;margin:6px 0}#ac .ac-guia li,#ac .ac-caso li{margin:5px 0}
+#ac .ac-pas{margin:10px 0;padding:12px 16px;border-left:4px solid #e9bb5c;background:rgba(255,240,200,.07);border-radius:0 10px 10px 0;font-style:italic;line-height:1.65}#ac .ac-pas cite{display:block;font-style:normal;font-size:.84rem;color:#cdb98f;text-align:right;margin-top:6px}
+#ac .ac-steps details{margin:6px 0;padding:8px 12px;border-radius:10px;background:rgba(255,255,255,.04);border:1px solid rgba(233,187,92,.22)}#ac .ac-steps summary,#ac .ac-rub summary{cursor:pointer;font-weight:600}#ac .ac-steps p{margin:6px 0 0}
+#ac .ac-rub table{width:100%;border-collapse:collapse;margin:8px 0;font-size:.88rem}#ac .ac-rub th{text-align:left;padding:5px 8px 5px 0;color:#f3d48c;vertical-align:top;white-space:nowrap}#ac .ac-rub td{padding:5px 0}
 #ac .ac-read blockquote{margin:0 0 12px;padding:12px 16px;border-left:4px solid #e9bb5c;background:rgba(255,240,200,.07);border-radius:0 10px 10px 0;font-style:italic;line-height:1.65}
 #ac .ac-read cite{display:block;font-size:.84rem;color:#cdb98f;text-align:right}
 #ac .ac-tip{font-size:.85rem;color:#cdb98f}
