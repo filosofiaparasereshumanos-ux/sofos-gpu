@@ -10,8 +10,16 @@ const Academia = {
   load() { if (this.st) return this.st; try { this.st = JSON.parse(localStorage.getItem(this.K) || '{}'); } catch (e) { this.st = {}; } this.st.w = this.st.w || {}; this.st.ex = this.st.ex || {}; return this.st; },
   save() { try { localStorage.setItem(this.K, JSON.stringify(this.st)); } catch (e) { /* nada */ } },
   wk(id) { const s = this.load(); return (s.w[id] = s.w[id] || {}); },
-  done(w) { const p = this.load().w[w.id]; return !!(p && p.q >= this.need(w.id)); },
-  amp(id) { return (ACADEMIA.amp && ACADEMIA.amp[id]) || null; },
+  // aprobado: 8 de 10 en el cuestionario ampliado (q10), o 4 de 5 en el antiguo (q), que se respeta
+  done(w) { const p = this.load().w[w.id]; return !!(p && (p.q10 >= 8 || p.q >= 4)); },
+  amp(id) { const X = (ACADEMIA.amp && ACADEMIA.amp[id]) || null; if (X && !X.audio && ACADEMIA.ampAudio && ACADEMIA.ampAudio.includes(id)) X.audio = true; return X; },
+  // el curso ampliado de cada semestre se descarga aparte (academia/amp-sN.js) al abrir una de sus semanas
+  ampLoad(n, cb) {
+    const L = this.ampOk = this.ampOk || {}; if (L[n]) return cb();
+    window.__ACAD = ACADEMIA; ACADEMIA.amp = ACADEMIA.amp || {};
+    const sc = document.createElement('script'); let done = 0; const fin = (ok) => { if (done++) return; if (ok) L[n] = 1; cb(); };
+    sc.src = 'academia/amp-s' + n + '.js?v=' + (ACADEMIA.ampV || 1); sc.onload = () => fin(1); sc.onerror = () => fin(0); setTimeout(() => fin(0), 15000); document.head.appendChild(sc);
+  },
   need(id) { return this.amp(id) ? 8 : 4; },
   weeks(n) { return ACADEMIA['s' + n] || null; },
   nDone(n) { const W = this.weeks(n) || []; return W.filter((w) => this.done(w)).length; },
@@ -47,7 +55,7 @@ const Academia = {
     let h = '<div class="ac-hero"><div class="ac-eye">🎓 Academia</div><h1>Academia de Filosofía para Seres Humanos</h1><p>Un curso completo de filosofía en <b>8 semestres</b>, desde las tablillas de Sumer hasta hoy, con el Guía como profesor. Énfasis en la <b>metafísica</b> y la <b>escolástica</b>, y luego la modernidad y el pensamiento contemporáneo, desde el <b>realismo filosófico</b> de Aristóteles y Tomás de Aquino.</p></div>';
     if (this.EN) h += '<p class="ac-note">The Academy is in Spanish for now. An English version is on the way.</p>';
     if (!A.cobro) h += '<p class="ac-note">✨ <b>Acceso anticipado:</b> todo el programa está abierto mientras lo revisamos. Tu progreso queda guardado en este dispositivo.</p>';
-    h += '<h3>Cómo funciona</h3><div class="ac-how"><div><b>🎧 Lección</b><small>El Guía explica el tema con su voz.</small></div><div><b>📜 Lectura</b><small>Fragmentos de las fuentes, con su referencia.</small></div><div><b>✅ Cuestionario</b><small>5 preguntas: apruebas con 4.</small></div><div><b>✍️ Reflexión</b><small>Tu cuaderno de filosofía.</small></div><div><b>🌍 Mundo</b><small>Visita la época en el juego.</small></div><div><b>🏅 Examen</b><small>Al final del semestre: 70 % para aprobar.</small></div></div>';
+    h += '<h3>Cómo funciona</h3><div class="ac-how"><div><b>🎧 Lección</b><small>El Guía explica el tema y lo profundiza con su voz.</small></div><div><b>📜 Lectura</b><small>Fragmentos de las fuentes, con su referencia.</small></div><div><b>📖 Fuente</b><small>Un texto primario largo con guía de lectura.</small></div><div><b>✅ Cuestionario</b><small>10 preguntas: apruebas con 8.</small></div><div><b>🖋️ Comentario</b><small>Comentario de texto guiado, con rúbrica.</small></div><div><b>⚖️ Caso</b><small>Un dilema actual para pensar.</small></div><div><b>✍️ Reflexión</b><small>Tu cuaderno de filosofía.</small></div><div><b>🌍 Mundo</b><small>Visita la época en el juego.</small></div><div><b>🏅 Examen</b><small>Al final del semestre: 70 % para aprobar.</small></div></div>';
     h += '<h3>Los 8 semestres</h3><div class="ac-sems">';
     for (const s of A.semestres) {
       const W = this.weeks(s.n), d = W ? this.nDone(s.n) : 0, ex = this.load().ex['s' + s.n];
@@ -72,8 +80,8 @@ const Academia = {
     let h = '<div class="ac-hero sm"><div class="ac-eye">Semestre ' + n + '</div><h1>' + e(S.t) + '</h1><p>' + e(S.d) + '</p><span class="ac-bar big"><i style="width:' + Math.round(this.nDone(n) / W.length * 100) + '%"></i></span></div><div class="ac-weeks">';
     W.forEach((w, i) => {
       const p = this.load().w[w.id] || {}, lk = this.locked(i), ok = this.done(w);
-      const marks = (p.lec ? '🎧' : '·') + (p.lect ? '📜' : '·') + (p.q != null ? (ok ? '✅' : '❌') : '·') + (p.ref ? '✍️' : '·');
-      h += '<button class="ac-week' + (ok ? ' ok' : '') + (lk ? ' lock' : '') + '" data-i="' + i + '"><span class="ac-num">' + (ok ? '✓' : i + 1) + '</span><span class="ac-st"><b>' + e(w.t) + '</b><small>' + (lk ? '🔒 Con la suscripción Academia' : marks + (p.q != null ? ' · cuestionario ' + p.q + '/5' : '')) + '</small></span></button>';
+      const marks = (p.lec ? '🎧' : '·') + (p.lect ? '📜' : '·') + (p.q != null || p.q10 != null ? (ok ? '✅' : '❌') : '·') + (p.ref ? '✍️' : '·');
+      h += '<button class="ac-week' + (ok ? ' ok' : '') + (lk ? ' lock' : '') + '" data-i="' + i + '"><span class="ac-num">' + (ok ? '✓' : i + 1) + '</span><span class="ac-st"><b>' + e(w.t) + '</b><small>' + (lk ? '🔒 Con la suscripción Academia' : marks + (p.q10 != null ? ' · cuestionario ' + p.q10 + '/10' : p.q != null ? ' · cuestionario ' + p.q + '/5' : '')) + '</small></span></button>';
     });
     h += '</div><div class="ac-exam' + (all ? '' : ' off') + '"><b>🏅 Examen del semestre</b><small>' + (ex && ex.ok ? 'Aprobado con ' + ex.s + '/' + ex.n + '. Puedes descargar tu constancia o repetirlo.' : all ? '20 preguntas sobre todo el semestre. Apruebas con 14.' : 'Se abre al aprobar el cuestionario de las 10 semanas (' + this.nDone(n) + '/10).') + '</small><div class="ac-row">' +
       (all || (ex && ex.ok) ? '<button class="ac-btn pri ac-goexam">' + (ex && ex.ok ? 'Repetir examen' : 'Rendir examen') + '</button>' : '') + (ex && ex.ok ? '<button class="ac-btn ac-cert">Descargar constancia</button>' : '') + '</div></div>';
@@ -85,6 +93,7 @@ const Academia = {
 
   // ---------------------------------------------------------------- semana
   week(n, i, tab) {
+    if (!(this.ampOk && this.ampOk[n])) { this.page('Semestre ' + n + ' › Semana ' + (i + 1), '<p class="ac-tip">Cargando la semana…</p>', { k: 'week', n, i }); return this.ampLoad(n, () => { (this.ampOk = this.ampOk || {})[n] = 1; this.week(n, i, tab); }); }
     this.hush(); const w = this.weeks(n)[i], e = this.esc; this.hit('academia_semana_' + w.id);
     const X = this.amp(w.id);
     const tabs = [['lec', '🎧 Lección'], ...(ACADEMIA.did && ACADEMIA.did[w.id] ? [['rep', '🧠 Repaso']] : []), ['lect', '📜 Lectura'], ...(X ? [['fuente', '📖 Fuente']] : []), ['q', '✅ Cuestionario'], ...(X ? [['com', '🖋️ Comentario'], ['caso', '⚖️ Caso']] : []), ['ref', '✍️ Reflexión'], ['mundo', '🌍 Mundo']];
@@ -122,12 +131,12 @@ const Academia = {
   },
   t_q(p, w, n, i) {
     const X = this.amp(w.id), need = this.need(w.id);
-    this.quiz(p, X ? w.q.concat(X.q || []) : w.q, need, (s) => { const r = this.wk(w.id); r.q = Math.max(r.q || 0, s); this.save(); this.hit('academia_q_' + w.id + '_' + s); if (s >= need) this.checkAch(); },
+    this.quiz(p, X ? w.q.concat(X.q || []) : w.q, need, (s) => { const r = this.wk(w.id); if (X) r.q10 = Math.max(r.q10 || 0, s); else r.q = Math.max(r.q || 0, s); this.save(); this.hit('academia_q_' + w.id + '_' + s); if (s >= need) this.checkAch(); },
       (ok) => ok ? [[X ? 'Ir al comentario de texto ›' : 'Ir a la reflexión ›', () => this.week(n, i, X ? 'com' : 'ref')]] : [['Repasar la lección', () => this.week(n, i, 'lec')], ['Intentar de nuevo', () => this.week(n, i, 'q')]]);
   },
   t_fuente(p, w, n, i) {
     const e = this.esc, F = this.amp(w.id).fuente, words = F.partes.reduce((a, x) => a + x.p.join(' ').split(/\s+/).length, 0);
-    p.innerHTML = '<div class="ac-src"><div class="ac-srch"><b>' + e(F.titulo) + '</b><span>' + e(F.ref) + ' · ' + words.toLocaleString('es') + ' palabras · unos ' + Math.round(words / 180) + ' minutos de lectura atenta</span><small>' + e(F.nota) + '</small></div>' +
+    p.innerHTML = '<div class="ac-src"><div class="ac-srch"><b>' + e(F.titulo) + '</b><span>' + e(F.ref) + ' · ' + words.toLocaleString('es') + ' palabras · unos ' + (Math.round(words / 45 / 5) * 5) + ' minutos de lectura atenta y anotada</span><small>' + e(F.nota) + '</small></div>' +
       '<div class="ac-guia"><b>🧭 Guía de lectura</b><p>Lee primero estas preguntas, luego el texto completo, y vuelve a ellas al terminar. Puedes responderlas por escrito en tu cuaderno.</p><ol>' + F.guia.map((g) => '<li>' + e(g) + '</li>').join('') + '</ol></div>' +
       F.partes.map((x) => '<h3>' + e(x.h) + '</h3>' + x.p.map((t) => '<p>' + e(t).replace(/\[(\d+[a-e])\]/g, '<sup>$1</sup>').replace(/^(SÓCRATES|GLAUCÓN)\. —/, '<b>$1.</b> —') + '</p>').join('')).join('') +
       '<cite>' + e(F.ref) + '</cite></div><div class="ac-row"><button class="ac-btn pri">Ir al cuestionario ›</button></div>';

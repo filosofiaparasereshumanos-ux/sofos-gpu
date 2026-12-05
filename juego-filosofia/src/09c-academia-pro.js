@@ -8,7 +8,7 @@
 // ============================================================================
 ACADEMIA.ficha = {
   titulo: 'Curso Académico de Filosofía',
-  horas: 80, horasSem: 9, horasFinal: 8, ects: 3,
+  horas: 400, horasSem: 48, horasFinal: 16, ects: 16,
   enfoque: 'El curso sigue la tradición del realismo filosófico: de Aristóteles a Tomás de Aquino y sus grandes continuadores (Suárez, Gilson, Fabro, Maritain, Millán-Puelles). La realidad existe con independencia de nosotros y la inteligencia humana puede conocerla y alcanzar la verdad. Desde ese punto de vista se expone cada autor y cada corriente con fidelidad a sus propios textos, y luego se la examina críticamente.',
   objetivos: [
     'Conocer el desarrollo histórico de la filosofía, desde las sabidurías de Sumer, Egipto, la India, China y Persia hasta el pensamiento contemporáneo, incluido el latinoamericano.',
@@ -31,7 +31,7 @@ ACADEMIA.ficha = {
     'Examen integral: preguntas de los ocho semestres; se aprueba con el 70 %.',
     'Ensayo final: mínimo 1.500 palabras sobre un tema del programa; en el plan Institución lo lee y corrige el docente.',
   ],
-  carga: [['Lecciones narradas y su texto', 1.5], ['Lectura y comentario de fuentes', 1.5], ['Cuestionarios y repaso', 1], ['Reflexiones escritas', 3], ['Preparación y examen del semestre', 2]],
+  carga: [['Lecciones y profundizaciones narradas', 10], ['Lectura de las fuentes primarias', 12], ['Comentarios de texto guiados', 11.5], ['Cuestionarios (10 preguntas por semana)', 3.5], ['Casos para pensar', 5], ['Reflexiones y repaso', 3], ['Preparación y examen del semestre', 3]],
 };
 ACADEMIA.biblioGeneral = [
   'Guillermo Fraile, Historia de la Filosofía (BAC, varios tomos).',
@@ -69,7 +69,7 @@ Object.assign(Academia, {
   // ------------------------------------------------------------ nube: mezcla del progreso local y el de la cuenta
   merge(a, b) {
     const o = { ...a, ...b, w: { ...(a.w || {}) }, ex: { ...(a.ex || {}) }, fin: { ...(a.fin || {}), ...(b.fin || {}) } };
-    for (const [k, v] of Object.entries(b.w || {})) { const x = o.w[k] || {}; o.w[k] = { ...x, ...v, q: Math.max(x.q || 0, v.q || 0) }; if (x.ref && (!v.ref || x.ref.length > v.ref.length)) o.w[k].ref = x.ref; }
+    for (const [k, v] of Object.entries(b.w || {})) { const x = o.w[k] || {}; o.w[k] = { ...x, ...v, q: Math.max(x.q || 0, v.q || 0), q10: Math.max(x.q10 || 0, v.q10 || 0) }; if (x.ref && (!v.ref || x.ref.length > v.ref.length)) o.w[k].ref = x.ref; }
     for (const [k, v] of Object.entries(b.ex || {})) { const x = o.ex[k]; if (!x || (v.s || 0) > (x.s || 0)) o.ex[k] = v; }
     if (a.fin && a.fin.essay && (!b.fin || !b.fin.essay || a.fin.essay.length > b.fin.essay.length)) o.fin.essay = a.fin.essay;
     if (a.fin && a.fin.ok) { o.fin.ok = 1; o.fin.s = Math.max(a.fin.s || 0, (b.fin && b.fin.s) || 0); }
@@ -89,7 +89,7 @@ Object.assign(Academia, {
     let h = '<div class="ac-hero"><div class="ac-eye">Programa</div><h1>' + e(F.titulo) + '</h1><p>Academia de Filosofía para Seres Humanos · Programa de estudios</p></div>' + this.fichaHTML();
     h += '<h3>Enfoque</h3><p>' + e(F.enfoque) + '</p><h3>Objetivos</h3><ul class="ac-ul">' + F.objetivos.map((x) => '<li>' + e(x) + '</li>').join('') + '</ul>';
     h += '<h3>Metodología</h3><div class="ac-how">' + F.metodo.map(([t, d]) => '<div><b>' + e(t) + '</b><small>' + e(d) + '</small></div>').join('') + '</div>';
-    h += '<h3>Carga de trabajo por semestre</h3><table class="ac-tab"><tbody>' + F.carga.map(([t, n]) => '<tr><td>' + e(t) + '</td><td>' + n + ' h</td></tr>').join('') + '<tr class="tot"><td>Total por semestre (10 semanas, cerca de 1 h por semana)</td><td>' + F.horasSem + ' h</td></tr></tbody></table>';
+    h += '<h3>Carga de trabajo por semestre</h3><table class="ac-tab"><tbody>' + F.carga.map(([t, n]) => '<tr><td>' + e(t) + '</td><td>' + n + ' h</td></tr>').join('') + '<tr class="tot"><td>Total por semestre (10 semanas, unas 4,5 h por semana)</td><td>' + F.horasSem + ' h</td></tr></tbody></table>';
     h += '<h3>Plan de estudios</h3><table class="ac-tab"><thead><tr><th>Semestre</th><th>Horas</th></tr></thead><tbody>' + ACADEMIA.semestres.map((s) => '<tr><td><b>' + s.n + '. ' + e(s.t) + '</b><br><small>' + e(s.d) + '</small></td><td>' + F.horasSem + ' h</td></tr>').join('') +
       '<tr><td><b>Trabajo final</b><br><small>Examen integral y ensayo final</small></td><td>' + F.horasFinal + ' h</td></tr><tr class="tot"><td>Total del programa</td><td>' + F.horas + ' h</td></tr></tbody></table><p class="ac-fine">Horas cronológicas de dedicación estimada. Equivalencia orientativa: ' + F.ects + ' créditos ECTS (25 horas por crédito).</p>';
     h += '<h3>Evaluación y certificación</h3><ul class="ac-ul">' + F.evaluacion.map((x) => '<li>' + e(x) + '</li>').join('') + '</ul><p class="ac-fine">' + e(ACADEMIA.aviso) + '</p>';
@@ -101,7 +101,7 @@ Object.assign(Academia, {
   },
   fichaHTML() {
     const F = ACADEMIA.ficha;
-    return '<div class="ac-ficha">' + [['Duración', '8 semestres de 10 semanas'], ['Carga horaria', F.horas + ' horas cronológicas'], ['Unidades', '80 lecciones narradas'], ['Modalidad', 'En línea, a tu ritmo'], ['Evaluación', 'Cuestionarios, 8 exámenes, examen integral y ensayo'], ['Certificación', 'Certificado de finalización con código verificable'], ['Enfoque', 'Realismo filosófico clásico'], ['Requisitos', 'Ninguno: desde los 15 años']].map(([k, v]) => '<div><small>' + k + '</small><b>' + v + '</b></div>').join('') + '</div>';
+    return '<div class="ac-ficha">' + [['Duración', '8 semestres de 10 semanas'], ['Carga horaria', F.horas + ' horas cronológicas'], ['Unidades', '80 lecciones con profundización narrada, fuente, comentario y caso'], ['Modalidad', 'En línea, a tu ritmo'], ['Evaluación', 'Cuestionarios, 8 exámenes, examen integral y ensayo'], ['Certificación', 'Certificado de finalización con código verificable'], ['Enfoque', 'Realismo filosófico clásico'], ['Requisitos', 'Ninguno: desde los 15 años']].map(([k, v]) => '<div><small>' + k + '</small><b>' + v + '</b></div>').join('') + '</div>';
   },
   printProg() {
     const b = document.querySelector('#ac .ac-body'); if (!b) return; const w = window.open('', '_blank'); if (!w) return;
@@ -133,7 +133,7 @@ Object.assign(Academia, {
     box.querySelector('.ac-ijoin').addEventListener('click', async () => { try { const i = await this.rpc('odisea_inst_unirse', { p_codigo: box.querySelector('.ac-icode').value, p_nombre: box.querySelector('.ac-iyou').value }); msg.textContent = '✓ Te uniste a ' + i.nombre + '.'; this.pull(); } catch (er) { msg.textContent = this.err(er); } });
   },
   resumen(p) {
-    let sem = 0, wk = 0; for (const [id, v] of Object.entries(p.w || {})) if (v.q >= (ACADEMIA.amp && ACADEMIA.amp[id] ? 8 : 4)) wk++;
+    let sem = 0, wk = 0; for (const [, v] of Object.entries(p.w || {})) if (v.q10 >= 8 || v.q >= 4) wk++;
     for (const [, v] of Object.entries(p.ex || {})) if (v.ok) sem++;
     return { wk, sem, fin: p.fin && p.fin.ok };
   },

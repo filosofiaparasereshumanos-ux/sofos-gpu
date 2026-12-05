@@ -47,6 +47,18 @@ writeFileSync(join(here, 'cartas.html'), c.full);
 console.log(`cartas.html (duelo de cartas): ${(c.full.length / 1024).toFixed(0)} KB`);
 }
 
+// --- Curso ampliado: lista de semanas con audio de profundización y versión de los archivos amp (se genera aquí)
+{
+  const { existsSync } = await import('node:fs'); const { createHash } = await import('node:crypto');
+  const amp = readdirSync(join(here, 'src/amp')).filter((f) => f.endsWith('.js')).sort();
+  const g = { amp: {} }; const src = amp.map((f) => readFileSync(join(here, 'src/amp', f), 'utf8')).join('\n');
+  new Function('ACADEMIA', src)(g);
+  const ok = Object.entries(g.amp).filter(([id, X]) => X.prof.every((_, j) => existsSync(join(here, 'audio/academia/amp', id + '-' + (j + 1) + '.mp3')))).map(([id]) => id).sort();
+  const v = createHash('sha1').update(src).digest('hex').slice(0, 8);
+  writeFileSync(join(here, 'src/09a-academia-z-ampaudio.js'), '// generado por build.mjs: no editar\nACADEMIA.ampAudio = ' + JSON.stringify(ok) + ';\nACADEMIA.ampV = ' + JSON.stringify(v) + ';\n');
+  console.log(`curso ampliado: ${Object.keys(g.amp).length} semanas, ${ok.length} con audio`);
+}
+
 // --- Aventura 3D (versión anterior)
 const parts3d = readdirSync(join(here, 'src')).filter((f) => /^\d\d[a-z]?-.*\.js$/.test(f)).sort().map((f) => 'src/' + f);
 let narr = '{}'; try { narr = read(EN ? 'audio/en/index.json' : 'audio/index.json'); } catch (e) { console.log('(sin audio/index.json: solo voz del sistema)'); }
@@ -76,6 +88,20 @@ if (EN) full = full.replace('<meta property="og:title" content="Odisea de la Raz
   .replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="The first complete educational game of philosophy, science and history: talk and debate with 231 thinkers across 37 eras, from Sumer to today. Free.">');
 writeFileSync(join(here, EN ? 'index-en.html' : 'index.html'), full);
 console.log(`${EN ? 'index-en.html' : 'index.html'} (viaje 3D): ${(full.length / 1024).toFixed(0)} KB`);
+
+// --- Curso ampliado: un archivo por semestre (academia/amp-sN.js), que se descarga al abrir una semana
+if (!EN) {
+  const { mkdirSync } = await import('node:fs');
+  mkdirSync(join(here, 'academia'), { recursive: true });
+  const amp = readdirSync(join(here, 'src/amp')).filter((f) => f.endsWith('.js')).sort();
+  for (let n = 1; n <= 8; n++) {
+    const fs_ = amp.filter((f) => f.startsWith('s' + n)); if (!fs_.length) continue;
+    const code = '(function (ACADEMIA) {\n' + fs_.map((f) => read('src/amp/' + f)).join('\n') + '\n})(window.__ACAD);\n';
+    let out = code; if (terser) out = (await terser.minify(code, { ecma: 2020, compress: { passes: 1 }, mangle: true, format: { comments: false, ascii_only: false } })).code;
+    writeFileSync(join(here, 'academia/amp-s' + n + '.js'), out);
+    console.log(`academia/amp-s${n}.js: ${(out.length / 1024).toFixed(0)} KB`);
+  }
+}
 
 const i = process.argv.indexOf('--fragment');
 if (i > 0 && process.argv[i + 1]) { writeFileSync(process.argv[i + 1], a.fragment); console.log('fragmento:', process.argv[i + 1]); }
