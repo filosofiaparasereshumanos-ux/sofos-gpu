@@ -11,6 +11,7 @@
 // ============================================================================
 ACADEMIA.amp = ACADEMIA.amp || {};
 ACADEMIA.amp['s2-3'] = {
+  audio: true,
   horas: [['Lección narrada', 25], ['Profundización narrada', 35], ['Lectura de la fuente', 75], ['Comentario de texto', 70], ['Cuestionario (10 preguntas)', 20], ['Caso para pensar', 30], ['Repaso y reflexión', 25]],
   prof: [
     'Profundización. Ahora que conoces las tres imágenes, vamos a leerlas despacio, como se lee un texto que ha formado a toda la tradición occidental. Primero, el lugar. Estamos en la República, el diálogo más largo de Platón después de las Leyes, escrito probablemente en su madurez, hacia el año 375 antes de Cristo. La pregunta que lo mueve desde el libro primero es qué es la justicia y si el justo es más feliz que el injusto. Para responder, Sócrates construye con palabras una ciudad justa, y descubre que una ciudad así solo es posible si gobiernan quienes conocen el Bien. Por eso, en los libros sexto y séptimo, el diálogo se eleva: hay que explicar qué es ese conocimiento y cómo se educa a quien debe alcanzarlo.',

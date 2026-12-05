@@ -99,13 +99,14 @@ const Academia = {
   },
   t_lec(p, w, n, i) {
     const e = this.esc, k = String(i + 1).padStart(2, '0'), X = this.amp(w.id), PR = (X && X.prof) || [], L = w.leccion.length, all = w.leccion.concat(PR);
-    p.innerHTML = '<div class="ac-player"><button class="ac-btn pri ac-play">▶ Escuchar al Guía</button><span class="ac-pinfo">' + all.length + ' partes · unos ' + Math.round(all.join(' ').split(/\s+/).length / 140) + ' minutos</span></div><div class="ac-text">' + all.map((t, j) => (j === L ? '<h3 class="ac-proh">📚 Profundización</h3>' : '') + '<p data-j="' + j + '">' + e(t) + '</p>').join('') + '</div><div class="ac-concepts"><b>Conceptos clave</b>' + w.conceptos.map((c) => '<span>' + e(c) + '</span>').join('') + '</div><div class="ac-row"><button class="ac-btn ac-readok">Marcar como leída</button><button class="ac-btn pri ac-tolect">Ir a la lectura ›</button></div>';
+    p.innerHTML = '<div class="ac-player"><button class="ac-btn pri ac-play">▶ Escuchar al Guía</button><span class="ac-pinfo">' + all.length + ' partes · unos ' + Math.round(all.join(' ').split(/\s+/).length / 140) + ' minutos' + (PR.length && !X.audio ? ' · la profundización la lee la voz de tu dispositivo' : '') + '</span></div><div class="ac-text">' + all.map((t, j) => (j === L ? '<h3 class="ac-proh">📚 Profundización</h3>' : '') + '<p data-j="' + j + '">' + e(t) + '</p>').join('') + '</div><div class="ac-concepts"><b>Conceptos clave</b>' + w.conceptos.map((c) => '<span>' + e(c) + '</span>').join('') + '</div><div class="ac-row"><button class="ac-btn ac-readok">Marcar como leída</button><button class="ac-btn pri ac-tolect">Ir a la lectura ›</button></div>';
     const btn = p.querySelector('.ac-play'), ps = p.querySelectorAll('.ac-text p');
     const mark = () => { this.wk(w.id).lec = 1; this.save(); };
     const play = (j) => {
       ps.forEach((x) => x.classList.toggle('now', +x.dataset.j === j));
       if (j >= ps.length) { this.hush(); mark(); btn.textContent = '↺ Escuchar de nuevo'; return; }
       try { ps[j].scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (er) { /* nada */ }
+      if (j >= L && !X.audio) return this.speak(all[j], () => play(j + 1));
       this.sound(j < L ? 'audio/academia/s' + n + '-' + k + '-' + (j + 1) + '.mp3' : 'audio/academia/amp/' + w.id + '-' + (j - L + 1) + '.mp3', () => play(j + 1), j);
     };
     btn.addEventListener('click', () => { this.click(); if (this.playing) { this.hush(); btn.textContent = '▶ Continuar'; return; } btn.textContent = '❚❚ Pausa'; const cur = [...ps].findIndex((x) => x.classList.contains('now')); play(cur >= 0 ? cur : 0); });
@@ -266,7 +267,24 @@ const Academia = {
     a.onended = () => { this.miss = 0; cb && cb(); }; a.onerror = () => { if (!this.playing) return; this.miss = (this.miss || 0) + 1; if (this.miss < 3 && cb) return cb(); this.miss = 0; this.playing = false; const b = document.querySelector('#ac .ac-play'); if (b) b.textContent = '▶ Escuchar al Guía'; const pi = document.querySelector('#ac .ac-pinfo'); if (pi) pi.textContent = 'La narración de esta semana estará disponible pronto; mientras tanto, puedes leer la lección.'; };
     a.src = src; a.currentTime = 0; this.playing = true; const p = a.play(); if (p && p.catch) p.catch(() => { this.playing = false; });
   },
-  hush() { this.playing = false; const a = this.a; if (a) try { a.onended = null; a.pause(); } catch (e) { /* nada */ } },
+  // voz del dispositivo (gratis) para la profundización sin grabación
+  voice() {
+    const S = window.speechSynthesis; if (!S) return null; const V = S.getVoices().filter((v) => /^es/i.test(v.lang)); if (!V.length) return null;
+    const score = (v) => (/natural|neural|online|premium|enhanced/i.test(v.name) ? 8 : 0) + (/google|microsoft|apple|siri|paulina|monica|jorge|diego|juan/i.test(v.name) ? 4 : 0) + (/es[-_](MX|US|419|CL|AR|CO)/i.test(v.lang) ? 2 : /es[-_]ES/i.test(v.lang) ? 1 : 0);
+    return V.sort((a, b) => score(b) - score(a))[0];
+  },
+  speak(text, cb) {
+    const S = window.speechSynthesis; if (!S) { this.playing = false; return; }
+    this.hush(); this.playing = true; const tok = this.tok = (this.tok || 0) + 1, v = this.voice();
+    const parts = text.match(/[^.!?;:]+[.!?;:»]*\s*/g) || [text]; let i = 0;
+    const next = () => {
+      if (tok !== this.tok || !this.playing) return; if (i >= parts.length) return cb && cb();
+      const u = new SpeechSynthesisUtterance(parts[i++].trim()); u.lang = v ? v.lang : 'es-ES'; if (v) u.voice = v; u.rate = 0.95;
+      u.onend = next; u.onerror = (ev) => { if (ev && ev.error === 'interrupted') return; next(); }; S.speak(u);
+    };
+    if (!S.getVoices().length && 'onvoiceschanged' in S) { let done = 0; const go = () => { if (done++) return; next(); }; S.onvoiceschanged = go; setTimeout(go, 700); } else next();
+  },
+  hush() { this.playing = false; this.tok = (this.tok || 0) + 1; try { window.speechSynthesis && window.speechSynthesis.cancel(); } catch (e) { /* nada */ } const a = this.a; if (a) try { a.onended = null; a.pause(); } catch (e) { /* nada */ } },
 
   // ---------------------------------------------------------------- entradas: portada y pausa
   card() {
