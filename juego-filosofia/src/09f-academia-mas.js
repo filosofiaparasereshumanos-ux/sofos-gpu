@@ -61,7 +61,7 @@ Object.assign(Academia, {
     const h = '<div class="ac-pwimg" style="background-image:url(' + (w ? this.img(w.id) : 'img/academia.jpg') + '),url(img/academia.jpg)"></div><div class="ac-pwin">' +
       (w ? '<div class="ac-eye">Semestre ' + n + ' · Semana ' + (i + 1) + '</div><h2>' + e(w.t) + '</h2>' : '<h2>Curso de Filosofía completo</h2>') +
       '<p>Desbloquea los <b>8 semestres</b>: 80 lecciones narradas, lecturas de fuentes, repasos, exámenes y el certificado final.</p>' +
-      '<div class="ac-opts">' + opt('academia_mes', 'US$5 al mes', 'Cancela cuando quieras', true) + opt('academia_anio', 'US$45 al año', 'Ahorras 25 %') + opt('docente', 'Docente · US$20 al mes', 'Con aula de 40 estudiantes') + '</div>' +
+      '<div class="ac-opts">' + opt('academia_mes', 'US$5 al mes', 'Cancela cuando quieras', true) + opt('academia_anio', 'US$45 al año', 'Ahorras 25 %') + '</div>' +
       (this.ses() ? '<small class="ac-amsg">Comprando con tu cuenta «' + e(this.ses().usuario) + '».</small>' : this.authForm()) +
       '<button class="ac-btn pri ac-pwgo">Desbloquear ahora</button>' +
       '<p class="ac-fine">Pago seguro con tarjeta, PayPal, Apple Pay o Google Pay (Paddle). Reembolso en 14 días.</p>' +
@@ -82,12 +82,12 @@ Object.assign(Academia, {
     window.open('https://wa.me/?text=' + encodeURIComponent(t), '_blank', 'noopener');
   },
   // ------------------------------------------------------------ regalar
-  regalo() {
-    this.hush(); const e = this.esc, R = REGALO_CFG;
+  regalo(pre) {
+    this.hush(); const e = this.esc, R = REGALO_CFG; const m0 = pre && R.precios[pre] ? pre : [3, 12].find((x) => R.precios[x]);
     let h = '<div class="ac-gifthero"><div class="ac-eye">🎄 Navidad</div><h1>Regala filosofía</h1><p>Regala el <b>Curso de Filosofía</b> completo: 8 semestres, 80 lecciones narradas y certificado final. Recibes al instante un <b>código</b> y una <b>tarjeta navideña</b> para enviar o imprimir. No necesitas cuenta para regalar.</p></div>';
     if (!this.hasGift()) h += '<p class="ac-note">Los regalos se habilitan en unos días. Mientras tanto, puedes invitar a alguien a empezar gratis.</p><div class="ac-row"><button class="ac-btn pri ac-ginv">📲 Invitar a un amigo</button></div>';
     else {
-      h += '<h3>1. Elige el regalo</h3><div class="ac-opts">' + [3, 12].filter((m) => R.precios[m]).map((m, j) => '<button class="ac-opt' + (j === 0 ? ' on' : '') + '" data-m="' + m + '"><b>' + m + ' meses · ' + R.montos[m] + '</b><small>' + (m === 12 ? 'Un año entero de filosofía' : 'Para empezar con fuerza') + '</small></button>').join('') + '</div>' +
+      h += '<h3>1. Elige el regalo</h3><div class="ac-opts">' + [3, 12].filter((m) => R.precios[m]).map((m) => '<button class="ac-opt' + (m === m0 ? ' on' : '') + '" data-m="' + m + '"><b>' + m + ' meses · ' + R.montos[m] + '</b><small>' + (m === 12 ? 'Un año entero de filosofía' : 'Para empezar con fuerza') + '</small></button>').join('') + '</div>' +
         '<h3>2. Personaliza la tarjeta</h3><div class="ac-form"><input class="ac-in ac-gpara" maxlength="40" placeholder="Para (nombre de quien recibe)"><input class="ac-in ac-gde" maxlength="40" placeholder="De (tu nombre)"></div>' +
         '<textarea class="ac-ta ac-gmsg" rows="3" maxlength="240" placeholder="Mensaje (opcional): «Para que sigas preguntando por el ser…»"></textarea>' +
         '<div class="ac-row"><button class="ac-btn pri ac-gbuy">🎁 Pagar y recibir el código</button></div><p class="ac-fine">Pago único, sin renovación. Quien lo recibe lo canjea en la Academia con su cuenta; si ya tenía plan, los meses se suman. Reembolso en 14 días si el código no se ha canjeado.</p>';
@@ -96,7 +96,7 @@ Object.assign(Academia, {
     const b = this.page('Academia › Regalar', h, { k: 'regalo' });
     const inv = b.querySelector('.ac-ginv'); if (inv) inv.addEventListener('click', () => this.invitar());
     b.querySelector('.ac-gcanj').addEventListener('click', () => this.canjear());
-    let m = [3, 12].find((x) => R.precios[x]);
+    let m = m0;
     b.querySelectorAll('.ac-opt').forEach((x) => x.addEventListener('click', () => { this.click(); m = +x.dataset.m; b.querySelectorAll('.ac-opt').forEach((y) => y.classList.toggle('on', y === x)); }));
     const go = b.querySelector('.ac-gbuy');
     if (go) go.addEventListener('click', async () => {
