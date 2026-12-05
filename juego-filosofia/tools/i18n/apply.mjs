@@ -46,6 +46,8 @@ for (const f of srcFiles()) {
   code = render(code, items, 0, code.length);
   // voz, números y fechas en inglés
   code = code.replace(/\/\^es\[-_\]ES\/i/g, '/^en[-_](US|GB)/i').replace(/\/\^es\/i/g, '/^en/i').replace(/'es-ES'/g, "'en-US'").replace(/u\.lang = 'es-ES'/g, "u.lang = 'en-US'");
+  // Academia: rótulos cortos que el extractor no detecta (literal exacto entre comillas simples)
+  if (/^09[b-g]/.test(f) && existsSync(join(D, 'acad-raw-en.json'))) for (const [a, b] of Object.entries(JSON.parse(readFileSync(join(D, 'acad-raw-en.json'), 'utf8')))) code = code.split("'" + a + "'").join("'" + b.replace(/'/g, '’') + "'");
   writeFileSync(join(OUT, 'src', f), code);
 }
 let html = readFileSync(join(ROOT, 'src', 'template.html'), 'utf8'); const hi = scanHtml(html);
