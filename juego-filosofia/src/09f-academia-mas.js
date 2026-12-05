@@ -154,7 +154,7 @@ Object.assign(Academia, {
   canjear() {
     this.hush();
     const h = '<div class="ac-gifthero"><div class="ac-eye">🎟️ Canjear</div><h1>Canjea tu regalo</h1><p>Escribe el código de tu tarjeta (por ejemplo, NAVI-7KQ2-M9XD). El curso completo quedará activo en tu cuenta.</p></div>' +
-      '<input class="ac-in ac-gcod" placeholder="NAVI-XXXX-XXXX" autocapitalize="characters" style="font-size:1.3rem;letter-spacing:.12em;width:100%">' +
+      '<input class="ac-in ac-gcod" placeholder="NAVI-XXXX-XXXX" autocapitalize="characters" style="font-size:1.3rem;letter-spacing:.12em;width:100%;box-sizing:border-box;max-width:100%">' +
       (this.ses() ? '<p class="ac-amsg">Se activará en tu cuenta «' + this.esc(this.ses().usuario) + '».</p>' : this.authForm()) +
       '<div class="ac-row"><button class="ac-btn pri ac-gok">Canjear</button></div><p class="ac-gres"></p>';
     const b = this.page('Academia › Canjear regalo', h, { k: 'regalo' });
