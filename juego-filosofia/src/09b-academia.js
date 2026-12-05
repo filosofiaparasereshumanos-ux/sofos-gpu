@@ -76,7 +76,7 @@ const Academia = {
     h += '</div><div class="ac-exam' + (all ? '' : ' off') + '"><b>🏅 Examen del semestre</b><small>' + (ex && ex.ok ? 'Aprobado con ' + ex.s + '/' + ex.n + '. Puedes descargar tu constancia o repetirlo.' : all ? '20 preguntas sobre todo el semestre. Apruebas con 14.' : 'Se abre al aprobar el cuestionario de las 10 semanas (' + this.nDone(n) + '/10).') + '</small><div class="ac-row">' +
       (all || (ex && ex.ok) ? '<button class="ac-btn pri ac-goexam">' + (ex && ex.ok ? 'Repetir examen' : 'Rendir examen') + '</button>' : '') + (ex && ex.ok ? '<button class="ac-btn ac-cert">Descargar constancia</button>' : '') + '</div></div>';
     const b = this.page('Academia › Semestre ' + n, h, { k: 'sem', n });
-    b.querySelectorAll('.ac-week').forEach((x) => x.addEventListener('click', () => { this.click(); const i = +x.dataset.i; if (this.locked(i)) return this.home(); this.week(n, i); }));
+    b.querySelectorAll('.ac-week').forEach((x) => x.addEventListener('click', () => { this.click(); const i = +x.dataset.i; if (this.locked(i)) return this.paywall ? this.paywall(n, i) : this.home(); this.week(n, i); }));
     const ge = b.querySelector('.ac-goexam'); if (ge) ge.addEventListener('click', () => { this.click(); this.exam(n); });
     const gc = b.querySelector('.ac-cert'); if (gc) gc.addEventListener('click', () => this.cert(n));
   },
@@ -84,7 +84,7 @@ const Academia = {
   // ---------------------------------------------------------------- semana
   week(n, i, tab) {
     this.hush(); const w = this.weeks(n)[i], e = this.esc; this.hit('academia_semana_' + w.id);
-    const tabs = [['lec', '🎧 Lección'], ['lect', '📜 Lectura'], ['q', '✅ Cuestionario'], ['ref', '✍️ Reflexión'], ['mundo', '🌍 Mundo']];
+    const tabs = [['lec', '🎧 Lección'], ...(ACADEMIA.did && ACADEMIA.did[w.id] ? [['rep', '🧠 Repaso']] : []), ['lect', '📜 Lectura'], ['q', '✅ Cuestionario'], ['ref', '✍️ Reflexión'], ['mundo', '🌍 Mundo']];
     let h = '<div class="ac-wh"><div class="ac-eye">Semestre ' + n + ' · Semana ' + (i + 1) + '</div><h2>' + e(w.t) + '</h2></div><div class="ac-tabs">' + tabs.map(([k, t]) => '<button data-t="' + k + '">' + t + '</button>').join('') + '</div><div class="ac-pane"></div><div class="ac-nav"></div>';
     const b = this.page('Semestre ' + n + ' › Semana ' + (i + 1), h, { k: 'week', n, i });
     const show = (k) => { this.hush(); b.querySelectorAll('.ac-tabs button').forEach((x) => x.classList.toggle('on', x.dataset.t === k)); this[('t_' + k)](b.querySelector('.ac-pane'), w, n, i); };
