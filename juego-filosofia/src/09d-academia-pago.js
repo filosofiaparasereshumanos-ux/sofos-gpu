@@ -11,7 +11,7 @@ const PADDLE_CFG = {
   token: 'live_06d4f9921e2f563cbf21b57e373',                  // token del lado del cliente (live_… o test_…): es público por diseño
   precios: { academia_mes: 'pri_01m91xesr31hqr5qgwf3600ecw', academia_anio: '', docente: 'pri_01m91xdfyv3rx47je71wt0t4bn' },
   // false: se puede comprar, pero nada se bloquea todavía (mientras se prueba el primer pago real). true: semanas 3-10 solo con plan.
-  bloquear: false,
+  bloquear: true,
 };
 if (PADDLE_CFG.token && PADDLE_CFG.precios.academia_mes && PADDLE_CFG.bloquear) ACADEMIA.cobro = true;
 

@@ -60,3 +60,7 @@ No la pegues en ningún chat ni en el código.
 - `odisea_paddle_evento` no se puede llamar desde el juego: solo la función, conectada directamente a la base de datos.
 - El plan lo decide el precio pagado (`odisea_paddle_precios`), no lo que envía el navegador.
 - Un aviso viejo que llega tarde no pisa uno más nuevo, y un aviso repetido no se procesa dos veces.
+
+## Estado
+- Diciembre de 2026: dominio aprobado por Paddle, primer pago real (PayPal) verificado de punta a punta y bloqueo activado (`bloquear: true` en `src/09d-academia-pago.js`): las semanas 3 a 10 de cada semestre requieren plan Academia, Docente o una institución vigente.
+- La función de Supabase quedó publicada con la dirección `quick-responder`: `https://xmslbqzmztcaoddchzsz.supabase.co/functions/v1/quick-responder`.
