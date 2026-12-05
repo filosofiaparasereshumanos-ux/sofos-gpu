@@ -490,3 +490,44 @@ ACADEMIA.amp['s8-4'] = {
       'Explain Kant’s thesis about being and Heidegger’s critique of it. How is it similar to, and how does it differ from, the Thomistic distinction between essence and being?',
     ],
   },
+  com: {
+    ref: 'Tolstoy, The Death of Ivan Ilyich, ch. VI (a text cited by Heidegger in Being and Time, § 51)',
+    pasaje: 'That example of a syllogism he had learned in Kiesewetter’s logic, “Caius is a man, men are mortal, therefore Caius is mortal,” had seemed to him all his life to be correct only as regards Caius, but in no way as regards himself. That was Caius, man, man in general, and for him it was perfectly fair; but he was not Caius, not man in general, but had always been a being completely, completely different from all the others. […] Caius really is mortal, and it is right that he should die; but for me, Vanya, Ivan Ilyich, with all my feelings and thoughts, it is something else. It cannot be that I have to die. That would be too terrible.',
+    consigna: 'Write a text commentary on this passage, reading it in light of Heidegger’s analysis of being-toward-death. Minimum 400 words. Follow the five steps in order and use your own words: a commentary is not a summary, but an explanation and a reasoned assessment.',
+    min: 400,
+    pasos: [
+      ['1. Situate', 'Author, work, and date: Tolstoy’s novella, published in 1886. Who is Ivan Ilyich, and what moment of his illness does chapter VI describe? Why does Heidegger refer to this text in Being and Time?'],
+      ['2. Theme', 'In a single sentence: what is the text about? For example, the distance between the abstract knowledge that human beings die and the understanding of one’s own death.'],
+      ['3. Structure', 'Distinguish the parts: the syllogism learned at school; its acceptance for Caius; the protest of his own singularity; and the desperate conclusion that it cannot be that he will die.'],
+      ['4. Explanation', 'Explain, with the concepts of the week, what the text reveals: the they and its way of talking about death, death as the ownmost and non-relational possibility, the difference between the ontic and the existential. Why is a true syllogism not enough for understanding?'],
+      ['5. Assessment', 'Take a position. Is Heidegger right to make death the ownmost possibility? A realist will acknowledge the truth of each person’s singularity, but will recall with Thomas that the natural desire to exist forever cannot be in vain, and that the spiritual soul does not die. What would change in Ivan Ilyich’s anguish if he opened himself to that hope? Conclude with a thesis of your own.'],
+    ],
+    rubrica: [
+      ['Context and theme', 'Places the passage in the novella and in Heidegger’s use of it, and states the theme precisely.'],
+      ['Structure', 'Distinguishes the parts of the text and the contrast between the general and the singular.'],
+      ['Understanding', 'Explains being-toward-death, the they, and authenticity accurately, without confusing them with mere pessimism.'],
+      ['Use of the text', 'Quotes or paraphrases the passage and the guided summary in the source to support what it says.'],
+      ['Assessment', 'Takes a reasoned position from realism, acknowledges what is true in the analysis, and answers at least one objection.'],
+    ],
+  },
+  q: [
+    { q: 'What does the Stranger from Elea admit in the passage of the Sophist that opens Being and Time?', a: ['That they used to think they knew what they meant by “being,” and now they are at a loss', 'That being is only an empty word with no meaning at all', 'That Parmenides had already settled the question of being forever', 'That non-being cannot be thought or named at all'], e: 'Plato, Sophist 244a: “we used to think we knew, but now we are at a loss.”' },
+    { q: 'According to Metaphysics IV, 2, how is being said?', a: ['In many ways, but in relation to one nature, substance', 'In one way only, like a genus that covers all its species', 'In many ways with no relation among them, by pure homonymy', 'Only of sensible things, never of their qualities'], e: 'Metaphysics IV, 2, 1003a33-b10: as “healthy” is said in relation to health.' },
+    { q: 'In the fable by Hyginus that Heidegger quotes, who is to possess man as long as he lives?', a: ['Cura, because she was the first to shape him', 'Jupiter, because he gave him spirit', 'Tellus, because she gave him his body', 'Saturn, because he acted as judge'], e: 'Hyginus, Fables 220, quoted in Being and Time § 42: the being of Dasein is care.' },
+    { q: 'In The Death of Ivan Ilyich, what happens to the protagonist with the syllogism “Caius is mortal”?', a: ['He accepted it for Caius, man in general, but could not apply it to himself', 'He considered it false, because he denied human mortality', 'He used it to console himself, thinking that everyone dies alike', 'He had completely forgotten it since his school days'], e: 'Tolstoy, The Death of Ivan Ilyich, ch. VI; Heidegger recalls it in Being and Time § 51.' },
+    { q: 'Which text of Thomas Aquinas is usually set against the thesis that all of metaphysics forgot being?', a: ['That being is the actuality of all acts and the perfection of all perfections', 'That being is the emptiest and most general concept of all', 'That being is identical with the essence of each creature', 'That being is only the logical copula of judgments'], e: 'Thomas, De potentia, q. 7, a. 2, ad 9; On Being and Essence, ch. 4.' },
+  ],
+  caso: {
+    t: 'We don’t talk about that',
+    texto: [
+      'Ricardo is fifty-two and leads a team at an insurance company. A month ago he was diagnosed with a serious illness. His coworkers tell him “you’re going to be fine,” change the subject when he mentions his treatment, and send him memes to cheer him up. His daughter Inés, who is twenty, asks him not to talk about death because it depresses her. Ricardo feels lonelier than ever, surrounded by people.',
+      'At night, Ricardo goes over his life and discovers that he made many decisions because “it was what you were supposed to do”: his career, the house, the trips. He wants to make the most of the time he has left, but he does not know whether that means quitting his job, making peace with his brother, whom he has not seen in ten years, or simply daring to talk about what is happening to him.',
+    ],
+    preguntas: [
+      'Which features of the they described by Heidegger do you recognize in the way the people around Ricardo treat his illness?',
+      'What would it mean for Ricardo to live authentically, running ahead toward his death, without falling into despair or evasion?',
+      'Compare Ricardo’s situation with that of Ivan Ilyich. What would help him not to stay stuck in “Caius is mortal”?',
+      'From realism: what do human nature, friendship, and hope in the immortality of the soul add to Heidegger’s analysis? What would you advise Ricardo?',
+    ],
+  },
+};
