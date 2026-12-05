@@ -107,6 +107,7 @@ Object.assign(Academia, {
       } else s.innerHTML = '<small class="ac-paymsg">' + (this.ses() ? 'La compra queda ligada a tu cuenta «' + e(this.ses().usuario) + '».' : 'Para comprar necesitas una cuenta del juego: así tu plan te acompaña en cualquier aparato.') + ' Puedes cancelar cuando quieras.</small>';
       plans.after(s);
     }
+    const lg = document.createElement('p'); lg.className = 'ac-fine'; lg.innerHTML = 'Pagos procesados por Paddle.com, nuestro revendedor y comerciante registrado. <a href="terminos.html" target="_blank">Términos</a> · <a href="reembolsos.html" target="_blank">Reembolso en 14 días</a> · <a href="privacidad.html" target="_blank">Privacidad</a> · <a href="curso.html" target="_blank">Ficha del curso</a>'; (b.querySelector('.ac-sub') || b.querySelector('.ac-plans')).after(lg);
     b.querySelectorAll('.ac-buy').forEach((x) => x.addEventListener('click', (ev) => { ev.stopPropagation(); this.click(); this.buy(x.dataset.k); }));
   };
   const css = document.createElement('style'); css.textContent = `
@@ -161,3 +162,5 @@ Object.assign(Academia, {
     }
   };
 }
+// enlace directo a la Academia (curso.html → index.html#academia)
+if (location.hash === '#academia') setTimeout(() => { try { Academia.open(); } catch (e) { /* nada */ } }, 1800);
