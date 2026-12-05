@@ -1,7 +1,8 @@
 -- ============================================================================
 --  ESTADÍSTICAS · PAGOS (solo para administradores)
 --  Pegar entero en Supabase → SQL Editor → Run (una sola vez). Requiere haber
---  ejecutado antes cuentas6.sql y cuentas7.sql.
+--  ejecutado antes cuentas6.sql y cuentas7.sql. Se puede volver a ejecutar sin
+--  problema (por ejemplo, si ya lo habías ejecutado antes de esta versión).
 --
 --  La página estadisticas.html muestra la sección «Pagos» solo a quien entra con
 --  una cuenta del juego que esté en la tabla odisea_admins. Al final de este
@@ -44,7 +45,10 @@ begin
       'pago_pendiente', (select count(*) from odisea_pagos where estado = 'past_due'),
       'canceladas_vigentes', (select count(*) from odisea_pagos where estado = 'canceled' and vence > now()),
       'regalos_activos', (select count(*) from odisea_pagos where id like 'reg\_%' and vence > now()),
-      'regalos_vendidos', (select count(*) from odisea_regalos where comprado >= desde),
+      'regalos_vendidos', (select count(*) from odisea_regalos where comprado >= desde and txn is not null),
+      'regalos_cortesia', (select count(*) from odisea_regalos where comprado >= desde and txn is null),
+      'cuentas_total', (select count(*) from odisea_viajeros),
+      'cuentas_nuevas', (select count(*) from odisea_viajeros where creado >= desde),
       'regalos_canjeados', (select count(*) from odisea_regalos where canjeado >= desde),
       'regalos_sin_canjear', (select count(*) from odisea_regalos where canjeado is null),
       'cobros', (select count(*) from txp where fecha >= desde),
@@ -64,8 +68,12 @@ begin
                  select jsonb_build_object('usuario', usuario, 'plan', plan, 'estado', estado, 'vence', vence, 'id', id, 'actualizado', actualizado) x
                  from odisea_pagos order by actualizado desc limit 200) s), '[]'),
     'regalos', coalesce((select jsonb_agg(x order by x->>'comprado' desc) from (
-                 select jsonb_build_object('codigo', codigo, 'meses', meses, 'de', de, 'para', para, 'comprado', comprado, 'canjeado_por', canjeado_por, 'canjeado', canjeado) x
+                 select jsonb_build_object('codigo', codigo, 'meses', meses, 'de', de, 'para', para, 'comprado', comprado, 'canjeado_por', canjeado_por, 'canjeado', canjeado, 'cortesia', txn is null) x
                  from odisea_regalos order by comprado desc limit 200) s), '[]'),
+    'cuentas', coalesce((select jsonb_agg(x order by x->>'creado' desc) from (
+                 select jsonb_build_object('usuario', v.usuario, 'creado', v.creado, 'actualizado', v.actualizado, 'sabiduria', v.sabiduria,
+                   'plan', (select p.plan from odisea_pagos p where p.usuario = v.usuario and p.estado in ('active', 'trialing') and coalesce(p.vence, now()) > now() limit 1)) x
+                 from odisea_viajeros v order by v.creado desc limit 300) s), '[]'),
     'avisos_sin_procesar', (select count(*) from odisea_paddle_avisos a where a.tipo = 'transaction.completed' and a.recibido >= desde
                  and not exists (select 1 from odisea_pagos p where p.id = a.datos->'data'->>'id' or p.id = a.datos->'data'->>'subscription_id')
                  and not exists (select 1 from odisea_regalos g where g.txn = a.datos->'data'->>'id'))
@@ -73,6 +81,27 @@ begin
   return r;
 end $$;
 grant execute on function public.odisea_pagos_admin(text, text, integer) to anon, authenticated;
+
+-- ---------------------------------------------------------------- regalos de cortesía (sin pago)
+-- El administrador crea códigos de regalo gratis desde estadisticas.html (sección Pagos → Regalar gratis).
+create or replace function public.odisea_regalo_cortesia(p_usuario text, p_token text, p_meses integer, p_n integer default 1, p_para text default '', p_de text default '')
+returns jsonb language plpgsql security definer set search_path = public, extensions as $$
+declare u text := lower(trim(p_usuario)); c text; out_ jsonb := '[]'; i integer;
+begin
+  if not odisea_ok(u, p_token) or not exists (select 1 from odisea_admins where usuario = u) then raise exception 'no_autorizado'; end if;
+  if p_meses is null or p_meses < 1 or p_meses > 24 then raise exception 'meses_invalidos'; end if;
+  for i in 1 .. greatest(1, least(coalesce(p_n, 1), 50)) loop
+    loop
+      c := 'NAVI-' || upper(substr(translate(encode(gen_random_bytes(9), 'base64'), '+/=0O1Il', ''), 1, 4)) || '-' || upper(substr(translate(encode(gen_random_bytes(9), 'base64'), '+/=0O1Il', ''), 1, 4));
+      exit when length(c) = 14 and not exists (select 1 from odisea_regalos where codigo = c);
+    end loop;
+    insert into odisea_regalos (codigo, meses, de, para, mensaje, txn) values (c, p_meses, left(coalesce(nullif(trim(p_de), ''), 'Filosofía para Seres Humanos'), 60), left(coalesce(p_para, ''), 60), 'cortesía', null);
+    out_ := out_ || jsonb_build_object('codigo', c, 'meses', p_meses);
+  end loop;
+  return out_;
+end $$;
+revoke all on function public.odisea_regalo_cortesia(text, text, integer, integer, text, text) from public;
+grant execute on function public.odisea_regalo_cortesia(text, text, integer, integer, text, text) to anon, authenticated;
 
 -- ---------------------------------------------------------------- autoriza tu cuenta (cambia TU_USUARIO)
 -- insert into odisea_admins (usuario) values (lower('TU_USUARIO')) on conflict do nothing;

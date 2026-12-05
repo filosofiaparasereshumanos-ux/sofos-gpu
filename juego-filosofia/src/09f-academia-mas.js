@@ -159,6 +159,7 @@ Object.assign(Academia, {
       '<div class="ac-row"><button class="ac-btn pri ac-gok">Canjear</button></div><p class="ac-gres"></p>';
     const b = this.page('Academia › Canjear regalo', h, { k: 'regalo' });
     const auth = b.querySelector('.ac-auth') ? this.bindAuth(b.querySelector('.ac-auth')) : async () => true, res = b.querySelector('.ac-gres');
+    if (this._codPre) { b.querySelector('.ac-gcod').value = this._codPre; this._codPre = ''; const hp = b.querySelector('.ac-gifthero'); hp.querySelector('h1').textContent = '🎁 ¡Te regalaron el curso!'; hp.querySelector('p').textContent = this.ses() ? 'Tu código ya está escrito. Toca «Canjear» y el Curso de Filosofía completo quedará activo en tu cuenta.' : 'Tu código ya está escrito. Crea tu cuenta gratis (elige un usuario y una contraseña) y toca «Canjear»: el Curso de Filosofía completo quedará activo.'; }
     b.querySelector('.ac-gok').addEventListener('click', async (ev) => {
       this.click(); const cod = b.querySelector('.ac-gcod').value.trim(); if (cod.length < 8) { res.textContent = 'Escribe el código completo.'; return; }
       ev.target.disabled = true; const ok = await auth(); if (!ok) { ev.target.disabled = false; return; }
@@ -251,5 +252,7 @@ Object.assign(Academia, {
 #ac .ac-pensar{margin-top:16px;padding:14px 16px;border-radius:12px;background:rgba(120,160,255,.08);border-left:4px solid #8fb4ff}#ac .ac-pensar p{margin:4px 0 0;font-style:italic}`;
   document.head.appendChild(css);
   // enlaces directos: index.html#regalo y #canjear
-  if (/^#(regalo|canjear)$/.test(location.hash)) setTimeout(() => { try { A.open(); location.hash === '#regalo' ? A.regalo() : A.canjear(); } catch (e) { /* nada */ } }, 1900);
+  // index.html#canjear=NAVI-XXXX-XXXX abre el canje con el código ya escrito (enlaces de regalo)
+  const hm = location.hash.match(/^#(regalo|canjear)(?:[=-](?:NAVI-)?([A-Za-z0-9]{4}-?[A-Za-z0-9]{4}))?$/i);
+  if (hm) setTimeout(() => { try { A.open(); if (hm[1].toLowerCase() === 'regalo') A.regalo(); else { A._codPre = hm[2] ? 'NAVI-' + hm[2].toUpperCase().replace(/^(\w{4})-?(\w{4})$/, '$1-$2') : ''; A.canjear(); } } catch (e) { /* nada */ } }, 1900);
 }
