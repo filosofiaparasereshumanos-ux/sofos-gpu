@@ -256,5 +256,5 @@ Object.assign(Academia, {
   const hm = location.hash.match(/^#(regalo|canjear)(?:[=-](?:NAVI-)?([A-Za-z0-9]{4}-?[A-Za-z0-9]{4}))?$/i);
   // si es la primera visita, espera a que elija idioma (si elige el otro, la página se recarga con el mismo enlace)
   const listo = (f) => { const lf = document.getElementById('lang-first'); if (lf && !lf.hidden) return setTimeout(() => listo(f), 300); f(); };
-  if (hm) setTimeout(() => listo(() => { try { A.open(); if (hm[1].toLowerCase() === 'regalo') A.regalo(); else { A._codPre = hm[2] ? 'NAVI-' + hm[2].toUpperCase().replace(/^(\w{4})-?(\w{4})$/, '$1-$2') : ''; A.canjear(); } } catch (e) { /* nada */ } }), 1900);
+  if (hm) setTimeout(() => listo(() => { try { if (hm[2] && window.RegaloPage) return window.RegaloPage.open('NAVI-' + hm[2].toUpperCase().replace(/^(\w{4})-?(\w{4})$/, '$1-$2')); A.open(); if (hm[1].toLowerCase() === 'regalo') A.regalo(); else { A._codPre = hm[2] ? 'NAVI-' + hm[2].toUpperCase().replace(/^(\w{4})-?(\w{4})$/, '$1-$2') : ''; A.canjear(); } } catch (e) { /* nada */ } }), 1900);
 }
