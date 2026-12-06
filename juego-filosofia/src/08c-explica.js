@@ -24,7 +24,7 @@ const Explica = {
     const alive = () => gen === this.gen && !$('#talk').hidden && T.sage === s && T.mode === 'explica';
     // «Saltar y debatir»: corta la explicación y abre el debate de inmediato
     const jump = () => { if (gen !== this.gen) return; this.gen++; Voice.stop(); this.mark(d.id); T.mode = 'main'; if (s.state === 'idle') { T.close(true); Duel.start(s); } else T.options(); };
-    const finish = () => { if (gen !== this.gen) return; this.gen++; Voice.stop(); this.mark(d.id); T.mode = 'main'; T.say(this.T.ready); T.options(); };
+    const finish = () => { if (gen !== this.gen) return; this.gen++; Voice.stop(); this.mark(d.id); T.mode = 'main'; T.options(); /* sin frase de cierre: la voz del sistema la leía mal y sobraba */ };
     T.mode = 'explica';
     const next = () => {
       if (!alive()) return;
