@@ -58,7 +58,8 @@ Object.assign(Academia, {
   paywall(n, i) {
     this.hit('academia_muro'); const P = PADDLE_CFG.precios, e = this.esc, w = n ? this.weeks(n)[i] : null;
     const opt = (k, t, s, best) => P[k] ? '<button class="ac-opt' + (best ? ' best' : '') + '" data-k="' + k + '"><b>' + t + '</b><small>' + s + '</small></button>' : '';
-    const h = '<div class="ac-pwimg" style="background-image:url(' + (w ? this.img(w.id) : 'img/academia.jpg') + '),url(img/academia.jpg)"></div><div class="ac-pwin">' +
+    const navi = Date.now() < Date.UTC(2027, 0, 7);
+    const h = (navi ? '<div class="ac-xtag">' + '🎄 Súper oferta de Navidad' + '</div>' : '') + '<div class="ac-pwimg" style="background-image:url(' + (w ? this.img(w.id) : 'img/academia.jpg') + '),url(img/academia.jpg)"></div><div class="ac-pwin">' +
       (w ? '<div class="ac-eye">Semestre ' + n + ' · Semana ' + (i + 1) + '</div><h2>' + e(w.t) + '</h2>' : '<h2>Curso de Filosofía completo</h2>') +
       '<p>Desbloquea los <b>8 semestres</b>: 80 lecciones narradas, lecturas de fuentes, repasos, exámenes y el certificado final.</p>' +
       '<div class="ac-opts">' + opt('academia_mes', 'US$5 al mes', 'Cancela cuando quieras', true) + opt('academia_anio', 'US$45 al año', 'Ahorras 25 %') + '</div>' +
@@ -233,6 +234,7 @@ Object.assign(Academia, {
 #ac .ac-week.lock .ac-wimg{filter:grayscale(.7) brightness(.7)}
 #ac .ac-xmas{margin:16px 0;padding:14px;border-radius:14px;background:linear-gradient(120deg,rgba(20,70,45,.55),rgba(110,20,30,.5));border:1px solid rgba(233,199,122,.45);display:flex;flex-direction:column;gap:8px}#ac .ac-xmas small{display:block;color:#f0e2c0}
 #ac .ac-unlock{display:block;width:100%;margin:14px 0 0;padding:14px;font-size:1.02rem}
+#ac .ac-xtag{position:relative;z-index:2;margin:0;padding:9px 14px;text-align:center;font-weight:700;letter-spacing:.06em;color:#fff;background:linear-gradient(90deg,#a81e27,#e8524a,#a81e27);border-radius:18px 18px 0 0}
 #ac .ac-sheet{position:absolute;inset:0;z-index:20;background:rgba(5,3,1,.72);display:flex;align-items:flex-end;justify-content:center;opacity:0;transition:opacity .2s}#ac .ac-sheet.on{opacity:1}
 #ac .ac-shbox{position:relative;width:100%;max-width:560px;max-height:92%;overflow:auto;background:#1b130a;border:1px solid rgba(233,187,92,.5);border-radius:18px 18px 0 0;box-shadow:0 -10px 40px rgba(0,0,0,.6);transform:translateY(30px);transition:transform .25s}#ac .ac-sheet.on .ac-shbox{transform:none}
 @media (min-width:700px){#ac .ac-sheet{align-items:center}#ac .ac-shbox{border-radius:18px}}
@@ -253,8 +255,9 @@ Object.assign(Academia, {
   document.head.appendChild(css);
   // enlaces directos: index.html#regalo y #canjear
   // index.html#canjear=NAVI-XXXX-XXXX abre el canje con el código ya escrito (enlaces de regalo)
-  const hm = location.hash.match(/^#(regalo|canjear)(?:[=-](?:NAVI-)?([A-Za-z0-9]{4}-?[A-Za-z0-9]{4}))?$/i);
   // si es la primera visita, espera a que elija idioma (si elige el otro, la página se recarga con el mismo enlace)
   const listo = (f) => { const lf = document.getElementById('lang-first'); if (lf && !lf.hidden) return setTimeout(() => listo(f), 300); f(); };
+  if (/^#suscribirme$/i.test(location.hash)) setTimeout(() => listo(() => { try { A.open(); A.home(); setTimeout(() => A.paywall(), 400); A.hit('academia_suscribirme_link'); } catch (e) { /* nada */ } }), 1900);
+  const hm = location.hash.match(/^#(regalo|canjear)(?:[=-](?:NAVI-)?([A-Za-z0-9]{4}-?[A-Za-z0-9]{4}))?$/i);
   if (hm) setTimeout(() => listo(() => { try { if (hm[2] && window.RegaloPage) return window.RegaloPage.open('NAVI-' + hm[2].toUpperCase().replace(/^(\w{4})-?(\w{4})$/, '$1-$2')); A.open(); if (hm[1].toLowerCase() === 'regalo') A.regalo(); else { A._codPre = hm[2] ? 'NAVI-' + hm[2].toUpperCase().replace(/^(\w{4})-?(\w{4})$/, '$1-$2') : ''; A.canjear(); } } catch (e) { /* nada */ } }), 1900);
 }

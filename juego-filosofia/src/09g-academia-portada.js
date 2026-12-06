@@ -38,7 +38,8 @@
     // 3 · oferta o estado del plan
     if (!conPlan) {
       const anio = PADDLE_CFG.precios.academia_anio;
-      h += '<section class="acp-offer"><div class="acp-otag">Curso completo</div><div class="acp-price"><b>US$5</b><span>al mes</span></div>' +
+      const navi = Date.now() < Date.UTC(2027, 0, 7);
+      h += '<section class="acp-offer' + (navi ? ' navi' : '') + '"><div class="acp-otag">' + (navi ? '🎄 Súper oferta de Navidad' : 'Curso completo') + '</div><div class="acp-price"><b>US$5</b><span>al mes</span></div>' +
         (anio ? '<div class="acp-alt">o US$45 al año</div>' : '') +
         '<ul><li>Los 8 semestres y las 80 lecciones narradas por el Guía</li><li>Lecturas de las fuentes, cuestionarios y exámenes</li><li>Tu cuaderno guardado en tu cuenta</li><li>Certificado de finalización sin costo</li></ul>' +
         '<button class="acp-btn gold wide acp-buy">Suscribirme</button>' +
@@ -120,6 +121,7 @@
 #ac .acp-bar i{display:block;height:100%;background:linear-gradient(90deg,#c9922f,#f3cd77)}
 #ac .acp-arr{color:#e9c77a;font-size:1.5rem;padding:0 2px}
 #ac .acp-offer{position:relative;margin:0 0 16px;padding:22px 20px 18px;border-radius:18px;text-align:center;background:radial-gradient(120% 90% at 50% 0%,rgba(233,187,92,.2),rgba(20,14,7,.6) 70%);border:1px solid #e9bb5c;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+#ac .acp-offer.navi{border-color:#e05a4f!important;box-shadow:0 0 0 1px rgba(224,90,79,.4),0 18px 50px rgba(224,90,79,.18)}#ac .acp-offer.navi .acp-otag{background:linear-gradient(90deg,#c9262f,#e8524a);color:#fff;font-weight:700}
 #ac .acp-otag{display:inline-block;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#1d1405;background:#f3cd77;border-radius:99px;padding:3px 12px}
 #ac .acp-price{display:flex;justify-content:center;align-items:baseline;gap:6px;margin:10px 0 0}
 #ac .acp-price b{font-family:var(--display,Georgia);font-size:3rem;color:#fff1cf;line-height:1}
