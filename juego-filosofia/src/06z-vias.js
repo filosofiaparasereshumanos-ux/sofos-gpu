@@ -969,6 +969,7 @@ const Vias = (() => {
   let el = null, cv = null, X = null, stageEl = null, raf = 0, last = 0, T = 0, isOpen = false;
   let k = 0, p = 0, pages = [], S = {}, t0 = 0, onClose = null, answers = {}, sayTimer = 0, aud = null, cw = 0, ch = 0, dpr = 1;
   const stars = [], motes = []; let bgC = null;
+  const GUIA_T = 'El Guía';
   const api = { audio: document.documentElement.lang === 'en' ? [] : true }; // narración Kokoro en audio/vias/ (en/ para inglés)
   try { api.mute = localStorage.getItem(MUTE_KEY) === '1'; } catch (e) { api.mute = false; }
 
@@ -1123,7 +1124,7 @@ const Vias = (() => {
     n.textContent = pg.type === 'step' ? `${pg.i + 1} / ${d.steps.length}` : pg.type === 'quiz' ? `Pregunta ${pg.q + 1} de ${d.quiz.length}` : '';
     if (pg.type === 'step') {
       const [, text, ref] = d.steps[pg.i];
-      box.innerHTML = `<div class="vt-who"><span>El Guía</span><span>${esc(ref || '')}</span></div><div class="vt-text in"></div><div class="vt-acts"></div>`;
+      box.innerHTML = `<div class="vt-who"><span>${GUIA_T}</span><span>${esc(ref || '')}</span></div><div class="vt-text in"></div><div class="vt-acts"></div>`;
       box.querySelector('.vt-text').textContent = text;
       if (pg.i === d.steps.length - 1) next.textContent = 'Resumen ›';
       renderActs();
