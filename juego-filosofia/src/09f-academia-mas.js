@@ -169,7 +169,7 @@ Object.assign(Academia, {
         ev.target.textContent = 'Ir a la Academia'; ev.target.disabled = false; ev.target.onclick = () => this.home();
       } catch (er) {
         const m = String(er && er.message || er); ev.target.disabled = false;
-        res.textContent = /ya_canjeado/.test(m) ? 'Ese código ya fue canjeado.' : /codigo_invalido/.test(m) ? 'No encontramos ese código. Revisa que esté bien escrito.' : /PGRST202|Could not find/.test(m) ? 'Los regalos aún se están habilitando. Inténtalo más tarde.' : this.err(er);
+        res.textContent = /ya_lo_usaste/.test(m) ? 'Ya canjeaste este código con tu cuenta.' : /ya_canjeado/.test(m) ? 'Ese código ya fue canjeado.' : /codigo_invalido/.test(m) ? 'No encontramos ese código. Revisa que esté bien escrito.' : /PGRST202|Could not find/.test(m) ? 'Los regalos aún se están habilitando. Inténtalo más tarde.' : this.err(er);
       }
     });
   },
