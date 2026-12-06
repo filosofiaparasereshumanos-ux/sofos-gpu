@@ -102,6 +102,7 @@ function viasShrine(W, k, st, off) {
   const base = 0.32; W.anim.push((t) => { halo.material.opacity = base * (W.viasSeen && W.viasSeen.has(k) ? 1.9 : 1) + Math.sin(t * 1.2 + k) * 0.06; });
   W.colliders.push({ t: 1, x: st.pos.x + off.x, z: st.pos.z + off.z, r: 1.9, h: 3 });
   VIAS_SHRINES[k] = { x: st.pos.x + off.x, z: st.pos.z + off.z, side: st.side };
+  (W.spots = W.spots || []).push({ x: st.pos.x + off.x, z: st.pos.z + off.z, r: 2.9, verb: 'Ver', label: '▶ Ver la vía animada · ' + VIAS_NAMES[k], on: () => viasOk() && !W.zoneIn, act: () => viasOpen(k) });
   return g;
 }
 const VIAS_SYMBOL = {
@@ -179,7 +180,7 @@ function viasIpsum(W, st, off) {
   const rings = [0, 1, 2].map((i) => { const r = mesh(new THREE.TorusGeometry(0.85 + i * 0.22, 0.02, 6, 48), glow(0xffd36a, 2.4), 0, 0, 0, false, false); r.rotation.set(i * 1.1, i * 0.7, 0); orb.add(r); return r; });
   // cinco chispas, una por vía, que giran alrededor de la misma luz
   const sparks = VIAS_COL.slice(1, 6).map((c) => { const s = viasGlowSprite(c, 0.45); orb.add(s); return s; });
-  g.add(viasSprite(viasSign('Ipsum esse subsistens', '#ffd36a'), 4.2, 0.79, 0, 5.15, 0));
+  g.add(viasSprite(viasSign('Ipsum esse subsistens', '#ffd36a'), 4.2, 0.79, 0, 6.5, 0));
   W.anim.push((t) => { rings.forEach((r, i) => { r.rotation.x += 0; r.rotation.y = t * (0.3 + i * 0.15); r.rotation.z = t * 0.1 * (i - 1); }); orb.position.y = 3.3 + Math.sin(t * 0.8) * 0.08; oh.material.opacity = 0.85 + Math.sin(t * 1.3) * 0.12;
     sparks.forEach((s, i) => { const a = t * 0.6 + (i / 5) * TAU; s.position.set(Math.cos(a) * 1.25, Math.sin(a * 1.3) * 0.25, Math.sin(a) * 1.25); }); });
   W.colliders.push({ t: 1, x: st.pos.x + off.x, z: st.pos.z + off.z, r: 1.2, h: 2 });
@@ -350,4 +351,4 @@ const ViasArt = {
   paintWalls = function (W, idx) { if (!skip(idx)) return w0(W, idx); };
   dressFabrics = function (idx) { if (!skip(idx)) return f0(idx); };
 }
-if (location.hash === '#debug') window.__vias = { open: viasOpen, ok: viasOk, art: ViasArt, idx: VIAS_IDX };
+if (location.hash === '#debug') window.__vias = { open: viasOpen, ok: viasOk, art: ViasArt, idx: VIAS_IDX, shrines: VIAS_SHRINES };
