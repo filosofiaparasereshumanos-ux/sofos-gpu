@@ -970,7 +970,7 @@ const Vias = (() => {
   let k = 0, p = 0, pages = [], S = {}, t0 = 0, onClose = null, answers = {}, sayTimer = 0, aud = null, cw = 0, ch = 0, dpr = 1;
   const stars = [], motes = []; let bgC = null;
   const GUIA_T = 'El Guía';
-  const api = { audio: document.documentElement.lang === 'en' ? [] : true }; // narración Kokoro en audio/vias/ (en/ para inglés)
+  const api = { audio: true }; // narración Kokoro en audio/vias/ (en/ para inglés)
   try { api.mute = localStorage.getItem(MUTE_KEY) === '1'; } catch (e) { api.mute = false; }
 
   const CSS = `
