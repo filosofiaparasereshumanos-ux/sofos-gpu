@@ -5,7 +5,7 @@
 //  El progreso queda en este dispositivo ('odisea-razon.academia').
 // ============================================================================
 const Academia = {
-  K: 'odisea-razon.academia', EN: document.documentElement.lang === 'en',
+  K: 'odisea-razon.academia', EN: document.documentElement.lang === 'en', muted: (() => { try { return !!localStorage.getItem('odisea-razon.acmute'); } catch (e) { return false; } })(),
   st: null, a: null, playing: false, view: null,
   load() { if (this.st) return this.st; try { this.st = JSON.parse(localStorage.getItem(this.K) || '{}'); } catch (e) { this.st = {}; } this.st.w = this.st.w || {}; this.st.ex = this.st.ex || {}; return this.st; },
   save() { try { localStorage.setItem(this.K, JSON.stringify(this.st)); } catch (e) { /* nada */ } },
@@ -109,19 +109,43 @@ const Academia = {
   },
   t_lec(p, w, n, i) {
     const e = this.esc, k = String(i + 1).padStart(2, '0'), X = this.amp(w.id), PR = (X && X.prof) || [], L = w.leccion.length, all = w.leccion.concat(PR);
-    p.innerHTML = '<div class="ac-player"><button class="ac-btn pri ac-play">▶ Escuchar al Guía</button><span class="ac-pinfo">' + all.length + ' partes · unos ' + Math.round(all.join(' ').split(/\s+/).length / 140) + ' minutos' + (!this.lecRec(w.id) ? ' · la lee la voz de tu dispositivo' : PR.length && !X.audio ? ' · la profundización la lee la voz de tu dispositivo' : '') + '</span></div><div class="ac-text">' + all.map((t, j) => (j === L ? '<h3 class="ac-proh">📚 Profundización</h3>' : '') + '<p data-j="' + j + '">' + e(t) + '</p>').join('') + '</div><div class="ac-concepts"><b>Conceptos clave</b>' + w.conceptos.map((c) => '<span>' + e(c) + '</span>').join('') + '</div><div class="ac-row"><button class="ac-btn ac-readok">Marcar como leída</button><button class="ac-btn pri ac-tolect">Ir a la lectura ›</button></div>';
-    const btn = p.querySelector('.ac-play'), ps = p.querySelectorAll('.ac-text p');
+    const T_PLAY = '▶ Escuchar al Guía', T_PP = '🎧 Escuchar la profundización', T_MUTE = 'Silenciar';
+    // la lección suena al pulsar «Escuchar»; la profundización solo si el usuario la elige con su propio botón
+    p.innerHTML = '<div class="ac-player"><button class="ac-btn pri ac-play">' + T_PLAY + '</button><button class="ac-btn ac-mute" aria-label="' + T_MUTE + '">' + (this.muted ? '🔇' : '🔊') + '</button><span class="ac-pinfo">' + L + ' partes · unos ' + Math.round(w.leccion.join(' ').split(/\s+/).length / 140) + ' minutos' + (!this.lecRec(w.id) ? ' · la lee la voz de tu dispositivo' : '') + '</span></div><div class="ac-text">' + all.map((t, j) => (j === L ? '<h3 class="ac-proh">📚 Profundización</h3><div class="ac-player ac-pplayer"><button class="ac-btn ac-pplay">' + T_PP + '</button><span class="ac-pinfo">' + PR.length + ' partes · unos ' + Math.round(PR.join(' ').split(/\s+/).length / 140) + ' minutos' + (!X.audio ? ' · la lee la voz de tu dispositivo' : '') + '</span></div>' : '') + '<p data-j="' + j + '">' + e(t) + '</p>').join('') + '</div><div class="ac-concepts"><b>Conceptos clave</b>' + w.conceptos.map((c) => '<span>' + e(c) + '</span>').join('') + '</div><div class="ac-row"><button class="ac-btn ac-readok">Marcar como leída</button><button class="ac-btn pri ac-tolect">Ir a la lectura ›</button></div>';
+    const btn = p.querySelector('.ac-play'), pbtn = p.querySelector('.ac-pplay'), mbtn = p.querySelector('.ac-mute'), ps = p.querySelectorAll('.ac-text p');
     const mark = () => { this.wk(w.id).lec = 1; this.save(); };
-    const play = (j) => {
-      ps.forEach((x) => x.classList.toggle('now', +x.dataset.j === j));
-      if (j >= ps.length) { this.hush(); mark(); btn.textContent = '↺ Escuchar de nuevo'; return; }
-      try { ps[j].scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (er) { /* nada */ }
-      if (j >= L ? !X.audio : !this.lecRec(w.id)) return this.speak(all[j], () => play(j + 1));
-      const L2 = this.EN ? 'en/' : '';
-      this.sound(j < L ? 'audio/academia/' + L2 + 's' + n + '-' + k + '-' + (j + 1) + '.mp3' : 'audio/academia/amp/' + L2 + w.id + '-' + (j - L + 1) + '.mp3', () => play(j + 1), j);
+    let end = L, cur = -1; // end: hasta dónde suena esta vez (la lección o la profundización)
+    const labels = () => {
+      const lecOn = end === L, on = this.playing || this.held;
+      btn.textContent = lecOn && this.playing ? '❚❚ Pausa' : lecOn && this.held ? '▶ Continuar' : T_PLAY;
+      if (pbtn) pbtn.textContent = !lecOn && this.playing ? '❚❚ Pausa' : !lecOn && this.held ? '▶ Continuar' : T_PP;
+      mbtn.textContent = this.muted ? '🔇' : '🔊'; void on;
     };
-    btn.addEventListener('click', () => { this.click(); if (this.playing) { this.hush(); btn.textContent = '▶ Continuar'; return; } btn.textContent = '❚❚ Pausa'; const cur = [...ps].findIndex((x) => x.classList.contains('now')); play(cur >= 0 ? cur : 0); });
-    ps.forEach((x) => x.addEventListener('click', () => { if (!this.playing) return; play(+x.dataset.j); }));
+    const play = (j) => {
+      cur = j; ps.forEach((x) => x.classList.toggle('now', +x.dataset.j === j));
+      if (j >= end) { this.hush(); cur = -1; if (end === L) mark(); labels(); if (end === L && pbtn) { btn.textContent = '↺ Escuchar de nuevo'; pbtn.classList.add('pri'); } return; }
+      try { ps[j].scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (er) { /* nada */ }
+      if (j >= L ? !X.audio : !this.lecRec(w.id)) { this.speak(all[j], () => play(j + 1)); return labels(); }
+      const L2 = this.EN ? 'en/' : '';
+      this.sound(j < L ? 'audio/academia/' + L2 + 's' + n + '-' + k + '-' + (j + 1) + '.mp3' : 'audio/academia/amp/' + L2 + w.id + '-' + (j - L + 1) + '.mp3', () => play(j + 1), j); labels();
+    };
+    // un mismo botón empieza, pausa y continúa (el mp3 sigue desde el mismo segundo; la voz del dispositivo, desde el párrafo)
+    const toggle = (from, to) => {
+      this.click();
+      const mine = end === to && cur >= from && cur < to;
+      if (mine && this.playing) { if (this.a && !this.a.paused && this.a.src) { this.a.pause(); this.playing = false; this.held = true; } else { this.hush(); this.held = true; } return labels(); }
+      if (mine && this.held) { this.held = false; if (this.a && this.a.paused && this.a.src && this.a.currentTime > 0 && !this.a.ended && this.a.onended) { this.playing = true; const pr = this.a.play(); if (pr && pr.catch) pr.catch(() => { this.playing = false; labels(); }); return labels(); } return play(cur); }
+      this.hush(); end = to; play(from);
+    };
+    btn.addEventListener('click', () => toggle(0, L));
+    if (pbtn) pbtn.addEventListener('click', () => toggle(L, all.length));
+    mbtn.addEventListener('click', () => {
+      this.click(); this.muted = !this.muted; try { localStorage.setItem('odisea-razon.acmute', this.muted ? '1' : ''); } catch (er) { /* nada */ }
+      if (this.a) this.a.muted = this.muted;
+      if (this.playing && cur >= 0 && (cur >= L ? !X.audio : !this.lecRec(w.id))) play(cur); // la voz del dispositivo se reinicia en silencio o con sonido
+      labels();
+    });
+    ps.forEach((x) => x.addEventListener('click', () => { if (!this.playing) return; const j = +x.dataset.j; end = j < L ? L : all.length; play(j); }));
     p.querySelector('.ac-readok').addEventListener('click', (ev) => { mark(); ev.target.textContent = '✓ Leída'; });
     p.querySelector('.ac-tolect').addEventListener('click', () => { mark(); this.week(n, i, 'lect'); });
   },
@@ -276,6 +300,7 @@ const Academia = {
   sound(src, cb) {
     let a = this.a; if (!a) { a = this.a = document.createElement('audio'); a.preload = 'auto'; }
     a.onended = () => { this.miss = 0; cb && cb(); }; a.onerror = () => { if (!this.playing) return; this.miss = (this.miss || 0) + 1; if (this.miss < 3 && cb) return cb(); this.miss = 0; this.playing = false; const b = document.querySelector('#ac .ac-play'); if (b) b.textContent = '▶ Escuchar al Guía'; const pi = document.querySelector('#ac .ac-pinfo'); if (pi) pi.textContent = 'La narración de esta semana estará disponible pronto; mientras tanto, puedes leer la lección.'; };
+    a.muted = !!this.muted; this.held = false;
     a.src = src; a.currentTime = 0; this.playing = true; const p = a.play(); if (p && p.catch) p.catch(() => { this.playing = false; });
   },
   // voz del dispositivo (gratis) para la profundización sin grabación
@@ -290,12 +315,12 @@ const Academia = {
     const parts = text.match(/[^.!?;:]+[.!?;:»]*\s*/g) || [text]; let i = 0;
     const next = () => {
       if (tok !== this.tok || !this.playing) return; if (i >= parts.length) return cb && cb();
-      const u = new SpeechSynthesisUtterance(parts[i++].trim()); u.lang = v ? v.lang : 'es-ES'; if (v) u.voice = v; u.rate = 0.95;
+      const u = new SpeechSynthesisUtterance(parts[i++].trim()); u.lang = v ? v.lang : 'es-ES'; if (v) u.voice = v; u.rate = 0.95; u.volume = this.muted ? 0 : 1;
       u.onend = next; u.onerror = (ev) => { if (ev && ev.error === 'interrupted') return; next(); }; S.speak(u);
     };
     if (!S.getVoices().length && 'onvoiceschanged' in S) { let done = 0; const go = () => { if (done++) return; next(); }; S.onvoiceschanged = go; setTimeout(go, 700); } else next();
   },
-  hush() { this.playing = false; this.tok = (this.tok || 0) + 1; try { window.speechSynthesis && window.speechSynthesis.cancel(); } catch (e) { /* nada */ } const a = this.a; if (a) try { a.onended = null; a.pause(); } catch (e) { /* nada */ } },
+  hush() { this.playing = false; this.held = false; this.tok = (this.tok || 0) + 1; try { window.speechSynthesis && window.speechSynthesis.cancel(); } catch (e) { /* nada */ } const a = this.a; if (a) try { a.onended = null; a.pause(); } catch (e) { /* nada */ } },
 
   // ---------------------------------------------------------------- entradas: portada y pausa
   card() {
@@ -361,7 +386,7 @@ ACH.push({ id: 'graduado', i: '🎓', n: 'Graduado de la Academia', d: 'Aprueba 
 #ac .ac-text p{padding:6px 10px;border-left:3px solid transparent;border-radius:6px;transition:background .3s}#ac .ac-text p.now{background:rgba(233,187,92,.13);border-left-color:#e9bb5c}
 #ac .ac-concepts{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px}#ac .ac-concepts span{padding:4px 10px;border-radius:999px;background:rgba(233,187,92,.16);border:1px solid rgba(233,187,92,.4);font-size:.84rem}
 #ac .ac-horas{margin-top:8px;font-size:.86rem;color:#d9c79c}#ac .ac-horas summary{cursor:pointer}#ac .ac-horas span{display:inline-block;margin:6px 6px 0 0;padding:3px 9px;border-radius:999px;background:rgba(233,187,92,.12);border:1px solid rgba(233,187,92,.3)}
-#ac .ac-proh{margin:22px 0 10px;color:#e9bb5c;font-size:1.05rem;border-top:1px solid rgba(233,187,92,.35);padding-top:14px}
+#ac .ac-pplayer{margin:0 0 12px}#ac .ac-mute{min-width:44px;padding-left:10px;padding-right:10px}#ac .ac-proh{margin:22px 0 10px;color:#e9bb5c;font-size:1.05rem;border-top:1px solid rgba(233,187,92,.35);padding-top:14px}
 #ac .ac-src{line-height:1.7}#ac .ac-srch{display:flex;flex-direction:column;gap:4px;margin-bottom:12px}#ac .ac-srch b{font-size:1.2rem;color:#f3d48c}#ac .ac-srch span{font-size:.86rem;color:#cdb98f}#ac .ac-srch small{font-size:.8rem;color:#b9a679;font-style:italic}
 #ac .ac-src h3{margin:20px 0 8px;color:#e9bb5c;font-size:1rem}#ac .ac-src p{margin:0 0 9px}#ac .ac-src sup{color:#e9bb5c;font-size:.7rem;margin-right:3px}#ac .ac-src cite{display:block;font-size:.84rem;color:#cdb98f;text-align:right;margin-top:10px}
 #ac .ac-guia,#ac .ac-rub,#ac .ac-caso{padding:12px 16px;border-radius:12px;background:rgba(255,240,200,.06);border:1px solid rgba(233,187,92,.3);margin:10px 0}#ac .ac-guia ol,#ac .ac-caso ol{padding-left:20px;margin:6px 0}#ac .ac-guia li,#ac .ac-caso li{margin:5px 0}
