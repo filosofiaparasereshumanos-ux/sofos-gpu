@@ -345,7 +345,7 @@ ACH.push({ id: 'academico', i: '📚', n: 'Estudiante de la Academia', d: 'Aprue
 for (const S of ACADEMIA.semestres) ACH.push({ id: 'semestre' + S.n, i: '🏅', n: 'Semestre ' + S.n + ' aprobado', d: 'Aprueba el examen del semestre «' + S.t + '».' });
 ACH.push({ id: 'graduado', i: '🎓', n: 'Graduado de la Academia', d: 'Aprueba el examen integral de los 8 semestres.' });
 {
-  if (typeof Track !== 'undefined') { const tu0 = Track.update.bind(Track); Track.update = function () { tu0(); if (!Academia.playing) return; try { if (this.gain) this.gain.gain.value *= 0.25; else if (this.el) this.el.volume *= 0.25; } catch (e) { /* nada */ } }; }
+  if (typeof Track !== 'undefined') { const tu0 = Track.update.bind(Track); Track.update = function () { tu0(); if (!Academia.playing) return; try { if (this.gain) this.gain.gain.value *= 0.12; else if (this.el) this.el.volume *= 0.12; } catch (e) { /* nada */ } }; }
   const css = document.createElement('style'); css.textContent = `
 #ac{position:fixed;inset:0;z-index:9000;background:rgba(8,6,3,.82);backdrop-filter:blur(6px);display:grid;place-items:center;padding:12px;font-family:var(--body,Georgia,serif);color:#f6ead2}
 #ac[hidden]{display:none}
