@@ -85,6 +85,8 @@ const SONGS = [
   { bpm: 76, root: 55, scale: [0, 2, 4, 5, 7, 9, 11], prog: [0, 5, 3, 4], pad: 'strings', arp: 'lyre', arpPat: [0, 2, 4, 2, 5, 4, 2, 1], lead: 'flute', kit: 'soft', seed: 411 },
   // XL · El árbol de la filosofía: dórico pensativo, laúd y flauta
   { bpm: 70, root: 52, scale: [0, 2, 3, 5, 7, 9, 10], prog: [0, 3, 5, 4], pad: 'warm', arp: 'lute', arpPat: [0, 2, 4, 5, 4, 2, 1, 2], lead: 'flute', kit: 'none', seed: 421 },
+  // XLI · Las cinco vías: mayor luminoso, órgano suave, campanas y coro, con una campana lejana
+  { bpm: 58, root: 50, scale: [0, 2, 4, 5, 7, 9, 11], prog: [0, 5, 3, 4], pad: 'organ', arp: 'bell', arpPat: [0, 2, 4, 2, 5, 4, -1, 2], lead: 'choir', kit: 'toll', seed: 431 },
 ];
 // volumen de cada capa según el modo
 const MIX = {

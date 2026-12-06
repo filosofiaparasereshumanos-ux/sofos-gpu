@@ -9,7 +9,7 @@
 const CLIMA_DE = {
   snow: ['vikingos', 'incas', 'japon', 'mapuche'],
   sand: ['sumer', 'islam', 'persia', 'coran', 'biblia', 'africa', 'mexicas'],
-  none: ['cosmos'],
+  none: ['cosmos', 'vias'],
 };
 const Clima = {
   lampK: 1, P: 480, NMAX: 0.78, w: null, wx: 'clear', wk: 0, wNext: 0, fogRef: null, base: null, t0: 0, toldNight: false, rainSnd: null,
