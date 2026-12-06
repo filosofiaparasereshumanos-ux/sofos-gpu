@@ -969,7 +969,7 @@ const Vias = (() => {
   let el = null, cv = null, X = null, stageEl = null, raf = 0, last = 0, T = 0, isOpen = false;
   let k = 0, p = 0, pages = [], S = {}, t0 = 0, onClose = null, answers = {}, sayTimer = 0, aud = null, cw = 0, ch = 0, dpr = 1;
   const stars = [], motes = []; let bgC = null;
-  const api = { audio: [] };
+  const api = { audio: document.documentElement.lang === 'en' ? [] : true }; // narración Kokoro en audio/vias/ (en/ para inglés)
   try { api.mute = localStorage.getItem(MUTE_KEY) === '1'; } catch (e) { api.mute = false; }
 
   const CSS = `
@@ -1094,7 +1094,7 @@ const Vias = (() => {
       if (!isOpen) return; const L = api.audio;
       if (L === true || (Array.isArray(L) && L.includes(key))) {
         if (!aud) aud = document.createElement('audio');
-        aud.onerror = () => sysSay(text); aud.src = 'audio/vias/' + key + '.mp3';
+        aud.onerror = () => sysSay(text); aud.src = 'audio/vias/' + (document.documentElement.lang === 'en' ? 'en/' : '') + key + '.mp3';
         try { aud.volume = typeof G !== 'undefined' && G.settings ? Math.min(1, 0.5 + G.settings.sfx * 0.6) : 1; } catch (e) { /* nada */ }
         const pr = aud.play(); if (pr && pr.catch) pr.catch(() => sysSay(text));
       } else sysSay(text);
