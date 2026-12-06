@@ -175,12 +175,13 @@ function pintaPagos(d) {
   const su = d.suscripciones || [];
   h += `<details class="pg"><summary>Suscripciones y accesos (${su.length})</summary>` + tabla(['Cuenta', 'Plan', 'Estado', 'Vence', 'Actualizado'], su.map((x) => { const e = EST[x.estado] || [x.estado, '']; return [esc(x.usuario), esc(String(x.id || '').startsWith('reg_') ? 'Regalo' : (PLAN[x.plan] || x.plan)), `<span class="tag ${e[1]}">${esc(e[0])}</span>`, dfmt(x.vence), dfmt(x.actualizado)]; }), 'Todavía no hay suscripciones.') + '</details>';
   const cu = d.cuentas || [];
-  h += `<details class="pg"><summary>Cuentas registradas (${fmt(R.cuentas_total)}${cu.length < (R.cuentas_total || 0) ? ', últimas ' + cu.length : ''})</summary><p class="sub">Las cuentas se crean con usuario y contraseña (no se pide correo). Se crean desde «Crear cuenta / Entrar» en el juego, o al suscribirse, regalar o canjear en la Academia.</p>` + tabla(['Usuario', 'Creada', 'Última vez', 'Sabiduría', 'Plan'], cu.map((x) => [esc(x.usuario), dfmt(x.creado), dfmt(x.actualizado), fmt(x.sabiduria), x.plan ? `<span class="tag ok">${x.plan === 'academia' ? 'Curso completo' : esc(PLAN[x.plan] || x.plan)}</span>` : '<span class="tag">gratis</span>']), 'Todavía no hay cuentas.') + '</details>';
+  h += `<details class="pg"><summary>Cuentas registradas (${fmt(R.cuentas_total)}${cu.length < (R.cuentas_total || 0) ? ', últimas ' + cu.length : ''})</summary><p class="sub">Las cuentas se crean con usuario y contraseña. Quienes llegan con un enlace de regalo dejan además su nombre y, si quieren, su correo (ver «Inscritos»). Se crean desde «Crear cuenta / Entrar» en el juego, o al suscribirse, regalar o canjear en la Academia.</p>` + tabla(['Usuario', 'Creada', 'Última vez', 'Sabiduría', 'Plan'], cu.map((x) => [esc(x.usuario), dfmt(x.creado), dfmt(x.actualizado), fmt(x.sabiduria), x.plan ? `<span class="tag ok">${x.plan === 'academia' ? 'Curso completo' : esc(PLAN[x.plan] || x.plan)}</span>` : '<span class="tag">gratis</span>']), 'Todavía no hay cuentas.') + '</details>';
   const rg = d.regalos || [];
   h += `<details class="pg"><summary>Regalos (${rg.length})</summary>` + tabla(['Comprado', 'Meses', 'De → Para', 'Código', 'Canjeado por'], rg.map((x) => [dfmt(x.comprado), fmt(x.meses), `${esc(x.de || '?')} → ${esc(x.para || '?')}`, `<code>${esc(x.codigo)}</code>${x.cortesia ? ' <span class="tag">cortesía</span>' : ''}`, x.canjeado_por ? `${esc(x.canjeado_por)} · ${dfmt(x.canjeado)}` : '<span class="tag">sin canjear</span>']), 'Todavía no hay regalos.') + '</details>';
   h += `<h3>🎁 Regalar el curso gratis</h3><p class="sub">Crea enlaces de regalo sin pago. Quien abre el enlace crea su cuenta y el curso completo queda activo los meses que elijas. Cada enlace sirve para una sola persona.</p>
   <form class="pg-login" id="rgf"><select id="rgm" class="pg-sel"><option value="12">12 meses</option><option value="6">6 meses</option><option value="3">3 meses</option><option value="1">1 mes</option></select><input id="rgn" type="number" min="1" max="50" value="5" style="max-width:90px" aria-label="Cantidad"><input id="rgp" placeholder="Para (opcional)"><button>Crear enlaces</button></form><div id="rgo"></div>`;
   const box = document.getElementById('pagos'); box.innerHTML = h;
+  inscritos();
   document.getElementById('rgf').onsubmit = async (ev) => {
     ev.preventDefault(); const o = document.getElementById('rgo'); o.innerHTML = '<p class="sub">Creando…</p>';
     try {
@@ -195,6 +196,26 @@ function pintaPagos(d) {
     } catch (e) { o.innerHTML = '<p class="sub">Sin conexión.</p>'; }
   };
   document.getElementById('pgx').onclick = () => { if (adm) rpc('odisea_salir', { p_usuario: adm.usuario, p_token: adm.token }).catch(() => {}); adm = null; try { sessionStorage.removeItem('odisea_admin'); } catch (e) {} pagosLogin(); };
+}
+// Inscritos: nombre y correo que dejan los invitados al canjear un regalo (cuentas9.sql)
+async function inscritos() {
+  const box = document.getElementById('pagos'); if (!box || !adm) return;
+  const sec = document.createElement('div'); sec.innerHTML = '<h3>👥 Inscritos (nombre y correo)</h3><p class="sub">Cargando…</p>'; box.insertBefore(sec, box.children[2] || null);
+  try {
+    const r = await rpc('odisea_perfiles_admin', { p_usuario: adm.usuario, p_token: adm.token });
+    if (r.status === 404) { sec.innerHTML = '<h3>👥 Inscritos (nombre y correo)</h3><p class="sub">Falta ejecutar la versión nueva de <code>tools/cuentas9.sql</code> en Supabase.</p>'; return; }
+    if (!r.ok) { sec.innerHTML = '<h3>👥 Inscritos (nombre y correo)</h3><p class="sub">No se pudo cargar (' + r.status + ').</p>'; return; }
+    const L = await r.json(); const conCorreo = L.filter((x) => x.correo);
+    sec.innerHTML = `<h3>👥 Inscritos (${L.length}${conCorreo.length ? ' · ' + conCorreo.length + ' con correo' : ''})</h3><p class="sub">Quienes crean su cuenta desde un enlace de regalo dejan su nombre y, si quieren, su correo. El correo solo puede usarse para avisar novedades del curso.</p>` +
+      (L.length ? `<p style="margin:0 0 8px"><button class="pg-out" id="insc">📋 Copiar correos</button> <button class="pg-out" id="insv">⬇️ Descargar CSV</button></p>` : '') +
+      tabla(['Fecha', 'Nombre', 'Correo', 'Usuario', 'Regalo'], L.map((x) => [dfmt(x.actualizado), esc(x.nombre || '—'), x.correo ? `<a href="mailto:${esc(x.correo)}">${esc(x.correo)}</a>` : '<span class="tag">sin correo</span>', esc(x.usuario), x.codigos ? `<code>${esc(x.codigos)}</code>` : (x.origen ? esc(x.origen) : '—')]), 'Todavía nadie se ha inscrito con nombre.');
+    const c = sec.querySelector('#insc'); if (c) c.onclick = () => { navigator.clipboard.writeText(conCorreo.map((x) => x.correo).join(', ')); c.textContent = '✓ ' + conCorreo.length + ' correos copiados'; };
+    const v = sec.querySelector('#insv'); if (v) v.onclick = () => {
+      const q = (t) => '"' + String(t == null ? '' : t).replace(/"/g, '""') + '"';
+      const csv = '\ufeff' + [['fecha', 'nombre', 'correo', 'usuario', 'regalo'], ...L.map((x) => [x.actualizado, x.nombre, x.correo, x.usuario, x.codigos || x.origen])].map((f) => f.map(q).join(',')).join('\n');
+      const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv' })); a.download = 'inscritos-curso-filosofia.csv'; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 2000);
+    };
+  } catch (e) { sec.innerHTML = '<h3>👥 Inscritos (nombre y correo)</h3><p class="sub">Sin conexión.</p>'; }
 }
 document.querySelectorAll('#dias button').forEach((b) => b.onclick = () => { dias = +b.dataset.d; document.querySelectorAll('#dias button').forEach((x) => x.classList.toggle('on', x === b)); load(); pagos(); });
 load(); pagos();

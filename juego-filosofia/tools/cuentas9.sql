@@ -83,6 +83,19 @@ end $$;
 grant execute on function public.odisea_perfil_guardar(text, text, text, text, text) to anon, authenticated;
 -- Para verlos:  select * from public.odisea_perfiles order by actualizado desc;
 
+-- Para la página estadisticas.html (sección Pagos → Inscritos): nombre, correo y regalo canjeado. Solo administradores.
+create or replace function public.odisea_perfiles_admin(p_usuario text, p_token text)
+returns jsonb language plpgsql stable security definer set search_path = public as $$
+declare u text := lower(trim(p_usuario));
+begin
+  if not odisea_ok(u, p_token) or not exists (select 1 from odisea_admins where usuario = u) then raise exception 'no_autorizado'; end if;
+  return coalesce((select jsonb_agg(x order by x->>'actualizado' desc) from (
+    select jsonb_build_object('usuario', p.usuario, 'nombre', p.nombre, 'correo', p.correo, 'origen', p.origen, 'actualizado', p.actualizado,
+      'codigos', (select string_agg(c.codigo, ', ' order by c.canjeado) from odisea_regalo_canjes c where c.usuario = p.usuario)) as x
+    from odisea_perfiles p order by p.actualizado desc limit 2000) s), '[]'::jsonb);
+end $$;
+grant execute on function public.odisea_perfiles_admin(text, text) to anon, authenticated;
+
 -- Para crear un código de varios usos (cambia el código, los meses y los usos):
 --   insert into public.odisea_regalos (codigo, meses, usos, de, mensaje)
 --   values ('NAVI-XXXX-XXXX', 12, 10, 'Filosofía para Seres Humanos', 'cortesía');
