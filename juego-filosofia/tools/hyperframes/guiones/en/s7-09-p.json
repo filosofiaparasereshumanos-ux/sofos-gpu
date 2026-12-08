@@ -1,0 +1,773 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "esc-kant.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.4",
+   "img": "esc-hume.jpg",
+   "move": "l"
+  },
+  {
+   "at": "1.7",
+   "img": "e-6.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-31.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.5",
+   "img": "esc-kant.jpg",
+   "move": "out"
+  },
+  {
+   "at": "3.1",
+   "img": "academia/s7-09.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.8",
+   "img": "e-27.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "4.1",
+   "img": "e-29.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-38.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.7",
+   "img": "obras/caminante.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.1",
+   "img": "e-37.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "e-23.jpg",
+   "move": "out"
+  },
+  {
+   "at": "7.6",
+   "img": "obras/tres-mayo.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-hegel.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.3",
+   "img": "esc-spinoza.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.5",
+   "img": "esc-schiller.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.1",
+   "img": "e-28.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "10.1",
+   "img": "obras/noche-estrellada.jpg",
+   "move": "out"
+  },
+  {
+   "at": "11.1",
+   "img": "e-34.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.5",
+   "img": "esc-hegel.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.1",
+   "img": "e-26.jpg",
+   "move": "up"
+  },
+  {
+   "at": "13.1",
+   "img": "academia/sem-7.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.3",
+   "img": "esc-kierkegaard.jpg",
+   "move": "l"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.5",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "16.1",
+   "img": "esc-b-suma.jpg",
+   "move": "zoom"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "Reinhold · <i>Letters on the Kantian Philosophy</i>",
+   "h": "A single first principle<br>from which everything derives",
+   "small": "what, in his view, Kant was missing"
+  },
+  {
+   "at": "1.4",
+   "type": "quote",
+   "src": "Jacobi · 1787 appendix to his book on Hume",
+   "text": "Without the thing in itself one could not enter the system, and with it one could not remain inside."
+  },
+  {
+   "at": "1.6",
+   "type": "chain",
+   "kicker": "The young people’s conclusion",
+   "nodes": [
+    {
+     "h": "Jacobi",
+     "small": "1787"
+    },
+    {
+     "h": "<i>Aenesidemus</i>",
+     "small": "Schulze, 1792"
+    },
+    {
+     "h": "a system without the thing in itself"
+    }
+   ],
+   "arrows": [
+    "→",
+    "→"
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "list",
+   "kicker": "Johann Gottlieb Fichte came from humble origins",
+   "items": [
+    "son of a ribbon weaver from Rammenau",
+    "the goose boy who repeats the sermon",
+    "Baron von Miltitz pays for Pforta"
+   ]
+  },
+  {
+   "at": "2.5",
+   "type": "big",
+   "kicker": "1790 · reading Kant",
+   "h": "“I am living in a new world”",
+   "small": "a conversion"
+  },
+  {
+   "at": "2.6",
+   "type": "timeline",
+   "kicker": "Famous overnight",
+   "points": [
+    {
+     "y": "1791",
+     "t": "visits Kant"
+    },
+    {
+     "y": "1792",
+     "t": "anonymous Attempt"
+    },
+    {
+     "y": "1794",
+     "t": "chair at Jena"
+    }
+   ],
+   "small": "<i>Attempt at a Critique of All Revelation</i>: everyone thought it was Kant’s"
+  },
+  {
+   "at": "3.1",
+   "type": "mega",
+   "kicker": "Jena, 1794",
+   "word": "Wissenschaftslehre",
+   "h2": "doctrine of science: the science of science",
+   "small": "the foundation of all knowledge"
+  },
+  {
+   "at": "3.3",
+   "type": "vs",
+   "soft": true,
+   "kicker": "A principle that cannot be demonstrated",
+   "no": {
+    "h": "Tatsache",
+    "d": "a fact: something already given"
+   },
+   "yes": {
+    "h": "Tathandlung",
+    "d": "an original act that produces itself"
+   }
+  },
+  {
+   "at": "3.6",
+   "type": "big",
+   "h": "The I is not first a thing:<br>it is what it does in positing itself",
+   "small": "action and product are one and the same"
+  },
+  {
+   "at": "3.8",
+   "type": "compare",
+   "kicker": "Intellectual intuition",
+   "a": {
+    "h": "Kant",
+    "small": "we do not have it"
+   },
+   "b": {
+    "h": "Fichte",
+    "small": "we do not intuit things: we grasp ourselves in the act"
+   },
+   "sym": true
+  },
+  {
+   "at": "4.1",
+   "type": "thesis",
+   "left": "A",
+   "op": "=",
+   "right": "A",
+   "small": "it does not assert that A exists: if A is posited, it is posited",
+   "tag": "the most certain proposition"
+  },
+  {
+   "at": "4.4",
+   "type": "big",
+   "kicker": "Who posits that connection?",
+   "h": "The I that judges"
+  },
+  {
+   "at": "4.6",
+   "type": "thesis",
+   "left": "I",
+   "op": "=",
+   "right": "I",
+   "small": "or, better, “I am”: the I posits itself absolutely",
+   "tag": "first principle"
+  },
+  {
+   "at": "4.8",
+   "type": "steps",
+   "src": "The three principles",
+   "items": [
+    "the I posits itself",
+    "a not-I is opposed to it",
+    "divisible I and not-I limit each other"
+   ],
+   "small": "if both were everything, they would cancel out"
+  },
+  {
+   "at": "5.1",
+   "type": "chain",
+   "kicker": "The practical part, the decisive one",
+   "nodes": [
+    {
+     "h": "Anstoss",
+     "small": "check, resistance"
+    },
+    {
+     "h": "Streben",
+     "small": "infinite striving"
+    },
+    {
+     "h": "endless task"
+    }
+   ],
+   "arrows": [
+    "awakens",
+    "→"
+   ],
+   "small": "if it eliminated the not-I, it would cease to act and to be an I"
+  },
+  {
+   "at": "5.5",
+   "type": "big",
+   "kicker": "The world",
+   "h": "The sensible material<br>of our duty",
+   "small": "not to be contemplated, but transformed by freedom"
+  },
+  {
+   "at": "5.7",
+   "type": "quote",
+   "src": "Fichte · <i>The Vocation of Man</i>, 1800",
+   "text": "You are here to act, and your action, and your action alone, determines your worth.",
+   "tag": "“the first system of freedom”"
+  },
+  {
+   "at": "6.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Only two possible systems",
+   "a": {
+    "h": "Dogmatism",
+    "small": "the thing in itself → determinism"
+   },
+   "b": {
+    "h": "Idealism",
+    "small": "the free I → experience"
+   },
+   "small": "neither refutes the other: each denies the other’s starting point"
+  },
+  {
+   "at": "6.6",
+   "type": "big",
+   "kicker": "How is the choice made?",
+   "h": "It depends on what kind<br>of person one is",
+   "small": "by interest"
+  },
+  {
+   "at": "6.8",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Dogmatist",
+    "d": "finds himself only in things"
+   },
+   "yes": {
+    "h": "Idealist",
+    "d": "conscious of his independence"
+   }
+  },
+  {
+   "at": "6.10",
+   "type": "quote",
+   "src": "Fichte · <i>First Introduction</i>, 1797",
+   "text": "Attend to yourself, turn your gaze away from everything around you and direct it inward.",
+   "tag": "philosophy begins with an act of freedom"
+  },
+  {
+   "at": "7.1",
+   "type": "thesis",
+   "left": "God",
+   "op": "=",
+   "right": "moral order",
+   "small": "“living and active”: we need no other and can conceive of no other",
+   "tag": "article of 1798"
+  },
+  {
+   "at": "7.2",
+   "type": "list",
+   "kicker": "The atheism dispute",
+   "items": [
+    "1799: he loses his chair",
+    "Jacobi: the word “nihilism”",
+    "Kant: “an entirely untenable system”"
+   ]
+  },
+  {
+   "at": "7.6",
+   "type": "timeline",
+   "kicker": "Berlin",
+   "points": [
+    {
+     "y": "1807-1808",
+     "t": "Addresses"
+    },
+    {
+     "y": "rector",
+     "t": "new university"
+    },
+    {
+     "y": "1814",
+     "t": "dies of typhus"
+    }
+   ],
+   "small": "after the defeat by Napoleon; his wife was nursing the wounded"
+  },
+  {
+   "at": "8.1",
+   "type": "chips",
+   "kicker": "The Tübingen seminary",
+   "items": [
+    "Schelling",
+    "Hegel",
+    "Hölderlin"
+   ],
+   "hl": [
+    0
+   ],
+   "small": "they read Kant, Spinoza and Plato, and celebrated the Revolution"
+  },
+  {
+   "at": "8.4",
+   "type": "big",
+   "kicker": "Around 1796 · in Hegel’s handwriting",
+   "h": "The Oldest System-Program<br>of German Idealism",
+   "small": "its author? Hegel, Schelling or Hölderlin: disputed"
+  },
+  {
+   "at": "8.5",
+   "type": "chips",
+   "kicker": "Jena and the Romantics",
+   "items": [
+    "Goethe",
+    "the Schlegel brothers",
+    "Novalis",
+    "Tieck"
+   ],
+   "small": "at twenty, a Fichtean essay; at twenty-three, a professor"
+  },
+  {
+   "at": "8.8",
+   "type": "big",
+   "kicker": "Hegel, on Schelling",
+   "h": "He carried out his philosophical<br>education in public",
+   "small": "a precocious and changeable genius"
+  },
+  {
+   "at": "9.1",
+   "type": "big",
+   "kicker": "Fichte’s limit",
+   "h": "If nature is only an obstacle,<br>how does it reach consciousness?",
+   "small": "it produces organisms, it orders itself"
+  },
+  {
+   "at": "9.3",
+   "type": "vs",
+   "kicker": "Philosophy of nature",
+   "no": {
+    "h": "Inert mechanism",
+    "d": ""
+   },
+   "yes": {
+    "h": "Unconscious productivity",
+    "d": ""
+   }
+  },
+  {
+   "at": "9.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A distinction from Spinoza",
+   "a": {
+    "h": "natura naturans",
+    "small": "productivity"
+   },
+   "b": {
+    "h": "natura naturata",
+    "small": "product"
+   }
+  },
+  {
+   "at": "9.6",
+   "type": "words",
+   "kicker": "Polarities at every level",
+   "items": [
+    "attraction and repulsion",
+    "magnetic poles",
+    "electric charges",
+    "chemical affinities",
+    "irritability and sensibility"
+   ]
+  },
+  {
+   "at": "9.7",
+   "type": "thesis",
+   "left": "nature",
+   "op": "=",
+   "right": "visible spirit",
+   "small": "and spirit, invisible nature",
+   "tag": "in the human being, nature opens its eyes"
+  },
+  {
+   "at": "10.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>System of Transcendental Idealism</i>, 1800",
+   "a": {
+    "h": "Nature",
+    "small": "the objective arrives at the subjective"
+   },
+   "b": {
+    "h": "Transcendental",
+    "small": "the subjective becomes objective"
+   }
+  },
+  {
+   "at": "10.3",
+   "type": "steps",
+   "src": "History of self-consciousness",
+   "items": [
+    "sensation · intuition",
+    "reflection · will",
+    "history"
+   ],
+   "small": "in free action, conscious and unconscious remain separate"
+  },
+  {
+   "at": "10.5",
+   "type": "mega",
+   "kicker": "Where are they united?",
+   "word": "art",
+   "h2": "the genius: full consciousness and a force he does not control"
+  },
+  {
+   "at": "10.8",
+   "type": "pills",
+   "kicker": "The work of art",
+   "h2": "visible identity of freedom and nature",
+   "pills": [
+    "the only true and eternal organ",
+    "document of philosophy"
+   ]
+  },
+  {
+   "at": "11.1",
+   "type": "term",
+   "kicker": "Philosophy of identity · 1801",
+   "term": "Absolute reason",
+   "def": "the total indifference of the subjective and the objective"
+  },
+  {
+   "at": "11.3",
+   "type": "big",
+   "h": "Nothing outside the absolute",
+   "small": "finite things: quantitative predominance of one pole · very close to Spinoza"
+  },
+  {
+   "at": "11.5",
+   "type": "quote",
+   "src": "Hegel · preface to the <i>Phenomenology</i>, 1807",
+   "text": "The absolute conceived as the night in which all cows are black.",
+   "tag": "Schelling felt targeted; the friendship ended"
+  },
+  {
+   "at": "11.8",
+   "type": "big",
+   "kicker": "A serious objection",
+   "h": "Why is there anything distinct<br>from the absolute?",
+   "small": "if it is pure indifference, where do real differences come from?"
+  },
+  {
+   "at": "12.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "On the Essence of Human Freedom · 1809",
+   "a": {
+    "h": "Ground",
+    "small": "darkness, a longing without understanding"
+   },
+   "b": {
+    "h": "Existence",
+    "small": "the light that rises above it"
+   },
+   "small": "a distinction in God himself"
+  },
+  {
+   "at": "12.4",
+   "type": "term",
+   "kicker": "The dark ground",
+   "term": "The remainder",
+   "def": "the ungraspable basis of reality, never dissolving into understanding"
+  },
+  {
+   "at": "12.5",
+   "type": "vs",
+   "kicker": "Evil, according to Schelling",
+   "no": {
+    "h": "Mere lack",
+    "d": ""
+   },
+   "yes": {
+    "h": "Rebellion",
+    "d": "of self-will against the order of the light"
+   }
+  },
+  {
+   "at": "12.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A reconciliation",
+   "a": {
+    "h": "Idealism",
+    "small": "the soul"
+   },
+   "b": {
+    "h": "Realism",
+    "small": "the body"
+   },
+   "small": "only the two together make a living whole"
+  },
+  {
+   "at": "13.1",
+   "type": "chips",
+   "kicker": "Berlin, 1841: against Hegelianism",
+   "items": [
+    "Kierkegaard",
+    "Engels",
+    "Bakunin"
+   ],
+   "small": "among the listeners at the inaugural lecture"
+  },
+  {
+   "at": "13.4",
+   "type": "compare",
+   "a": {
+    "h": "Negative philosophy",
+    "small": "what things are, in thought"
+   },
+   "b": {
+    "h": "Positive philosophy",
+    "small": "starts from existence"
+   },
+   "arrow": "that something exists cannot be deduced"
+  },
+  {
+   "at": "13.7",
+   "type": "sage",
+   "id": "kierkegaard",
+   "h2": "“The child of thought leapt for joy”",
+   "tag": "disappointed, he stopped attending; the seed remained in existentialism"
+  },
+  {
+   "at": "14.1",
+   "type": "checks",
+   "h2": "Assessing fairly",
+   "items": [
+    "Fichte: the I is activity, not a thing",
+    "freedom and the moral task, central",
+    "Schelling: nature is alive and ordered"
+   ]
+  },
+  {
+   "at": "14.4",
+   "type": "duo",
+   "a": "aristoteles",
+   "b": "descartes",
+   "small": "Schelling, closer to the first:",
+   "big": "nature, a principle of motion"
+  },
+  {
+   "at": "14.5",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "essence",
+   "op": "≠",
+   "right": "being",
+   "small": "a man or a phoenix: I understand what it is without knowing whether it exists",
+   "tag": "<i>On Being and Essence</i>, ch. 4"
+  },
+  {
+   "at": "15.1",
+   "type": "compare",
+   "kicker": "Where the error lies",
+   "a": {
+    "h": "Fichte",
+    "small": "the I: action = product"
+   },
+   "b": {
+    "h": "Aquinas",
+    "small": "that, only in God"
+   },
+   "arrow": "I, q. 54",
+   "small": "in no creature is action its substance"
+  },
+  {
+   "at": "15.6",
+   "type": "chain",
+   "kicker": "I, q. 79 and q. 87",
+   "nodes": [
+    {
+     "h": "tablet",
+     "small": "nothing written"
+    },
+    {
+     "h": "knows something else"
+    },
+    {
+     "h": "knows itself",
+     "small": "through its acts"
+    }
+   ],
+   "arrows": [
+    "→",
+    "and so"
+   ]
+  },
+  {
+   "at": "15.11",
+   "type": "big",
+   "h": "The human I does not posit itself:<br>it receives itself",
+   "small": "activity springing from a received nature, on contact with the real"
+  },
+  {
+   "at": "16.1",
+   "type": "vs",
+   "kicker": "I, q. 3, a. 8 · against David of Dinant",
+   "no": {
+    "h": "God = prime matter",
+    "d": ""
+   },
+   "yes": {
+    "h": "God enters into composition",
+    "d": "with nothing"
+   }
+  },
+  {
+   "at": "16.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "A phase of the absolute",
+    "small": "Schelling"
+   },
+   "b": {
+    "h": "Creature",
+    "small": "made freely from nothing (I, q. 45)"
+   }
+  },
+  {
+   "at": "16.7",
+   "type": "vs",
+   "kicker": "The root of evil",
+   "no": {
+    "h": "A dark ground in God",
+    "d": ""
+   },
+   "yes": {
+    "h": "The creature’s freedom",
+    "d": "turning away from the good"
+   }
+  },
+  {
+   "at": "16.8",
+   "type": "compare",
+   "kicker": "The lesson",
+   "a": {
+    "h": "German idealism",
+    "small": "truths about freedom and life"
+   },
+   "b": {
+    "h": "The price",
+    "small": "thought, the origin of being"
+   },
+   "small": "the realist puts them back in a world we did not make"
+  }
+ ],
+ "fin": "Now read Fichte and Schelling in their own texts, and judge whether the I posits itself or receives itself."
+}

@@ -30,14 +30,14 @@
     "beats": [
     { "at": "1.1", "type": "chain", "kicker": "Elea, south of Naples", "nodes": [ { "h": "Phocaea", "small": "in Ionia" }, { "h": "the Persian advance", "small": "the settlers flee" }, { "h": "Elea", "small": "around 540 BC" } ], "small": "the same refugees from the coast where the philosophy of Miletus was born" },
     { "at": "1.4", "type": "timeline", "kicker": "Parmenides", "points": [ { "y": "c. 515", "t": "born in Elea" }, { "y": "c. 450", "t": "in Athens?" } ], "small": "Plato imagines his visit, with Zeno, to a very young Socrates" },
-    { "at": "1.7", "type": "vs", "soft": true, "no": { "h": "An isolated dreamer", "d": "not what he was" }, "yes": { "h": "A respected citizen", "d": "he gave his city laws, sworn to every year" } },
+    { "at": "1.7", "type": "vs", "soft": true, "no": { "h": "An isolated dreamer", "d": "" }, "yes": { "h": "A respected citizen", "d": "he gave his city laws, sworn to every year" } },
     { "at": "2.1", "type": "big", "kicker": "He wrote in hexameters", "h": "The meter of Homer<br>and Hesiod", "small": "the solemn form for handing down an important truth" },
     { "at": "2.3", "type": "compare", "sym": true, "kicker": "About one hundred sixty lines, thanks to two authors", "a": { "h": "Sextus Empiricus", "small": "2nd century · the entire proem" }, "b": { "h": "Simplicius", "small": "6th century · fragment eight" } },
     { "at": "2.5", "type": "big", "kicker": "Simplicius, a Byzantine commentator", "h": "Because the book<br>had become rare", "small": "thanks to that gesture we have the central argument almost complete" },
     { "at": "2.7", "type": "steps", "src": "The three parts of the poem", "items": [ "proem · a journey", "Truth · alétheia", "Opinion · dóxa" ], "small": "of the third we have very little" },
     { "at": "3.1", "type": "chain", "kicker": "An initiation scene", "nodes": [ { "h": "a young man", "small": "in a chariot" }, { "h": "wise mares" }, { "h": "the daughters of the Sun", "small": "leave the halls of Night" } ] },
     { "at": "3.3", "type": "big", "kicker": "The gates of Night and Day", "h": "Díke holds<br>the keys", "small": "the maidens persuade her with gentle words, and the chariot goes in" },
-    { "at": "3.6", "type": "vs", "soft": true, "kicker": "A nameless goddess", "no": { "h": "An evil fate", "d": "not what brought him" }, "yes": { "h": "Right and justice", "d": "a path far from the track of men" } },
+    { "at": "3.6", "type": "vs", "soft": true, "kicker": "A nameless goddess", "no": { "h": "An evil fate", "d": "" }, "yes": { "h": "Right and justice", "d": "a path far from the track of men" } },
     { "at": "3.7", "type": "list", "kicker": "He will learn two things", "items": [ "the unshaken heart of well-rounded truth", "the opinions of mortals, with no true reliance" ] },
     { "at": "3.8", "type": "compare", "sym": true, "kicker": "Notice the paradox", "a": { "h": "Religious form", "small": "a revelation" }, "b": { "h": "Judging by reason", "small": "what the goddess asks" } },
     { "at": "4.1", "type": "quote", "src": "Parmenides · fragment 7", "text": "Do not let habit, born of much experience, drag you along this road… judge by logos the much-contested refutation I have told you." },
@@ -57,7 +57,7 @@
     { "at": "7.6", "type": "thesis", "left": "being born, dying, changing", "op": "=", "right": "is and is not", "small": "that, for Parmenides, is thinking with two heads", "tag": "the charge is clear" },
     { "at": "8.1", "type": "chips", "kicker": "Fragment 8 · the signs, sémata", "items": [ "unbegotten", "imperishable", "whole", "unique", "unmoved", "complete" ], "small": "the first metaphysical demonstration in history" },
     { "at": "8.3", "type": "big", "kicker": "What birth would you seek for it?", "h": "From what is not?", "small": "one would have to say or think that what is not is, and that cannot be done" },
-    { "at": "8.6", "type": "compare", "kicker": "The principle of sufficient reason, in germ", "a": { "h": "Nothing", "small": "no cause" }, "b": { "h": "Why later rather than sooner?", "small": "no answer" }, "arrow": "no reason" },
+    { "at": "8.6", "type": "compare", "kicker": "The principle of sufficient reason, in germ", "a": { "h": "Nothing", "small": "" }, "b": { "h": "Why later rather than sooner?", "small": "" }, "arrow": "no reason" },
     { "at": "8.9", "type": "vs", "no": { "h": "Being born or perishing", "d": "Justice does not loosen her chains" }, "yes": { "h": "Either it is completely, or not at all", "d": "from nothing, nothing comes" } },
     { "at": "9.1", "type": "list", "kicker": "The other signs, by the same logic", "items": [ "indivisible and continuous: not more being here, less there", "unmoved: there is no place where there is no being", "complete: if it lacked anything, it would lack everything" ] },
     { "at": "9.5", "type": "big", "kicker": "The goddess’s image", "h": "The bulk of a<br>well-rounded sphere", "small": "equally balanced from the center in every direction" },
@@ -72,7 +72,7 @@
     { "at": "11.6", "type": "chips", "kicker": "Against motion · according to Aristotle", "items": [ "the dichotomy", "Achilles", "the arrow", "the stadium" ], "hl": [ 0, 2 ], "small": "look carefully at the others in the source" },
     { "at": "12.1", "type": "steps", "src": "The dichotomy", "items": [ "half", "half of the half", "and so on without end" ], "small": "infinitely many stretches in a finite time: you would never begin to move" },
     { "at": "12.2", "type": "thesis", "left": "instants", "op": "→", "right": "arrow at rest", "small": "at each instant it occupies a space equal to itself", "tag": "how to answer? Aristotle, in the <i>Physics</i>" },
-    { "at": "12.5", "type": "compare", "kicker": "First answer", "a": { "h": "Infinitely many stretches", "small": "of space" }, "b": { "h": "Infinitely many instants", "small": "of time" }, "arrow": "covered in", "small": "the continuous is infinite by division, not by extension: they add up to a finite time" },
+    { "at": "12.5", "type": "compare", "kicker": "First answer", "a": { "h": "Infinitely many stretches", "small": "" }, "b": { "h": "Infinitely many instants", "small": "" }, "arrow": "covered in", "small": "the continuous is infinite by division, not by extension: they add up to a finite time" },
     { "at": "12.6", "type": "vs", "kicker": "Second answer, deeper", "no": { "h": "In act", "d": "if you stopped at each half, you would never arrive" }, "yes": { "h": "In potency", "d": "a runner does not cover them one by one" } },
     { "at": "12.8", "type": "big", "kicker": "And to the arrow", "h": "Time is not composed<br>of indivisible instants" },
     { "at": "13.2", "type": "sage", "id": "platon", "h2": "<i>Sophist</i>: the “parricide” against his father Parmenides", "tag": "non-being as otherness saves error and false speech" },
@@ -88,7 +88,7 @@
     { "at": "15.3", "type": "term", "kicker": "The senses do not deceive us", "term": "potency", "def": "a real way of being, between full being and nothing: change ceases to be contradictory" },
     { "at": "15.5", "type": "pills", "kicker": "Something more beautiful still", "h2": "Parmenides’ attributes, in <em>God</em>, subsistent being itself", "pills": [ "unbegotten", "unmoved", "complete", "without past or future" ] },
     { "at": "15.7", "type": "quote", "src": "Thomas Aquinas · on being", "text": "The actuality of all acts and the perfection of all perfections." },
-    { "at": "15.8", "type": "vs", "soft": true, "no": { "h": "Things are not being", "d": "it is not their essence" }, "yes": { "h": "They have it, received", "d": "what Parmenides failed to see was participation" } }
+    { "at": "15.8", "type": "vs", "soft": true, "no": { "h": "Things are not being", "d": "" }, "yes": { "h": "They have it, received", "d": "what Parmenides failed to see was participation" } }
   ],
   "fin": "Now read Parmenides’ poem and follow his argument line by line."
 }

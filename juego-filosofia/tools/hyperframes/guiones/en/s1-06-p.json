@@ -58,7 +58,7 @@
     { "at": "8.1", "type": "big", "kicker": "The great debate", "h": "Two eternal<br>and equal principles?", "small": "is Zarathustra a dualist?" },
     { "at": "8.3", "type": "checks", "no": true, "h2": "Yasna 45 · Spenta Mainyu to the evil spirit: nothing unites us", "items": [ "not thoughts", "not teachings", "not wills", "not choices", "not words", "not deeds" ] },
     { "at": "8.4", "type": "vs", "soft": true, "no": { "h": "God against his enemy", "d": "the evil spirit is not equal to Ahura Mazda" }, "yes": { "h": "Twin against twin", "d": "Ahura Mazda, father of the beneficent spirit" } },
-    { "at": "8.6", "type": "compare", "a": { "h": "Cosmic dualism", "small": "two equal principles" }, "b": { "h": "Ethical dualism", "small": "the struggle is fought on the ground of freedom" }, "arrow": "many scholars", "small": "the Parsis defend the monotheistic reading of their prophet" },
+    { "at": "8.6", "type": "compare", "a": { "h": "Cosmic dualism", "small": "" }, "b": { "h": "Ethical dualism", "small": "the struggle is fought on the ground of freedom" }, "arrow": "many scholars", "small": "the Parsis defend the monotheistic reading of their prophet" },
     { "at": "9.1", "type": "compare", "sym": true, "kicker": "<i>Bundahishn</i> · Sasanian Pahlavi books", "a": { "h": "Ohrmazd", "small": "in endless light" }, "b": { "h": "Ahriman", "small": "in bottomless darkness" }, "small": "separated by a void" },
     { "at": "9.3", "type": "pills", "kicker": "Ahriman assaults the good creation", "h2": "and mixes into it…", "pills": [ "death", "sickness", "the lie" ] },
     { "at": "9.4", "type": "thesis", "left": "Zurvan", "op": "→", "right": "the twins", "small": "Zurvanism: both, sons of unlimited Time" },
@@ -89,7 +89,7 @@
     { "at": "15.1", "type": "vs", "soft": true, "kicker": "The correction does not destroy the insight: it purifies it", "no": { "h": "Evil by nature", "d": "Yasna 30 does not say so" }, "yes": { "h": "It chose the worst", "d": "the evil spirit" } },
     { "at": "15.3", "type": "quote", "src": "Thomas Aquinas · <i>Summa</i> I, q. 63, on the fallen angels", "text": "The demons are not evil by nature but by their will, because they chose badly." },
     { "at": "15.4", "type": "big", "kicker": "The drama of the twins, read this way", "h": "A created freedom<br>that can turn away from the good", "small": "the struggle is between truth and its negation, which always lives off what it denies" },
-    { "at": "15.6", "type": "compare", "a": { "h": "Naive optimism", "small": "a mere hope" }, "b": { "h": "Logical consequence", "small": "privation cannot finally defeat being" }, "arrow": "the victory of Asha" },
+    { "at": "15.6", "type": "compare", "a": { "h": "Naive optimism", "small": "" }, "b": { "h": "Logical consequence", "small": "privation cannot finally defeat being" }, "arrow": "the victory of Asha" },
     { "at": "15.7", "type": "sage", "id": "zaratustra", "h2": "One of the oldest voices of the moral conscience", "tag": "read the Gathas now with that key" }
   ],
   "fin": "Now read Yasna 30 of the Gathas with your own eyes."
