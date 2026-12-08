@@ -1,0 +1,38 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s8-08.jpg", "move": "in" },
+    { "at": "1.2", "img": "esc-tomas.jpg", "move": "r" },
+    { "at": "2.1", "img": "e-3.jpg", "move": "up" },
+    { "at": "3.1", "img": "academia/sem-8.jpg", "move": "l" },
+    { "at": "4.1", "img": "esc-tomas.jpg", "move": "in" },
+    { "at": "5.1", "img": "e-1.jpg", "move": "out" },
+    { "at": "6.1", "img": "esc-heidegger.jpg", "move": "r" },
+    { "at": "7.1", "img": "esc-kant.jpg", "move": "in" },
+    { "at": "7.3", "img": "e-27.jpg", "move": "up" },
+    { "at": "8.1", "img": "esc-stein.jpg", "move": "l" },
+    { "at": "8.3", "img": "academia/s8-08.jpg", "move": "out" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "big", "kicker": "Mientras unos la declaraban muerta…", "h": "La escolástica nunca abandonó la metafísica", "small": "la estudiaste en los semestres cuatro, cinco y seis" },
+    { "at": "1.2", "type": "chips", "kicker": "Siglo XIX: regreso a Tomás de Aquino", "items": [ "Italia", "España", "Alemania" ], "small": "un apoyo decisivo en 1879" },
+    { "at": "2.1", "type": "mega", "kicker": "León XIII · 1879", "word": "<i>Aeterni Patris</i>", "h2": "restaurar y difundir la sabiduría de santo Tomás" },
+    { "at": "2.2", "type": "vs", "soft": true, "kicker": "Un matiz que suele olvidarse", "no": { "h": "Lo demasiado sutil", "d": "o lo que no concuerda con resultados comprobados" }, "yes": { "h": "La sabiduría de Tomás", "d": "restaurada y difundida" } },
+    { "at": "2.3", "type": "chain", "kicker": "Lovaina · Désiré Mercier", "nodes": [ { "h": "instituto de filosofía" }, { "h": "la ciencia", "small": "y la psicología experimental" } ], "arrows": [ "→ dialoga con →" ] },
+    { "at": "3.1", "type": "big", "kicker": "Jacques Maritain · convertido con Raïssa", "h": "El gran divulgador del tomismo" },
+    { "at": "3.2", "type": "steps", "src": "<i>Distinguir para unir o Los grados del saber</i> · 1932", "small": "niveles de conocimiento que no se contradicen", "items": [ "ciencia", "metafísica", "mística" ] },
+    { "at": "3.4", "type": "chips", "kicker": "<i>Humanismo integral</i> · 1936", "items": [ "democracia cristiana", "derechos humanos" ] },
+    { "at": "4.1", "type": "big", "kicker": "Étienne Gilson, historiador de la filosofía medieval", "h": "Un descubrimiento que cambió la lectura de Tomás" },
+    { "at": "4.2", "type": "compare", "sym": true, "kicker": "<i>El ser y la esencia</i> · 1948", "a": { "h": "ESENCIA", "small": "el ente pensado desde lo que las cosas son" }, "b": { "h": "ACTO DE SER", "small": "olvidado" }, "small": "gran parte de la metafísica, incluida mucha escolástica posterior" },
+    { "at": "4.3", "type": "mega", "kicker": "Lo propio de Tomás", "word": "esse", "h2": "el acto por el que las cosas existen" },
+    { "at": "5.1", "type": "eq", "kicker": "Cornelio Fabro · 1939 · por otra vía", "terms": [ { "gr": "participación", "me": "Platón" }, { "gr": "acto y potencia", "me": "Aristóteles" } ], "result": { "gr": "Tomás", "me": "la síntesis" } },
+    { "at": "5.3", "type": "thesis", "id": "tomas", "left": "Dios", "right": "el ser subsistente", "small": "las criaturas participan del ser", "tag": "el esse: la perfección de todas las perfecciones" },
+    { "at": "6.1", "type": "list", "kicker": "¿Olvidó la metafísica el ser?", "h2": "Gilson y Fabro: Tomás distinguió…", "items": [ "el ente", "la esencia", "el acto de ser" ] },
+    { "at": "6.3", "type": "duo", "a": "tomas", "b": "heidegger", "small": "Fabro lo discutió extensamente; un debate abierto:", "big": "¿la misma pregunta, o dos distintas?" },
+    { "at": "7.1", "type": "chain", "kicker": "Tomismo trascendental · en diálogo con Kant", "nodes": [ { "h": "Joseph Maréchal", "small": "jesuita belga" }, { "h": "Karl Rahner" } ] },
+    { "at": "7.2", "type": "big", "kicker": "Bernard Lonergan · <i>Insight</i> · 1957", "h": "Una etiqueta discutida", "small": "que él mismo matizaba" },
+    { "at": "7.3", "type": "steps", "src": "apropiarse del propio acto de conocer", "items": [ "experimentar", "entender", "juzgar", "decidir" ] },
+    { "at": "7.4", "type": "checks", "h2": "Preceptos trascendentales", "items": [ "sé atento", "sé inteligente", "sé razonable", "sé responsable" ] },
+    { "at": "8.1", "type": "sage", "id": "stein", "h2": "pertenece en parte a esta historia", "tag": "un tomismo diverso y conflictivo, no un bloque" },
+    { "at": "8.3", "type": "big", "kicker": "Una convicción común", "h": "La pregunta por el ser no está agotada", "small": "la tradición puede hablar con la modernidad" }
+  ]
+}

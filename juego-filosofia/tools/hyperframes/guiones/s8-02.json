@@ -1,0 +1,42 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "esc-nietzsche.jpg", "move": "in" },
+    { "at": "2.1", "img": "academia/s8-02.jpg", "move": "up" },
+    { "at": "3.1", "img": "e-6.jpg", "move": "l" },
+    { "at": "4.1", "img": "esc-platon.jpg", "move": "r" },
+    { "at": "5.1", "img": "e-1.jpg", "move": "out" },
+    { "at": "6.1", "img": "esc-nietzsche.jpg", "move": "l" },
+    { "at": "7.1", "img": "obras/caminante.jpg", "move": "in" },
+    { "at": "8.1", "img": "academia/sem-8.jpg", "move": "up" },
+    { "at": "8.5", "img": "esc-tomas.jpg", "move": "in" },
+    { "at": "9.1", "img": "esc-heidegger.jpg", "move": "r" }
+  ],
+  "beats": [
+    { "at": "1.2", "type": "sage", "id": "nietzsche", "h2": "filólogo en Basilea a los veinticuatro años", "tag": "lector apasionado de Schopenhauer, luego su crítico" },
+    { "at": "1.3", "type": "pills", "strike": [ "tratados" ], "h2": "escribe con", "pills": [ "aforismos", "poemas", "parábolas" ] },
+    { "at": "1.4", "type": "timeline", "points": [ { "y": "1844", "t": "nace" }, { "y": "1882", "t": "La gaya ciencia" }, { "y": "1889", "t": "colapso en Turín" }, { "y": "1900", "t": "muere" } ], "small": "una de las obras más leídas y peor citadas" },
+    { "at": "2.1", "type": "big", "kicker": "<i>La gaya ciencia</i> · 1882", "h": "Un loco con una linterna a plena luz del día", "small": "entra al mercado gritando que busca a Dios" },
+    { "at": "2.2", "type": "quote", "src": "el loco, ante los que no creen", "text": "Dios ha muerto, y nosotros lo hemos matado." },
+    { "at": "2.4", "type": "vs", "no": { "h": "Un argumento", "d": "contra la existencia de Dios" }, "yes": { "h": "Un diagnóstico cultural", "d": "Europa ya no vive desde la fe que la sostenía… y aún no lo sabe" } },
+    { "at": "3.1", "type": "term", "term": "Nihilismo", "def": "si el fundamento último se derrumba, los valores supremos se desvalorizan: moral, verdad y sentido quedan en el aire" },
+    { "at": "3.3", "type": "big", "kicker": "No lo celebra con ligereza", "h": "El acontecimiento más grande y peligroso de la época", "small": "atravesarlo sin caer en la desesperación" },
+    { "at": "4.1", "type": "compare", "kicker": "La raíz del problema: Platón", "a": { "h": "MUNDO VERDADERO", "small": "las Ideas" }, "b": { "h": "MUNDO APARENTE", "small": "lo terrenal, el cuerpo, el devenir" }, "arrow": "desprecia" },
+    { "at": "4.3", "type": "quote", "src": "Nietzsche · <i>Más allá del bien y del mal</i>", "text": "El cristianismo es platonismo para el pueblo." },
+    { "at": "4.4", "type": "thesis", "left": "metafísica", "right": "mundo × 2", "small": "una duplicación del mundo, nacida de un cansancio ante la vida" },
+    { "at": "5.1", "type": "list", "kicker": "<i>Crepúsculo de los ídolos</i> · el mundo verdadero…", "items": [ "accesible al sabio", "prometido al piadoso", "solo pensado", "desconocido", "superfluo", "abolido" ] },
+    { "at": "5.2", "type": "pills", "strike": [ "mundo verdadero", "mundo aparente" ], "h2": "solo queda <em>este</em> mundo", "pills": [ "sin un tribunal exterior que lo juzgue" ] },
+    { "at": "6.1", "type": "vs", "kicker": "¿Qué queda? La voluntad de poder", "no": { "h": "Dominar a otros" }, "yes": { "h": "Crecer y superarse", "d": "el impulso de toda vida a dar forma e interpretar" } },
+    { "at": "6.4", "type": "chain", "kicker": "Cuidado con una fuente", "nodes": [ { "h": "apuntes póstumos" }, { "h": "Elisabeth", "small": "su hermana" }, { "h": "<i>La voluntad de poder</i>", "small": "no lo publicó Nietzsche" } ], "small": "los especialistas discuten cuánto representa su pensamiento" },
+    { "at": "6.5", "type": "chips", "kicker": "Lo seguro: las obras publicadas", "items": [ "<i>Así habló Zaratustra</i>", "<i>Más allá del bien y del mal</i>" ] },
+    { "at": "7.1", "type": "mega", "kicker": "La otra gran idea", "word": "eterno retorno", "h2": "esta vida, otra vez e innumerables veces, sin nada nuevo", "small": "el demonio de <i>La gaya ciencia</i>" },
+    { "at": "7.3", "type": "vs", "kicker": "¿Qué responderías?", "no": { "h": "Maldecir", "d": "arrojarse al suelo" }, "yes": { "h": "«Nunca oí nada más divino»" } },
+    { "at": "7.4", "type": "term", "kicker": "El peso más pesado", "term": "amor fati", "def": "amor al destino: amar la propia vida tal como es" },
+    { "at": "8.1", "type": "checks", "h2": "¿Y el realista? El diagnóstico acierta:", "items": [ "una cultura que deja de creer no sabe para qué vive", "una moral sin fundamento se derrumba" ] },
+    { "at": "8.3", "type": "big", "kicker": "También tiene razón", "h": "Nada de despreciar el cuerpo y la tierra", "small": "pero el realismo discute su lectura de la historia" },
+    { "at": "8.5", "type": "duo", "a": "aristoteles", "b": "tomas", "small": "su metafísica no duplica el mundo:", "big": "busca el ser de este mundo" },
+    { "at": "8.7", "type": "compare", "kicker": "El cristianismo no es platonismo para el pueblo", "a": { "h": "DIOS CREA", "small": "la materia" }, "b": { "h": "SE ENCARNA", "small": "en ella" } },
+    { "at": "8.8", "type": "thesis", "left": "verdad", "right": "adecuación", "small": "de la mente con lo que es, no voluntad de poder", "tag": "si todo es interpretación, también lo es la tesis de Nietzsche" },
+    { "at": "9.1", "type": "sage", "id": "heidegger", "h2": "Nietzsche, ¿el último metafísico o el fin de la metafísica?", "tag": "una discusión abierta" },
+    { "at": "9.3", "type": "words", "kicker": "Preguntar qué es el ser, ya sin inocencia", "items": [ "¿quién pregunta?", "¿para qué?" ] }
+  ]
+}

@@ -84,7 +84,7 @@ blockquote{font-size:60px;line-height:1.22;font-style:italic;color:var(--ink);bo
 .four{display:flex;gap:30px}
 .four div{font-size:52px;padding:18px 40px;border-top:2px solid var(--gold);border-bottom:2px solid var(--gold);background:rgba(13,9,6,.5)}
 .checks{display:flex;gap:70px;font-size:62px}
-.checks i{font-style:normal;color:var(--green);margin-right:18px}
+.checks i.ck{font-style:normal;color:var(--green);margin-right:18px}
 .thesis{font-size:110px;margin:4px 0 10px}
 .thesis .gr{font-size:110px;display:inline}
 .thesis .eqs{color:var(--gold);margin:0 24px}
@@ -133,7 +133,7 @@ blockquote.long{font-size:48px}
 .tline{position:relative;width:1560px;height:300px;margin-top:10px}
 .tbar{position:absolute;left:0;right:0;top:150px;height:3px;background:linear-gradient(90deg,rgba(217,180,106,.2),var(--gold),rgba(217,180,106,.2))}
 .tp{position:absolute;top:0;width:280px;margin-left:-140px;height:300px}
-.tp i{position:absolute;left:50%;top:139px;width:24px;height:24px;margin-left:-12px;border-radius:50%;background:var(--ground);border:4px solid var(--gold)}
+.tp>i{position:absolute;left:50%;top:139px;width:24px;height:24px;margin-left:-12px;border-radius:50%;background:var(--ground);border:4px solid var(--gold)}
 .tp b{position:absolute;left:0;right:0;top:70px;text-align:center;font-family:var(--font-display);font-weight:400;font-size:40px;color:var(--gold2)}
 .tp span{position:absolute;left:0;right:0;top:186px;text-align:center;font-size:32px;line-height:1.15;color:var(--ink)}
 .tp:nth-child(odd) b{top:186px}.tp:nth-child(odd) span{top:auto;bottom:160px}
@@ -144,3 +144,4 @@ blockquote.long{font-size:48px}
 .box{width:auto;min-width:470px;max-width:680px}
 .bridge.sym .grad{clip-path:none;height:4px;margin-top:9px;background:linear-gradient(90deg,#b98fd0,var(--gold))}
 .vs.soft .col.no .h{text-decoration:none;color:var(--ink)}
+h1.big+.small,h1.big+.in.small{margin-top:22px}
