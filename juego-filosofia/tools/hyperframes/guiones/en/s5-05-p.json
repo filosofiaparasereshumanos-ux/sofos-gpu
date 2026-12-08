@@ -1,0 +1,835 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s5-05.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.4",
+   "img": "esc-b-suma.jpg",
+   "move": "r"
+  },
+  {
+   "at": "1.6",
+   "img": "e-23.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "e-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.5",
+   "img": "esc-anselmo.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "e-29.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.1",
+   "img": "e-38.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.7",
+   "img": "esc-agustin.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-37.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-avicena.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.3",
+   "img": "e-22.jpg",
+   "move": "r"
+  },
+  {
+   "at": "10.1",
+   "img": "e-30.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.5",
+   "img": "e-39.jpg",
+   "move": "up"
+  },
+  {
+   "at": "11.1",
+   "img": "e-18.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.1",
+   "img": "e-26.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.3",
+   "img": "esc-hume.jpg",
+   "move": "l"
+  },
+  {
+   "at": "13.1",
+   "img": "e-35.jpg",
+   "move": "out"
+  },
+  {
+   "at": "13.6",
+   "img": "esc-maimonides.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.1",
+   "img": "obras/escuela-atenas.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "15.6",
+   "img": "obras/creacion-adan.jpg",
+   "move": "in"
+  },
+  {
+   "at": "16.1",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "16.7",
+   "img": "academia/sem-5.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "timeline",
+   "kicker": "Thomas’s mature work",
+   "points": [
+    {
+     "y": "c. 1265",
+     "t": "Rome, Santa Sabina"
+    },
+    {
+     "y": "then",
+     "t": "Paris"
+    },
+    {
+     "y": "finally",
+     "t": "Naples"
+    }
+   ]
+  },
+  {
+   "at": "1.3",
+   "type": "checks",
+   "h2": "The prologue’s purpose: to teach beginners",
+   "items": [
+    "avoid useless questions",
+    "follow the order of the subject matter",
+    "not that of the books commented on"
+   ]
+  },
+  {
+   "at": "1.4",
+   "type": "chain",
+   "kicker": "Chenu: going out and returning",
+   "nodes": [
+    {
+     "h": "God",
+     "small": "first part"
+    },
+    {
+     "h": "the rational creature",
+     "small": "its movement toward God"
+    },
+    {
+     "h": "Christ",
+     "small": "the way to God"
+    }
+   ],
+   "small": "everything proceeds from God and returns to him"
+  },
+  {
+   "at": "1.6",
+   "type": "big",
+   "kicker": "December 1273 · after an experience during Mass",
+   "h": "All he had written<br>seemed like straw",
+   "small": "per canonization testimony, to his companion Reginald"
+  },
+  {
+   "at": "2.1",
+   "type": "big",
+   "kicker": "First part · question 2 · three articles",
+   "h": "Is it self-evident<br>that God exists?",
+   "small": "three serious objections"
+  },
+  {
+   "at": "2.4",
+   "type": "quote",
+   "src": "Objection 1 · John Damascene",
+   "text": "The knowledge that God exists is naturally implanted in everyone."
+  },
+  {
+   "at": "2.5",
+   "type": "sage",
+   "id": "anselmo",
+   "h2": "Objection 2: that than which nothing greater can be thought",
+   "tag": "existing in reality is greater than only in the intellect"
+  },
+  {
+   "at": "2.6",
+   "type": "compare",
+   "kicker": "Objection 3 · ingenious",
+   "a": {
+    "h": "“There is no truth”",
+    "small": "it is true that there is no truth"
+   },
+   "b": {
+    "h": "God",
+    "small": "truth itself"
+   },
+   "arrow": "therefore",
+   "small": "the disputed question’s respect for arguments he does not share"
+  },
+  {
+   "at": "3.1",
+   "type": "term",
+   "kicker": "The distinction",
+   "term": "self-evident",
+   "def": "the predicate is included in the notion of the subject: “man is an animal”"
+  },
+  {
+   "at": "3.3",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "To us",
+    "d": "if we do not know its terms"
+   },
+   "yes": {
+    "h": "In itself",
+    "d": "Boethius: the incorporeal occupies no place, evident to the learned"
+   }
+  },
+  {
+   "at": "3.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "“God exists”",
+   "a": {
+    "h": "Self-evident in itself",
+    "small": "in God, essence and existence are the same"
+   },
+   "b": {
+    "h": "Not to us",
+    "small": "we do not know his essence"
+   }
+  },
+  {
+   "at": "3.6",
+   "type": "checks",
+   "no": true,
+   "h2": "Reply to Anselm",
+   "items": [
+    "not everyone understands God this way",
+    "it would follow only that he is in the intellect",
+    "unless one grants what one wants to prove"
+   ]
+  },
+  {
+   "at": "4.1",
+   "type": "chain",
+   "kicker": "A small gem · reply to the first objection",
+   "nodes": [
+    {
+     "h": "natural desire",
+     "small": "to be happy"
+    },
+    {
+     "h": "knowledge",
+     "small": "general and confused"
+    },
+    {
+     "h": "God",
+     "small": "man’s happiness"
+    }
+   ]
+  },
+  {
+   "at": "4.3",
+   "type": "big",
+   "kicker": "An everyday example",
+   "h": "To know someone is coming<br>is not to know Peter",
+   "small": "even though it is Peter who is coming"
+  },
+  {
+   "at": "4.5",
+   "type": "pills",
+   "kicker": "A search for God, without a name",
+   "h2": "The perfect good: where?",
+   "pills": [
+    "wealth",
+    "pleasure",
+    "something else"
+   ]
+  },
+  {
+   "at": "4.7",
+   "type": "sage",
+   "id": "agustin",
+   "quote": "Our heart is restless until it rests in God.",
+   "h2": "Thomas: that restlessness needs reason to know whom it seeks",
+   "tag": "<i>Confessions</i>"
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "Article 2",
+   "h": "Can it be demonstrated<br>that God exists?"
+  },
+  {
+   "at": "5.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two kinds of demonstration",
+   "a": {
+    "h": "propter quid",
+    "small": "“why”: from cause to effect"
+   },
+   "b": {
+    "h": "quia",
+    "small": "“that”: from effect to cause"
+   }
+  },
+  {
+   "at": "5.5",
+   "type": "thesis",
+   "left": "effect",
+   "op": "→",
+   "right": "cause",
+   "small": "if the effect exists, its cause must exist",
+   "tag": "we know that God exists, though not what he is"
+  },
+  {
+   "at": "5.7",
+   "type": "quote",
+   "src": "<i>Summa Theologiae</i> I, q. 2, a. 2",
+   "text": "The existence of God and other similar truths are not articles of faith but preambles to the articles.",
+   "tag": "faith presupposes natural knowledge, as grace presupposes nature"
+  },
+  {
+   "at": "6.1",
+   "type": "mega",
+   "kicker": "First way · the most manifest",
+   "word": "motus",
+   "h2": "every change",
+   "small": "not only change of place"
+  },
+  {
+   "at": "6.3",
+   "type": "compare",
+   "a": {
+    "h": "Fire",
+    "small": "actually hot"
+   },
+   "b": {
+    "h": "Wood",
+    "small": "from potentially hot to actually hot"
+   },
+   "arrow": "move",
+   "small": "nothing passes from potency to act except by something in act"
+  },
+  {
+   "at": "6.5",
+   "type": "vs",
+   "no": {
+    "h": "At once, in the same respect",
+    "d": "in act and in potency"
+   },
+   "yes": {
+    "h": "One respect",
+    "d": "either act or potency"
+   }
+  },
+  {
+   "at": "6.6",
+   "type": "big",
+   "h": "Everything that is moved<br>is moved by another",
+   "small": "and if that other is moved, it in turn needs a mover"
+  },
+  {
+   "at": "7.1",
+   "type": "chain",
+   "kicker": "The most misunderstood point",
+   "nodes": [
+    {
+     "h": "the hand"
+    },
+    {
+     "h": "the stick"
+    },
+    {
+     "h": "the stone"
+    }
+   ],
+   "small": "second movers move only insofar as the first moves them"
+  },
+  {
+   "at": "7.3",
+   "type": "vs",
+   "no": {
+    "h": "Into the past",
+    "d": "a series of events"
+   },
+   "yes": {
+    "h": "At the same time",
+    "d": "causes depending on one another"
+   }
+  },
+  {
+   "at": "7.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>Summa Theologiae</i> I, q. 46",
+   "a": {
+    "h": "Accidentally ordered",
+    "small": "hammers that break: infinite possible"
+   },
+   "b": {
+    "h": "Ordered per se",
+    "small": "stone, stick, hand: infinite impossible"
+   }
+  },
+  {
+   "at": "7.5",
+   "type": "big",
+   "h": "Each hammer is replaceable;<br>the hand that moves is not"
+  },
+  {
+   "at": "8.1",
+   "type": "steps",
+   "src": "Second way · efficient causes",
+   "items": [
+    "nothing is the cause of itself",
+    "no infinite regress in ordered causes",
+    "first efficient cause"
+   ]
+  },
+  {
+   "at": "8.2",
+   "type": "term",
+   "kicker": "Third way · the possible and the necessary",
+   "term": "possible",
+   "def": "what can be and not be, because it comes into being and passes away"
+  },
+  {
+   "at": "8.4",
+   "type": "list",
+   "kicker": "The reasoning",
+   "items": [
+    "what can not-be at some time is not",
+    "if all could not-be, once there would be nothing",
+    "and there would be nothing now either",
+    "therefore something is necessary"
+   ]
+  },
+  {
+   "at": "8.6",
+   "type": "chain",
+   "kicker": "The second step",
+   "nodes": [
+    {
+     "h": "necessary through another"
+    },
+    {
+     "h": "necessary of itself",
+     "small": "cause of the others’ necessity"
+    }
+   ],
+   "small": "without going to infinity"
+  },
+  {
+   "at": "9.1",
+   "type": "duo",
+   "a": "avicena",
+   "b": "maimonides",
+   "small": "possible in itself, necessary in itself · <i>Guide of the Perplexed</i>",
+   "big": "antecedents of<br>the third way"
+  },
+  {
+   "at": "9.2",
+   "type": "vs",
+   "kicker": "The most debated step",
+   "no": {
+    "h": "All at once",
+    "d": "each can be absent does not mean all are absent"
+   },
+   "yes": {
+    "h": "Each member",
+    "d": "can be absent"
+   }
+  },
+  {
+   "at": "9.4",
+   "type": "words",
+   "kicker": "Defenders’ readings",
+   "items": [
+    "<b>time</b>: in infinite time every possibility is realized",
+    "<b>dependence</b>: it lacks in itself the reason for its being"
+   ]
+  },
+  {
+   "at": "9.6",
+   "type": "big",
+   "kicker": "Created necessary beings, such as the angels",
+   "h": "Hence the<br>second step",
+   "small": "what of itself can not-be lacks in itself the reason for its being"
+  },
+  {
+   "at": "10.1",
+   "type": "steps",
+   "src": "Fourth way · degrees",
+   "items": [
+    "less",
+    "more",
+    "the maximum"
+   ],
+   "small": "more or less good, true, or noble"
+  },
+  {
+   "at": "10.3",
+   "type": "quote",
+   "src": "Aristotle · <i>Metaphysics</i> II",
+   "text": "What is most true is most fully being."
+  },
+  {
+   "at": "10.4",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Fire, the most hot",
+    "d": "ancient physics: unconvincing today"
+   },
+   "yes": {
+    "h": "Perfections without limit",
+    "d": "being, goodness, truth"
+   }
+  },
+  {
+   "at": "10.5",
+   "type": "chain",
+   "kicker": "Fifth way · the governance of things",
+   "nodes": [
+    {
+     "h": "without knowledge",
+     "small": "act for an end"
+    },
+    {
+     "h": "always or almost always",
+     "small": "in the same way"
+    },
+    {
+     "h": "someone intelligent",
+     "small": "as the archer directs the arrow"
+    }
+   ]
+  },
+  {
+   "at": "11.1",
+   "type": "big",
+   "kicker": "Not to be confused · William Paley, 1802",
+   "h": "A watch<br>found in a field"
+  },
+  {
+   "at": "11.2",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Paley",
+    "small": "the complexity of certain mechanisms"
+   },
+   "b": {
+    "h": "Thomas",
+    "small": "the acorn yields oaks, not olive trees"
+   },
+   "small": "the regular tendency toward determinate results"
+  },
+  {
+   "at": "11.4",
+   "type": "big",
+   "kicker": "The theory of evolution",
+   "h": "Selection itself<br>presupposes constant laws",
+   "small": "does not by itself refute the fifth way"
+  },
+  {
+   "at": "11.5",
+   "type": "vs",
+   "no": {
+    "h": "A gap in science",
+    "d": "for God to fill"
+   },
+   "yes": {
+    "h": "A thesis about nature",
+    "d": "natural finality"
+   }
+  },
+  {
+   "at": "12.1",
+   "type": "chips",
+   "kicker": "“And this is what everyone calls God”",
+   "small": "a provisional designation: the following questions prove it",
+   "items": [
+    "simple",
+    "perfect",
+    "good",
+    "infinite",
+    "immutable",
+    "eternal",
+    "one"
+   ]
+  },
+  {
+   "at": "12.3",
+   "type": "list",
+   "kicker": "Modern criticisms",
+   "items": [
+    "<b>Hume</b>: no cause beyond experience",
+    "<b>Kant</b>: the cosmological depends on the ontological",
+    "<b>inertia</b> against the first way"
+   ]
+  },
+  {
+   "at": "12.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Thomists reply",
+   "a": {
+    "h": "Inertia",
+    "small": "describes a state"
+   },
+   "b": {
+    "h": "Motion",
+    "small": "actualization of a potency"
+   }
+  },
+  {
+   "at": "12.6",
+   "type": "chain",
+   "kicker": "Objection: nature seems self-sufficient",
+   "nodes": [
+    {
+     "h": "nature and will",
+     "small": "changeable and fallible"
+    },
+    {
+     "h": "principle",
+     "small": "unmoved and necessary"
+    }
+   ],
+   "arrows": [
+    "point to"
+   ]
+  },
+  {
+   "at": "13.1",
+   "type": "quote",
+   "src": "<i>Summa Theologiae</i> I, q. 3, prologue",
+   "text": "Of God we cannot know what he is, but what he is not."
+  },
+  {
+   "at": "13.3",
+   "type": "pills",
+   "kicker": "First, what God is not",
+   "strike": [
+    "a body",
+    "composite",
+    "in a genus"
+   ],
+   "h2": "Then, in question 13: what do affirmative names say?",
+   "pills": [
+    "good",
+    "wise",
+    "living"
+   ]
+  },
+  {
+   "at": "13.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two opinions",
+   "a": {
+    "h": "Maimonides",
+    "small": "“living”: not like inanimate things"
+   },
+   "b": {
+    "h": "Causal relation",
+    "small": "“good”: he causes goodness"
+   }
+  },
+  {
+   "at": "13.8",
+   "type": "checks",
+   "no": true,
+   "h2": "Thomas rejects both",
+   "items": [
+    "why “good” and not “body,” if he causes bodies?",
+    "they betray the intention of those who speak of God"
+   ]
+  },
+  {
+   "at": "14.1",
+   "type": "big",
+   "kicker": "The solution",
+   "h": "They signify the divine<br>substance, deficiently",
+   "small": "we know it from creatures that represent it imperfectly"
+  },
+  {
+   "at": "14.2",
+   "type": "vs",
+   "kicker": "“God is good”",
+   "no": {
+    "h": "He causes goodness / is not evil",
+    "d": "neither is the meaning"
+   },
+   "yes": {
+    "h": "Goodness preexists in God",
+    "d": "in a higher way"
+   }
+  },
+  {
+   "at": "14.3",
+   "type": "sage",
+   "id": "agustin",
+   "quote": "Because he is good, we exist.",
+   "h2": "Not good because he causes goodness: because he is good, he pours it out"
+  },
+  {
+   "at": "14.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A useful distinction",
+   "a": {
+    "h": "The thing signified",
+    "small": "goodness: more properly God’s"
+   },
+   "b": {
+    "h": "The mode of signifying",
+    "small": "ours: taken from creatures"
+   }
+  },
+  {
+   "at": "15.1",
+   "type": "big",
+   "kicker": "The assessment from realism",
+   "h": "A force that outlives<br>its illustrations",
+   "small": "the five ways"
+  },
+  {
+   "at": "15.3",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "<i>Physics</i> VIII and <i>Metaphysics</i> XII: a first mover, pure act",
+   "tag": "the Aristotelian core of the ways"
+  },
+  {
+   "at": "15.4",
+   "type": "words",
+   "kicker": "A humble and public starting point",
+   "items": [
+    "motion",
+    "causality",
+    "contingency",
+    "degrees",
+    "order"
+   ],
+   "small": "Thomas’s first principle: cause of the existence of all that is"
+  },
+  {
+   "at": "15.6",
+   "type": "sage",
+   "id": "pablo",
+   "quote": "The invisible things of God are made visible through what has been created.",
+   "tag": "Romans · and Wisdom: from the greatness and beauty of creatures"
+  },
+  {
+   "at": "16.1",
+   "type": "compare",
+   "kicker": "Being fair about the limits",
+   "a": {
+    "h": "<i>Summa Theologiae</i>",
+    "small": "summaries of a few lines"
+   },
+   "b": {
+    "h": "<i>Contra Gentiles</i> I, 13",
+    "small": "the first way, in detail"
+   },
+   "arrow": "development"
+  },
+  {
+   "at": "16.3",
+   "type": "checks",
+   "h2": "Whoever defends them today must…",
+   "items": [
+    "separate the principle from its illustration",
+    "not ask them to produce faith",
+    "not ask them to exhaust God: they reach that he is"
+   ]
+  },
+  {
+   "at": "16.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "United without confusion",
+   "a": {
+    "h": "Demonstration",
+    "small": "we know he exists and is good"
+   },
+   "b": {
+    "h": "Negation",
+    "small": "our way of saying it falls short"
+   }
+  },
+  {
+   "at": "16.7",
+   "type": "words",
+   "kicker": "The greatest lesson of this week",
+   "items": [
+    "confidence in reason",
+    "humility before mystery"
+   ]
+  }
+ ],
+ "fin": "Now read the five ways in the Summa Theologiae with your own eyes."
+}

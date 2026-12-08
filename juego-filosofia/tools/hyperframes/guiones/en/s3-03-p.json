@@ -356,7 +356,7 @@
    "kicker": "Tertullian: like honey through the honeycomb",
    "no": {
     "h": "Outside the world",
-    "d": "not the Stoic god"
+    "d": ""
    },
    "yes": {
     "h": "Its rational soul",
@@ -414,7 +414,7 @@
    "kicker": "Prónoia: the same order, wise and good",
    "a": {
     "h": "All linked",
-    "small": "a chain of causes"
+    "small": ""
    },
    "b": {
     "h": "Divination",
@@ -530,7 +530,7 @@
    },
    "yes": {
     "h": "Does not escape his governance",
-    "d": "not even moral evil"
+    "d": ""
    }
   },
   {
@@ -798,7 +798,7 @@
    "kicker": "Thomas grants fate",
    "a": {
     "h": "Fate",
-    "small": "rightly understood"
+    "small": ""
    },
    "b": {
     "h": "Secondary causes",

@@ -554,7 +554,7 @@
    },
    "b": {
     "h": "Way of life",
-    "small": "the other opinion"
+    "small": ""
    }
   },
   {
@@ -623,13 +623,13 @@
    "kicker": "Some Christian authors",
    "a": {
     "h": "Cynics",
-    "small": "poverty"
+    "small": ""
    },
    "b": {
     "h": "Desert monks",
-    "small": "freedom from the world"
+    "small": ""
    },
-   "small": "a kinship between them"
+   "small": "a kinship: poverty and freedom from the world"
   },
   {
    "at": "11.6",

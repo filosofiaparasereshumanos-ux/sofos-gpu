@@ -75,7 +75,7 @@
     { "at": "11.7", "type": "compare", "sym": true, "kicker": "Eros", "a": { "h": "Poor", "small": "barefoot and homeless" }, "b": { "h": "A cunning hunter", "small": "eager for wisdom: a philosopher all his life" } },
     { "at": "12.1", "type": "term", "kicker": "That the good may be his, and his forever", "term": "τόκος ἐν καλῷ", "def": "tókos en kaló: begetting in beauty, in body and in soul" },
     { "at": "12.5", "type": "compare", "sym": true, "a": { "h": "Animals", "small": "beget offspring" }, "b": { "h": "Fertile souls", "small": "virtues, poems and laws" }, "small": "Homer and Hesiod, Lycurgus and Solon: immortal children" },
-    { "at": "12.6", "type": "vs", "kicker": "The vision comes suddenly, exaíphnes", "no": { "h": "Images of virtue", "d": "before the vision" }, "yes": { "h": "True virtue", "d": "begotten by whoever contemplates the beautiful itself" } },
+    { "at": "12.6", "type": "vs", "kicker": "The vision comes suddenly, exaíphnes", "no": { "h": "Images of virtue", "d": "" }, "yes": { "h": "True virtue", "d": "begotten by whoever contemplates the beautiful itself" } },
     { "at": "12.7", "type": "big", "kicker": "Enter Alcibiades, drunk", "h": "Socrates, like<br>a Silenus", "small": "ugly outside, full of images of gods: the living image of Eros" },
     { "at": "13.1", "type": "chain", "kicker": "An immense reception", "nodes": [ { "h": "Diotima", "small": "the ladder" }, { "h": "Plotinus", "small": "<i>On Beauty</i>" } ], "arrows": [ "commented on by" ] },
     { "at": "13.3", "type": "sage", "id": "agustin", "quote": "Late have I loved you, beauty so ancient and so new.", "tag": "<i>Confessions</i>: the language to speak of God" },
