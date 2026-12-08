@@ -33,7 +33,7 @@ Ficha de la lección (frases numeradas con su duración, glosario, pensadores e 
 | `big` | kicker?, h, small? | una pregunta o afirmación central en grande |
 | `mega` | kicker?, word, h2?, small? | una palabra clave (griego, latín, sánscrito, chino…) gigante |
 | `eq` | kicker?, terms:[{gr,tr,me}], result?:{gr,tr,me} | etimologías o sumas de conceptos: A + B = C |
-| `vs` | kicker?, no:{h,d}, yes:{h,d} | lo que algo NO es ✕ frente a lo que SÍ es ✓ |
+| `vs` | kicker?, no:{h,d}, yes:{h,d}, soft? | lo que algo NO es ✕ (tachado) frente a lo que SÍ es ✓; `"soft": true` no tacha |
 | `sage` | id, quote?, h2?, tag? | presentar a un pensador (retrato, nombre, fechas) con su cita |
 | `duo` | a, b, small?, big | dos pensadores frente a frente o de acuerdo |
 | `quote` | src?, text, tag? | una cita textual con su fuente (obra, pasaje) |
@@ -43,7 +43,7 @@ Ficha de la lección (frases numeradas con su duración, glosario, pensadores e 
 | `checks` | h2?, items[], no? | criterios ✓ (o ✕ con `"no": true`) |
 | `chain` | kicker?, nodes:[{h,small}], arrows?[], small? | procesos, causas, maestro → discípulo, argumentos paso a paso |
 | `steps` | src?, small?, items[] (3–4) | gradación o ascenso (círculos que crecen) |
-| `compare` | kicker?, a:{h,small}, b:{h,small}, arrow?, note?, small? | paso o contraste entre dos posiciones |
+| `compare` | kicker?, a:{h,small}, b:{h,small}, arrow?, sym?, note?, small? | paso de una posición a otra (flecha A → B); con `"sym": true`, contraste simétrico sin flecha |
 | `chips` | kicker?, items[] (≤8), hl?[índices], small? | regiones, escuelas, obras, nombres |
 | `timeline` | kicker?, points:[{y,t}] (2–6), small? | fechas y épocas (se dibujan en orden) |
 | `term` | kicker?, term, def | definición de un término del glosario |
