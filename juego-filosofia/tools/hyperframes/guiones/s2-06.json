@@ -1,0 +1,43 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s2-06.jpg", "move": "in" },
+    { "at": "1.3", "img": "obras/escuela-atenas.jpg", "move": "zoom" },
+    { "at": "2.1", "img": "e-18.jpg", "move": "r" },
+    { "at": "2.3", "img": "e-2.jpg", "move": "l" },
+    { "at": "3.1", "img": "esc-aristoteles.jpg", "move": "in" },
+    { "at": "4.1", "img": "esc-ciceron.jpg", "move": "r" },
+    { "at": "4.3", "img": "academia/sem-2.jpg", "move": "up" },
+    { "at": "5.1", "img": "esc-platon.jpg", "move": "l" },
+    { "at": "6.1", "img": "e-28.jpg", "move": "r" },
+    { "at": "7.1", "img": "esc-socrates.jpg", "move": "in" },
+    { "at": "8.1", "img": "e-29.jpg", "move": "out" },
+    { "at": "8.5", "img": "esc-kant.jpg", "move": "l" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "sage", "id": "aristoteles", "h2": "nacido en Estagira, en la península Calcídica", "tag": "al norte de Grecia" },
+    { "at": "1.2", "type": "chain", "nodes": [ { "h": "Nicómaco", "small": "su padre, médico del rey de Macedonia" }, { "h": "Aristóteles", "small": "el gusto por observar seres vivos" } ], "arrows": [ "quizá →" ] },
+    { "at": "1.3", "type": "timeline", "kicker": "En la Academia, unos veinte años", "points": [ { "y": "17 años", "t": "llega a Atenas" }, { "y": "348/347", "t": "muere Platón" } ], "small": "no fue un discípulo pasivo: escribió diálogos, hoy perdidos,<br>y discutió desde dentro la teoría de las Ideas" },
+    { "at": "2.1", "type": "list", "kicker": "Muerto Platón, deja Atenas", "items": [ "la Academia pasa a su sobrino Espeusipo", "Aso, en Asia Menor, junto a Hermias", "Lesbos: investigaciones biológicas con Teofrasto" ] },
+    { "at": "2.3", "type": "big", "kicker": "Hacia el 343 a. C., lo llama Filipo de Macedonia", "h": "Maestro de Alejandro", "small": "de unos trece años; su influencia real no la sabemos bien" },
+    { "at": "3.1", "type": "term", "kicker": "Hacia el 335 · de vuelta en Atenas", "term": "el Liceo", "def": "un gimnasio dedicado a Apolo Liceo" },
+    { "at": "3.2", "type": "mega", "kicker": "Los peripatéticos", "word": "περίπατος", "h2": "peripato · el paseo cubierto", "small": "la tradición prefiere imaginarlo enseñando mientras caminaba" },
+    { "at": "3.3", "type": "pills", "kicker": "En el Liceo", "pills": [ "una <b>biblioteca</b>", "investigaciones <b>colectivas</b>", "<b>158</b> constituciones recopiladas" ] },
+    { "at": "3.4", "type": "timeline", "kicker": "El final", "points": [ { "y": "323", "t": "muere Alejandro" }, { "y": "Calcis", "t": "en Eubea" }, { "y": "322", "t": "muere Aristóteles" } ], "small": "el clima antimacedonio lo empuja a retirarse" },
+    { "at": "4.1", "type": "sage", "id": "ciceron", "h2": "elogió el estilo de los diálogos que Aristóteles publicó", "tag": "hoy perdidos casi por completo" },
+    { "at": "4.3", "type": "chain", "kicker": "Lo que conservamos", "nodes": [ { "h": "Escritos de escuela", "small": "notas para sus lecciones" }, { "h": "Andrónico de Rodas", "small": "según la tradición, los edita (s. I a. C.)" } ], "arrows": [ "mucho después" ], "small": "por eso su prosa es seca y a veces repetitiva" },
+    { "at": "4.5", "type": "term", "kicker": "Edición de Immanuel Bekker · 1831", "term": "1003a21", "def": "página, columna y línea: <i>Metafísica</i> 1003a21" },
+    { "at": "5.1", "type": "quote", "src": "Aristóteles · <i>Ética a Nicómaco</i>", "text": "Aunque los amigos y la verdad nos son queridos, es un deber sagrado preferir la verdad.", "tag": "respetaba a Platón" },
+    { "at": "5.2", "type": "big", "kicker": "<i>Metafísica</i>, libros I, XIII y XIV", "h": "Separadas, las Ideas no explican ni el ser ni el movimiento" },
+    { "at": "5.3", "type": "pills", "strike": [ "modelos", "participación" ], "h2": "«hablar en vano y usar metáforas poéticas»", "pills": [ "y retoma el <b>tercer hombre</b>" ] },
+    { "at": "6.1", "type": "vs", "kicker": "La alternativa: las formas, en las cosas", "no": { "h": "En un mundo aparte" }, "yes": { "h": "En cada caballo", "d": "la forma de caballo" } },
+    { "at": "6.3", "type": "term", "kicker": "<i>Categorías</i> · lo que existe en sentido primero", "term": "sustancia primera", "def": "el individuo concreto: este ser humano, este caballo" },
+    { "at": "6.4", "type": "thesis", "left": "especie y género", "op": "se dicen de", "right": "cada individuo", "small": "sustancias segundas: no existen separadas de él", "tag": "la jerarquía platónica, invertida" },
+    { "at": "7.1", "type": "list", "kicker": "Diez categorías · modos de decir algo de algo", "items": [ "sustancia · cantidad", "cualidad · relación", "lugar · tiempo", "posición · estado o tener", "acción · pasión" ] },
+    { "at": "7.2", "type": "chips", "kicker": "Sócrates…", "items": [ "es un ser humano", "mide tanto", "es blanco", "mayor que Platón", "en el ágora", "ayer", "sentado", "calzado" ], "hl": [0], "small": "… cortando, siendo cortado" },
+    { "at": "7.3", "type": "big", "kicker": "Las nueve últimas son accidentes", "h": "Existen en la sustancia", "small": "la tabla atravesará la Edad Media y llegará, transformada, hasta Kant" },
+    { "at": "8.1", "type": "mega", "kicker": "Fundador de la lógica, que él llamaba analítica", "word": "ὄργανον", "h2": "Órganon · instrumento", "small": "así reunieron sus seguidores sus obras lógicas" },
+    { "at": "8.2", "type": "term", "kicker": "<i>Analíticos primeros</i>", "term": "silogismo", "def": "puestas ciertas cosas, se sigue necesariamente otra distinta" },
+    { "at": "8.3", "type": "list", "h2": "la validez depende de la forma, no del contenido", "items": [ "todo animal es mortal", "todo ser humano es animal", "<b>luego</b> todo ser humano es mortal" ] },
+    { "at": "8.5", "type": "sage", "id": "kant", "h2": "creyó que esta lógica estaba completa", "tag": "Frege, en el siglo XIX, abrió otra nueva" }
+  ]
+}

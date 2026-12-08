@@ -136,7 +136,7 @@ blockquote.long{font-size:48px}
 .tp i{position:absolute;left:50%;top:139px;width:24px;height:24px;margin-left:-12px;border-radius:50%;background:var(--ground);border:4px solid var(--gold)}
 .tp b{position:absolute;left:0;right:0;top:70px;text-align:center;font-family:var(--font-display);font-weight:400;font-size:40px;color:var(--gold2)}
 .tp span{position:absolute;left:0;right:0;top:186px;text-align:center;font-size:32px;line-height:1.15;color:var(--ink)}
-.tp:nth-child(odd) b{top:186px}.tp:nth-child(odd) span{top:70px;bottom:auto;transform:translateY(0)}
+.tp:nth-child(odd) b{top:186px}.tp:nth-child(odd) span{top:auto;bottom:160px}
 .thesis{font-size:96px;margin:4px 0 14px;color:var(--gold2)}
 .vivo .subt.off{display:none}
 .vivo .subt span{font-size:var(--subfs,40px);max-width:1760px}

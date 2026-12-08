@@ -1,0 +1,41 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s2-08.jpg", "move": "in" },
+    { "at": "2.1", "img": "esc-aristoteles.jpg", "move": "l" },
+    { "at": "2.4", "img": "esc-parmenides.jpg", "move": "r" },
+    { "at": "3.1", "img": "e-32.jpg", "move": "up" },
+    { "at": "4.1", "img": "esc-tomas.jpg", "move": "in" },
+    { "at": "5.1", "img": "academia/sem-2.jpg", "move": "out" },
+    { "at": "6.1", "img": "obras/david.jpg", "move": "l" },
+    { "at": "7.1", "img": "e-3.jpg", "move": "r" },
+    { "at": "8.1", "img": "e-29.jpg", "move": "in" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "big", "kicker": "Una palabra que no es de Aristóteles", "h": "Metafísica", "small": "catorce libros, escritos probablemente en momentos distintos" },
+    { "at": "1.3", "type": "mega", "word": "τὰ μετὰ τὰ φυσικά", "h2": "ta metà ta physiká", "small": "«los que vienen después de los físicos»<br>¿su lugar en la edición antigua, tras los tratados de física?" },
+    { "at": "1.4", "type": "compare", "sym": true, "a": { "h": "Después de la física", "small": "el orden de los libros" }, "b": { "h": "Más allá de la naturaleza", "small": "la lectura que pronto se impuso" } },
+    { "at": "1.5", "type": "chips", "kicker": "Aristóteles hablaba de…", "items": [ "filosofía primera", "sabiduría", "ciencia teológica" ], "hl": [0] },
+    { "at": "1.6", "type": "words", "kicker": "Los libros se citan con letras griegas", "items": [ "Α<br><i>Alfa</i>", "Γ<br><i>Gamma</i>", "Ζ<br><i>Zeta</i>", "Λ<br><i>Lambda</i>" ] },
+    { "at": "2.1", "type": "term", "kicker": "Libro Gamma · una afirmación audaz", "term": "el ente en cuanto ente", "def": "y lo que le pertenece por sí mismo: objeto de una ciencia" },
+    { "at": "2.2", "type": "compare", "sym": true, "a": { "h": "Las demás ciencias", "small": "una parte: el número, lo vivo" }, "b": { "h": "Esta ciencia", "small": "todo, pero solo en cuanto es" } },
+    { "at": "2.4", "type": "sage", "id": "parmenides", "h2": "la pregunta que él había abierto" },
+    { "at": "2.5", "type": "big", "kicker": "La dificultad", "h": "El ente no es un género", "small": "¿una sola ciencia de algo que se dice de tantas maneras?" },
+    { "at": "3.1", "type": "thesis", "left": "el ente", "op": "→", "right": "una sola naturaleza", "small": "se dice de muchas maneras, pero siempre en relación con una", "tag": "una de sus ideas más fecundas" },
+    { "at": "3.3", "type": "list", "kicker": "Como lo sano", "h2": "todo remite a la <em>salud</em>", "items": [ "el alimento · la conserva", "la orina · es su signo", "el remedio · la produce", "el cuerpo · la recibe" ] },
+    { "at": "3.5", "type": "chain", "nodes": [ { "h": "Cantidad, cualidad, relación", "small": "… de una sustancia" }, { "h": "Sustancia", "small": "el sentido primero del ser" } ] },
+    { "at": "4.1", "type": "sage", "id": "tomas", "h2": "hará de la analogía del ente una pieza central", "tag": "los medievales: analogía de atribución · semestre cinco" },
+    { "at": "4.2", "type": "vs", "soft": true, "kicker": "Conviene ser precisos", "no": { "h": "Analogía", "d": "para Aristóteles, proporción entre cuatro términos" }, "yes": { "h": "πρὸς ἕν · pros hen", "d": "«en relación con uno» · hoy, «significado focal»" } },
+    { "at": "4.4", "type": "pills", "strike": [ "unívoco", "simplemente equívoco" ], "h2": "el ser se dice de muchas maneras", "pills": [ "en relación con <b>uno</b>" ] },
+    { "at": "5.1", "type": "mega", "kicker": "La pregunta por el ser es la pregunta por…", "word": "οὐσία", "h2": "ousía · sustancia" },
+    { "at": "5.2", "type": "quote", "src": "<i>Metafísica</i> Zeta", "text": "Lo que desde antiguo, ahora y siempre se ha buscado y ha sido objeto de duda: qué es el ente.", "tag": "equivale a preguntar qué es la sustancia" },
+    { "at": "5.4", "type": "chips", "kicker": "Candidatos a sustancia", "items": [ "el sujeto último", "la esencia", "el universal", "el género" ], "hl": [1] },
+    { "at": "6.1", "type": "checks", "no": true, "h2": "No puede ser lo primero…", "items": [ "una materia sin cualidad alguna: no es separable ni un «esto»", "el universal: es común a muchos" ] },
+    { "at": "6.4", "type": "term", "kicker": "La respuesta de Zeta", "term": "la forma, la esencia", "def": "hace que esta carne y estos huesos sean un ser humano" },
+    { "at": "6.5", "type": "eq", "kicker": "La sustancia concreta es un compuesto", "terms": [ { "gr": "ὕλη", "tr": "hýle", "me": "materia" }, { "gr": "μορφή", "tr": "morphé", "me": "forma" } ], "result": { "gr": "hilemorfismo", "me": "materia y forma" } },
+    { "at": "7.1", "type": "compare", "sym": true, "kicker": "Un debate que dura hasta hoy: la forma que es sustancia…", "a": { "h": "¿Universal?", "small": "choca con la crítica a las Ideas" }, "b": { "h": "¿Particular?", "small": "¿cómo habrá ciencia de ella?" } },
+    { "at": "7.4", "type": "big", "kicker": "Los intérpretes no se ponen de acuerdo", "h": "La querella de los universales", "small": "el problema volverá con fuerza en la Edad Media" },
+    { "at": "8.1", "type": "quote", "src": "<i>Metafísica</i> Gamma · el principio más firme", "text": "Es imposible que lo mismo se dé y no se dé a la vez en lo mismo y según lo mismo.", "tag": "el principio de no contradicción" },
+    { "at": "8.3", "type": "vs", "no": { "h": "Demostrarlo", "d": "toda demostración lo presupone" }, "yes": { "h": "Refutar a quien lo niega", "d": "con tal de que diga algo con sentido" } },
+    { "at": "8.4", "type": "big", "kicker": "Si no dice nada…", "h": "es semejante a una planta", "small": "al hablar, el negador ya ha usado el principio" }
+  ]
+}
