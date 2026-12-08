@@ -1,0 +1,357 @@
+{
+  "bg": [
+    {
+      "at": "1.1",
+      "img": "academia/s5-03.jpg",
+      "move": "in"
+    },
+    {
+      "at": "1.4",
+      "img": "e-3.jpg",
+      "move": "l"
+    },
+    {
+      "at": "2.1",
+      "img": "esc-tomas.jpg",
+      "move": "r"
+    },
+    {
+      "at": "3.1",
+      "img": "academia/sem-5.jpg",
+      "move": "up"
+    },
+    {
+      "at": "3.2",
+      "img": "esc-aristoteles.jpg",
+      "move": "l"
+    },
+    {
+      "at": "3.3",
+      "img": "esc-avicena.jpg",
+      "move": "r"
+    },
+    {
+      "at": "4.1",
+      "img": "e-1.jpg",
+      "move": "in"
+    },
+    {
+      "at": "5.3",
+      "img": "esc-socrates.jpg",
+      "move": "l"
+    },
+    {
+      "at": "6.1",
+      "img": "e-27.jpg",
+      "move": "up"
+    },
+    {
+      "at": "7.1",
+      "img": "e-34.jpg",
+      "move": "in"
+    },
+    {
+      "at": "8.1",
+      "img": "e-26.jpg",
+      "move": "r"
+    },
+    {
+      "at": "8.3",
+      "img": "academia/s5-03.jpg",
+      "move": "out"
+    }
+  ],
+  "beats": [
+    {
+      "at": "1.1",
+      "type": "sage",
+      "id": "tomas",
+      "h2": "Roccasecca, cerca de Aquino",
+      "tag": "hacia 1225 · entre Roma y Nápoles · una familia noble"
+    },
+    {
+      "at": "1.2",
+      "type": "timeline",
+      "kicker": "Formación",
+      "points": [
+        {
+          "y": "5 años",
+          "t": "oblato en la abadía de Montecasino"
+        },
+        {
+          "y": "Nápoles",
+          "t": "estudia artes y conoce a Aristóteles"
+        }
+      ],
+      "small": "en la universidad fundada por Federico II"
+    },
+    {
+      "at": "1.4",
+      "type": "chain",
+      "nodes": [
+        {
+          "h": "1244",
+          "small": "entra en los dominicos"
+        },
+        {
+          "h": "Retenido",
+          "small": "cerca de un año, por sus hermanos"
+        },
+        {
+          "h": "Liberado",
+          "small": "sigue a Alberto Magno"
+        }
+      ],
+      "small": "a París y a Colonia"
+    },
+    {
+      "at": "2.1",
+      "type": "timeline",
+      "kicker": "Una vida de maestro",
+      "points": [
+        {
+          "y": "1252–1256",
+          "t": "bachiller en París: comenta las Sentencias"
+        },
+        {
+          "y": "1256",
+          "t": "maestro"
+        },
+        {
+          "y": "Italia",
+          "t": "enseña en varias ciudades"
+        },
+        {
+          "y": "1268–1272",
+          "t": "de nuevo en París"
+        },
+        {
+          "y": "Nápoles",
+          "t": "enseña también allí"
+        }
+      ]
+    },
+    {
+      "at": "2.3",
+      "type": "chips",
+      "kicker": "Sus obras",
+      "items": [
+        "<i>Suma contra los gentiles</i>",
+        "<i>Suma Teológica</i>",
+        "cuestiones disputadas",
+        "comentarios a Aristóteles"
+      ],
+      "hl": [
+        1
+      ]
+    },
+    {
+      "at": "2.4",
+      "type": "big",
+      "kicker": "7 de marzo de 1274 · abadía de Fossanova",
+      "h": "Muere camino del concilio de Lyon",
+      "small": "con menos de cincuenta años · canonizado en 1323"
+    },
+    {
+      "at": "3.1",
+      "type": "mega",
+      "kicker": "Obra de juventud · París, 1252–1256",
+      "word": "ente · esencia",
+      "h2": "el opúsculo <i>El ente y la esencia</i>",
+      "small": "escrito para sus hermanos de orden"
+    },
+    {
+      "at": "3.2",
+      "type": "sage",
+      "id": "aristoteles",
+      "quote": "Un pequeño error en el principio se hace grande al final.",
+      "tag": "la frase con que empieza el opúsculo"
+    },
+    {
+      "at": "3.3",
+      "type": "sage",
+      "id": "avicena",
+      "quote": "El ente y la esencia son lo primero que concibe el intelecto.",
+      "tag": "citado por Tomás"
+    },
+    {
+      "at": "3.4",
+      "type": "list",
+      "kicker": "Por eso conviene aclarar",
+      "items": [
+        "qué significan esos nombres",
+        "cómo se encuentran en las distintas cosas",
+        "cómo se relacionan con género, especie y diferencia"
+      ]
+    },
+    {
+      "at": "4.1",
+      "type": "list",
+      "kicker": "Dos sentidos de «ente», siguiendo a Aristóteles",
+      "items": [
+        "<b>1</b> · lo que existe: se divide en las diez categorías",
+        "<b>2</b> · la verdad de una proposición: «la ceguera <em>es</em>»"
+      ]
+    },
+    {
+      "at": "4.4",
+      "type": "term",
+      "kicker": "Tomada del primer sentido",
+      "term": "esencia",
+      "def": "lo que significa la definición: aquello por lo que una cosa es lo que es · también quididad, forma o naturaleza"
+    },
+    {
+      "at": "5.1",
+      "type": "eq",
+      "kicker": "En las sustancias compuestas",
+      "terms": [
+        {
+          "gr": "materia"
+        },
+        {
+          "gr": "forma"
+        }
+      ],
+      "result": {
+        "gr": "esencia",
+        "me": "no solo el alma"
+      }
+    },
+    {
+      "at": "5.2",
+      "type": "vs",
+      "kicker": "En la definición entra…",
+      "no": {
+        "h": "esta materia",
+        "d": "la concreta"
+      },
+      "yes": {
+        "h": "la materia común",
+        "d": "la de todos"
+      }
+    },
+    {
+      "at": "5.3",
+      "type": "sage",
+      "id": "socrates",
+      "h2": "este individuo, por estos huesos y esta carne",
+      "tag": "materia señalada: el principio de individuación"
+    },
+    {
+      "at": "6.1",
+      "type": "pills",
+      "kicker": "La naturaleza en sí misma, siguiendo a Avicena",
+      "strike": [
+        "una",
+        "muchas",
+        "universal",
+        "singular"
+      ],
+      "h2": "considerada <em>absolutamente</em>, no es nada de esto",
+      "pills": [
+        "la naturaleza humana"
+      ]
+    },
+    {
+      "at": "6.3",
+      "type": "compare",
+      "kicker": "Existe de dos modos",
+      "a": {
+        "h": "EN LOS INDIVIDUOS",
+        "small": "singular"
+      },
+      "b": {
+        "h": "EN EL INTELECTO",
+        "small": "universal"
+      },
+      "arrow": "abstracción"
+    },
+    {
+      "at": "6.4",
+      "type": "mega",
+      "kicker": "Ante el problema de los universales",
+      "word": "realismo",
+      "h2": "moderado",
+      "small": "la respuesta tomista"
+    },
+    {
+      "at": "7.1",
+      "type": "big",
+      "kicker": "Capítulo cuarto · el argumento central",
+      "h": "Lo que no es de la esencia le viene de fuera"
+    },
+    {
+      "at": "7.3",
+      "type": "words",
+      "kicker": "Puedo entender qué es…",
+      "items": [
+        "un hombre",
+        "un ave fénix"
+      ],
+      "small": "…e ignorar si existe en la realidad"
+    },
+    {
+      "at": "7.4",
+      "type": "thesis",
+      "left": "esencia",
+      "op": "≠",
+      "right": "ser",
+      "small": "salvo en una cosa cuya esencia sea su mismo ser:<br>solo podría ser una y primera"
+    },
+    {
+      "at": "7.6",
+      "type": "chain",
+      "nodes": [
+        {
+          "h": "Todo lo demás",
+          "small": "tiene el ser recibido"
+        },
+        {
+          "h": "Dios",
+          "small": "aquello que es solo ser"
+        }
+      ],
+      "arrows": [
+        "causado por →"
+      ]
+    },
+    {
+      "at": "8.1",
+      "type": "eq",
+      "kicker": "Incluso los ángeles, que no tienen materia",
+      "terms": [
+        {
+          "gr": "esencia",
+          "me": "potencia"
+        },
+        {
+          "gr": "ser",
+          "me": "acto"
+        }
+      ]
+    },
+    {
+      "at": "8.2",
+      "type": "vs",
+      "kicker": "Tomás se separa de otros maestros",
+      "no": {
+        "h": "Materia en los espíritus",
+        "d": "para distinguirlos de Dios"
+      },
+      "yes": {
+        "h": "Esencia y ser",
+        "d": "potencia y acto"
+      },
+      "soft": true
+    },
+    {
+      "at": "8.3",
+      "type": "list",
+      "kicker": "Un matiz honesto: los especialistas discuten",
+      "items": [
+        "¿basta entender una esencia sin saber si existe?",
+        "¿o la distinción real se establece solo con la unicidad de Dios?"
+      ]
+    }
+  ]
+}

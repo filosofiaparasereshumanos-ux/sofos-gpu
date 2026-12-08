@@ -71,7 +71,7 @@ Ficha de la lección (frases numeradas con su duración, glosario, pensadores e 
    21 Persia · 22 Librepensadores · 23 Fe · 24 Pensadoras · 25 Justicia · 26 Místicos · 27 Mente ·
    28 Tierra · 29 Números · 30 Belleza · 31 Pueblos · 32 Cuidados · 33 Sofistas · 34 Cosmos ·
    35 Biblia · 36 Corán · 37 Laberinto de la mente · 38 Decisiones · 39 Árbol de la filosofía ·
-   40 Cinco vías.
+   (no hay e-40).
 6. Tono: el curso es realista (Aristóteles, Tomás de Aquino). Cuando la lección hace la lectura
    realista, darle una escena propia.
 7. Al terminar: `node tools/hyperframes/gen.mjs sN-KK` sin errores y revisar los avisos ⚠.
