@@ -343,7 +343,7 @@
    "kicker": "The famous pessimism",
    "no": {
     "h": "A bad mood",
-    "d": "not a matter of temperament"
+    "d": ""
    },
    "yes": {
     "h": "A metaphysical consequence",
@@ -816,7 +816,7 @@
    "kicker": "On Abraham · I-II, q. 100, a. 8, ad 3",
    "no": {
     "h": "Suspension of the ethical",
-    "d": "there is none"
+    "d": ""
    },
    "yes": {
     "h": "A higher order",
@@ -844,11 +844,11 @@
    "type": "compare",
    "a": {
     "h": "Understand",
-    "small": "the world, first"
+    "small": ""
    },
    "b": {
     "h": "Transform",
-    "small": "the world, well"
+    "small": ""
    },
    "arrow": "before"
   }
