@@ -60,6 +60,8 @@ console.log(`cartas.html (duelo de cartas): ${(c.full.length / 1024).toFixed(0)}
   const ok = Object.entries(g.amp).filter(([id, X]) => X.prof.every((_, j) => existsSync(join(here, AU, id + '-' + (j + 1) + '.mp3')))).map(([id]) => id).sort();
   const v = createHash('sha1').update(src).digest('hex').slice(0, 8);
   let out = '// generado por build.mjs: no editar\nACADEMIA.ampAudio = ' + JSON.stringify(ok) + ';\nACADEMIA.ampV = ' + JSON.stringify(v) + ';\n';
+  // versión de los videos HyperFrames (academia/video): cambia si cambia cualquier composición
+  { const VD = join(here, 'academia/video'); if (existsSync(VD)) { const h = createHash('sha1'); readdirSync(VD).filter((f) => /\.(html|json)$/.test(f)).sort().forEach((f) => h.update(f).update(readFileSync(join(VD, f)))); out += 'ACADEMIA.videoV = ' + JSON.stringify(h.digest('hex').slice(0, 8)) + ';\n'; } }
   if (EN) {
     const A = {}; const base = ['09a-academia-datos.js', ...[2, 3, 4, 5, 6, 7, 8].map((n) => '09a-academia-s' + n + '.js')];
     new Function('ACADEMIA', base.map((f) => read('src/' + f).replace(/^const ACADEMIA\s*=/m, 'ACADEMIA =')).join('\n'))(A);
