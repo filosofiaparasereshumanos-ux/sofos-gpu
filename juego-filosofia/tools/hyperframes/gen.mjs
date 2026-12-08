@@ -214,7 +214,7 @@ export function comparar(G0, G1, key) {
     if (typeof x === 'string' || typeof x !== 'object' || x === null) {
       const leaf = path.split('.').pop();
       if (FIJOS.has(leaf) && typeof x !== 'object') { if (x !== y) out.push(`${path}: «${y}» debería ser «${x}»`); return; }
-      if (typeof x === 'string') { if (typeof y !== 'string' || (!y.trim() && x.trim())) out.push(`${path}: falta el texto`); else if (y === x && /[¿¡]|\b(que|los|las|del|una|por|para|como|pero|es|son)\b/.test(y)) out.push(`${path}: parece sin traducir «${y.slice(0, 40)}»`); }
+      if (typeof x === 'string') { if (typeof y !== 'string' || (!y.trim() && x.trim())) out.push(`${path}: falta el texto`); else if (y === x && /[¿¡]|(^|\s)(que|los|del|una|por|para|como|pero)(\s|$)/.test(y)) out.push(`${path}: parece sin traducir «${y.slice(0, 40)}»`); }
       return;
     }
     if (Array.isArray(x)) { if (!Array.isArray(y) || y.length !== x.length) { out.push(`${path}: ${x.length} elementos y la traducción tiene ${Array.isArray(y) ? y.length : 0}`); return; } x.forEach((v, i) => walk(v, y[i], path + '.' + i)); return; }
