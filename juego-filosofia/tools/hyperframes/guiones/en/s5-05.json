@@ -1,0 +1,336 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s5-05.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "e-23.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "e-34.jpg",
+   "move": "up"
+  },
+  {
+   "at": "4.1",
+   "img": "academia/sem-5.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-28.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.1",
+   "img": "e-3.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.3",
+   "img": "e-34.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "academia/s5-05.jpg",
+   "move": "out"
+  },
+  {
+   "at": "7.4",
+   "img": "esc-agustin.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.1",
+   "img": "e-26.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.4",
+   "img": "esc-maimonides.jpg",
+   "move": "l"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "<i>Summa Theologiae</i> · 1265–1273",
+   "h": "A work for beginners",
+   "small": "left unfinished"
+  },
+  {
+   "at": "1.2",
+   "type": "list",
+   "kicker": "Does God exist? Three articles",
+   "items": [
+    "is it self-evident?",
+    "can it be demonstrated?",
+    "does God in fact exist?"
+   ]
+  },
+  {
+   "at": "1.3",
+   "type": "mega",
+   "kicker": "First part · question 2 · article 3",
+   "word": "five ways",
+   "h2": "the famous"
+  },
+  {
+   "at": "2.1",
+   "type": "vs",
+   "kicker": "“God exists”",
+   "no": {
+    "h": "Self-evident to us",
+    "d": "we do not know God’s essence"
+   },
+   "yes": {
+    "h": "Self-evident in itself",
+    "d": "in God essence is his being"
+   }
+  },
+  {
+   "at": "2.2",
+   "type": "chain",
+   "kicker": "Thomas does not accept this step",
+   "nodes": [
+    {
+     "h": "the concept",
+     "small": "that than which nothing greater can be thought"
+    },
+    {
+     "h": "its real existence"
+    }
+   ],
+   "arrows": [
+    "✕"
+   ]
+  },
+  {
+   "at": "2.3",
+   "type": "term",
+   "kicker": "But it can be demonstrated",
+   "term": "<i>quia</i> demonstration",
+   "def": "not from its cause, since it has none, but from its effects"
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "1st way · the most manifest",
+   "h": "Motion",
+   "small": "it is evident to the senses that some things are moved"
+  },
+  {
+   "at": "3.3",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "potency"
+    },
+    {
+     "h": "act"
+    }
+   ],
+   "arrows": [
+    "being moved →"
+   ],
+   "small": "nothing passes from potency to act by itself:<br>whatever is moved is moved by another"
+  },
+  {
+   "at": "3.4",
+   "type": "quote",
+   "src": "1st way",
+   "text": "One cannot go on to infinity… Therefore there is a first mover moved by nothing, and this everyone understands to be God.",
+   "tag": "first mover"
+  },
+  {
+   "at": "3.6",
+   "type": "big",
+   "kicker": "2nd way · efficient causes",
+   "h": "The same reasoning",
+   "small": "pay attention to a decisive detail…"
+  },
+  {
+   "at": "4.2",
+   "type": "chain",
+   "kicker": "A series of present dependence",
+   "nodes": [
+    {
+     "h": "the hand"
+    },
+    {
+     "h": "the stick"
+    },
+    {
+     "h": "the stone"
+    }
+   ],
+   "arrows": [
+    "moves →",
+    "moves →"
+   ],
+   "small": "not a chain reaching backward in time"
+  },
+  {
+   "at": "4.3",
+   "type": "checks",
+   "h2": "Did the world have a beginning?",
+   "items": [
+    "reason cannot demonstrate it",
+    "Thomas held it by faith",
+    "the ways hold even in an eternal world"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "compare",
+   "kicker": "3rd way",
+   "a": {
+    "h": "POSSIBLE",
+    "small": "comes to be and passes away: can be and not be"
+   },
+   "b": {
+    "h": "NECESSARY"
+   },
+   "sym": true
+  },
+  {
+   "at": "5.3",
+   "type": "list",
+   "kicker": "The reasoning",
+   "items": [
+    "if all could fail to be, once nothing would have been",
+    "and there would be nothing now either",
+    "so there must be something necessary",
+    "no infinite regress: something necessary of itself"
+   ]
+  },
+  {
+   "at": "5.5",
+   "type": "big",
+   "kicker": "The most debated step of the five ways",
+   "h": "From “can fail to be” to “at some time nothing was”",
+   "small": "critics and defenders read it in very different ways"
+  },
+  {
+   "at": "6.1",
+   "type": "steps",
+   "src": "4th way · degrees",
+   "small": "things more and less good, true, or noble…",
+   "items": [
+    "less",
+    "more",
+    "a maximum, cause of the whole genus"
+   ]
+  },
+  {
+   "at": "6.2",
+   "type": "duo",
+   "a": "platon",
+   "b": "aristoteles",
+   "small": "a Platonic root · citing Aristotle",
+   "big": "4th way"
+  },
+  {
+   "at": "6.3",
+   "type": "chain",
+   "kicker": "5th way · the governance of the world",
+   "nodes": [
+    {
+     "h": "an end",
+     "small": "things without knowledge act for it"
+    },
+    {
+     "h": "not by chance",
+     "small": "always or nearly always the same"
+    },
+    {
+     "h": "the archer",
+     "small": "someone intelligent directs them"
+    }
+   ]
+  },
+  {
+   "at": "7.1",
+   "type": "list",
+   "kicker": "Each way concludes in…",
+   "items": [
+    "a first mover",
+    "a first cause",
+    "a necessary being",
+    "a maximum",
+    "an ordering intelligence"
+   ]
+  },
+  {
+   "at": "7.2",
+   "type": "chips",
+   "kicker": "Identifying it with the God of faith requires more questions",
+   "items": [
+    "simplicity",
+    "perfection",
+    "goodness",
+    "infinity",
+    "immutability",
+    "eternity",
+    "unity"
+   ]
+  },
+  {
+   "at": "7.3",
+   "type": "pills",
+   "kicker": "Two objections at the start of the article",
+   "pills": [
+    "the <b>evil</b> in the world",
+    "<b>nature</b> seems to suffice for itself"
+   ]
+  },
+  {
+   "at": "7.4",
+   "type": "sage",
+   "id": "agustin",
+   "quote": "God would allow no evil if he were not so powerful and good that he could bring good even out of evil.",
+   "tag": "Thomas’s answer to evil"
+  },
+  {
+   "at": "8.1",
+   "type": "big",
+   "kicker": "What can we say about God?",
+   "h": "Rather what he is not",
+   "small": "we cannot know what God is"
+  },
+  {
+   "at": "8.3",
+   "type": "steps",
+   "src": "Following Dionysius · three paths",
+   "items": [
+    "affirming the perfections of creatures",
+    "denying of God every limit",
+    "affirming them in an eminent way"
+   ]
+  },
+  {
+   "at": "8.4",
+   "type": "vs",
+   "kicker": "The divine names: good, wise…",
+   "no": {
+    "h": "Merely negatively",
+    "d": "Maimonides"
+   },
+   "yes": {
+    "h": "Properly",
+    "d": "though our way of signifying them is imperfect"
+   }
+  }
+ ]
+}

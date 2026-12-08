@@ -1,0 +1,765 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-23.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-6.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.6",
+   "img": "esc-arendt.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.1",
+   "img": "academia/sem-8.jpg",
+   "move": "out"
+  },
+  {
+   "at": "3.5",
+   "img": "e-38.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "e-34.jpg",
+   "move": "up"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-heidegger.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.7",
+   "img": "esc-tomas.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "e-1.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "e-31.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.6",
+   "img": "esc-kant.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "academia/s8-04.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.6",
+   "img": "esc-descartes.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.1",
+   "img": "obras/ronda-noche.jpg",
+   "move": "up"
+  },
+  {
+   "at": "10.1",
+   "img": "obras/grito.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.7",
+   "img": "e-2.jpg",
+   "move": "out"
+  },
+  {
+   "at": "11.3",
+   "img": "esc-tolstoi.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.1",
+   "img": "e-37.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.6",
+   "img": "esc-sartre.jpg",
+   "move": "up"
+  },
+  {
+   "at": "13.1",
+   "img": "e-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.6",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "chain",
+   "kicker": "Messkirch, 1889",
+   "nodes": [
+    {
+     "h": "Swabia",
+     "small": "a Catholic town"
+    },
+    {
+     "h": "his father",
+     "small": "cooper and sexton"
+    },
+    {
+     "h": "scholarships",
+     "small": "from the Church, to become a priest"
+    }
+   ]
+  },
+  {
+   "at": "1.3",
+   "type": "big",
+   "kicker": "1907 · a gift from Conrad Gröber",
+   "h": "On the Several Senses<br>of Being in Aristotle",
+   "small": "Franz Brentano’s dissertation, from 1862: Heidegger was eighteen"
+  },
+  {
+   "at": "1.4",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "If being is said in many ways, what is the basic sense that unites them?",
+   "tag": "the question that would stay with Heidegger all his life"
+  },
+  {
+   "at": "1.5",
+   "type": "chips",
+   "kicker": "<i>Being and Time</i> converses with",
+   "items": [
+    "Plato",
+    "Aristotle",
+    "Augustine",
+    "Thomas",
+    "Kant"
+   ],
+   "small": "a work under copyright: we will read it as a guided summary"
+  },
+  {
+   "at": "2.1",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Jesuits, 1909",
+    "d": "he leaves after a few weeks: heart trouble"
+   },
+   "yes": {
+    "h": "Freiburg",
+    "d": "theology, then philosophy"
+   }
+  },
+  {
+   "at": "2.3",
+   "type": "timeline",
+   "kicker": "Academic training",
+   "points": [
+    {
+     "y": "1913",
+     "t": "dissertation"
+    },
+    {
+     "y": "1915",
+     "t": "habilitation"
+    }
+   ],
+   "small": "against psychologism · a speculative grammar attributed to Duns Scotus · reading Husserl"
+  },
+  {
+   "at": "2.5",
+   "type": "vs",
+   "kicker": "1917: he marries Elfride Petri, a Protestant",
+   "no": {
+    "h": "The “system of Catholicism”",
+    "d": "unacceptable, he writes in 1919"
+   },
+   "yes": {
+    "h": "Christian faith and metaphysics",
+    "d": "these he does not reject"
+   }
+  },
+  {
+   "at": "2.6",
+   "type": "chips",
+   "kicker": "Marburg, 1923 · Aristotle and the <i>Sophist</i>",
+   "items": [
+    "Hannah Arendt",
+    "Hans-Georg Gadamer",
+    "Karl Löwith",
+    "Hans Jonas"
+   ],
+   "small": "“a hidden king of thought”, the students said"
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "1927, partly in a hurry",
+   "h": "<i>Being and Time</i>",
+   "small": "he needed a major publication to secure his chair"
+  },
+  {
+   "at": "3.2",
+   "type": "sage",
+   "id": "platon",
+   "h2": "<i>Sophist</i>: they used to think they understood the word “being”; now they are at a loss",
+   "tag": "we do not even feel that perplexity"
+  },
+  {
+   "at": "3.5",
+   "type": "eq",
+   "kicker": "The structure of the question",
+   "terms": [
+    {
+     "gr": "being",
+     "me": "what it asks about"
+    },
+    {
+     "gr": "beings",
+     "me": "what it interrogates"
+    }
+   ],
+   "result": {
+    "gr": "the meaning",
+    "me": "what it wants to find out"
+   }
+  },
+  {
+   "at": "3.8",
+   "type": "vs",
+   "no": {
+    "h": "Vicious circle",
+    "d": "must we already understand being to ask about it?"
+   },
+   "yes": {
+    "h": "Starting point",
+    "d": "a prior, vague, average understanding to be clarified"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The ontological difference",
+   "a": {
+    "h": "das Sein",
+    "small": "being: not one more being, not even the greatest"
+   },
+   "b": {
+    "h": "das Seiende",
+    "small": "a being: this table, a number, a person"
+   }
+  },
+  {
+   "at": "4.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Ontic",
+    "small": "beings and their properties: the sciences"
+   },
+   "b": {
+    "h": "Ontological",
+    "small": "the question about the being of those beings"
+   }
+  },
+  {
+   "at": "4.6",
+   "type": "list",
+   "kicker": "A biologist describes a whole organism, but…",
+   "items": [
+    "what does it mean for it to be?",
+    "how does its being differ from a stone’s?",
+    "or from a number’s?"
+   ]
+  },
+  {
+   "at": "4.7",
+   "type": "big",
+   "kicker": "An understanding of being they do not examine",
+   "h": "Crises of foundations,<br>ontological crises",
+   "small": "in physics, in mathematics, or in theology"
+  },
+  {
+   "at": "5.1",
+   "type": "mega",
+   "kicker": "Which being to interrogate? The one who asks",
+   "word": "Dasein",
+   "h2": "being there",
+   "small": "an ordinary word for “existence”, in its literal sense"
+  },
+  {
+   "at": "5.4",
+   "type": "list",
+   "kicker": "A threefold priority",
+   "items": [
+    "it understands itself in its being",
+    "it understands the being of other beings",
+    "its own being is at stake"
+   ]
+  },
+  {
+   "at": "5.5",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "The stone",
+    "d": "is simply there"
+   },
+   "yes": {
+    "h": "Existenz",
+    "d": "its being is always mine"
+   }
+  },
+  {
+   "at": "5.7",
+   "type": "duo",
+   "a": "aristoteles",
+   "b": "tomas",
+   "small": "§ 4 · the soul is, in a certain way, all beings:",
+   "big": "that is why the true and the good are properties of every being"
+  },
+  {
+   "at": "6.1",
+   "type": "eq",
+   "kicker": "Phenomenology, in his own way",
+   "terms": [
+    {
+     "gr": "φαινόμενον",
+     "tr": "phainómenon",
+     "me": "what shows itself from itself"
+    },
+    {
+     "gr": "λόγος",
+     "tr": "lógos",
+     "me": "letting be seen"
+    }
+   ],
+   "result": {
+    "gr": "phenomenology",
+    "me": "letting what shows itself be seen as it shows itself"
+   }
+  },
+  {
+   "at": "6.4",
+   "type": "big",
+   "h": "What most needs to be shown<br>is what does not show itself",
+   "small": "the being of beings"
+  },
+  {
+   "at": "6.5",
+   "type": "compare",
+   "kicker": "§ 44 · truth",
+   "a": {
+    "h": "Alétheia",
+    "small": "unconcealment: beings uncovered"
+   },
+   "b": {
+    "h": "Agreement",
+    "small": "intellect and thing: the classical definition"
+   },
+   "arrow": "would derive from"
+  },
+  {
+   "at": "6.8",
+   "type": "pills",
+   "kicker": "A disputed thesis",
+   "pills": [
+    "the etymology, by philologists",
+    "the order, by the realist"
+   ]
+  },
+  {
+   "at": "7.1",
+   "type": "mega",
+   "kicker": "The basic structure",
+   "word": "In-der-Welt-sein",
+   "h2": "being-in-the-world: a single structure, with distinct moments"
+  },
+  {
+   "at": "7.3",
+   "type": "vs",
+   "no": {
+    "h": "Water in a glass",
+    "d": "being inside"
+   },
+   "yes": {
+    "h": "Dwelling",
+    "d": "being familiar with: the old sense of “in”"
+   }
+  },
+  {
+   "at": "7.5",
+   "type": "big",
+   "h": "Always already<br>among things",
+   "small": "Dasein is not a sealed-off subject who then builds bridges to objects"
+  },
+  {
+   "at": "7.6",
+   "type": "duo",
+   "a": "kant",
+   "b": "heidegger",
+   "small": "Kant: it is a scandal that no proof of the external world has been found.",
+   "big": "The scandal is that people keep looking for one"
+  },
+  {
+   "at": "7.8",
+   "type": "checks",
+   "h2": "Here he agrees with the realist",
+   "items": [
+    "nobody starts out inside his own mind",
+    "we all start out in the world"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "chain",
+   "kicker": "Das Zeug · each piece of equipment refers to others",
+   "nodes": [
+    {
+     "h": "hammer"
+    },
+    {
+     "h": "nails"
+    },
+    {
+     "h": "wood"
+    },
+    {
+     "h": "workshop"
+    }
+   ],
+   "small": "and the customer waiting for the furniture: a web of references, a world"
+  },
+  {
+   "at": "8.3",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Vorhandenheit",
+    "d": "broken or missing: a thing present before me, with properties"
+   },
+   "yes": {
+    "h": "Zuhandenheit",
+    "d": "ready-to-hand: when it works, it almost disappears"
+   }
+  },
+  {
+   "at": "8.6",
+   "type": "sage",
+   "id": "descartes",
+   "h2": "The world as pure extension, <i>res extensa</i>: only what is merely present",
+   "tag": "for Heidegger, the theoretical attitude is born of an interruption"
+  },
+  {
+   "at": "9.1",
+   "type": "mega",
+   "word": "Mitsein",
+   "h2": "being-with others",
+   "small": "the one who made the tool, the customer, the neighbor"
+  },
+  {
+   "at": "9.3",
+   "type": "pills",
+   "kicker": "Das Man · the they",
+   "h2": "One does what one does",
+   "pills": [
+    "thinks what one thinks",
+    "reads what one reads",
+    "levels everything down",
+    "relieves the burden of deciding"
+   ]
+  },
+  {
+   "at": "9.5",
+   "type": "list",
+   "kicker": "Verfallen · three modes of falling",
+   "items": [
+    "idle talk: repeating without going to the things",
+    "curiosity: the new, only to move on to the next",
+    "ambiguity: no longer knowing what has been understood"
+   ]
+  },
+  {
+   "at": "9.6",
+   "type": "sage",
+   "id": "agustin",
+   "h2": "We use the verb “to see” for all the senses",
+   "tag": "see how it sounds, see how it smells, see how hard it is"
+  },
+  {
+   "at": "10.1",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Die Angst",
+   "no": {
+    "h": "Fear",
+    "d": "always of something definite"
+   },
+   "yes": {
+    "h": "Anxiety",
+    "d": "no object in the world"
+   }
+  },
+  {
+   "at": "10.3",
+   "type": "mega",
+   "word": "unheimlich",
+   "h2": "not being at home: the whole world loses its significance",
+   "small": "in a footnote, his debt to Kierkegaard"
+  },
+  {
+   "at": "10.5",
+   "type": "term",
+   "kicker": "Thrown, without choosing it, and responsible",
+   "term": "Sorge",
+   "def": "care: being already in the world, running ahead of itself, busy with things and concerned for others"
+  },
+  {
+   "at": "10.7",
+   "type": "big",
+   "kicker": "A Latin fable by Hyginus",
+   "h": "Care shaped<br>man out of clay",
+   "small": "and so she possesses him as long as he lives"
+  },
+  {
+   "at": "11.1",
+   "type": "list",
+   "kicker": "Being-toward-death",
+   "h2": "My death is the possibility…",
+   "items": [
+    "ownmost: no one can die for me",
+    "non-relational: my relations are cut off",
+    "certain, though indefinite",
+    "not to be outstripped"
+   ]
+  },
+  {
+   "at": "11.3",
+   "type": "sage",
+   "id": "tolstoi",
+   "h2": "<i>The Death of Ivan Ilyich</i>: Caius is a man, men are mortal… but not me",
+   "tag": "the they evades it: people die, but not me, not yet"
+  },
+  {
+   "at": "11.5",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Eigentlichkeit",
+    "small": "running ahead toward death: existence as a finite whole"
+   },
+   "b": {
+    "h": "Entschlossenheit",
+    "small": "the call of conscience: resoluteness"
+   }
+  },
+  {
+   "at": "12.1",
+   "type": "steps",
+   "src": "Temporality · three ecstases",
+   "items": [
+    "future: running ahead",
+    "having-been: taking up what it already is",
+    "present: dealing with things"
+   ],
+   "small": "each a standing outside of oneself · hence historicity"
+  },
+  {
+   "at": "12.5",
+   "type": "compare",
+   "a": {
+    "h": "Being and Time",
+    "small": "1927"
+   },
+   "b": {
+    "h": "Time and Being",
+    "small": "the announced third division"
+   },
+   "arrow": "never appeared",
+   "small": "the language of metaphysics had failed him, he later declared"
+  },
+  {
+   "at": "12.6",
+   "type": "chips",
+   "kicker": "An immense reception",
+   "items": [
+    "Gadamer · hermeneutics",
+    "Sartre · existence",
+    "Levinas · the face of the other"
+   ]
+  },
+  {
+   "at": "12.8",
+   "type": "words",
+   "kicker": "And critics",
+   "items": [
+    "Carnap, 1931: a pseudo-statement about nothingness",
+    "Adorno: a jargon of authenticity"
+   ]
+  },
+  {
+   "at": "13.1",
+   "type": "chips",
+   "kicker": "A serious Catholic reception",
+   "items": [
+    "Karl Rahner",
+    "Johannes Lotz",
+    "Max Müller"
+   ],
+   "small": "thinking Thomas Aquinas in Heidegger’s language"
+  },
+  {
+   "at": "13.3",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Forgetting being",
+    "d": "the charge"
+   },
+   "yes": {
+    "h": "It does not apply to Thomas",
+    "d": "Cornelio Fabro, Étienne Gilson"
+   }
+  },
+  {
+   "at": "13.4",
+   "type": "sage",
+   "id": "arendt",
+   "h2": "With Löwith and Jonas: Jewish students who had to flee",
+   "tag": "Heidegger under Nazism: in depth next week"
+  },
+  {
+   "at": "13.6",
+   "type": "big",
+   "kicker": "Löwith’s objection",
+   "h": "An empty resoluteness,<br>no defense against the worst",
+   "small": "not enough to refute a book, but it obliges us to read it with our eyes open"
+  },
+  {
+   "at": "14.1",
+   "type": "checks",
+   "h2": "Realist assessment: Heidegger is right",
+   "items": [
+    "the question of being is the most radical",
+    "it is not answered with a definition: being is not a genus"
+   ]
+  },
+  {
+   "at": "14.3",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "Being is not a genus, and it is said in many ways",
+   "tag": "but in relation to one: substance"
+  },
+  {
+   "at": "14.4",
+   "type": "vs",
+   "kicker": "Against Descartes, he is right",
+   "no": {
+    "h": "A sealed-off thinking thing",
+    "d": "that has to prove the world"
+   },
+   "yes": {
+    "h": "Among things, with others",
+    "d": "and an analysis of the they of remarkable moral lucidity"
+   }
+  },
+  {
+   "at": "14.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Forgetting? Thomas distinguishes with complete clarity",
+   "a": {
+    "h": "A being",
+    "small": "that which is"
+   },
+   "b": {
+    "h": "Being",
+    "small": "the act by which it is"
+   }
+  },
+  {
+   "at": "14.8",
+   "type": "quote",
+   "src": "Thomas · <i>De potentia</i> q. 7, a. 2, ad 9",
+   "text": "The actuality of all acts, and therefore the perfection of all perfections.",
+   "tag": "thus he defines being"
+  },
+  {
+   "at": "15.1",
+   "type": "quote",
+   "src": "Aristotle · <i>Metaphysics</i> IX, 10, 1051b6-9",
+   "text": "You are not pale because we truly think you are, but because you are pale, we speak the truth in saying so.",
+   "tag": "Thomas: truth is grounded in the being of the thing"
+  },
+  {
+   "at": "15.3",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "agreement",
+   "op": "≠",
+   "right": "derivative",
+   "small": "the intellect receives the unconcealment that comes from things"
+  },
+  {
+   "at": "15.4",
+   "type": "big",
+   "kicker": "<i>Nicomachean Ethics</i> X, 7",
+   "h": "Contemplating the truth,<br>the highest and happiest activity",
+   "small": "the theoretical attitude is no deficient mode of dealing with things"
+  },
+  {
+   "at": "15.5",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "A Dasein without a nature",
+    "d": "a freedom without roots"
+   },
+   "yes": {
+    "h": "Rooted freedom",
+    "d": "in a nature received"
+   }
+  },
+  {
+   "at": "15.6",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "Death is not the ownmost possibility: every intelligent being desires to exist forever",
+   "tag": "this desire cannot be in vain · the spiritual soul does not die with the body (I, q. 75, a. 6)"
+  }
+ ],
+ "fin": "Now, let’s read the opening sections of Being and Time with Plato’s Sophist alongside."
+}

@@ -618,7 +618,7 @@
    "kicker": "Space and time",
    "no": {
     "h": "Properties of things",
-    "d": "in things themselves"
+    "d": ""
    },
    "yes": {
     "h": "Forms of sensibility",
@@ -631,11 +631,11 @@
    "kicker": "Letter to Marcus Herz",
    "a": {
     "h": "Object",
-    "small": "acts on us"
+    "small": ""
    },
    "b": {
     "h": "Representation",
-    "small": "its effect"
+    "small": ""
    },
    "arrow": "effect",
    "small": "if it were only its effect, the agreement would be understandable"
@@ -645,11 +645,11 @@
    "type": "compare",
    "a": {
     "h": "Representation",
-    "small": "like the divine intellect"
+    "small": ""
    },
    "b": {
     "h": "Object",
-    "small": "made by being thought"
+    "small": ""
    },
    "arrow": "produces",
    "small": "as the divine intellect produces things by thinking them"
@@ -688,7 +688,7 @@
    "type": "vs",
    "no": {
     "h": "Receiving nothing",
-    "d": "is not maturity"
+    "d": ""
    },
    "yes": {
     "h": "Mature reason",

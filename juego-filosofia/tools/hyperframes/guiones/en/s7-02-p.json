@@ -424,11 +424,11 @@
    "kicker": "Molyneux’s problem",
    "a": {
     "h": "A cube…",
-    "small": "known by touch"
+    "small": ""
    },
    "b": {
     "h": "…or a sphere?",
-    "small": "now seen for the first time"
+    "small": ""
    },
    "small": "a man born blind recovers his sight: could he tell them apart just by looking? Locke: no"
   },
@@ -549,11 +549,11 @@
    "kicker": "Not a skeptic",
    "a": {
     "h": "Mind",
-    "small": "this bank"
+    "small": ""
    },
    "b": {
     "h": "World",
-    "small": "the other bank"
+    "small": ""
    },
    "arrow": "a bridge over the idea",
    "small": "a realist who placed an intermediary and then tries to cross it"
