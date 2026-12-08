@@ -637,11 +637,11 @@
    "type": "compare",
    "a": {
     "h": "Perfect virtue all at once",
-    "small": "demanded by law"
+    "small": ""
    },
    "b": {
     "h": "Worse evils",
-    "small": "unable to fulfill it"
+    "small": ""
    },
    "arrow": "the imperfect",
    "small": "like new wine bursting old wineskins"
@@ -754,7 +754,7 @@
    "type": "vs",
    "no": {
     "h": "A closed catalog",
-    "d": "fixed once and for all"
+    "d": ""
    },
    "yes": {
     "h": "A living reason",

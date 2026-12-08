@@ -206,7 +206,7 @@
    "soft": true,
    "no": {
     "h": "Thomas",
-    "d": "not his main opponent"
+    "d": ""
    },
    "yes": {
     "h": "Henry of Ghent",
@@ -277,11 +277,11 @@
    "sym": true,
    "a": {
     "h": "Finite",
-    "small": "being"
+    "small": ""
    },
    "b": {
     "h": "Infinite",
-    "small": "being"
+    "small": ""
    },
    "small": "being encompasses both: a richer doctrine of the transcendentals"
   },
@@ -397,7 +397,7 @@
    "kicker": "A modal starting point",
    "no": {
     "h": "Something moves",
-    "d": "the usual starting point"
+    "d": ""
    },
    "yes": {
     "h": "Something is producible",
@@ -538,7 +538,7 @@
    "kicker": "At the same instant, the power to will the opposite",
    "no": {
     "h": "Being able to change later",
-    "d": "not only this"
+    "d": ""
    },
    "yes": {
     "h": "Not being determined now",

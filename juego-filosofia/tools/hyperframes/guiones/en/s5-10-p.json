@@ -129,11 +129,11 @@
    "sym": true,
    "a": {
     "h": "Academic",
-    "small": "until 1323"
+    "small": ""
    },
    "b": {
     "h": "Political",
-    "small": "after 1328"
+    "small": ""
    }
   },
   {
@@ -392,11 +392,11 @@
    "sym": true,
    "a": {
     "h": "Common",
-    "small": "the nature"
+    "small": ""
    },
    "b": {
     "h": "Singular",
-    "small": "the haecceity"
+    "small": ""
    },
    "small": "at once: contradictory"
   },
@@ -550,7 +550,7 @@
    "soft": true,
    "no": {
     "h": "Production",
-    "d": "a successive series"
+    "d": ""
    },
    "yes": {
     "h": "Conservation",
@@ -810,7 +810,7 @@
    "kicker": "Science is…",
    "no": {
     "h": "Only about signs",
-    "d": "not only this"
+    "d": ""
    },
    "yes": {
     "h": "About reality",

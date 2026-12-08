@@ -754,7 +754,7 @@
    "soft": true,
    "no": {
     "h": "His piety",
-    "d": "not in question"
+    "d": ""
    },
    "yes": {
     "h": "His theory of knowledge",
@@ -767,7 +767,7 @@
    "kicker": "The participated light is enough",
    "no": {
     "h": "Replacing reason",
-    "d": "not how God illuminates"
+    "d": ""
    },
    "yes": {
     "h": "Giving it its own light",
@@ -792,7 +792,7 @@
    "kicker": "On 1277, a calm judgment",
    "a": {
     "h": "Greek necessitarianism",
-    "small": "all things necessary"
+    "small": ""
    },
    "b": {
     "h": "God’s freedom",
