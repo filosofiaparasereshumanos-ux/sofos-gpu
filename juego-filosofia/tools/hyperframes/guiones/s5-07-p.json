@@ -1,0 +1,791 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "esc-b-suma.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "e-39.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.1",
+   "img": "e-38.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "e-30.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.8",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "obras/jardin-delicias.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "academia/s5-07.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.4",
+   "img": "cos-sol.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.1",
+   "img": "e-23.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.6",
+   "img": "e-1.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.4",
+   "img": "esc-agustin.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "academia/sem-5.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.6",
+   "img": "e-2.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.1",
+   "img": "e-25.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.6",
+   "img": "esc-tomas.jpg",
+   "move": "out"
+  },
+  {
+   "at": "10.1",
+   "img": "e-29.jpg",
+   "move": "l"
+  },
+  {
+   "at": "10.7",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "11.5",
+   "img": "e-31.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.1",
+   "img": "e-37.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.5",
+   "img": "e-32.jpg",
+   "move": "up"
+  },
+  {
+   "at": "13.1",
+   "img": "e-8.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.5",
+   "img": "esc-hume.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.3",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.4",
+   "img": "obras/creacion-adan.jpg",
+   "move": "zoom"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "timeline",
+   "kicker": "La segunda parte de la Suma",
+   "points": [
+    {
+     "y": "1269",
+     "t": "París"
+    },
+    {
+     "y": "1272",
+     "t": "fin de la redacción"
+    }
+   ],
+   "small": "segunda etapa como maestro, entre averroístas y maestros seculares"
+  },
+  {
+   "at": "1.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "I-II",
+    "small": "principios generales del obrar humano"
+   },
+   "b": {
+    "h": "II-II",
+    "small": "las virtudes, una por una"
+   },
+   "small": "juntas, más de trescientas cuestiones"
+  },
+  {
+   "at": "1.5",
+   "type": "compare",
+   "kicker": "Su lugar en el plan de la obra",
+   "a": {
+    "h": "Primera parte",
+    "small": "todo sale de Dios"
+   },
+   "b": {
+    "h": "Segunda parte",
+    "small": "la criatura racional regresa a él"
+   },
+   "arrow": "movimiento"
+  },
+  {
+   "at": "1.7",
+   "type": "eq",
+   "kicker": "Marie-Dominique Chenu",
+   "terms": [
+    {
+     "gr": "exitus",
+     "me": "salida"
+    },
+    {
+     "gr": "reditus",
+     "me": "regreso"
+    }
+   ],
+   "result": {
+    "gr": "la moral",
+    "me": "es ese regreso"
+   }
+  },
+  {
+   "at": "2.1",
+   "type": "big",
+   "kicker": "Prólogo de la I-II · el hombre, imagen de Dios",
+   "h": "Principio de<br>sus propias obras",
+   "small": "libre albedrío y dominio de sus actos: la ética comienza con la libertad"
+  },
+  {
+   "at": "2.4",
+   "type": "vs",
+   "kicker": "Cuestión primera · dos clases de acciones",
+   "no": {
+    "h": "<i>actus hominis</i>",
+    "d": "rascarse distraídamente, crecer"
+   },
+   "yes": {
+    "h": "<i>actus humani</i>",
+    "d": "de la voluntad deliberada: solo estos son morales"
+   }
+  },
+  {
+   "at": "2.7",
+   "type": "thesis",
+   "left": "bien",
+   "op": "=",
+   "right": "razón de fin",
+   "small": "todo acto humano se hace por un fin, porque la voluntad tiene por objeto el bien"
+  },
+  {
+   "at": "2.8",
+   "type": "list",
+   "kicker": "No se procede al infinito en los fines",
+   "h2": "Si no hubiera un fin último…",
+   "items": [
+    "nada se desearía",
+    "ninguna acción terminaría",
+    "el deseo quedaría siempre vacío"
+   ]
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "Artículo 7 · una distinción preciosa",
+   "h": "¿Tienen todos<br>el mismo fin último?"
+  },
+  {
+   "at": "3.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Coinciden",
+    "small": "en la razón de fin: la felicidad"
+   },
+   "b": {
+    "h": "Discrepan",
+    "small": "en dónde la ponen: riquezas, placer, poder"
+   }
+  },
+  {
+   "at": "3.5",
+   "type": "words",
+   "kicker": "Lo explica con el gusto",
+   "big": "lo dulce",
+   "items": [
+    "el dulzor del vino",
+    "el dulzor de la miel"
+   ],
+   "small": "lo mejor es lo que más agrada al gusto más sano"
+  },
+  {
+   "at": "3.8",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "El virtuoso es la regla y medida en lo moral",
+   "tag": "no inventa el bien: lo percibe sin deformación"
+  },
+  {
+   "at": "4.1",
+   "type": "vs",
+   "kicker": "Cuestión segunda · la revisión de los bienes",
+   "soft": true,
+   "no": {
+    "h": "Riquezas artificiales",
+    "d": "el dinero: solo sirve para otra cosa"
+   },
+   "yes": {
+    "h": "Riquezas naturales",
+    "d": "como el alimento"
+   }
+  },
+  {
+   "at": "4.3",
+   "type": "list",
+   "kicker": "Ninguno basta",
+   "items": [
+    "honores: más en quien honra",
+    "fama: frágil y a menudo falsa",
+    "poder: puede usarse para el mal",
+    "salud: la compartimos con los animales",
+    "placer: acompaña, no constituye",
+    "ciencia y virtud: participadas"
+   ]
+  },
+  {
+   "at": "4.4",
+   "type": "big",
+   "kicker": "Artículo 8 · el bien universal",
+   "h": "Solo Dios puede llenar<br>la voluntad humana",
+   "small": "toda criatura tiene una bondad participada"
+  },
+  {
+   "at": "5.1",
+   "type": "compare",
+   "kicker": "Cuestión tercera · en qué acto consiste",
+   "a": {
+    "h": "Intelecto",
+    "small": "la visión: lo esencial"
+   },
+   "b": {
+    "h": "Voluntad",
+    "small": "el gozo, su complemento"
+   },
+   "arrow": "sigue"
+  },
+  {
+   "at": "5.3",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Dominicos",
+    "d": "la felicidad, en la visión"
+   },
+   "yes": {
+    "h": "Escoto",
+    "d": "la felicidad, sobre todo en el amor"
+   }
+  },
+  {
+   "at": "5.4",
+   "type": "chain",
+   "kicker": "Un argumento hermoso",
+   "nodes": [
+    {
+     "h": "efecto"
+    },
+    {
+     "h": "deseo",
+     "small": "¿qué es la causa?"
+    },
+    {
+     "h": "causa"
+    }
+   ],
+   "arrows": [
+    "conocido",
+    "busca"
+   ]
+  },
+  {
+   "at": "5.6",
+   "type": "term",
+   "kicker": "Donde empieza la filosofía",
+   "term": "<i>thaumázein</i>",
+   "def": "la admiración: quien ve un eclipse no descansa hasta saber por qué ocurre"
+  },
+  {
+   "at": "5.8",
+   "type": "steps",
+   "src": "El deseo del intelecto",
+   "items": [
+    "conoce las criaturas",
+    "sabe que Dios existe",
+    "ve la esencia de la primera causa"
+   ],
+   "small": "la felicidad es la admiración cumplida"
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "Uno de los grandes debates del tomismo",
+   "h": "¿Exige la naturaleza<br>la gracia gratuita?"
+  },
+  {
+   "at": "6.3",
+   "type": "term",
+   "kicker": "Cayetano · siglo XVI",
+   "term": "naturaleza pura",
+   "def": "el deseo natural es solo una apertura, con un fin natural proporcionado"
+  },
+  {
+   "at": "6.4",
+   "type": "big",
+   "kicker": "Henri de Lubac · <i>Sobrenatural</i>, 1946",
+   "h": "Esa lectura<br>traicionaba a Tomás",
+   "small": "separaba demasiado la naturaleza de la gracia · el debate sigue abierto"
+  },
+  {
+   "at": "6.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Imperfecta",
+    "small": "en esta vida, la de Aristóteles"
+   },
+   "b": {
+    "h": "Perfecta",
+    "small": "excede la naturaleza"
+   },
+   "small": "cuestión 62: hacen falta las virtudes teologales"
+  },
+  {
+   "at": "7.1",
+   "type": "eq",
+   "kicker": "Pasemos a las virtudes",
+   "terms": [
+    {
+     "gr": "ἕξις",
+     "tr": "héxis",
+     "me": "cualidad estable"
+    },
+    {
+     "gr": "habitus",
+     "me": "difícil de perder"
+    }
+   ],
+   "result": {
+    "gr": "virtud",
+    "me": "un hábito operativo bueno"
+   }
+  },
+  {
+   "at": "7.4",
+   "type": "sage",
+   "id": "agustin",
+   "h2": "Cualidad buena de la mente, de la que nadie usa mal, que Dios obra en nosotros sin nosotros",
+   "tag": "Tomás: la última cláusula, solo para las infundidas"
+  },
+  {
+   "at": "7.6",
+   "type": "mega",
+   "kicker": "El término medio",
+   "word": "mesótēs",
+   "h2": "no la mediocridad: la medida de la razón",
+   "small": "el valiente, entre la temeridad y la cobardía"
+  },
+  {
+   "at": "8.1",
+   "type": "term",
+   "kicker": "La prudencia, con Aristóteles",
+   "term": "<i>recta ratio agibilium</i>",
+   "def": "la recta razón de lo que se ha de obrar"
+  },
+  {
+   "at": "8.3",
+   "type": "mega",
+   "kicker": "Sin ella, inclinaciones ciegas",
+   "word": "auriga virtutum",
+   "h2": "la que lleva las riendas de las virtudes"
+  },
+  {
+   "at": "8.4",
+   "type": "chain",
+   "kicker": "Cuestión 65 · las virtudes conectadas",
+   "nodes": [
+    {
+     "h": "justo"
+    },
+    {
+     "h": "templado"
+    },
+    {
+     "h": "prudente"
+    }
+   ],
+   "arrows": [
+    "exige",
+    "exige"
+   ],
+   "small": "la prudencia necesita apetitos ordenados"
+  },
+  {
+   "at": "8.6",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Buen carácter",
+    "d": "generoso o valiente, pero sin prudencia"
+   },
+   "yes": {
+    "h": "Virtud",
+    "d": "un caballo fuerte con jinete"
+   }
+  },
+  {
+   "at": "8.7",
+   "type": "thesis",
+   "left": "caridad",
+   "op": "=",
+   "right": "forma de las virtudes",
+   "small": "en el orden sobrenatural, las ordena al fin último"
+  },
+  {
+   "at": "9.1",
+   "type": "big",
+   "kicker": "Cuestiones 90 a 108",
+   "h": "El tratado de la ley",
+   "small": "uno de los textos más influyentes de la historia del derecho"
+  },
+  {
+   "at": "9.4",
+   "type": "quote",
+   "src": "Ulpiano, jurista romano · la objeción",
+   "text": "Lo que agrada al príncipe tiene fuerza de ley.",
+   "tag": "Tomás no la rechaza sin más: la interpreta"
+  },
+  {
+   "at": "9.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Regulada por la razón",
+    "small": "la voluntad del príncipe es ley"
+   },
+   "b": {
+    "h": "Sin la razón",
+    "small": "más bien iniquidad que ley"
+   },
+   "small": "en esa frase cabe una teoría entera del poder"
+  },
+  {
+   "at": "9.9",
+   "type": "eq",
+   "terms": [
+    {
+     "gr": "ligare",
+     "me": "atar"
+    }
+   ],
+   "result": {
+    "gr": "ley",
+    "me": "regla y medida de los actos: la primera regla es la razón"
+   },
+   "kicker": "No fuerza con forma jurídica: razón con autoridad"
+  },
+  {
+   "at": "10.1",
+   "type": "term",
+   "kicker": "Cuestión 94, artículo 2",
+   "term": "evidente por sí",
+   "def": "el predicado está incluido en la noción del sujeto"
+  },
+  {
+   "at": "10.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Para todos",
+    "small": "el todo es mayor que la parte"
+   },
+   "b": {
+    "h": "Para los sabios",
+    "small": "los ángeles no ocupan lugar"
+   }
+  },
+  {
+   "at": "10.5",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "El ente",
+    "small": "intelecto · principio de no contradicción"
+   },
+   "b": {
+    "h": "El bien",
+    "small": "razón práctica · primer precepto"
+   },
+   "small": "el bien es lo que todos apetecen"
+  },
+  {
+   "at": "10.7",
+   "type": "big",
+   "kicker": "El orden de las inclinaciones naturales",
+   "h": "No un código escrito:<br>la razón leyendo la naturaleza"
+  },
+  {
+   "at": "11.1",
+   "type": "checks",
+   "h2": "Artículo 4 · ¿la misma para todos?",
+   "items": [
+    "principios comunes: los mismos en verdad y conocimiento",
+    "conclusiones particulares: en la mayoría de los casos"
+   ]
+  },
+  {
+   "at": "11.5",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Devolver las armas",
+    "d": "a quien las reclama para atacar a la patria"
+   },
+   "yes": {
+    "h": "Devolver el depósito",
+    "d": "la regla general"
+   }
+  },
+  {
+   "at": "11.7",
+   "type": "pills",
+   "kicker": "El conocimiento puede oscurecerse",
+   "pills": [
+    "la pasión",
+    "la mala costumbre",
+    "una mala disposición"
+   ],
+   "small": "Julio César: entre los germanos el robo no se tenía por injusto"
+  },
+  {
+   "at": "11.9",
+   "type": "vs",
+   "kicker": "Una objeción moderna, respondida de antemano",
+   "no": {
+    "h": "No hay ley natural",
+    "d": "porque varían las costumbres"
+   },
+   "yes": {
+    "h": "La razón se corrompe",
+    "d": "y debe educarse"
+   }
+  },
+  {
+   "at": "12.1",
+   "type": "big",
+   "kicker": "Cuestión 96, artículo 2",
+   "h": "La ley humana no prohíbe<br>todos los vicios",
+   "small": "se da a una multitud que no es perfecta en la virtud"
+  },
+  {
+   "at": "12.3",
+   "type": "checks",
+   "h2": "Solo los más graves",
+   "items": [
+    "los que dañan a otros",
+    "sin cuya prohibición no se conserva la sociedad",
+    "el homicidio, el robo"
+   ]
+  },
+  {
+   "at": "12.4",
+   "type": "compare",
+   "a": {
+    "h": "Virtud perfecta de golpe",
+    "small": ""
+   },
+   "b": {
+    "h": "Males peores",
+    "small": ""
+   },
+   "arrow": "los imperfectos",
+   "small": "como el vino nuevo que rompe los odres viejos"
+  },
+  {
+   "at": "12.5",
+   "type": "term",
+   "kicker": "El complemento de este realismo",
+   "term": "epiqueya",
+   "def": "la equidad: seguir la intención del legislador cuando la letra iría contra su fin"
+  },
+  {
+   "at": "13.1",
+   "type": "chips",
+   "kicker": "Siglo XVI · la escuela de Salamanca",
+   "items": [
+    "Francisco de Vitoria",
+    "pueblos indígenas de América",
+    "derecho de gentes"
+   ],
+   "hl": [
+    0
+   ]
+  },
+  {
+   "at": "13.3",
+   "type": "mega",
+   "kicker": "Hugo Grocio, 1625",
+   "word": "etiamsi daremus",
+   "h2": "aun si concediéramos que Dios no existe",
+   "small": "una ley natural sin fundamento teológico"
+  },
+  {
+   "at": "13.5",
+   "type": "sage",
+   "id": "hume",
+   "h2": "Del ser no se puede deducir el deber",
+   "tag": "y el positivismo separó el derecho de la moral"
+  },
+  {
+   "at": "13.6",
+   "type": "quote",
+   "src": "Gustav Radbruch · 1946, tras el nazismo",
+   "text": "La injusticia extrema no es derecho.",
+   "tag": "sin nombrarla, la vieja tesis de Tomás"
+  },
+  {
+   "at": "14.1",
+   "type": "big",
+   "kicker": "Valoremos",
+   "h": "Aquí Tomás es<br>el realismo mismo",
+   "small": "ver qué tiene de verdadero y defenderlo de sus críticos"
+  },
+  {
+   "at": "14.3",
+   "type": "quote",
+   "src": "Aristóteles · comienzo de la <i>Ética a Nicómaco</i>",
+   "text": "El bien es aquello a lo que todas las cosas tienden."
+  },
+  {
+   "at": "14.4",
+   "type": "vs",
+   "kicker": "Contra Hume",
+   "no": {
+    "h": "Un hecho neutro",
+    "d": "del que se deduciría el deber"
+   },
+   "yes": {
+    "h": "La naturaleza",
+    "d": "principio de movimiento hacia un fin captado como bien"
+   }
+  },
+  {
+   "at": "14.5",
+   "type": "compare",
+   "kicker": "<i>Ética</i>, libro quinto",
+   "sym": true,
+   "a": {
+    "h": "Justo natural",
+    "small": "«tiene en todas partes la misma fuerza»"
+   },
+   "b": {
+    "h": "Justo legal",
+    "small": "lo establecido"
+   }
+  },
+  {
+   "at": "14.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "No desde fuera",
+    "small": "una imposición"
+   },
+   "b": {
+    "h": "Desde dentro",
+    "small": "una luz que nos hace providentes"
+   },
+   "small": "la ley natural, participación de la razón divina"
+  },
+  {
+   "at": "15.1",
+   "type": "big",
+   "kicker": "Honestos con los límites",
+   "h": "Aplicó a veces mal<br>sus propios principios",
+   "small": "aceptó la esclavitud como añadido del derecho de gentes, aunque negó que fuera natural"
+  },
+  {
+   "at": "15.3",
+   "type": "vs",
+   "no": {
+    "h": "Catálogo cerrado",
+    "d": ""
+   },
+   "yes": {
+    "h": "Razón viva",
+    "d": "que progresa en sus conclusiones"
+   }
+  },
+  {
+   "at": "15.4",
+   "type": "thesis",
+   "left": "fe",
+   "op": "+",
+   "right": "razón",
+   "small": "un mismo autor, Dios: no pueden contradecirse",
+   "tag": "si chocan, hay un error en el razonamiento"
+  },
+  {
+   "at": "15.7",
+   "type": "chain",
+   "kicker": "Esta confianza no humilla a la razón",
+   "nodes": [
+    {
+     "h": "no callar"
+    },
+    {
+     "h": "pensar"
+    },
+    {
+     "h": "hasta el final"
+    }
+   ]
+  }
+ ],
+ "fin": "Ahora, a leer a Tomás: el tratado de la ley y la relación entre fe y razón, en sus propias palabras."
+}

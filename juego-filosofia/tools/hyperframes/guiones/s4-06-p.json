@@ -1,103 +1,883 @@
 {
-  "bg": [
-    { "at": "1.1", "img": "academia/s4-06.jpg", "move": "in" },
-    { "at": "1.4", "img": "e-2.jpg", "move": "r" },
-    { "at": "2.1", "img": "e-22.jpg", "move": "l" },
-    { "at": "2.6", "img": "e-1.jpg", "move": "up" },
-    { "at": "3.1", "img": "esc-b-republica.jpg", "move": "in" },
-    { "at": "3.4", "img": "e-34.jpg", "move": "zoom" },
-    { "at": "4.1", "img": "e-35.jpg", "move": "r" },
-    { "at": "4.6", "img": "e-23.jpg", "move": "out" },
-    { "at": "5.1", "img": "e-37.jpg", "move": "l" },
-    { "at": "5.5", "img": "e-28.jpg", "move": "up" },
-    { "at": "6.1", "img": "e-3.jpg", "move": "r" },
-    { "at": "6.6", "img": "obras/david.jpg", "move": "zoom" },
-    { "at": "7.1", "img": "e-26.jpg", "move": "in" },
-    { "at": "7.8", "img": "e-34.jpg", "move": "out" },
-    { "at": "8.1", "img": "e-39.jpg", "move": "up" },
-    { "at": "8.5", "img": "academia/sem-4.jpg", "move": "in" },
-    { "at": "9.1", "img": "e-3.jpg", "move": "l" },
-    { "at": "9.7", "img": "e-38.jpg", "move": "r" },
-    { "at": "10.1", "img": "e-28.jpg", "move": "in" },
-    { "at": "11.1", "img": "e-29.jpg", "move": "up" },
-    { "at": "11.4", "img": "e-37.jpg", "move": "zoom" },
-    { "at": "12.1", "img": "obras/creacion-adan.jpg", "move": "in" },
-    { "at": "12.5", "img": "e-4.jpg", "move": "l" },
-    { "at": "13.1", "img": "esc-tomas.jpg", "move": "in" },
-    { "at": "13.5", "img": "esc-b-suma.jpg", "move": "r" },
-    { "at": "14.1", "img": "e-3.jpg", "move": "l" },
-    { "at": "14.4", "img": "esc-tomas.jpg", "move": "out" },
-    { "at": "15.1", "img": "academia/sem-4.jpg", "move": "in" },
-    { "at": "15.6", "img": "e-34.jpg", "move": "up" }
-  ],
-  "beats": [
-    { "at": "1.1", "type": "big", "kicker": "Una corriente misteriosa y fecunda", "h": "Empecemos por<br>el enigma del autor" },
-    { "at": "1.3", "type": "timeline", "kicker": "La primera noticia", "points": [ { "y": "hacia 520", "t": "Severo de Antioquía" }, { "y": "532", "t": "coloquio" } ], "small": "unos escritos atribuidos a Dionisio Areopagita, el ateniense convertido por Pablo" },
-    { "at": "1.4", "type": "big", "kicker": "Hipacio de Éfeso, en Constantinopla", "h": "¿Cómo es que ningún<br>Padre antiguo los cita?", "small": "buen olfato crítico… pero la duda no prosperó" },
-    { "at": "1.6", "type": "chain", "kicker": "Cómo se aseguró su autoridad", "nodes": [ { "h": "Juan de Escitópolis", "small": "notas que defienden su ortodoxia" }, { "h": "Máximo el Confesor", "small": "siglo VII · lectura honda" }, { "h": "Oriente", "small": "autoridad asegurada" } ], "small": "el autor hace bien su papel: dice haber visto el eclipse de la crucifixión y escribe a Timoteo y a Tito" },
-    { "at": "2.1", "type": "compare", "kicker": "1895 · Hugo Koch y Josef Stiglmayr", "a": { "h": "Proclo", "small": "<i>Sobre la subsistencia de los males</i>" }, "b": { "h": "Dionisio", "small": "<i>Los nombres divinos</i>, cap. 4" }, "arrow": "paso a paso", "small": "cada uno por su lado: el análisis del mal sigue al de Proclo" },
-    { "at": "2.4", "type": "pills", "kicker": "Entonces, ¿quién?", "h2": "Proclo murió en 485: el autor escribe después", "pills": [ "¿Pedro el Ibero?", "¿el propio Severo?", "sin acuerdo" ] },
-    { "at": "2.6", "type": "vs", "soft": true, "no": { "h": "Un fraude", "d": "no siempre lo era en la Antigüedad" }, "yes": { "h": "Una pertenencia", "d": "«esto pertenece a la tradición que él inauguró»" } },
-    { "at": "2.7", "type": "compare", "kicker": "El seudónimo es un programa", "a": { "h": "Atenas", "small": "la mejor filosofía griega" }, "b": { "h": "Evangelio", "small": "el que Pablo predicó en el Areópago" }, "arrow": "encuentra su cumplimiento" },
-    { "at": "3.1", "type": "compare", "kicker": "El punto de partida es el Bien", "a": { "h": "El sol", "small": "ilumina todo lo que puede recibir su luz" }, "b": { "h": "El Bien", "small": "difunde su bondad según la capacidad de cada uno" }, "arrow": "así como", "small": "no porque razone ni elija, sino por su mismo ser · <i>Los nombres divinos</i> IV" },
-    { "at": "3.3", "type": "mega", "kicker": "La fórmula de los escolásticos", "word": "bonum diffusivum sui", "h2": "el bien es difusivo de sí" },
-    { "at": "3.5", "type": "big", "kicker": "Un paso que Plotino no habría dado", "h": "La causa de todo<br>sale fuera de sí", "small": "por un amor bello y bueno, para cuidar providentemente de todas las cosas" },
-    { "at": "3.6", "type": "eq", "terms": [ { "gr": "ἔρως", "tr": "érōs", "me": "el amor que desea" }, { "gr": "ἔκστασις", "tr": "ékstasis", "me": "el salir de sí" } ], "result": { "gr": "Dios ama", "me": "el Uno de Plotino no ama lo que procede de él" } },
-    { "at": "4.1", "type": "eq", "kicker": "La segunda gran idea", "terms": [ { "gr": "ἱερός", "tr": "hierós", "me": "sagrado" }, { "gr": "ἀρχή", "tr": "arkhḗ", "me": "principio u orden" } ], "result": { "gr": "jerarquía", "me": "una palabra que acuña Dionisio" } },
-    { "at": "4.3", "type": "term", "kicker": "<i>La jerarquía celeste</i>", "term": "Jerarquía", "def": "Un orden sagrado, un saber y una actividad que se asemejan cuanto pueden a lo divino y se elevan a imitar a Dios." },
-    { "at": "4.4", "type": "vs", "no": { "h": "Escala de mando", "d": "no es eso, ante todo" }, "yes": { "h": "Cauce de luz", "d": "recibe de arriba y transmite hacia abajo, hacia la unión con Dios" } },
-    { "at": "4.6", "type": "list", "kicker": "Nueve coros en tres tríadas", "items": [ "serafines · querubines · tronos", "dominaciones · virtudes · potestades", "principados · arcángeles · ángeles" ] },
-    { "at": "4.7", "type": "steps", "src": "La vida espiritual en tres actos", "items": [ "purificación · kátharsis", "iluminación · phōtismós", "perfección · teleíōsis" ], "small": "la Iglesia reproduce ese orden en sus ministros y sus fieles" },
-    { "at": "5.1", "type": "big", "kicker": "El corazón de esta semana", "h": "El lenguaje sobre Dios", "small": "Dionisio distingue dos teologías · la afirmativa: katáphasis, afirmación" },
-    { "at": "5.4", "type": "words", "kicker": "<i>Los nombres divinos</i>, uno por uno", "items": [ "Bien", "Luz", "Belleza", "Amor", "Ser", "Vida", "Sabiduría", "Poder", "Paz" ] },
-    { "at": "5.5", "type": "pills", "kicker": "<i>Teología simbólica</i> · obra perdida", "h2": "Todos dicen algo verdadero: Dios es causa de lo que nombran", "pills": [ "roca", "fuego", "guerrero", "se enoja", "duerme" ] },
-    { "at": "5.7", "type": "term", "kicker": "De apóphasis, negación", "term": "Teología apofática", "def": "Recorre el camino contrario: niega de Dios todo lo que conocemos." },
-    { "at": "5.8", "type": "compare", "sym": true, "kicker": "<i>La teología mística</i>, capítulo 3", "a": { "h": "Afirmación", "small": "desciende de los nombres más altos a los más bajos" }, "b": { "h": "Negación", "small": "sube de lo más bajo a lo más alto" } },
-    { "at": "6.1", "type": "big", "kicker": "Al afirmar, lo más cercano", "h": "Dios es Bien y Vida<br>antes que roca", "small": "¿no es Dios más vida y bondad que aire o piedra?" },
-    { "at": "6.4", "type": "steps", "src": "Al negar, lo más lejano primero", "items": [ "no se emborracha ni se enfurece", "cuerpos, pasiones, lugares", "alma, intelecto, vida", "aun la esencia" ] },
-    { "at": "6.6", "type": "chain", "kicker": "La imagen del escultor", "nodes": [ { "h": "no añade nada" }, { "h": "quita lo que oculta" }, { "h": "aparece la belleza" } ], "small": "así funciona la negación · <i>La teología mística</i>" },
-    { "at": "6.7", "type": "mega", "kicker": "El prefijo hypér, «por encima»", "word": "ὑπερούσιος", "h2": "hyperoúsios · supraesencial", "small": "no le falta el ser: lo excede" },
-    { "at": "7.1", "type": "list", "kicker": "¿Adónde lleva este camino? A la tiniebla", "h2": "La subida de Moisés al Sinaí", "items": [ "se purifica", "oye las trompetas, ve muchas luces", "se separa de la multitud", "sube con los sacerdotes elegidos", "en la cumbre ve solo el lugar donde está Dios" ] },
-    { "at": "7.6", "type": "eq", "kicker": "Dejando atrás lo que ve y a quienes ven", "terms": [ { "gr": "γνόφος", "tr": "gnóphos", "me": "la tiniebla del Éxodo" } ], "result": { "gr": "ἀγνωσία", "tr": "agnōsía", "me": "se une al del todo desconocido: conoce por no conocer" } },
-    { "at": "7.8", "type": "vs", "kicker": "Un malentendido frecuente", "no": { "h": "Irracionalismo", "d": "una tiniebla antes del pensamiento" }, "yes": { "h": "Después del trabajo", "d": "la tiniebla llega tras todo el esfuerzo del pensar" } },
-    { "at": "7.10", "type": "big", "kicker": "Como quien mira el sol", "h": "Tiniebla<br>más que luminosa", "small": "no ve por exceso de luz" },
-    { "at": "8.1", "type": "big", "kicker": "Dionisio no se queda en el silencio", "h": "¿Cómo lo conocemos,<br>si no es sensible ni inteligible?", "small": "no por su naturaleza, sino por el orden de los seres, que lleva imágenes de sus modelos divinos" },
-    { "at": "8.4", "type": "words", "kicker": "<i>Los nombres divinos</i> VII · tres caminos", "items": [ "aphaíresis · remoción", "hyperokhḗ · eminencia", "aitía · causa" ], "small": "subimos desde el orden, en la medida de nuestras fuerzas" },
-    { "at": "8.5", "type": "quote", "src": "Dionisio · <i>Los nombres divinos</i> VII", "text": "Dios es conocido en todas las cosas y aparte de todas, por conocimiento y por no conocimiento." },
-    { "at": "8.6", "type": "chips", "kicker": "El método de los escolásticos", "items": [ "vía de causalidad", "vía de remoción", "vía de eminencia" ], "hl": [ 0 ], "small": "retén esto: en Dionisio la negación nunca camina sola" },
-    { "at": "9.1", "type": "timeline", "kicker": "Tres siglos después, hacia el oeste", "points": [ { "y": "827", "t": "un códice griego" }, { "y": "Saint-Denis", "t": "cerca de París" } ], "small": "Miguel II de Bizancio lo envía a Luis el Piadoso" },
-    { "at": "9.3", "type": "chips", "kicker": "Una confusión triple", "items": [ "el Areopagita de Pablo", "el autor sirio", "Dionisio, mártir de París" ], "small": "una sola persona · y una traducción de Hilduino casi ilegible" },
-    { "at": "9.5", "type": "big", "kicker": "Hacia 860 · encargo de Carlos el Calvo", "h": "Juan Escoto Eriúgena", "small": "sabía griego, algo rarísimo: tradujo también a Máximo el Confesor y a Gregorio de Nisa" },
-    { "at": "9.7", "type": "compare", "kicker": "<i>Sobre la predestinación</i>", "a": { "h": "Contra Gotescalco", "small": "el tratado de Eriúgena" }, "b": { "h": "Condenado", "small": "concilios de Valence y Langres" }, "arrow": "«gachas de escotos»" },
-    { "at": "10.1", "type": "term", "kicker": "<i>Periphyseon</i> · «Sobre las naturalezas»", "term": "Sobre la división de la naturaleza", "def": "Un diálogo en cinco libros entre un maestro, el Nutritor, y un alumno." },
-    { "at": "10.3", "type": "mega", "kicker": "Una decisión audaz", "word": "φύσις", "h2": "phýsis: todo lo que es y todo lo que no es" },
-    { "at": "10.4", "type": "list", "kicker": "Modos de ser y de no ser", "h2": "de los cinco, tres ejemplos", "items": [ "<b>1</b> · es lo que perciben sentidos o intelecto; no es lo que los supera", "<b>2</b> · afirmar lo inferior es negar lo superior", "<b>3</b> · es lo que está en acto; no es lo que está en semillas" ] },
-    { "at": "10.6", "type": "thesis", "left": "el hombre es", "op": "→", "right": "el ángel no es hombre", "small": "en la escala de los seres, cada afirmación niega lo de arriba" },
-    { "at": "11.1", "type": "list", "kicker": "La división en cuatro", "items": [ "crea y no es creada", "es creada y crea", "es creada y no crea", "ni crea ni es creada" ] },
-    { "at": "11.2", "type": "compare", "sym": true, "kicker": "La primera y la cuarta: el mismo Dios", "a": { "h": "Principio", "small": "crea y no es creada" }, "b": { "h": "Fin", "small": "ni crea ni es creada" }, "small": "la distinción está en nuestra mirada, no en él" },
-    { "at": "11.3", "type": "chain", "kicker": "Entre ambos extremos", "nodes": [ { "h": "Dios" }, { "h": "causas primordiales", "small": "ideas eternas en el Verbo" }, { "h": "teofanías", "small": "las criaturas, manifestaciones de Dios" } ] },
-    { "at": "11.4", "type": "thesis", "left": "Dios", "op": "=", "right": "«nada»", "small": "por excelencia: supera todo lo que es", "tag": "sus fórmulas más arriesgadas" },
-    { "at": "11.6", "type": "pills", "kicker": "Y de ahí", "h2": "La creación, salida desde esa nada superesencial", "pills": [ "Dios mismo como «nada»", "al manifestarse, en cierto modo se hace en ellas" ] },
-    { "at": "12.1", "type": "steps", "src": "Libro V · el retorno, <i>reditus</i>", "items": [ "el cuerpo, a sus elementos", "resucita y se eleva al alma", "a las causas", "todo vuelve a Dios" ] },
-    { "at": "12.3", "type": "mega", "kicker": "La naturaleza humana, pieza clave", "word": "officina omnium", "h2": "el taller donde se reúnen todos los niveles", "small": "en Cristo, que la asume, todo es reconducido" },
-    { "at": "12.4", "type": "compare", "sym": true, "kicker": "Las naturalezas no se destruyen", "a": { "h": "Aire iluminado", "small": "parece todo luz, sigue siendo aire" }, "b": { "h": "Hierro en el fuego", "small": "parece todo fuego, sigue siendo hierro" } },
-    { "at": "12.5", "type": "big", "kicker": "1225 · Honorio III", "h": "Condena el <i>Periphyseon</i>", "small": "sus fórmulas se prestaron a lecturas panteístas" },
-    { "at": "12.6", "type": "compare", "sym": true, "kicker": "Dos destinos", "a": { "h": "Eriúgena", "small": "sobrevive en extractos · inspira a Nicolás de Cusa" }, "b": { "h": "Dionisio", "small": "Alberto Magno, Tomás · Eckhart, <i>La nube del no saber</i>, Juan de la Cruz" } },
-    { "at": "13.1", "type": "sage", "id": "tomas", "h2": "La valoración desde el realismo", "tag": "cuánto debe Tomás a Dionisio" },
-    { "at": "13.3", "type": "quote", "src": "Tomás · <i>Cuestiones disputadas sobre la potencia</i>, q. 7, a. 5", "text": "Lo último del conocimiento humano acerca de Dios es saber que no lo sabemos.", "tag": "quod sciat se Deum nescire" },
-    { "at": "13.4", "type": "compare", "sym": true, "kicker": "<i>Suma de teología</i> I, q. 13, a. 3", "a": { "h": "Lo significado", "small": "la perfección: bondad, vida" }, "b": { "h": "El modo", "small": "cómo la significamos" }, "small": "una precisión decisiva" },
-    { "at": "13.6", "type": "vs", "soft": true, "no": { "h": "El modo", "d": "limitado y humano: se niega" }, "yes": { "h": "Lo significado", "d": "conviene a Dios con más propiedad que a las criaturas" } },
-    { "at": "13.7", "type": "thesis", "left": "negación", "op": "→", "right": "afirmación", "small": "si no supiéramos nada positivo de Dios, no sabríamos qué negar", "tag": "toda negación se apoya en alguna afirmación" },
-    { "at": "14.1", "type": "pills", "kicker": "Con Eriúgena, corrección más seria", "h2": "aunque él distingue al Creador de lo creado", "pills": [ "una «naturaleza» que abarca a Dios y a las criaturas", "un Dios que «se hace» en las cosas" ] },
-    { "at": "14.3", "type": "big", "kicker": "<i>Suma contra los gentiles</i> I, 26", "h": "Dios no es el ser formal<br>de todas las cosas" },
-    { "at": "14.4", "type": "vs", "kicker": "«La divinidad es el ser de todo»", "no": { "h": "Como su esencia", "d": "lectura que Tomás descarta" }, "yes": { "h": "Como su causa", "d": "eficiente y ejemplar: así lee Tomás a Dionisio" } },
-    { "at": "14.5", "type": "quote", "src": "Tomás · <i>Suma de teología</i> I, q. 8", "text": "Dios está en todas las cosas, no como parte de su esencia ni como accidente, sino como el agente está presente en aquello en lo que obra." },
-    { "at": "14.6", "type": "compare", "sym": true, "a": { "h": "Dios", "small": "el ser mismo subsistente" }, "b": { "h": "Criaturas", "small": "el ser recibido, por participación" } },
-    { "at": "15.1", "type": "checks", "h2": "Dionisio y Eriúgena aciertan", "items": [ "Dios no es un objeto más del mundo", "todo lo que decimos de él queda corto", "el no saber: virtud intelectual, no derrota", "un orden que viene de Dios y vuelve a él" ] },
-    { "at": "15.5", "type": "vs", "kicker": "El realismo corrige dos excesos · 1", "no": { "h": "Silencio total", "d": "no poder decir nada de Dios" }, "yes": { "h": "Analogía", "d": "cosas verdaderas, aunque dichas de modo imperfecto" } },
-    { "at": "15.7", "type": "vs", "kicker": "El realismo corrige dos excesos · 2", "no": { "h": "Confusión", "d": "entre Dios y el mundo" }, "yes": { "h": "Ser propio", "d": "recibido, pero de verdad suyo" } },
-    { "at": "15.8", "type": "big", "kicker": "Síntesis", "h": "En todas, sin ser ninguna", "small": "las cosas, huellas de Dios sin dejar de ser cosas" },
-    { "at": "15.9", "type": "chain", "kicker": "<i>La teología mística</i>", "nodes": [ { "h": "cinco capítulos" }, { "h": "despacio" }, { "h": "una oración que piensa" } ] }
-  ],
-  "fin": "Ahora, a leer despacio los cinco capítulos de La teología mística, como una oración que piensa."
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s4-06.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.4",
+   "img": "e-2.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-22.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.6",
+   "img": "e-1.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-b-republica.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.4",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "4.1",
+   "img": "e-35.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.6",
+   "img": "e-23.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "e-37.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.5",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.1",
+   "img": "e-3.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.6",
+   "img": "obras/david.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "7.1",
+   "img": "e-26.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.8",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.1",
+   "img": "e-39.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.5",
+   "img": "academia/sem-4.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.1",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.7",
+   "img": "e-38.jpg",
+   "move": "r"
+  },
+  {
+   "at": "10.1",
+   "img": "e-28.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.1",
+   "img": "e-29.jpg",
+   "move": "up"
+  },
+  {
+   "at": "11.4",
+   "img": "e-37.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "12.1",
+   "img": "obras/creacion-adan.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.5",
+   "img": "e-4.jpg",
+   "move": "l"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.5",
+   "img": "esc-b-suma.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.1",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "14.4",
+   "img": "esc-tomas.jpg",
+   "move": "out"
+  },
+  {
+   "at": "15.1",
+   "img": "academia/sem-4.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.6",
+   "img": "e-34.jpg",
+   "move": "up"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "Una corriente misteriosa y fecunda",
+   "h": "Empecemos por<br>el enigma del autor"
+  },
+  {
+   "at": "1.3",
+   "type": "timeline",
+   "kicker": "La primera noticia",
+   "points": [
+    {
+     "y": "hacia 520",
+     "t": "Severo de Antioquía"
+    },
+    {
+     "y": "532",
+     "t": "coloquio"
+    }
+   ],
+   "small": "unos escritos atribuidos a Dionisio Areopagita, el ateniense convertido por Pablo"
+  },
+  {
+   "at": "1.4",
+   "type": "big",
+   "kicker": "Hipacio de Éfeso, en Constantinopla",
+   "h": "¿Cómo es que ningún<br>Padre antiguo los cita?",
+   "small": "buen olfato crítico… pero la duda no prosperó"
+  },
+  {
+   "at": "1.6",
+   "type": "chain",
+   "kicker": "Cómo se aseguró su autoridad",
+   "nodes": [
+    {
+     "h": "Juan de Escitópolis",
+     "small": "notas que defienden su ortodoxia"
+    },
+    {
+     "h": "Máximo el Confesor",
+     "small": "siglo VII · lectura honda"
+    },
+    {
+     "h": "Oriente",
+     "small": "autoridad asegurada"
+    }
+   ],
+   "small": "el autor hace bien su papel: dice haber visto el eclipse de la crucifixión y escribe a Timoteo y a Tito"
+  },
+  {
+   "at": "2.1",
+   "type": "compare",
+   "kicker": "1895 · Hugo Koch y Josef Stiglmayr",
+   "a": {
+    "h": "Proclo",
+    "small": "<i>Sobre la subsistencia de los males</i>"
+   },
+   "b": {
+    "h": "Dionisio",
+    "small": "<i>Los nombres divinos</i>, cap. 4"
+   },
+   "arrow": "paso a paso",
+   "small": "cada uno por su lado: el análisis del mal sigue al de Proclo"
+  },
+  {
+   "at": "2.4",
+   "type": "pills",
+   "kicker": "Entonces, ¿quién?",
+   "h2": "Proclo murió en 485: el autor escribe después",
+   "pills": [
+    "¿Pedro el Ibero?",
+    "¿el propio Severo?",
+    "sin acuerdo"
+   ]
+  },
+  {
+   "at": "2.6",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Un fraude",
+    "d": "no siempre lo era en la Antigüedad"
+   },
+   "yes": {
+    "h": "Una pertenencia",
+    "d": "«esto pertenece a la tradición que él inauguró»"
+   }
+  },
+  {
+   "at": "2.7",
+   "type": "compare",
+   "kicker": "El seudónimo es un programa",
+   "a": {
+    "h": "Atenas",
+    "small": "la mejor filosofía griega"
+   },
+   "b": {
+    "h": "Evangelio",
+    "small": "el que Pablo predicó en el Areópago"
+   },
+   "arrow": "encuentra su cumplimiento"
+  },
+  {
+   "at": "3.1",
+   "type": "compare",
+   "kicker": "El punto de partida es el Bien",
+   "a": {
+    "h": "El sol",
+    "small": "ilumina todo lo que puede recibir su luz"
+   },
+   "b": {
+    "h": "El Bien",
+    "small": "difunde su bondad según la capacidad de cada uno"
+   },
+   "arrow": "así como",
+   "small": "no porque razone ni elija, sino por su mismo ser · <i>Los nombres divinos</i> IV"
+  },
+  {
+   "at": "3.3",
+   "type": "mega",
+   "kicker": "La fórmula de los escolásticos",
+   "word": "bonum diffusivum sui",
+   "h2": "el bien es difusivo de sí"
+  },
+  {
+   "at": "3.5",
+   "type": "big",
+   "kicker": "Un paso que Plotino no habría dado",
+   "h": "La causa de todo<br>sale fuera de sí",
+   "small": "por un amor bello y bueno, para cuidar providentemente de todas las cosas"
+  },
+  {
+   "at": "3.6",
+   "type": "eq",
+   "terms": [
+    {
+     "gr": "ἔρως",
+     "tr": "érōs",
+     "me": "el amor que desea"
+    },
+    {
+     "gr": "ἔκστασις",
+     "tr": "ékstasis",
+     "me": "el salir de sí"
+    }
+   ],
+   "result": {
+    "gr": "Dios ama",
+    "me": "el Uno de Plotino no ama lo que procede de él"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "eq",
+   "kicker": "La segunda gran idea",
+   "terms": [
+    {
+     "gr": "ἱερός",
+     "tr": "hierós",
+     "me": "sagrado"
+    },
+    {
+     "gr": "ἀρχή",
+     "tr": "arkhḗ",
+     "me": "principio u orden"
+    }
+   ],
+   "result": {
+    "gr": "jerarquía",
+    "me": "una palabra que acuña Dionisio"
+   }
+  },
+  {
+   "at": "4.3",
+   "type": "term",
+   "kicker": "<i>La jerarquía celeste</i>",
+   "term": "Jerarquía",
+   "def": "Un orden sagrado, un saber y una actividad que se asemejan cuanto pueden a lo divino y se elevan a imitar a Dios."
+  },
+  {
+   "at": "4.4",
+   "type": "vs",
+   "no": {
+    "h": "Escala de mando",
+    "d": "no es eso, ante todo"
+   },
+   "yes": {
+    "h": "Cauce de luz",
+    "d": "recibe de arriba y transmite: busca la unión con Dios"
+   }
+  },
+  {
+   "at": "4.6",
+   "type": "list",
+   "kicker": "Nueve coros en tres tríadas",
+   "items": [
+    "serafines · querubines · tronos",
+    "dominaciones · virtudes · potestades",
+    "principados · arcángeles · ángeles"
+   ]
+  },
+  {
+   "at": "4.7",
+   "type": "steps",
+   "src": "La vida espiritual en tres actos",
+   "items": [
+    "purificación · kátharsis",
+    "iluminación · phōtismós",
+    "perfección · teleíōsis"
+   ],
+   "small": "la Iglesia reproduce ese orden en sus ministros y sus fieles"
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "El corazón de esta semana",
+   "h": "El lenguaje sobre Dios",
+   "small": "Dionisio distingue dos teologías · la afirmativa: katáphasis, afirmación"
+  },
+  {
+   "at": "5.4",
+   "type": "words",
+   "kicker": "<i>Los nombres divinos</i>, uno por uno",
+   "items": [
+    "Bien",
+    "Luz",
+    "Belleza",
+    "Amor",
+    "Ser",
+    "Vida"
+   ],
+   "small": "y también Sabiduría, Poder, Paz"
+  },
+  {
+   "at": "5.5",
+   "type": "pills",
+   "kicker": "<i>Teología simbólica</i> · obra perdida",
+   "h2": "Todos dicen algo verdadero: Dios es causa de lo que nombran",
+   "pills": [
+    "roca",
+    "fuego",
+    "guerrero",
+    "se enoja",
+    "duerme"
+   ]
+  },
+  {
+   "at": "5.7",
+   "type": "term",
+   "kicker": "De apóphasis, negación",
+   "term": "Teología apofática",
+   "def": "Recorre el camino contrario: niega de Dios todo lo que conocemos."
+  },
+  {
+   "at": "5.8",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>La teología mística</i>, capítulo 3",
+   "a": {
+    "h": "Afirmación",
+    "small": "desciende de los nombres más altos a los más bajos"
+   },
+   "b": {
+    "h": "Negación",
+    "small": "sube de lo más bajo a lo más alto"
+   }
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "Al afirmar, lo más cercano",
+   "h": "Dios es Bien y Vida<br>antes que roca",
+   "small": "¿no es Dios más vida y bondad que aire o piedra?"
+  },
+  {
+   "at": "6.4",
+   "type": "steps",
+   "src": "Al negar, lo más lejano primero",
+   "items": [
+    "no se emborracha ni se enfurece",
+    "cuerpos, pasiones, lugares",
+    "alma, intelecto, vida",
+    "aun la esencia"
+   ]
+  },
+  {
+   "at": "6.6",
+   "type": "chain",
+   "kicker": "La imagen del escultor",
+   "nodes": [
+    {
+     "h": "no añade nada"
+    },
+    {
+     "h": "quita lo que oculta"
+    },
+    {
+     "h": "aparece la belleza"
+    }
+   ],
+   "small": "así funciona la negación · <i>La teología mística</i>"
+  },
+  {
+   "at": "6.7",
+   "type": "mega",
+   "kicker": "El prefijo hypér, «por encima»",
+   "word": "ὑπερούσιος",
+   "h2": "hyperoúsios · supraesencial",
+   "small": "no le falta el ser: lo excede"
+  },
+  {
+   "at": "7.1",
+   "type": "list",
+   "kicker": "¿Adónde lleva este camino? A la tiniebla",
+   "h2": "La subida de Moisés al Sinaí",
+   "items": [
+    "se purifica",
+    "oye las trompetas, ve muchas luces",
+    "se separa de la multitud",
+    "sube con los sacerdotes elegidos",
+    "en la cumbre ve solo el lugar donde está Dios"
+   ]
+  },
+  {
+   "at": "7.6",
+   "type": "eq",
+   "kicker": "Dejando atrás lo que ve y a quienes ven",
+   "terms": [
+    {
+     "gr": "γνόφος",
+     "tr": "gnóphos",
+     "me": "la tiniebla del Éxodo"
+    }
+   ],
+   "result": {
+    "gr": "ἀγνωσία",
+    "tr": "agnōsía",
+    "me": "se une al del todo desconocido: conoce por no conocer"
+   }
+  },
+  {
+   "at": "7.8",
+   "type": "vs",
+   "kicker": "Un malentendido frecuente",
+   "no": {
+    "h": "Irracionalismo",
+    "d": "una tiniebla antes del pensamiento"
+   },
+   "yes": {
+    "h": "Después del trabajo",
+    "d": "la tiniebla llega tras todo el esfuerzo del pensar"
+   }
+  },
+  {
+   "at": "7.10",
+   "type": "big",
+   "kicker": "Como quien mira el sol",
+   "h": "Tiniebla<br>más que luminosa",
+   "small": "no ve por exceso de luz"
+  },
+  {
+   "at": "8.1",
+   "type": "big",
+   "kicker": "Dionisio no se queda en el silencio",
+   "h": "¿Cómo lo conocemos,<br>si no es sensible ni inteligible?",
+   "small": "no por su naturaleza, sino por el orden de los seres, que lleva imágenes de sus modelos divinos"
+  },
+  {
+   "at": "8.4",
+   "type": "words",
+   "kicker": "<i>Los nombres divinos</i> VII · tres caminos",
+   "items": [
+    "aphaíresis · remoción",
+    "hyperokhḗ · eminencia",
+    "aitía · causa"
+   ],
+   "small": "subimos desde el orden, en la medida de nuestras fuerzas"
+  },
+  {
+   "at": "8.5",
+   "type": "quote",
+   "src": "Dionisio · <i>Los nombres divinos</i> VII",
+   "text": "Dios es conocido en todas las cosas y aparte de todas, por conocimiento y por no conocimiento."
+  },
+  {
+   "at": "8.6",
+   "type": "chips",
+   "kicker": "El método de los escolásticos",
+   "items": [
+    "vía de causalidad",
+    "vía de remoción",
+    "vía de eminencia"
+   ],
+   "hl": [
+    0
+   ],
+   "small": "retén esto: en Dionisio la negación nunca camina sola"
+  },
+  {
+   "at": "9.1",
+   "type": "timeline",
+   "kicker": "Tres siglos después, hacia el oeste",
+   "points": [
+    {
+     "y": "827",
+     "t": "un códice griego"
+    },
+    {
+     "y": "Saint-Denis",
+     "t": "cerca de París"
+    }
+   ],
+   "small": "Miguel II de Bizancio lo envía a Luis el Piadoso"
+  },
+  {
+   "at": "9.3",
+   "type": "chips",
+   "kicker": "Una confusión triple",
+   "items": [
+    "el Areopagita de Pablo",
+    "el autor sirio",
+    "Dionisio, mártir de París"
+   ],
+   "small": "una sola persona · y una traducción de Hilduino casi ilegible"
+  },
+  {
+   "at": "9.5",
+   "type": "big",
+   "kicker": "Hacia 860 · encargo de Carlos el Calvo",
+   "h": "Juan Escoto Eriúgena",
+   "small": "sabía griego, algo rarísimo: tradujo también a Máximo el Confesor y a Gregorio de Nisa"
+  },
+  {
+   "at": "9.7",
+   "type": "compare",
+   "kicker": "<i>Sobre la predestinación</i>",
+   "a": {
+    "h": "Contra Gotescalco",
+    "small": "el tratado de Eriúgena"
+   },
+   "b": {
+    "h": "Condenado",
+    "small": "concilios de Valence y Langres"
+   },
+   "arrow": "«gachas de escotos»"
+  },
+  {
+   "at": "10.1",
+   "type": "term",
+   "kicker": "<i>Periphyseon</i> · «Sobre las naturalezas»",
+   "term": "Sobre la división de la naturaleza",
+   "def": "Un diálogo en cinco libros entre un maestro, el Nutritor, y un alumno."
+  },
+  {
+   "at": "10.3",
+   "type": "mega",
+   "kicker": "Una decisión audaz",
+   "word": "φύσις",
+   "h2": "phýsis: todo lo que es y todo lo que no es"
+  },
+  {
+   "at": "10.4",
+   "type": "list",
+   "kicker": "Modos de ser y de no ser",
+   "h2": "de los cinco, tres ejemplos · el hombre es; el ángel, como ángel, no es hombre",
+   "items": [
+    "<b>1</b> · es lo que se percibe; no es lo que lo supera",
+    "<b>2</b> · afirmar lo inferior es negar lo superior",
+    "<b>3</b> · es lo que está en acto; no, lo que está en semillas"
+   ]
+  },
+  {
+   "at": "11.1",
+   "type": "list",
+   "kicker": "La división en cuatro",
+   "items": [
+    "crea y no es creada",
+    "es creada y crea",
+    "es creada y no crea",
+    "ni crea ni es creada"
+   ]
+  },
+  {
+   "at": "11.2",
+   "type": "compare",
+   "sym": true,
+   "kicker": "La primera y la cuarta: el mismo Dios",
+   "a": {
+    "h": "Principio",
+    "small": "crea y no es creada"
+   },
+   "b": {
+    "h": "Fin",
+    "small": "ni crea ni es creada"
+   },
+   "small": "la distinción está en nuestra mirada, no en él"
+  },
+  {
+   "at": "11.3",
+   "type": "chain",
+   "kicker": "Entre ambos extremos",
+   "nodes": [
+    {
+     "h": "Dios"
+    },
+    {
+     "h": "causas primordiales",
+     "small": "ideas eternas en el Verbo"
+    },
+    {
+     "h": "teofanías",
+     "small": "las criaturas, manifestaciones de Dios"
+    }
+   ]
+  },
+  {
+   "at": "11.4",
+   "type": "thesis",
+   "left": "Dios",
+   "op": "=",
+   "right": "«nada»",
+   "small": "por excelencia: supera todo lo que es",
+   "tag": "sus fórmulas más arriesgadas"
+  },
+  {
+   "at": "11.6",
+   "type": "pills",
+   "kicker": "Y de ahí",
+   "h2": "La creación, salida desde esa nada superesencial",
+   "pills": [
+    "Dios mismo como «nada»",
+    "al manifestarse, en cierto modo se hace en ellas"
+   ]
+  },
+  {
+   "at": "12.1",
+   "type": "steps",
+   "src": "Libro V · el retorno, <i>reditus</i>",
+   "items": [
+    "el cuerpo, a sus elementos",
+    "resucita y se eleva al alma",
+    "a las causas",
+    "todo vuelve a Dios"
+   ]
+  },
+  {
+   "at": "12.3",
+   "type": "mega",
+   "kicker": "La naturaleza humana, pieza clave",
+   "word": "officina omnium",
+   "h2": "el taller donde se reúnen todos los niveles",
+   "small": "en Cristo, que la asume, todo es reconducido"
+  },
+  {
+   "at": "12.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Las naturalezas no se destruyen",
+   "a": {
+    "h": "Aire iluminado",
+    "small": "parece todo luz, sigue siendo aire"
+   },
+   "b": {
+    "h": "Hierro en el fuego",
+    "small": "parece todo fuego, sigue siendo hierro"
+   }
+  },
+  {
+   "at": "12.5",
+   "type": "big",
+   "kicker": "1225 · Honorio III",
+   "h": "Condena el <i>Periphyseon</i>",
+   "small": "sus fórmulas se prestaron a lecturas panteístas"
+  },
+  {
+   "at": "12.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Dos destinos",
+   "a": {
+    "h": "Eriúgena",
+    "small": "sobrevive en extractos · inspira a Nicolás de Cusa"
+   },
+   "b": {
+    "h": "Dionisio",
+    "small": "Alberto Magno, Tomás · Eckhart, <i>La nube del no saber</i>, Juan de la Cruz"
+   }
+  },
+  {
+   "at": "13.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "La valoración desde el realismo",
+   "tag": "cuánto debe Tomás a Dionisio"
+  },
+  {
+   "at": "13.3",
+   "type": "quote",
+   "src": "Tomás · <i>Cuestiones disputadas sobre la potencia</i>, q. 7, a. 5",
+   "text": "Lo último del conocimiento humano acerca de Dios es saber que no lo sabemos.",
+   "tag": "quod sciat se Deum nescire"
+  },
+  {
+   "at": "13.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>Suma de teología</i> I, q. 13, a. 3",
+   "a": {
+    "h": "Lo significado",
+    "small": "la perfección: bondad, vida"
+   },
+   "b": {
+    "h": "El modo",
+    "small": "cómo la significamos"
+   },
+   "small": "una precisión decisiva"
+  },
+  {
+   "at": "13.6",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "El modo",
+    "d": "limitado y humano: se niega"
+   },
+   "yes": {
+    "h": "Lo significado",
+    "d": "conviene a Dios con más propiedad que a las criaturas"
+   }
+  },
+  {
+   "at": "13.7",
+   "type": "thesis",
+   "left": "negación",
+   "op": "→",
+   "right": "afirmación",
+   "small": "si no supiéramos nada positivo de Dios, no sabríamos qué negar",
+   "tag": "toda negación se apoya en alguna afirmación"
+  },
+  {
+   "at": "14.1",
+   "type": "pills",
+   "kicker": "Con Eriúgena, corrección más seria",
+   "h2": "aunque él distingue al Creador de lo creado",
+   "pills": [
+    "una «naturaleza» que abarca a Dios y a las criaturas",
+    "un Dios que «se hace» en las cosas"
+   ]
+  },
+  {
+   "at": "14.3",
+   "type": "big",
+   "kicker": "<i>Suma contra los gentiles</i> I, 26",
+   "h": "Dios no es el ser formal<br>de todas las cosas"
+  },
+  {
+   "at": "14.4",
+   "type": "vs",
+   "kicker": "«La divinidad es el ser de todo»",
+   "no": {
+    "h": "Como su esencia",
+    "d": "lectura que Tomás descarta"
+   },
+   "yes": {
+    "h": "Como su causa",
+    "d": "eficiente y ejemplar: así lee Tomás a Dionisio"
+   }
+  },
+  {
+   "at": "14.5",
+   "type": "quote",
+   "src": "Tomás · <i>Suma de teología</i> I, q. 8",
+   "text": "Dios está en todas las cosas, no como parte de su esencia ni como accidente, sino como el agente está presente en aquello en lo que obra."
+  },
+  {
+   "at": "14.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Dios",
+    "small": "el ser mismo subsistente"
+   },
+   "b": {
+    "h": "Criaturas",
+    "small": "el ser recibido, por participación"
+   }
+  },
+  {
+   "at": "15.1",
+   "type": "checks",
+   "h2": "Dionisio y Eriúgena aciertan",
+   "items": [
+    "Dios no es un objeto más del mundo",
+    "todo lo que decimos de él queda corto",
+    "el no saber: virtud intelectual, no derrota",
+    "un orden que viene de Dios y vuelve a él"
+   ]
+  },
+  {
+   "at": "15.5",
+   "type": "vs",
+   "kicker": "El realismo corrige dos excesos · 1",
+   "no": {
+    "h": "Silencio total",
+    "d": "no poder decir nada de Dios"
+   },
+   "yes": {
+    "h": "Analogía",
+    "d": "cosas verdaderas, aunque dichas de modo imperfecto"
+   }
+  },
+  {
+   "at": "15.7",
+   "type": "vs",
+   "kicker": "El realismo corrige dos excesos · 2",
+   "no": {
+    "h": "Confusión",
+    "d": "entre Dios y el mundo"
+   },
+   "yes": {
+    "h": "Ser propio",
+    "d": "recibido, pero de verdad suyo"
+   }
+  },
+  {
+   "at": "15.8",
+   "type": "big",
+   "kicker": "Síntesis",
+   "h": "En todas, sin ser ninguna",
+   "small": "las cosas, huellas de Dios sin dejar de ser cosas · en la lectura, <i>La teología mística</i>"
+  }
+ ],
+ "fin": "Ahora, a leer despacio los cinco capítulos de La teología mística, como una oración que piensa."
 }

@@ -1,0 +1,829 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s4-08.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "1.7",
+   "img": "e-2.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "e-29.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "e-23.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-anselmo.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.3",
+   "img": "esc-socrates.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.1",
+   "img": "academia/sem-4.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-platon.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.7",
+   "img": "e-25.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.1",
+   "img": "e-37.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.6",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "9.1",
+   "img": "e-30.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.3",
+   "img": "e-29.jpg",
+   "move": "up"
+  },
+  {
+   "at": "10.1",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "11.1",
+   "img": "esc-avicena.jpg",
+   "move": "r"
+  },
+  {
+   "at": "11.5",
+   "img": "esc-ockham.jpg",
+   "move": "l"
+  },
+  {
+   "at": "11.6",
+   "img": "e-7.jpg",
+   "move": "up"
+  },
+  {
+   "at": "12.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.3",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.6",
+   "img": "e-27.jpg",
+   "move": "out"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-b-suma.jpg",
+   "move": "up"
+  },
+  {
+   "at": "13.3",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.6",
+   "img": "e-25.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.1",
+   "img": "academia/sem-4.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.4",
+   "img": "e-39.jpg",
+   "move": "up"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "timeline",
+   "kicker": "Unas pocas líneas",
+   "points": [
+    {
+     "y": "hacia 270",
+     "t": "Porfirio"
+    }
+   ],
+   "small": "una <i>Introducción</i> (<i>Eisagogé</i>) a las <i>Categorías</i> de Aristóteles"
+  },
+  {
+   "at": "1.3",
+   "type": "list",
+   "kicker": "Tres preguntas que Porfirio no tratará",
+   "h2": "«un asunto altísimo»",
+   "items": [
+    "¿subsisten en la realidad o solo en el pensamiento?",
+    "si subsisten, ¿corpóreos o incorpóreos?",
+    "si incorpóreos, ¿separados o en las cosas sensibles?"
+   ]
+  },
+  {
+   "at": "1.7",
+   "type": "chain",
+   "kicker": "Cómo llegaron al centro de la enseñanza",
+   "nodes": [
+    {
+     "h": "Porfirio",
+     "small": "en griego"
+    },
+    {
+     "h": "Boecio",
+     "small": "traduce y comenta dos veces"
+    },
+    {
+     "h": "las escuelas",
+     "small": "todo estudiante de lógica"
+    }
+   ]
+  },
+  {
+   "at": "1.9",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Universal",
+    "small": "lo que se dice de muchos"
+   },
+   "b": {
+    "h": "Singular",
+    "small": "lo que se dice de uno solo"
+   }
+  },
+  {
+   "at": "2.1",
+   "type": "big",
+   "kicker": "Boecio, segundo comentario · la dificultad",
+   "h": "Los géneros<br>no pueden ser cosas",
+   "small": "lo común a muchos, entero en cada uno, no puede ser uno; y si fuera múltiple, otro género sin fin"
+  },
+  {
+   "at": "2.4",
+   "type": "pills",
+   "kicker": "Pero tampoco…",
+   "strike": [
+    "meros pensamientos"
+   ],
+   "h2": "Un pensamiento que no responde a la cosa es vacío y falso",
+   "pills": [
+    "¿salida?"
+   ]
+  },
+  {
+   "at": "2.6",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Dos maneras de pensar algo distinto a como es",
+   "no": {
+    "h": "Juntar",
+    "d": "hombre y caballo en un centauro: falso"
+   },
+   "yes": {
+    "h": "Separar",
+    "d": "el geómetra piensa la línea sin el cuerpo: sin falsedad"
+   }
+  },
+  {
+   "at": "2.9",
+   "type": "thesis",
+   "id": "aristoteles",
+   "left": "en las cosas",
+   "op": "·",
+   "right": "entendidos aparte",
+   "small": "subsisten en lo sensible, se entienden separados de ello",
+   "tag": "en lo esencial, la solución de Aristóteles"
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "¿Por qué apasionó a los siglos XI y XII?",
+   "h": "Se jugaba mucho más<br>que la lógica"
+  },
+  {
+   "at": "3.3",
+   "type": "list",
+   "kicker": "Si solo hay nombres e individuos…",
+   "items": [
+    "¿cómo pecó toda la humanidad en Adán?",
+    "¿cómo tres Personas son un solo Dios?",
+    "¿de qué habla la ciencia, que trata de lo universal?"
+   ]
+  },
+  {
+   "at": "3.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Dos modos de leer a Porfirio",
+   "a": {
+    "h": "in re",
+    "small": "en la cosa"
+   },
+   "b": {
+    "h": "in voce",
+    "small": "en la palabra"
+   }
+  },
+  {
+   "at": "3.7",
+   "type": "pills",
+   "kicker": "Roscelino de Compiègne",
+   "h2": "Solo una carta, a su antiguo alumno Abelardo: nada sobre universales",
+   "pills": [
+    "conocido por sus adversarios",
+    "testigos no siempre imparciales"
+   ]
+  },
+  {
+   "at": "3.10",
+   "type": "thesis",
+   "left": "universal",
+   "op": "=",
+   "right": "flatus vocis?",
+   "small": "«un soplo de la voz»: una fórmula atribuida, que conviene leer con cautela"
+  },
+  {
+   "at": "4.1",
+   "type": "sage",
+   "id": "anselmo",
+   "h2": "Su crítico más severo: «herejes de la dialéctica»",
+   "tag": "<i>Carta sobre la encarnación del Verbo</i>"
+  },
+  {
+   "at": "4.3",
+   "type": "vs",
+   "soft": true,
+   "kicker": "El diagnóstico de Anselmo",
+   "no": {
+    "h": "Razón envuelta en imágenes",
+    "d": "el color como un cuerpo, la sabiduría como el alma"
+   },
+   "yes": {
+    "h": "Separarse de ellas",
+    "d": "lo que no logran"
+   }
+  },
+  {
+   "at": "4.4",
+   "type": "quote",
+   "src": "Anselmo · <i>Sobre la encarnación del Verbo</i> 1 (paráfrasis)",
+   "text": "Quien no entiende cómo muchos hombres son, en la especie, un solo hombre, ¿cómo comprenderá que muchas personas sean un solo Dios?"
+  },
+  {
+   "at": "4.5",
+   "type": "checks",
+   "h2": "La posición de Anselmo",
+   "items": [
+    "hay algo real común a los individuos",
+    "la mente puede pensarlo sin imágenes",
+    "la inteligencia se eleva sobre lo sensible"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "El extremo opuesto",
+   "h": "Guillermo de Champeaux",
+   "small": "escuela catedral de París; luego funda la abadía de San Víctor"
+  },
+  {
+   "at": "5.2",
+   "type": "term",
+   "kicker": "Su primera teoría",
+   "term": "Realismo de la esencia material",
+   "def": "Una misma esencia, hombre, entera y a la vez en cada individuo: Sócrates y Platón solo difieren por sus accidentes."
+  },
+  {
+   "at": "5.3",
+   "type": "duo",
+   "a": "socrates",
+   "b": "platon",
+   "small": "si la misma esencia está entera en ambos…",
+   "big": "¿a la vez en Roma y en Atenas?"
+  },
+  {
+   "at": "5.5",
+   "type": "compare",
+   "kicker": "<i>Historia de mis desgracias</i>",
+   "a": {
+    "h": "Por esencia",
+    "small": "«animal», racional e irracional a la vez"
+   },
+   "b": {
+    "h": "Por indiferencia",
+    "small": "no difieren en ser hombres"
+   },
+   "arrow": "Guillermo corrige"
+  },
+  {
+   "at": "6.1",
+   "type": "chips",
+   "kicker": "Pedro Abelardo sobre los universales",
+   "items": [
+    "una <i>Dialéctica</i>",
+    "<i>Logica Ingredientibus</i>",
+    "<i>Logica Nostrorum petitioni sociorum</i>"
+   ],
+   "hl": [
+    1
+   ],
+   "small": "la <i>Ingredientibus</i>, por su primera palabra, hacia 1120"
+  },
+  {
+   "at": "6.2",
+   "type": "chain",
+   "kicker": "Desde una definición de Aristóteles",
+   "nodes": [
+    {
+     "h": "se predica de muchos"
+    },
+    {
+     "h": "solo se predica lo que se dice"
+    },
+    {
+     "h": "universalidad: palabras"
+    }
+   ],
+   "small": "una cosa no puede predicarse de nada"
+  },
+  {
+   "at": "6.6",
+   "type": "eq",
+   "kicker": "Abelardo distingue con cuidado",
+   "terms": [
+    {
+     "gr": "vox",
+     "me": "sonido: ruido físico, individual"
+    },
+    {
+     "gr": "sermo",
+     "me": "palabra que significa"
+    }
+   ],
+   "result": {
+    "gr": "institución",
+    "me": "impuesta para nombrar a muchos"
+   }
+  },
+  {
+   "at": "6.9",
+   "type": "vs",
+   "no": {
+    "h": "Vocalismo",
+    "d": "el aire que vibra"
+   },
+   "yes": {
+    "h": "Sermonismo",
+    "d": "el nombre con su significado"
+   }
+  },
+  {
+   "at": "7.1",
+   "type": "vs",
+   "soft": true,
+   "kicker": "¿Nombres arbitrarios? Lo más fino de Abelardo",
+   "no": {
+    "h": "«El hombre»",
+    "d": "como una cosa común"
+   },
+   "yes": {
+    "h": "«Ser hombre»",
+    "d": "ni una cosa, ni tampoco nada"
+   }
+  },
+  {
+   "at": "7.6",
+   "type": "mega",
+   "kicker": "El estado o condición de hombre",
+   "word": "status",
+   "h2": "la causa común del mismo nombre"
+  },
+  {
+   "at": "7.7",
+   "type": "chain",
+   "kicker": "Un ejemplo jurídico",
+   "nodes": [
+    {
+     "h": "no quiso ir al tribunal"
+    },
+    {
+     "h": "fue azotado"
+    }
+   ],
+   "arrows": [
+    "causa →"
+   ],
+   "small": "«no querer ir» no es una cosa, y sin embargo causa el castigo"
+  },
+  {
+   "at": "7.9",
+   "type": "big",
+   "kicker": "Ser hombre funda objetivamente el nombre",
+   "h": "La convención elige la palabra,<br>no inventa la semejanza"
+  },
+  {
+   "at": "8.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "¿Qué ocurre en la mente?",
+   "a": {
+    "h": "«hombre»",
+    "small": "imagen confusa de muchos"
+   },
+   "b": {
+    "h": "«Sócrates»",
+    "small": "concepción propia y singular"
+   }
+  },
+  {
+   "at": "8.3",
+   "type": "vs",
+   "soft": true,
+   "kicker": "¿Es falso ese concepto? Abelardo, como Boecio",
+   "no": {
+    "h": "Juzgar que existe así",
+    "d": "eso sí sería falso"
+   },
+   "yes": {
+    "h": "Entender de otro modo",
+    "d": "no es falso"
+   }
+  },
+  {
+   "at": "8.5",
+   "type": "sage",
+   "id": "platon",
+   "h2": "Así interpreta Abelardo las Ideas",
+   "tag": "lo confuso en nosotros: modelos perfectos en la mente de Dios"
+  },
+  {
+   "at": "8.7",
+   "type": "big",
+   "kicker": "Una cuarta pregunta",
+   "h": "«No hay ninguna rosa»",
+   "small": "tiene sentido aunque todas las rosas hayan desaparecido"
+  },
+  {
+   "at": "9.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Mientras tanto",
+   "a": {
+    "h": "París",
+    "small": "discute de lógica"
+   },
+   "b": {
+    "h": "Chartres",
+    "small": "lee a Platón"
+   }
+  },
+  {
+   "at": "9.2",
+   "type": "steps",
+   "src": "Bernardo de Chartres, hacia 1120",
+   "items": [
+    "Ideas eternas en la mente divina",
+    "formas nativas, copias unidas a la materia"
+   ]
+  },
+  {
+   "at": "9.3",
+   "type": "eq",
+   "kicker": "Thierry de Chartres · la Trinidad con aritmética",
+   "terms": [
+    {
+     "gr": "unidad"
+    },
+    {
+     "gr": "igualdad",
+     "me": "de la unidad"
+    }
+   ],
+   "result": {
+    "gr": "conexión",
+    "me": "también explica la creación según la física"
+   }
+  },
+  {
+   "at": "9.4",
+   "type": "thesis",
+   "left": "alma del mundo",
+   "op": "≈",
+   "right": "Espíritu Santo?",
+   "small": "Guillermo de Conches, glosando el <i>Timeo</i>, llegó a sugerirlo"
+  },
+  {
+   "at": "9.5",
+   "type": "pills",
+   "kicker": "Gilberto Porretano · examinado en Reims, 1148",
+   "h2": "Una convicción común",
+   "pills": [
+    "la naturaleza tiene un orden racional",
+    "vale la pena investigarlo"
+   ]
+  },
+  {
+   "at": "10.1",
+   "type": "timeline",
+   "kicker": "Juan de Salisbury, el mejor testigo",
+   "points": [
+    {
+     "y": "1136",
+     "t": "oye a Abelardo"
+    },
+    {
+     "y": "Santa Genoveva",
+     "t": "primeros rudimentos"
+    },
+    {
+     "y": "Chartres",
+     "t": "obispo"
+    }
+   ],
+   "small": "un inglés que estudió en Francia · <i>Metalógico</i>"
+  },
+  {
+   "at": "10.3",
+   "type": "chips",
+   "kicker": "El catálogo del <i>Metalógico</i> · los universales están en…",
+   "items": [
+    "las voces · Roscelino",
+    "las palabras · Abelardo",
+    "los conceptos",
+    "los estados",
+    "las Ideas · Bernardo",
+    "las formas nativas · Gilberto",
+    "la colección de individuos"
+   ]
+  },
+  {
+   "at": "10.5",
+   "type": "big",
+   "kicker": "La ironía de Juan",
+   "h": "El mundo ha envejecido<br>con esta cuestión",
+   "small": "más tiempo que el de los Césares para conquistar y gobernar el orbe"
+  },
+  {
+   "at": "11.1",
+   "type": "big",
+   "kicker": "No terminó en el siglo XII",
+   "h": "Llega todo Aristóteles,<br>con Avicena"
+  },
+  {
+   "at": "11.3",
+   "type": "sage",
+   "id": "avicena",
+   "h2": "La naturaleza en sí: ni universal ni singular",
+   "tag": "distinta de su existencia en las cosas y en la mente · Tomás la tomará"
+  },
+  {
+   "at": "11.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Siglo XIV",
+   "a": {
+    "h": "Duns Escoto",
+    "small": "naturaleza común, unidad menor que la numérica"
+   },
+   "b": {
+    "h": "Ockham",
+    "small": "solo individuos: lo universal es un signo"
+   }
+  },
+  {
+   "at": "11.6",
+   "type": "words",
+   "kicker": "La cuestión sigue viva: ¿las propiedades son…?",
+   "items": [
+    "universales",
+    "conjuntos de individuos",
+    "cualidades particulares"
+   ],
+   "small": "naturaleza humana, derechos universales: si no nombran nada real, ¿por qué obligan a todos?"
+  },
+  {
+   "at": "12.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "La valoración desde el realismo",
+   "tag": "Abelardo tiene razón contra Guillermo de Champeaux"
+  },
+  {
+   "at": "12.3",
+   "type": "quote",
+   "src": "Aristóteles · <i>Metafísica</i> VII",
+   "text": "Ningún universal es sustancia.",
+   "tag": "una cosa idéntica y entera en muchos lleva a contradicciones · ese no es el realismo de Tomás"
+  },
+  {
+   "at": "12.6",
+   "type": "list",
+   "kicker": "<i>Sobre el ente y la esencia</i>, cap. 3",
+   "h2": "Tres modos de considerar la humanidad",
+   "items": [
+    "en sí misma",
+    "en los individuos",
+    "en el entendimiento"
+   ]
+  },
+  {
+   "at": "12.7",
+   "type": "vs",
+   "soft": true,
+   "kicker": "En sí misma, absolutamente",
+   "no": {
+    "h": "Si incluyera pluralidad",
+    "d": "Sócrates no podría ser uno"
+   },
+   "yes": {
+    "h": "Si incluyera unidad",
+    "d": "no podría estar en Platón"
+   }
+  },
+  {
+   "at": "12.8",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "En los individuos",
+    "small": "singularizada: esta carne y estos huesos"
+   },
+   "b": {
+    "h": "En el entendimiento",
+    "small": "abstraída: recibe la universalidad"
+   },
+   "small": "el universal como tal está en la mente; lo pensado, en las cosas"
+  },
+  {
+   "at": "13.1",
+   "type": "quote",
+   "src": "Tomás · <i>Suma de teología</i> I, q. 85, a. 2 (paráfrasis)",
+   "text": "La naturaleza misma no existe sino en los singulares; pero el ser entendida, abstraída o universal está en el entendimiento."
+  },
+  {
+   "at": "13.2",
+   "type": "big",
+   "kicker": "<i>Suma de teología</i> I, q. 85, a. 1",
+   "h": "El entendimiento<br>que abstrae no miente",
+   "small": "no juzga que la naturaleza exista separada: la considera sin sus condiciones individuales"
+  },
+  {
+   "at": "13.3",
+   "type": "checks",
+   "h2": "Abelardo acierta",
+   "items": [
+    "el universal como tal es obra de mente y lenguaje",
+    "busca un fundamento real: el status"
+   ]
+  },
+  {
+   "at": "13.4",
+   "type": "vs",
+   "kicker": "Pero deja el fundamento en penumbra",
+   "no": {
+    "h": "Una nada causante",
+    "d": "el ser hombre, que no sería algo de la cosa"
+   },
+   "yes": {
+    "h": "La naturaleza misma",
+    "d": "de Sócrates, real en él"
+   }
+  },
+  {
+   "at": "14.1",
+   "type": "compare",
+   "kicker": "Una diferencia sobre el concepto",
+   "a": {
+    "h": "Abelardo",
+    "small": "imagen confusa de muchos"
+   },
+   "b": {
+    "h": "Tomás",
+    "small": "la quididad, captada por el entendimiento agente"
+   },
+   "arrow": "no una imagen debilitada"
+  },
+  {
+   "at": "14.4",
+   "type": "thesis",
+   "left": "hombre",
+   "op": "=",
+   "right": "animal racional",
+   "small": "la definición da la esencia con más claridad que cualquier imagen"
+  },
+  {
+   "at": "14.5",
+   "type": "checks",
+   "h2": "El realismo moderado salva a la vez",
+   "items": [
+    "la individualidad de lo real, contra Guillermo",
+    "la objetividad del saber, contra el nominalismo"
+   ]
+  },
+  {
+   "at": "14.6",
+   "type": "big",
+   "kicker": "No una convención útil",
+   "h": "La dignidad nombra algo<br>que cada uno es realmente",
+   "small": "la herencia que Tomás recibe: no un pasatiempo de dialécticos"
+  },
+  {
+   "at": "15.1",
+   "type": "chain",
+   "kicker": "Quédate con esta síntesis",
+   "nodes": [
+    {
+     "h": "palabras"
+    },
+    {
+     "h": "conceptos"
+    },
+    {
+     "h": "cosas"
+    }
+   ],
+   "arrows": [
+    "·",
+    "·"
+   ],
+   "small": "la disputa de los universales pregunta por su relación"
+  },
+  {
+   "at": "15.3",
+   "type": "list",
+   "kicker": "Cada posición en un esquema",
+   "items": [
+    "<b>Roscelino</b> · el sonido",
+    "<b>Guillermo</b> · una cosa idéntica en todos",
+    "<b>Abelardo</b> · el nombre fundado en un estado común",
+    "<b>Chartres</b> · las Ideas y las formas nativas"
+   ]
+  },
+  {
+   "at": "15.4",
+   "type": "big",
+   "kicker": "El realismo moderado integra lo mejor",
+   "h": "Solo individuos,<br>con una naturaleza real",
+   "small": "que la inteligencia capta y piensa como común · Aristóteles y Tomás"
+  },
+  {
+   "at": "15.5",
+   "type": "chips",
+   "kicker": "En la lectura · lee con lápiz",
+   "items": [
+    "Boecio",
+    "Anselmo",
+    "Abelardo",
+    "Juan de Salisbury"
+   ],
+   "small": "el problema, los dialécticos, la victoria sobre el maestro, el balance"
+  }
+ ],
+ "fin": "Ahora, a leer con lápiz a Anselmo, Abelardo y Juan de Salisbury: cada posición cabe en un esquema."
+}
