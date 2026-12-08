@@ -1,0 +1,803 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s5-04.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.7",
+   "img": "e-2.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.5",
+   "img": "e-39.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "e-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.4",
+   "img": "e-30.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.1",
+   "img": "e-5.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.5",
+   "img": "e-27.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-28.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.4",
+   "img": "esc-b-suma.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.1",
+   "img": "e-26.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "e-35.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.4",
+   "img": "e-23.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-platon.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.1",
+   "img": "obras/creacion-adan.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "9.6",
+   "img": "e-34.jpg",
+   "move": "up"
+  },
+  {
+   "at": "10.1",
+   "img": "e-37.jpg",
+   "move": "r"
+  },
+  {
+   "at": "10.6",
+   "img": "e-32.jpg",
+   "move": "l"
+  },
+  {
+   "at": "11.1",
+   "img": "e-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.1",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "13.1",
+   "img": "e-22.jpg",
+   "move": "out"
+  },
+  {
+   "at": "13.5",
+   "img": "e-7.jpg",
+   "move": "up"
+  },
+  {
+   "at": "14.1",
+   "img": "obras/escuela-atenas.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "14.6",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-tomas.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.7",
+   "img": "academia/sem-5.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "Last week",
+   "h": "An intelligence<br>is form and existence",
+   "small": "today: what that existence is"
+  },
+  {
+   "at": "1.3",
+   "type": "words",
+   "kicker": "Three Latin words",
+   "items": [
+    "<b>ens</b> · that which is",
+    "<b>essentia</b> · what something is",
+    "<b>esse</b> · the act of being"
+   ]
+  },
+  {
+   "at": "1.7",
+   "type": "quote",
+   "src": "Boethius · <i>De hebdomadibus</i>",
+   "text": "Being and that which is are different.",
+   "tag": "Thomas commented on it and gave it a new meaning"
+  },
+  {
+   "at": "1.9",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "runner",
+    "small": "the one who runs · the being"
+   },
+   "b": {
+    "h": "running",
+    "small": "the act he exercises · to be"
+   },
+   "small": "here begins Thomas’s great originality"
+  },
+  {
+   "at": "2.1",
+   "type": "eq",
+   "kicker": "Aristotle’s pair",
+   "terms": [
+    {
+     "gr": "δύναμις",
+     "tr": "dýnamis",
+     "me": "the seed"
+    },
+    {
+     "gr": "ἐνέργεια",
+     "tr": "enérgeia",
+     "me": "the grown tree"
+    }
+   ],
+   "result": {
+    "gr": "potency and act"
+   }
+  },
+  {
+   "at": "2.3",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "Form is the act of matter; the first mover, pure act",
+   "tag": "the bronze is a statue; this body lives"
+  },
+  {
+   "at": "2.5",
+   "type": "chain",
+   "kicker": "Thomas takes one step further",
+   "nodes": [
+    {
+     "h": "matter",
+     "small": "potency"
+    },
+    {
+     "h": "form",
+     "small": "act… and potency"
+    },
+    {
+     "h": "existence",
+     "small": "act"
+    }
+   ]
+  },
+  {
+   "at": "2.7",
+   "type": "big",
+   "kicker": "The form of a horse makes it a horse",
+   "h": "but does not<br>make it exist",
+   "small": "existence: the actuality of all acts"
+  },
+  {
+   "at": "3.1",
+   "type": "quote",
+   "src": "Thomas · <i>On the Power of God</i>, Rome, c. 1265",
+   "text": "What I call the act of being is the most perfect of all."
+  },
+  {
+   "at": "3.3",
+   "type": "thesis",
+   "left": "act",
+   "op": ">",
+   "right": "potency",
+   "small": "no form is understood as actual unless existence is posited"
+  },
+  {
+   "at": "3.4",
+   "type": "steps",
+   "src": "Humanity, the nature of fire",
+   "items": [
+    "in matter",
+    "in an agent",
+    "in the intellect",
+    "with existence: actual"
+   ],
+   "small": "the perfection of all perfections"
+  },
+  {
+   "at": "3.6",
+   "type": "vs",
+   "kicker": "Something decisive",
+   "no": {
+    "h": "Adding something more formal",
+    "d": "nothing determines existence from outside"
+   },
+   "yes": {
+    "h": "The potency that receives it",
+    "d": "determines it as an act"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "In ordinary language",
+   "h": "Existing:<br>the poorest thing?",
+   "small": "saying something is there, without saying anything about it"
+  },
+  {
+   "at": "4.4",
+   "type": "sage",
+   "id": "kant",
+   "quote": "Being is not a real predicate.",
+   "tag": "before him, Wolff: existence, the complement of possibility"
+  },
+  {
+   "at": "4.5",
+   "type": "vs",
+   "no": {
+    "h": "A neutral fact",
+    "d": "a seal on a complete essence"
+   },
+   "yes": {
+    "h": "An intensive perfection",
+    "d": "that admits of degrees"
+   }
+  },
+  {
+   "at": "4.6",
+   "type": "steps",
+   "src": "<i>On the Soul</i>: for living things, to be is to live",
+   "items": [
+    "existence",
+    "living",
+    "understanding"
+   ],
+   "small": "Cornelio Fabro: intensive being, not the emptiest but the fullest"
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "If existence is the perfection of all perfections…",
+   "h": "Why are things<br>so limited?",
+   "small": "act is limited only by the potency that receives it"
+  },
+  {
+   "at": "5.3",
+   "type": "compare",
+   "a": {
+    "h": "The water",
+    "small": "is the same"
+   },
+   "b": {
+    "h": "Each glass",
+    "small": "gives it its measure"
+   },
+   "arrow": "received"
+  },
+  {
+   "at": "5.4",
+   "type": "list",
+   "kicker": "<i>Summa Theologiae</i> I, q. 7",
+   "h2": "What limits what",
+   "items": [
+    "matter, by the form that determines it",
+    "form, by the matter that contracts it",
+    "existence, the most formal, by the essence that receives it"
+   ]
+  },
+  {
+   "at": "5.5",
+   "type": "chips",
+   "kicker": "Each essence is a measure of being",
+   "items": [
+    "stone · is",
+    "plant · lives",
+    "animal · senses",
+    "man · understands",
+    "angel · without a body"
+   ],
+   "hl": [
+    4
+   ]
+  },
+  {
+   "at": "6.1",
+   "type": "term",
+   "kicker": "An existence received in no essence",
+   "term": "ipsum esse subsistens",
+   "def": "subsistent being itself: unlimited"
+  },
+  {
+   "at": "6.3",
+   "type": "list",
+   "kicker": "I, q. 3, a. 4 · three reasons",
+   "h2": "In God, essence = existence",
+   "items": [
+    "otherwise it would be caused by another",
+    "and he is the first cause"
+   ]
+  },
+  {
+   "at": "6.5",
+   "type": "checks",
+   "no": true,
+   "h2": "Second reason",
+   "items": [
+    "if his essence were not his existence, it would be in potency",
+    "in God there is no potency at all"
+   ]
+  },
+  {
+   "at": "6.6",
+   "type": "compare",
+   "kicker": "Third reason",
+   "a": {
+    "h": "Aflame",
+    "small": "has fire and is not fire"
+   },
+   "b": {
+    "h": "Being by participation",
+    "small": "has existence and is not existence"
+   },
+   "arrow": "just as",
+   "small": "God is the first being: infinite and perfect (q. 7)"
+  },
+  {
+   "at": "7.1",
+   "type": "sage",
+   "id": "moises",
+   "quote": "I am who am.",
+   "tag": "Exodus 3 · Moses asks God his name"
+  },
+  {
+   "at": "7.3",
+   "type": "list",
+   "kicker": "I, q. 13, a. 11 · “He Who Is”",
+   "h2": "The most proper name of God",
+   "items": [
+    "it signifies not a form but existence itself",
+    "it is the most universal and least determinate",
+    "it is present, with no past or future: eternity"
+   ]
+  },
+  {
+   "at": "7.4",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Gilson: “metaphysics of Exodus”",
+   "no": {
+    "h": "Deduced from the Bible",
+    "d": "Thomas reaches it through reasons"
+   },
+   "yes": {
+    "h": "A meeting",
+    "d": "Greek reflection and the living God"
+   }
+  },
+  {
+   "at": "8.1",
+   "type": "sage",
+   "id": "platon",
+   "h2": "A Platonic word that Thomas transforms",
+   "tag": "participation"
+  },
+  {
+   "at": "8.2",
+   "type": "quote",
+   "src": "Thomas · commentary on Boethius",
+   "text": "To participate is, as it were, to take a part: to receive in a particular way what belongs to another in a universal way."
+  },
+  {
+   "at": "8.3",
+   "type": "words",
+   "kicker": "Modes of participating",
+   "items": [
+    "the species, in the genus",
+    "the wall, in whiteness",
+    "the air, in the light of the sun"
+   ]
+  },
+  {
+   "at": "8.7",
+   "type": "checks",
+   "h2": "Creatures participate in existence…",
+   "items": [
+    "not as parts of God",
+    "nor as if God were their form",
+    "but as effects with an existence of their own"
+   ]
+  },
+  {
+   "at": "8.8",
+   "type": "compare",
+   "a": {
+    "h": "Metaphor",
+    "small": "Aristotle’s objection to Plato"
+   },
+   "b": {
+    "h": "Causality",
+    "small": "Thomas’s participation"
+   },
+   "arrow": "thought of as"
+  },
+  {
+   "at": "9.1",
+   "type": "big",
+   "kicker": "This participation is called creation",
+   "h": "The emanation of all being<br>from the universal cause",
+   "small": "<i>Summa Theologiae</i> I, q. 45"
+  },
+  {
+   "at": "9.3",
+   "type": "vs",
+   "no": {
+    "h": "A change",
+    "d": "there is no prior subject"
+   },
+   "yes": {
+    "h": "From nothing",
+    "d": "not from anything"
+   }
+  },
+  {
+   "at": "9.4",
+   "type": "term",
+   "kicker": "In the creature",
+   "term": "relation of dependence",
+   "def": "real, on the Creator as principle of its existence; and it never ends"
+  },
+  {
+   "at": "9.6",
+   "type": "quote",
+   "src": "Thomas · <i>Summa Theologiae</i> I, q. 8",
+   "text": "God causes the existence of things not only when they begin to be, but as long as they are preserved in existence.",
+   "tag": "as the sun causes light in the air"
+  },
+  {
+   "at": "9.7",
+   "type": "big",
+   "h": "God is in what is most<br>intimate in things",
+   "small": "because existence is what is most intimate in each thing"
+  },
+  {
+   "at": "10.1",
+   "type": "big",
+   "kicker": "The problem of language",
+   "h": "“God is” ·<br>“a stone is”"
+  },
+  {
+   "at": "10.3",
+   "type": "checks",
+   "no": true,
+   "h2": "Two closed exits",
+   "items": [
+    "<b>univocal</b>: God, one more being in a genus",
+    "<b>equivocal</b>: like “jack,” card or tool",
+    "and we could know nothing of God from creatures"
+   ]
+  },
+  {
+   "at": "10.4",
+   "type": "quote",
+   "src": "Aristotle · <i>Metaphysics</i> IV · a third way",
+   "text": "Being is said in many ways, but in relation to one thing and one nature, and not by homonymy."
+  },
+  {
+   "at": "10.6",
+   "type": "words",
+   "kicker": "The example of the healthy",
+   "big": "healthy",
+   "items": [
+    "what preserves health",
+    "what produces it",
+    "what is a sign of it",
+    "what receives it"
+   ]
+  },
+  {
+   "at": "10.7",
+   "type": "chain",
+   "kicker": "So “being” is said",
+   "nodes": [
+    {
+     "h": "qualities",
+     "small": "quantities, processes"
+    },
+    {
+     "h": "substance"
+    }
+   ],
+   "arrows": [
+    "in relation to"
+   ]
+  },
+  {
+   "at": "11.1",
+   "type": "big",
+   "kicker": "Thomas applies this idea to God",
+   "h": "His texts<br>are not uniform",
+   "small": "it is worth knowing them"
+  },
+  {
+   "at": "11.2",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>On Truth</i> · first teaching period in Paris",
+   "a": {
+    "h": "Proportion",
+    "small": "2 and 1: two terms"
+   },
+   "b": {
+    "h": "Proportionality",
+    "small": "6 : 3 as 4 : 2 · two relations"
+   }
+  },
+  {
+   "at": "11.3",
+   "type": "big",
+   "kicker": "Between God and the creature",
+   "h": "Only<br>proportionality",
+   "small": "no determinate relation can measure the divine perfection"
+  },
+  {
+   "at": "11.4",
+   "type": "eq",
+   "kicker": "The example of vision",
+   "terms": [
+    {
+     "gr": "sight",
+     "me": "in the eye"
+    },
+    {
+     "gr": "understanding",
+     "me": "in the mind"
+    }
+   ],
+   "result": {
+    "gr": "vision",
+    "me": "as… so…"
+   }
+  },
+  {
+   "at": "11.5",
+   "type": "compare",
+   "a": {
+    "h": "Proportionality",
+    "small": "<i>On Truth</i>"
+   },
+   "b": {
+    "h": "Order to the cause",
+    "small": "the creature related to God"
+   },
+   "arrow": "years later, the <i>Summa</i>"
+  },
+  {
+   "at": "12.1",
+   "type": "pills",
+   "kicker": "<i>Summa Theologiae</i> I, q. 13, a. 5",
+   "h2": "Not univocally",
+   "pills": [
+    "in creatures: divided and multiplied",
+    "in God: united and simple"
+   ]
+  },
+  {
+   "at": "12.2",
+   "type": "vs",
+   "kicker": "“Wise”",
+   "no": {
+    "h": "In man",
+    "d": "distinct from his essence, power, and existence"
+   },
+   "yes": {
+    "h": "In God",
+    "d": "not distinct"
+   }
+  },
+  {
+   "at": "12.3",
+   "type": "mega",
+   "kicker": "Nor purely equivocal: against the philosophers and Saint Paul",
+   "word": "analogy",
+   "h2": "an intermediate mode"
+  },
+  {
+   "at": "12.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Article 6",
+   "a": {
+    "h": "The thing signified",
+    "small": "first of God"
+   },
+   "b": {
+    "h": "The imposition of the name",
+    "small": "first of creatures, where we learned it"
+   }
+  },
+  {
+   "at": "13.1",
+   "type": "list",
+   "kicker": "Cajetan · 1498",
+   "h2": "The analogy of names",
+   "items": [
+    "of inequality",
+    "of attribution",
+    "of proportionality: the only true analogy of being"
+   ]
+  },
+  {
+   "at": "13.3",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Cajetan’s scheme",
+    "d": "dominated for centuries"
+   },
+   "yes": {
+    "h": "Montagnes, McInerny",
+    "d": "analogy grounded in causality and participation"
+   }
+  },
+  {
+   "at": "13.5",
+   "type": "big",
+   "kicker": "Gilson and Fabro",
+   "h": "The act of being,<br>at the center of Thomism",
+   "small": "against a school tradition more attentive to essences"
+  },
+  {
+   "at": "13.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Outside Thomism",
+   "a": {
+    "h": "Karl Barth",
+    "small": "harshly rejected it"
+   },
+   "b": {
+    "h": "Erich Przywara",
+    "small": "had defended it"
+   },
+   "small": "the analogy of being"
+  },
+  {
+   "at": "14.1",
+   "type": "big",
+   "kicker": "The assessment from realism",
+   "h": "Aristotelian<br>at its root"
+  },
+  {
+   "at": "14.3",
+   "type": "list",
+   "kicker": "What Aristotle already taught",
+   "items": [
+    "<i>Metaphysics</i> IX: act is prior to potency",
+    "<i>On the Soul</i>: for living things, to be is to live",
+    "<i>Metaphysics</i> IV: being is said in relation to one"
+   ]
+  },
+  {
+   "at": "14.4",
+   "type": "compare",
+   "a": {
+    "h": "Aristotle",
+    "small": "the seed"
+   },
+   "b": {
+    "h": "Thomas",
+    "small": "existence as received act; creation as gift"
+   },
+   "arrow": "growth",
+   "small": "not a foreign graft"
+  },
+  {
+   "at": "14.6",
+   "type": "vs",
+   "soft": true,
+   "kicker": "It avoids two opposite errors",
+   "no": {
+    "h": "Pantheism",
+    "d": "confuses the existence of creatures with God’s"
+   },
+   "yes": {
+    "h": "Agnosticism",
+    "d": "nothing true could be said of God"
+   }
+  },
+  {
+   "at": "15.1",
+   "type": "big",
+   "kicker": "Correcting excesses of interpretation",
+   "h": "Existence is not a concept<br>isolated from things"
+  },
+  {
+   "at": "15.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Commentary on Boethius, <i>On the Trinity</i>, q. 5, a. 3",
+   "a": {
+    "h": "First operation",
+    "small": "looks to the nature of the thing"
+   },
+   "b": {
+    "h": "Judgment",
+    "small": "looks to the very existence of the thing"
+   },
+   "small": "existence is known by affirming that something is"
+  },
+  {
+   "at": "15.5",
+   "type": "term",
+   "kicker": "Essence is not a nothing that existence fills up",
+   "term": "real co-principle",
+   "def": "the measure that gives each thing its solidity and way of acting"
+  },
+  {
+   "at": "15.6",
+   "type": "checks",
+   "no": true,
+   "h2": "A Thomism that exalted only existence…",
+   "items": [
+    "would forget natures",
+    "would lose Aristotle’s realism"
+   ]
+  },
+  {
+   "at": "15.7",
+   "type": "words",
+   "kicker": "Everything that exists is at once",
+   "items": [
+    "solid",
+    "dependent"
+   ],
+   "small": "something determinate, which is thanks to an act it receives"
+  }
+ ],
+ "fin": "Now read Thomas, On the Power of God and the Summa Theologiae, with your own eyes."
+}

@@ -1,0 +1,807 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s7-05.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.4",
+   "img": "e-5.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-22.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "academia/sem-7.jpg",
+   "move": "out"
+  },
+  {
+   "at": "3.6",
+   "img": "e-25.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "e-38.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.4",
+   "img": "e-23.jpg",
+   "move": "up"
+  },
+  {
+   "at": "5.1",
+   "img": "e-29.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-leibniz.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-kant.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.4",
+   "img": "academia/s7-05.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.5",
+   "img": "e-18.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.1",
+   "img": "e-26.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.4",
+   "img": "e-37.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.1",
+   "img": "esc-rousseau.jpg",
+   "move": "r"
+  },
+  {
+   "at": "11.1",
+   "img": "esc-hume.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.6",
+   "img": "esc-kant.jpg",
+   "move": "out"
+  },
+  {
+   "at": "12.1",
+   "img": "e-6.jpg",
+   "move": "l"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.6",
+   "img": "e-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "14.4",
+   "img": "obras/creacion-adan.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.4",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "15.6",
+   "img": "e-39.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "A detail that reveals an age",
+   "h": "The Enlightenment asked itself<br>what it was"
+  },
+  {
+   "at": "1.2",
+   "type": "big",
+   "kicker": "December 1783 · a Berlin pastor",
+   "h": "A footnote",
+   "small": "Zöllner, in the <i>Berlinische Monatsschrift</i>, in an article on civil marriage"
+  },
+  {
+   "at": "1.3",
+   "type": "quote",
+   "src": "Johann Friedrich Zöllner",
+   "text": "What is enlightenment?",
+   "tag": "almost as important as what is truth: answer it before beginning to enlighten"
+  },
+  {
+   "at": "1.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "1784 · two answers",
+   "a": {
+    "h": "Mendelssohn",
+    "small": "the Jewish philosopher Moses Mendelssohn"
+   },
+   "b": {
+    "h": "Kant",
+    "small": "without either knowing the other’s answer"
+   }
+  },
+  {
+   "at": "1.6",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "A set of doctrines",
+    "d": "it was not only that"
+   },
+   "yes": {
+    "h": "A self-awareness",
+    "d": "a generation living a change and wanting to grasp it"
+   }
+  },
+  {
+   "at": "2.1",
+   "type": "list",
+   "kicker": "Laziness and cowardice: it is comfortable to be immature",
+   "h2": "if I have…",
+   "items": [
+    "a book that thinks for me",
+    "a spiritual director who has a conscience for me",
+    "a doctor who decides my diet"
+   ]
+  },
+  {
+   "at": "2.4",
+   "type": "big",
+   "kicker": "The guardians, so kind",
+   "h": "Domestic animals that dare not<br>step out of the walking cart",
+   "small": "they show us the danger of walking alone"
+  },
+  {
+   "at": "2.5",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "An individual",
+    "small": "can hardly emerge from immaturity alone"
+   },
+   "b": {
+    "h": "A public",
+    "small": "can indeed enlighten itself, if left free"
+   }
+  },
+  {
+   "at": "2.6",
+   "type": "thesis",
+   "left": "revolution",
+   "op": "≠",
+   "right": "reform in the way of thinking",
+   "small": "it can overthrow a despotism, but never by itself produces that reform"
+  },
+  {
+   "at": "3.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Words used in a surprising way",
+   "a": {
+    "h": "Public use",
+    "small": "as a scholar, before the reading public"
+   },
+   "b": {
+    "h": "Private use",
+    "small": "in a post or office entrusted to him"
+   }
+  },
+  {
+   "at": "3.3",
+   "type": "list",
+   "kicker": "Obey in office; argue as a scholar",
+   "items": [
+    "<b>the officer</b> · does not argue the order; writes about the army",
+    "<b>the citizen</b> · pays his taxes; publishes his objections"
+   ]
+  },
+  {
+   "at": "3.5",
+   "type": "big",
+   "kicker": "A pastor",
+   "h": "Teaches by his creed;<br>as a scholar, voices his reservations"
+  },
+  {
+   "at": "3.6",
+   "type": "quote",
+   "src": "Kant, on Frederick II",
+   "text": "Argue as much as you like and about whatever you like, but obey.",
+   "tag": "praise with an undercurrent of tension that does not escape him"
+  },
+  {
+   "at": "4.1",
+   "type": "quote",
+   "src": "Voltaire, signing his letters",
+   "text": "Crush the infamous thing.",
+   "tag": "France: combative and often anticlerical; superstition and the Church"
+  },
+  {
+   "at": "4.3",
+   "type": "list",
+   "kicker": "Scotland: empiricist and skeptical, but also…",
+   "items": [
+    "Hume",
+    "Thomas Reid · the philosophy of common sense",
+    "Adam Smith · the wealth of nations"
+   ]
+  },
+  {
+   "at": "4.4",
+   "type": "pills",
+   "kicker": "Germany: rationalist and religious",
+   "h2": "a reasonable religion, not the abolition of religion",
+   "pills": [
+    "Wolff",
+    "Mendelssohn",
+    "Lessing"
+   ]
+  },
+  {
+   "at": "4.6",
+   "type": "vs",
+   "kicker": "What they had in common",
+   "no": {
+    "h": "Reason against faith",
+    "d": "too simple a picture"
+   },
+   "yes": {
+    "h": "Reason in public",
+    "d": "confidence that it could improve human life"
+   }
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "Christian Wolff · Breslau, Silesia",
+   "h": "In theology, a method<br>as clear as mathematics",
+   "small": "son of Lutheran tanners, among Catholics and Protestants arguing endlessly"
+  },
+  {
+   "at": "5.3",
+   "type": "timeline",
+   "kicker": "On Leibniz’s recommendation",
+   "points": [
+    {
+     "y": "Jena",
+     "t": "studies"
+    },
+    {
+     "y": "Leipzig",
+     "t": "studies"
+    },
+    {
+     "y": "1706",
+     "t": "Halle: mathematics"
+    }
+   ]
+  },
+  {
+   "at": "5.4",
+   "type": "pills",
+   "kicker": "1720 · a long and revealing title",
+   "h2": "<i>Rational Thoughts</i> on…",
+   "pills": [
+    "God",
+    "the world",
+    "the soul of man",
+    "all things in general"
+   ]
+  },
+  {
+   "at": "5.5",
+   "type": "words",
+   "kicker": "The German philosophical vocabulary",
+   "items": [
+    "<i>Begriff</i> · concept",
+    "<i>Bewusstsein</i> · consciousness"
+   ],
+   "small": "then his whole system in Latin, read all over Europe"
+  },
+  {
+   "at": "6.1",
+   "type": "list",
+   "kicker": "<i>Preliminary Discourse</i> · three kinds of knowledge",
+   "items": [
+    "<b>historical</b> · what is and what happens",
+    "<b>philosophical</b> · the reason: why so and not otherwise",
+    "<b>mathematical</b> · the quantity of things"
+   ]
+  },
+  {
+   "at": "6.6",
+   "type": "chain",
+   "kicker": "The <i>Ontology</i>",
+   "nodes": [
+    {
+     "h": "non-contradiction",
+     "small": "first principle"
+    },
+    {
+     "h": "sufficient reason",
+     "small": "derived from it"
+    }
+   ],
+   "arrows": [
+    "tries to derive"
+   ],
+   "small": "nothing is without a sufficient reason why it is rather than is not"
+  },
+  {
+   "at": "6.8",
+   "type": "thesis",
+   "left": "existence",
+   "op": "=",
+   "right": "complement of possibility",
+   "small": "possible: what implies no contradiction · being: what can exist",
+   "tag": "something added to an essence already complete"
+  },
+  {
+   "at": "7.1",
+   "type": "checks",
+   "h2": "“The greatest of all the dogmatic philosophers”: the secure path of a science",
+   "items": [
+    "well-established principles",
+    "clearly defined concepts",
+    "rigor in proofs",
+    "no bold leaps"
+   ]
+  },
+  {
+   "at": "7.3",
+   "type": "big",
+   "kicker": "His defect, according to Kant",
+   "h": "Not having first criticized<br>the instrument",
+   "small": "reason itself"
+  },
+  {
+   "at": "7.4",
+   "type": "pills",
+   "kicker": "Baumgarten’s textbook",
+   "h2": "<i>Metaphysica</i>, 1739: decades of teaching from it",
+   "pills": [
+    "marginal notes",
+    "a valuable source"
+   ]
+  },
+  {
+   "at": "7.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Christian August Crusius, Pietist critic of Wolff",
+   "a": {
+    "h": "Logical ground",
+    "small": "one proposition follows from another"
+   },
+   "b": {
+    "h": "Real ground",
+    "small": "one thing produces another"
+   },
+   "small": "that distinction prepared Kant to understand Hume"
+  },
+  {
+   "at": "8.1",
+   "type": "timeline",
+   "kicker": "The precritical Kant separates from Wolff",
+   "points": [
+    {
+     "y": "1755",
+     "t": "sufficient reason"
+    },
+    {
+     "y": "1763",
+     "t": "existence"
+    },
+    {
+     "y": "1764",
+     "t": "evidence"
+    }
+   ],
+   "small": "<i>New Elucidation</i>: disputes Wolff’s derivation of the principle of reason"
+  },
+  {
+   "at": "8.3",
+   "type": "thesis",
+   "id": "kant",
+   "left": "existence",
+   "op": "≠",
+   "right": "predicate",
+   "small": "a hundred real thalers contain nothing more than a hundred possible thalers",
+   "tag": "1763; the example, in the <i>Critique</i>"
+  },
+  {
+   "at": "8.4",
+   "type": "big",
+   "kicker": "1764 · Berlin Academy prize competition",
+   "h": "A decisive step",
+   "small": "on evidence in metaphysics"
+  },
+  {
+   "at": "8.5",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Mathematics",
+    "small": "constructs its concepts: begins with definitions"
+   },
+   "b": {
+    "h": "Philosophy",
+    "small": "analyzes given, confused concepts: definitions at the end"
+   }
+  },
+  {
+   "at": "8.7",
+   "type": "vs",
+   "no": {
+    "h": "Wolff",
+    "d": "philosophy as geometry"
+   },
+   "yes": {
+    "h": "Kant",
+    "d": "imitating the mathematical method, a mistake of principle"
+   }
+  },
+  {
+   "at": "9.1",
+   "type": "pills",
+   "kicker": "1766 · a strange work full of irony",
+   "h2": "<i>Dreams of a Spirit-Seer Elucidated by Dreams of Metaphysics</i>",
+   "pills": [
+    "Emanuel Swedenborg",
+    "claimed to converse with spirits"
+   ]
+  },
+  {
+   "at": "9.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The blow is aimed at the metaphysicians too",
+   "a": {
+    "h": "Visions",
+    "small": "of Swedenborg"
+   },
+   "b": {
+    "h": "Systems",
+    "small": "about the soul and spirits"
+   },
+   "small": "just as unverifiable"
+  },
+  {
+   "at": "9.4",
+   "type": "term",
+   "kicker": "A new definition",
+   "term": "metaphysics",
+   "def": "the science of the limits of human reason"
+  },
+  {
+   "at": "9.6",
+   "type": "compare",
+   "kicker": "Notice the turn",
+   "a": {
+    "h": "Wolff",
+    "small": "beyond experience: God, the soul, the world"
+   },
+   "b": {
+    "h": "Kant",
+    "small": "how far we can go"
+   },
+   "arrow": "the task of the critique"
+  },
+  {
+   "at": "10.1",
+   "type": "sage",
+   "id": "rousseau",
+   "h2": "An influence deeper than it seems",
+   "tag": "Kant is said to have interrupted his walks only to read <i>Emile</i> (1762)"
+  },
+  {
+   "at": "10.3",
+   "type": "vs",
+   "kicker": "A confession in his notes",
+   "no": {
+    "h": "The inquirer",
+    "d": "thirst for knowledge; contempt for those who know nothing"
+   },
+   "yes": {
+    "h": "Rousseau set him right",
+    "d": "he learned to honor human beings"
+   }
+  },
+  {
+   "at": "10.6",
+   "type": "big",
+   "kicker": "Otherwise, more useless than the common laborer",
+   "h": "Restoring the rights<br>of humanity"
+  },
+  {
+   "at": "10.7",
+   "type": "thesis",
+   "id": "kant",
+   "left": "dignity",
+   "op": "←",
+   "right": "morality",
+   "small": "not knowledge: primacy of practical over theoretical reason",
+   "tag": "here something essential in Kant is born"
+  },
+  {
+   "at": "11.1",
+   "type": "sage",
+   "id": "hume",
+   "h2": "What exactly did Kant read?",
+   "tag": "the <i>Enquiry</i>, in German from 1755; the <i>Treatise</i>, much later"
+  },
+  {
+   "at": "11.4",
+   "type": "big",
+   "h": "The year sixty-nine<br>gave him great light"
+  },
+  {
+   "at": "11.5",
+   "type": "quote",
+   "src": "Kant · <i>Prolegomena</i>",
+   "text": "By what right does reason think that, if something is posited, something else must necessarily be posited as well?",
+   "tag": "Hume took a single concept: that of cause"
+  },
+  {
+   "at": "11.6",
+   "type": "chain",
+   "kicker": "Kant generalized the question",
+   "nodes": [
+    {
+     "h": "cause",
+     "small": "not the only one"
+    },
+    {
+     "h": "a priori connections",
+     "small": "many"
+    },
+    {
+     "h": "the understanding?",
+     "small": "not custom"
+    }
+   ],
+   "small": "the seed of the <i>Critique</i>"
+  },
+  {
+   "at": "12.1",
+   "type": "chips",
+   "kicker": "1770 · the Latin dissertation",
+   "items": [
+    "sensible world",
+    "intelligible world"
+   ],
+   "small": "on finally taking up the chair of logic and metaphysics"
+  },
+  {
+   "at": "12.2",
+   "type": "vs",
+   "kicker": "Space and time",
+   "no": {
+    "h": "Properties of things",
+    "d": "in things themselves"
+   },
+   "yes": {
+    "h": "Forms of sensibility",
+    "d": "but he still believes the understanding knows things as they are"
+   }
+  },
+  {
+   "at": "12.4",
+   "type": "compare",
+   "kicker": "Letter to Marcus Herz",
+   "a": {
+    "h": "Object",
+    "small": "acts on us"
+   },
+   "b": {
+    "h": "Representation",
+    "small": "its effect"
+   },
+   "arrow": "effect",
+   "small": "if it were only its effect, the agreement would be understandable"
+  },
+  {
+   "at": "12.6",
+   "type": "compare",
+   "a": {
+    "h": "Representation",
+    "small": "like the divine intellect"
+   },
+   "b": {
+    "h": "Object",
+    "small": "made by being thought"
+   },
+   "arrow": "produces",
+   "small": "as the divine intellect produces things by thinking them"
+  },
+  {
+   "at": "12.7",
+   "type": "big",
+   "kicker": "Our understanding: neither the one nor the other",
+   "h": "How, then, do its concepts<br>refer to objects?",
+   "small": "nine more years to answer: the <i>Critique</i>, 1781"
+  },
+  {
+   "at": "13.1",
+   "type": "sage",
+   "id": "tomas",
+   "quote": "The argument from authority based on human reason is the weakest of all.",
+   "h2": "The assessment from realism",
+   "tag": "<i>Summa</i> I, q. 1, a. 8 · he would endorse the “dare to know”"
+  },
+  {
+   "at": "13.4",
+   "type": "big",
+   "kicker": "Commentary on <i>On the Heavens</i>",
+   "h": "Not what men have thought,<br>but how the truth of things stands",
+   "small": "thinking for oneself is not a modern invention"
+  },
+  {
+   "at": "13.6",
+   "type": "term",
+   "kicker": "What the Enlightenment often forgot",
+   "term": "docility",
+   "def": "the readiness to learn from those who know: part of prudence (<i>Summa</i> II-II, q. 49)"
+  },
+  {
+   "at": "13.7",
+   "type": "vs",
+   "no": {
+    "h": "Receiving nothing",
+    "d": "is not maturity"
+   },
+   "yes": {
+    "h": "Mature reason",
+    "d": "knows whom to listen to and examines what it receives"
+   }
+  },
+  {
+   "at": "14.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "On Wolff, a distinction",
+   "a": {
+    "h": "Rigor and clarity",
+    "small": "deserve respect"
+   },
+   "b": {
+    "h": "Existence added on",
+    "small": "reverses the order of Thomas’s metaphysics"
+   }
+  },
+  {
+   "at": "14.4",
+   "type": "quote",
+   "src": "Thomas · <i>On the Power of God</i>, q. 7, a. 2",
+   "text": "Being is the actuality of all acts and the perfection of all perfections.",
+   "tag": "<i>On Being and Essence</i>: in creatures, being is distinct from essence"
+  },
+  {
+   "at": "14.5",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "being",
+   "op": "=",
+   "right": "what is most intimate",
+   "small": "not something added to an essence already made"
+  },
+  {
+   "at": "14.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Existence is not a predicate: some truth in it",
+   "a": {
+    "h": "Kant",
+    "small": "reached only in sensible experience"
+   },
+   "b": {
+    "h": "Thomas",
+    "small": "reached in judgment, and it is act"
+   },
+   "small": "being is not one more feature of the concept"
+  },
+  {
+   "at": "15.1",
+   "type": "sage",
+   "id": "aristoteles",
+   "quote": "The soul is in a way all things.",
+   "h2": "<i>On the Soul</i> III, 8",
+   "tag": "a realist answer to the letter to Herz"
+  },
+  {
+   "at": "15.3",
+   "type": "pills",
+   "kicker": "To know is…",
+   "strike": [
+    "receiving a copy",
+    "manufacturing the object"
+   ],
+   "pills": [
+    "becoming the other as other",
+    "possessing its form in an immaterial way"
+   ]
+  },
+  {
+   "at": "15.4",
+   "type": "steps",
+   "src": "Thomas · <i>Disputed Questions on Truth</i>",
+   "items": [
+    "our intellect",
+    "natural things",
+    "the divine intellect"
+   ],
+   "small": "things measure our intellect and are measured by the divine one"
+  },
+  {
+   "at": "15.5",
+   "type": "words",
+   "kicker": "Our intellect",
+   "items": [
+    "not archetypal, like God’s",
+    "nor purely passive",
+    "agent: it abstracts the intelligible"
+   ]
+  },
+  {
+   "at": "15.6",
+   "type": "chain",
+   "kicker": "Kant saw they were not enough",
+   "nodes": [
+    {
+     "h": "Wolff",
+     "small": "rationalism"
+    },
+    {
+     "h": "Hume",
+     "small": "empiricism"
+    },
+    {
+     "h": "third way",
+     "small": "already existed"
+    }
+   ],
+   "small": "in the reading, Kant in his own words"
+  }
+ ],
+ "fin": "Now, read Kant in his own words: what is enlightenment?"
+}
