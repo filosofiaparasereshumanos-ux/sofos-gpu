@@ -313,7 +313,7 @@
    "kicker": "Deduction",
    "no": {
     "h": "From general to particular",
-    "d": "not the legal sense"
+    "d": ""
    },
    "yes": {
     "h": "The proof of a title",
@@ -434,7 +434,7 @@
    "soft": true,
    "no": {
     "h": "A parade of images",
-    "d": "the order is arbitrary"
+    "d": ""
    },
    "yes": {
     "h": "Objective succession",
@@ -766,7 +766,7 @@
    "kicker": "Abstraction",
    "no": {
     "h": "Projects an order",
-    "d": "which we then project"
+    "d": ""
    },
    "yes": {
     "h": "Draws out the intelligible",

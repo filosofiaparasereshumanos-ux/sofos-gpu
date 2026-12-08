@@ -159,7 +159,7 @@
    "kicker": "The central conviction",
    "no": {
     "h": "Talent and education",
-    "d": "not what moral worth depends on"
+    "d": ""
    },
    "yes": {
     "h": "The will",
@@ -357,7 +357,7 @@
    "kicker": "Why not happiness?",
    "no": {
     "h": "Ideal of reason",
-    "d": "happiness is not this"
+    "d": ""
    },
    "yes": {
     "h": "Ideal of imagination",
@@ -565,7 +565,7 @@
    "terms": [
     {
      "gr": "virtue",
-     "me": "worthiness to be happy"
+     "me": ""
     },
     {
      "gr": "happiness",
@@ -574,7 +574,7 @@
    ],
    "result": {
     "gr": "highest good",
-    "me": "virtue crowned by happiness"
+    "me": ""
    }
   },
   {
@@ -736,7 +736,7 @@
    "kicker": "The joyful philanthropist",
    "no": {
     "h": "Morally inferior",
-    "d": "not according to realism"
+    "d": ""
    },
    "yes": {
     "h": "More perfect",
