@@ -120,7 +120,7 @@ const AcVideo = {
 .acv-intro,.acv-btns{z-index:2}
 .acv.hfon .acv-intro{background:linear-gradient(to top,rgba(8,5,2,.55),transparent 45%);align-items:end;padding-bottom:11%}
 .acv.hfon .acv-intro .t,.acv.hfon .acv-intro .f,.acv.hfon:not(.hfoff) .acv-bar{display:none}
-.acv.hfoff .acv-hf{display:none}
+.acv.hfoff .acv-hf,.acv-hf.p,.acv.pon .acv-hf{display:none}.acv.pon .acv-hf.p{display:block}
 @container (max-width:560px){.acv-eye{display:none}.acv-chip{max-width:100%}.acv-card{top:20%;max-width:60%}.acv-card.q{max-width:84%}.acv-sub{bottom:9%}}
 `;
     document.head.appendChild(st);
@@ -152,9 +152,13 @@ const AcVideo = {
       const f = document.createElement('iframe'); f.className = 'acv-hf'; f.tabIndex = -1; f.title = w.t; f.setAttribute('aria-hidden', 'true');
       f.src = 'academia/video/s' + n + '-' + k + '.html?v=' + (ACADEMIA.videoV || 1);
       box.insertBefore(f, box.querySelector('.acv-intro')); st.hf = f; box.classList.add('hfon');
+      // la profundización, con su propia composición (academia/video/sN-KK-p.html)
+      if (!l.includes('s' + n + '-' + k + '-p')) return;
+      const g = f.cloneNode(); g.classList.add('p'); g.src = 'academia/video/s' + n + '-' + k + '-p.html?v=' + (ACADEMIA.videoV || 1);
+      box.insertBefore(g, box.querySelector('.acv-intro')); st.hfp = g;
     });
     box.querySelector('.acv-intro button').addEventListener('click', () => { const b = p.querySelector('.ac-play'); if (b) b.click(); });
-    box.querySelector('.acv-cc').addEventListener('click', () => { st.cc = !st.cc; box.querySelector('.acv-sub').style.display = st.cc ? '' : 'none'; const W = this.hfW(); if (W && W.__acCC) W.__acCC(st.cc); });
+    box.querySelector('.acv-cc').addEventListener('click', () => { st.cc = !st.cc; box.querySelector('.acv-sub').style.display = st.cc ? '' : 'none'; [0, 1].forEach((x) => { const W = this.hfW(x); if (W && W.__acCC) W.__acCC(st.cc); }); });
     box.querySelector('.acv-fs').addEventListener('click', () => this.full());
     this.times();
     // el párrafo que suena lo marca la lección con la clase «now»
@@ -162,8 +166,8 @@ const AcVideo = {
     st.raf = requestAnimationFrame(loop);
   },
   hfList() { return this._hl || (this._hl = fetch('academia/video/lista.json?v=' + (ACADEMIA.videoV || 1)).then((r) => (r.ok ? r.json() : [])).catch(() => [])); },
-  hfW() { const f = this.S && this.S.hf; let W = null; try { W = f && f.contentWindow; } catch (e) { /* nada */ } return W && W.__acSeek ? W : null; },
-  hfSeek(t) { const W = this.hfW(); if (W) { if (!this.S.hfCC && W.__acCC) { this.S.hfCC = 1; W.__acCC(this.S.cc); } W.__acSeek(t < 0 ? W.__acInfo.end - 0.05 : t); } },
+  hfW(p) { const f = this.S && (p ? this.S.hfp : this.S.hf); let W = null; try { W = f && f.contentWindow; } catch (e) { /* nada */ } return W && W.__acSeek ? W : null; },
+  hfSeek(t, p) { const W = this.hfW(p); if (W) { const c = p ? 'hfpCC' : 'hfCC'; if (this.S[c] !== this.S.cc && W.__acCC) { this.S[c] = this.S.cc; W.__acCC(this.S.cc); } W.__acSeek(t < 0 ? W.__acInfo.end - 0.05 : t); } },
   stop() { const st = this.S; if (st && st.raf) cancelAnimationFrame(st.raf); if (st && st.box && st.box.classList.contains('full')) st.box.classList.remove('full'); this.S = null; },
   full() {
     const b = this.S && this.S.box; if (!b) return;
@@ -192,11 +196,13 @@ const AcVideo = {
     const intro = st.box.querySelector('.acv-intro');
     if (j < 0) {
       // al terminar la lección: las ideas clave, una por una
+      const pend = st.hfp && st.j >= st.L; // terminó (o se detuvo) la profundización con video: su composición cierra sola
+      if (pend) { st.box.classList.add('pon'); st.box.classList.remove('hfoff'); this.hfSeek(st.j >= st.all.length - 1 ? -1 : 1.8, 1); return; }
       if (st.j >= 0 && st.j >= st.L - 1 && !st.ideasT && st.did && st.did.ideas) { st.ideasT = performance.now(); this.hideCard(); st.box.querySelector('.acv-sub').textContent = ''; st.box.querySelector('.acv-ideas').classList.add('on'); st.box.classList.add('ideason'); }
       if (st.ideasT) { const lis = st.box.querySelectorAll('.acv-ideas li'), el = (performance.now() - st.ideasT) / 1000; lis.forEach((li, x) => li.classList.toggle('v', el > 0.6 + x * 2.2)); }
       else intro.classList.toggle('off', false);
       if (st.j >= 0 && st.j >= st.L - 1) st.hfEnd = 1;
-      if (st.hf) { st.box.classList.remove('hfoff'); this.hfSeek(st.hfEnd ? -1 : 1.8); }
+      if (st.hf) { st.box.classList.remove('hfoff', 'pon'); this.hfSeek(st.hfEnd ? -1 : 1.8); }
       st.j = j; return;
     }
     intro.classList.add('off'); if (st.ideasT) { st.ideasT = 0; st.box.querySelector('.acv-ideas').classList.remove('on'); st.box.classList.remove('ideason'); }
@@ -211,7 +217,10 @@ const AcVideo = {
     let s = 0; for (let x = 0; x < tt.length; x++) if (t >= tt[x] - 0.15) s = x;
     if (s !== st.s) this.beat(s);
     st.hfEnd = 0;
-    if (st.hf) { st.box.classList.toggle('hfoff', j >= st.L); const W = this.hfW(); if (W && j < st.L) this.hfSeek(W.__acInfo.lead + (W.__acInfo.off[j] || 0) + t); }
+    if (st.hf) {
+      const P = j >= st.L && !!st.hfp; st.box.classList.toggle('pon', P); st.box.classList.toggle('hfoff', j >= st.L && !P);
+      const W = this.hfW(P); if (W && (P || j < st.L)) { const x = P ? j - st.L : j; this.hfSeek(W.__acInfo.lead + (W.__acInfo.off[x] || 0) + t, P); }
+    }
     const tot = st.all.length; st.box.querySelector('.acv-bar').style.width = (((j + (D ? Math.min(1, t / D) : 0)) / tot) * 100).toFixed(2) + '%';
     // el esquema se muestra al empezar cada parte de la lección, unos segundos
     const eq = !!(j < st.L && st.esqUntil && t < st.esqUntil && st.s === 0 && st.did && st.did.esquema);

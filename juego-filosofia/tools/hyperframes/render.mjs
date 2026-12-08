@@ -10,7 +10,7 @@ import { tmpdir } from 'node:os';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '../..');
 const [key, flag, val] = process.argv.slice(2);
-if (!/^s\d-\d\d$/.test(key || '')) { console.error('uso: render.mjs sN-KK [--snap 1,2,3] [--out archivo.mp4]'); process.exit(1); }
+if (!/^s\d-\d\d(-p)?$/.test(key || '')) { console.error('uso: render.mjs sN-KK[-p] [--snap 1,2,3] [--out archivo.mp4]'); process.exit(1); }
 const dir = join(process.env.HF_TMP || tmpdir(), 'hf-' + key);
 rmSync(dir, { recursive: true, force: true }); mkdirSync(dir, { recursive: true });
 let html = readFileSync(join(ROOT, 'academia/video', key + '.html'), 'utf8').replaceAll('../../img/', 'img/').replaceAll('../../audio/', 'audio/');

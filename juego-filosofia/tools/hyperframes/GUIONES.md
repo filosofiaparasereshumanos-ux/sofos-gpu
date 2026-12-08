@@ -82,3 +82,18 @@ Ficha de la lección (frases numeradas con su duración, glosario, pensadores e 
 - `chain`: hasta 3 nodos cortos por fila. `compare`: evitar palabras largas en mayúsculas.
 - En los `kicker` (versalitas) no poner griego: pierde los acentos al pasar a mayúsculas.
 - El glifo «↛» no existe en la fuente; usar «→ ?».
+
+## Profundizaciones (`sN-KK-p`)
+
+Cada semana tiene, después de la lección, una **profundización narrada** (unos 10–16 minutos,
+13–16 párrafos). Su guion va en `guiones/sN-KK-p.json`, con el mismo formato, y genera
+`academia/video/sN-KK-p.html`; el curso la reproduce cuando suena la profundización.
+
+- Ficha: `node tools/hyperframes/ficha.mjs sN-KK-p`. Generar: `node tools/hyperframes/gen.mjs sN-KK-p`.
+- El título dice «Profundización · Semestre N · Semana K». No hay «Para pensar»: el cierre es
+  «Siguiente paso: la lectura», con la fuente de la semana; el campo opcional `"fin"` (≤ 110
+  caracteres) pone la frase de invitación a leer.
+- Unas **45–65 escenas** (una cada 12–18 s) y unos **18–26 fondos** (cambiar cada 30–45 s).
+- La profundización suele cerrar con la **valoración desde el realismo** (Tomás de Aquino): darle
+  varias escenas propias, con sus citas.
+- Ejemplo de referencia: `guiones/s1-01-p.json`.

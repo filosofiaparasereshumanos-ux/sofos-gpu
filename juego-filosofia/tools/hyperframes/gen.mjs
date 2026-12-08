@@ -24,17 +24,25 @@ export function cargar() {
   const files = ['09a-academia-datos.js', ...[2, 3, 4, 5, 6, 7, 8].map((n) => `09a-academia-s${n}.js`), '09a-academia-did.js'];
   vm.runInContext(files.filter((f) => existsSync(join(ROOT, 'src', f))).map((f) => readFileSync(join(ROOT, 'src', f), 'utf8')).join('\n') + '\nglobalThis.A = ACADEMIA;', ctx);
   const A = ctx.A;
+  // la profundización narrada de cada semana (academia/amp-sN.js)
+  ctx.window = { __ACAD: A }; A.amp = A.amp || {};
+  for (let n = 1; n <= 8; n++) { const f = join(ROOT, 'academia', `amp-s${n}.js`); if (existsSync(f)) vm.runInContext(readFileSync(f, 'utf8'), ctx); }
   const T = JSON.parse(readFileSync(join(ROOT, 'academia/tiempos.json'), 'utf8'));
   const S = {}; const re = /id:\s*'([\w-]+)',(?:\s*\w+:\s*(?:true|false|\d+),)*\s*name:\s*'([^']+)'(?:,\s*short:\s*'([^']*)')?(?:,\s*dates:\s*'([^']*)')?/g; let m;
   for (const f of readdirSync(join(ROOT, 'src')).filter((f) => f.endsWith('.js'))) { const t = readFileSync(join(ROOT, 'src', f), 'utf8'); while ((m = re.exec(t))) if (!S[m[1]]) S[m[1]] = { name: m[2], short: m[3] || m[2], dates: m[4] || '' }; }
   return { A, T, S };
 }
 export const frases = (t) => (t.match(/[^.!?…]+(?:[.!?…]+[»"”’)\]]*|$)\s*/g) || [t]).filter((s) => s.trim());
+// key: sN-KK (la lección narrada) o sN-KK-p (su profundización)
 export function leccion(D, key) {
-  const [, n, k] = key.match(/^s(\d)-(\d\d)$/); const w = D.A['s' + n][+k - 1];
-  const par = w.leccion.map(frases), off = [], dur = []; let acc = 0;
-  par.forEach((fr, j) => { const tk = D.T[`s${n}-${k}-${j + 1}`]; if (!tk) throw new Error('faltan tiempos ' + key + '-' + (j + 1)); off.push(acc); dur.push(tk.d); acc += tk.d; });
-  return { key, n: +n, k: +k, w, par, off, dur, VO: acc, did: (D.A.did && D.A.did[w.id]) || {} };
+  const m = key.match(/^s(\d)-(\d\d)(-p)?$/); if (!m) throw new Error('clave inválida ' + key);
+  const [, n, k, pp] = m, w = D.A['s' + n][+k - 1], prof = !!pp;
+  const X = prof ? D.A.amp && D.A.amp[w.id] : null; if (prof && !(X && X.prof)) throw new Error('sin profundización ' + key);
+  const tkey = (j) => (prof ? `amp/${w.id}-${j}` : `s${n}-${k}-${j}`);
+  const par = (prof ? X.prof : w.leccion).map(frases), off = [], dur = []; let acc = 0;
+  par.forEach((fr, j) => { const tk = D.T[tkey(j + 1)]; if (!tk) throw new Error('faltan tiempos ' + key + '-' + (j + 1)); off.push(acc); dur.push(tk.d); acc += tk.d; });
+  const audio = (j) => (prof ? `../../audio/academia/amp/${w.id}-${j}.mp3` : `../../audio/academia/s${n}-${k}-${j}.mp3`);
+  return { key, n: +n, k: +k, w, prof, par, off, dur, VO: acc, tkey, audio, did: (D.A.did && D.A.did[w.id]) || {} };
 }
 
 // ---------------------------------------------------------------- utilidades
@@ -78,9 +86,9 @@ export const TIPOS_LISTA = Object.keys(TIPOS);
 
 // ---------------------------------------------------------------- composición
 export function componer(D, key, G) {
-  const L = leccion(D, key), { n, k, w, par, off, dur, VO, did } = L;
+  const L = leccion(D, key), { n, k, w, par, off, dur, VO, did, prof } = L;
   const END = +(LEAD + VO + PEND).toFixed(2);
-  const at = (ref) => { const [p, q] = String(ref).split('.').map(Number); const tk = D.T[`s${n}-${String(k).padStart(2, '0')}-${p}`]; if (!tk || !par[p - 1]) throw new Error(`${key}: no existe la frase ${ref}`); return +(LEAD + off[p - 1] + (tk.t[(q || 1) - 1] ?? 0)).toFixed(2); };
+  const at = (ref) => { const [p, q] = String(ref).split('.').map(Number); const tk = D.T[L.tkey(p)]; if (!tk || !par[p - 1]) throw new Error(`${key}: no existe la frase ${ref}`); return +(LEAD + off[p - 1] + (tk.t[(q || 1) - 1] ?? 0)).toFixed(2); };
   const pEnd = (p) => +(LEAD + off[p - 1] + dur[p - 1]).toFixed(2);
   const C = {
     sage: (id) => D.S[id] || { name: id, short: id, dates: '' },
@@ -103,13 +111,16 @@ export function componer(D, key, G) {
 
   // escenas: título, guion, cierre
   const tt = w.t.length > 42 ? ' long' : '';
-  const beats = [{ a: 0, cls: 'center title', html: `<div class="in kicker">Semestre ${n} · Semana ${k}</div><h1 class="in${tt}">${tx(w.t)}</h1><div class="in rule"></div>${did.frase ? `<div class="in sub">${tx(did.frase)}</div>` : ''}` }];
+  const beats = [{ a: 0, cls: 'center title', html: `<div class="in kicker">${prof ? 'Profundización · ' : ''}Semestre ${n} · Semana ${k}</div><h1 class="in${tt}">${tx(w.t)}</h1><div class="in rule"></div>${did.frase ? `<div class="in sub">${tx(did.frase)}</div>` : ''}` }];
   for (const b of G.beats || []) {
     const fn = TIPOS[b.type]; if (!fn) throw new Error(`${key}: tipo de escena desconocido «${b.type}»`);
     const r = fn(b, C); beats.push({ a: at(b.at), ...r, cls: r.cls + (b.align === 'left' ? ' left' : '') });
   }
   const finA = pEnd(par.length) + 0.6;
-  beats.push({ a: finA, cls: 'center end', html: `<div class="in kicker">Para pensar</div><div class="in h2 q">${tx(did.pensar || '')}</div><div class="in rule"></div><div class="in sub2">Academia · Odisea de la Razón</div>` });
+  const lec = w.lectura || {};
+  const fin = prof ? `<div class="in kicker">Siguiente paso: la lectura</div><div class="in h2 q">${tx(G.fin || 'Ahora, a leer las fuentes con tus propios ojos.')}</div><div class="in rule"></div>${lec.fuente ? `<div class="in sub2">${tx(lec.fuente)}</div>` : '<div class="in sub2">Academia · Odisea de la Razón</div>'}`
+    : `<div class="in kicker">Para pensar</div><div class="in h2 q">${tx(did.pensar || '')}</div><div class="in rule"></div><div class="in sub2">Academia · Odisea de la Razón</div>`;
+  beats.push({ a: finA, cls: 'center end', html: fin });
   beats.sort((x, y) => x.a - y.a);
   // avisos de calidad (no detienen la generación)
   const warn = [];
@@ -138,15 +149,14 @@ export function componer(D, key, G) {
     parts.forEach((p) => { const t1 = t0 + ((b - a) * p.length) / tot; subs.push([t0, t1, p]); t0 = t1; });
   }));
   subs.forEach(([a, b, t]) => clips.push(`<div class="clip subt" data-start="${fx(a)}" data-duration="${fx(Math.max(0.3, b - a - 0.05))}" data-track-index="400"><span>${esc(t)}</span></div>`));
-  const k2 = String(k).padStart(2, '0');
-  const audios = par.map((_, j) => `<audio id="vo${j + 1}" src="../../audio/academia/s${n}-${k2}-${j + 1}.mp3" data-start="${fx(LEAD + off[j])}" data-duration="${fx(dur[j])}" data-track-index="2" preload="none"></audio>`).join('\n');
+  const audios = par.map((_, j) => `<audio id="vo${j + 1}" src="${L.audio(j + 1)}" data-start="${fx(LEAD + off[j])}" data-duration="${fx(dur[j])}" data-track-index="2" preload="none"></audio>`).join('\n');
 
   return { END, warn, html: `<!doctype html>
 <html lang="es">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=1920, height=1080" />
-<title>${esc(w.t)}</title>
+<title>${prof ? 'Profundización: ' : ''}${esc(w.t)}</title>
 <script src="assets/gsap.min.js"></script>
 <link rel="stylesheet" href="assets/leccion.css" />
 </head>
@@ -154,7 +164,7 @@ export function componer(D, key, G) {
 <div id="root" data-composition-id="main" data-start="0" data-duration="${END}" data-width="1920" data-height="1080" data-leccion="${key}" data-lead="${LEAD}" data-off="${off.map(fx).join(',')}">
 ${clips.join('\n')}
 <div class="shade"></div><div class="grain"></div><div class="frame"></div>
-<div class="brand">ACADEMIA · <b>Semestre ${n} · Semana ${k}</b></div>
+<div class="brand">ACADEMIA${prof ? ' · PROFUNDIZACIÓN' : ''} · <b>Semestre ${n} · Semana ${k}</b></div>
 <div class="prog" id="prog"></div>
 ${audios}
 </div>
@@ -175,7 +185,7 @@ tl.seek(0);
 // ---------------------------------------------------------------- principal
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const D = cargar(); mkdirSync(OUT, { recursive: true });
-  const keys = process.argv.slice(2).length ? process.argv.slice(2) : readdirSync(GUI).filter((f) => /^s\d-\d\d\.json$/.test(f)).map((f) => f.slice(0, 5)).sort();
+  const keys = process.argv.slice(2).length ? process.argv.slice(2) : readdirSync(GUI).filter((f) => /^s\d-\d\d(-p)?\.json$/.test(f)).map((f) => f.replace('.json', '')).sort();
   const lista = []; let err = 0;
   for (const key of keys) {
     try {
@@ -187,7 +197,7 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
     } catch (e) { err++; console.error('✗', key, e.message); }
   }
   // índice de lecciones con video (lo lee el curso)
-  const all = readdirSync(OUT).filter((f) => /^s\d-\d\d\.html$/.test(f)).map((f) => f.slice(0, 5)).sort();
+  const all = readdirSync(OUT).filter((f) => /^s\d-\d\d(-p)?\.html$/.test(f)).map((f) => f.replace('.html', '')).sort();
   writeFileSync(join(OUT, 'lista.json'), JSON.stringify(all));
   if (err) process.exitCode = 1;
 }
