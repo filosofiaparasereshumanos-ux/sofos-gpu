@@ -1,0 +1,381 @@
+{
+ "bg": [
+  {
+   "at": "1.2",
+   "img": "academia/s7-01.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "e-5.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.5",
+   "img": "academia/sem-7.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-bacon.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "e-37.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-bacon.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-hobbes.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.2",
+   "img": "esc-galileo.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.3",
+   "img": "esc-hobbes.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "e-25.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.4",
+   "img": "esc-hobbes.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.7",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.1",
+   "img": "academia/s7-01.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "chips",
+   "kicker": "El semestre anterior: la razón",
+   "items": [
+    "Suárez",
+    "Descartes",
+    "Spinoza",
+    "Leibniz"
+   ],
+   "small": "ideas claras y distintas · una sola sustancia · mónadas"
+  },
+  {
+   "at": "1.3",
+   "type": "compare",
+   "kicker": "El otro gran camino de la modernidad",
+   "a": {
+    "h": "RAZÓN",
+    "small": "Descartes · Spinoza · Leibniz"
+   },
+   "b": {
+    "h": "EXPERIENCIA",
+    "small": "confiar primero en ella"
+   },
+   "arrow": "Kant juzga a ambos",
+   "small": "después, el idealismo alemán: de Fichte a Hegel"
+  },
+  {
+   "at": "2.1",
+   "type": "big",
+   "kicker": "Una advertencia",
+   "h": "Racionalistas continentales<br>y empiristas británicos",
+   "small": "una simplificación útil, que Kant ya esbozó"
+  },
+  {
+   "at": "2.3",
+   "type": "pills",
+   "kicker": "Úsala como un mapa, no como un muro",
+   "pills": [
+    "Locke admiraba a <b>Descartes</b>",
+    "Leibniz discutió a <b>Locke</b>",
+    "Hume y Kant leían a <b>todos</b>"
+   ]
+  },
+  {
+   "at": "2.5",
+   "type": "duo",
+   "a": "bacon",
+   "b": "hobbes",
+   "small": "no empiristas en sentido estricto:",
+   "big": "preparan el terreno"
+  },
+  {
+   "at": "3.1",
+   "type": "sage",
+   "id": "bacon",
+   "h2": "jurista · lord canciller de Inglaterra",
+   "tag": "1621: condenado por aceptar sobornos"
+  },
+  {
+   "at": "3.2",
+   "type": "compare",
+   "kicker": "La Gran Instauración: renovar todo el saber",
+   "a": {
+    "h": "Órganon",
+    "small": "Aristóteles · la lógica de las escuelas"
+   },
+   "b": {
+    "h": "Novum Organum",
+    "small": "Bacon · 1620"
+   },
+   "arrow": "desafío",
+   "small": "el silogismo ordena lo que ya sabemos,<br>pero no descubre nada nuevo"
+  },
+  {
+   "at": "4.1",
+   "type": "term",
+   "kicker": "Antes de construir, limpiar la mente",
+   "term": "Ídolos de la mente",
+   "def": "falsas imágenes que deforman el entendimiento"
+  },
+  {
+   "at": "4.2",
+   "type": "pills",
+   "kicker": "Ídolos de la tribu",
+   "h2": "comunes a toda la especie",
+   "pills": [
+    "ver más orden del que hay",
+    "recordar solo los casos que nos dan la razón"
+   ]
+  },
+  {
+   "at": "4.3",
+   "type": "list",
+   "kicker": "Los otros tres ídolos",
+   "items": [
+    "<b>de la caverna</b> · del individuo: educación y carácter",
+    "<b>del foro</b> · del lenguaje: palabras confusas",
+    "<b>del teatro</b> · de los sistemas filosóficos"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "vs",
+   "kicker": "El remedio: una inducción nueva",
+   "no": {
+    "h": "Simple enumeración",
+    "d": "de pocos casos a una ley;<br>cae ante un contraejemplo"
+   },
+   "yes": {
+    "h": "Por grados",
+    "d": "excluyendo lo que no acompaña<br>siempre al fenómeno"
+   }
+  },
+  {
+   "at": "5.3",
+   "type": "chain",
+   "kicker": "Inducción por exclusión",
+   "nodes": [
+    {
+     "h": "Presencia",
+     "small": "tabla"
+    },
+    {
+     "h": "Ausencia",
+     "small": "tabla"
+    },
+    {
+     "h": "Grados",
+     "small": "tabla"
+    }
+   ],
+   "small": "excluir lo que no acompaña siempre al fenómeno<br>el calor: «una especie de movimiento» (provisionalmente)"
+  },
+  {
+   "at": "5.5",
+   "type": "chips",
+   "kicker": "La imagen de Bacon",
+   "items": [
+    "la hormiga · amontona",
+    "la araña · teje desde sí",
+    "la abeja"
+   ],
+   "hl": [
+    2
+   ],
+   "small": "su lema: el saber y el poder humanos coinciden"
+  },
+  {
+   "at": "6.1",
+   "type": "sage",
+   "id": "hobbes",
+   "h2": "trabajó un tiempo para Bacon",
+   "tag": "según su biógrafo Aubrey"
+  },
+  {
+   "at": "6.2",
+   "type": "duo",
+   "a": "euclides",
+   "b": "galileo",
+   "small": "su modelo no fue la inducción:",
+   "big": "geometría y movimiento"
+  },
+  {
+   "at": "6.3",
+   "type": "words",
+   "kicker": "Materialismo mecanicista",
+   "items": [
+    "todo lo que existe es cuerpo",
+    "todo lo que sucede es movimiento",
+    "sentir: movimiento en los órganos",
+    "razonar: sumar y restar nombres"
+   ]
+  },
+  {
+   "at": "6.5",
+   "type": "compare",
+   "kicker": "Objeción a las <i>Meditaciones</i>",
+   "a": {
+    "h": "Descartes",
+    "small": "sustancia pensante incorpórea"
+   },
+   "b": {
+    "h": "Hobbes",
+    "small": "«ininteligible»"
+   },
+   "arrow": "objeta"
+  },
+  {
+   "at": "7.1",
+   "type": "pills",
+   "kicker": "<i>Leviatán</i> · 1651 · guerras civiles inglesas",
+   "h2": "sin un poder común, iguales en capacidad de dañarse",
+   "pills": [
+    "competencia",
+    "desconfianza",
+    "gloria"
+   ]
+  },
+  {
+   "at": "7.3",
+   "type": "quote",
+   "src": "Hobbes · el estado de naturaleza",
+   "text": "La vida es solitaria, pobre, desagradable, brutal y breve.",
+   "tag": "una guerra de todos contra todos"
+  },
+  {
+   "at": "7.4",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Estado de naturaleza",
+     "small": "guerra"
+    },
+    {
+     "h": "Pacto",
+     "small": "cada uno transfiere su derecho"
+    },
+    {
+     "h": "Soberano",
+     "small": "el Estado"
+    }
+   ],
+   "small": "el Estado: un «dios mortal» al que debemos nuestra paz"
+  },
+  {
+   "at": "8.1",
+   "type": "checks",
+   "h2": "¿Qué diría un realista? Una lección sana:",
+   "items": [
+    "mirar las cosas antes de hablar de ellas",
+    "los prejuicios deforman de verdad la mente",
+    "todo conocimiento empieza por los sentidos"
+   ]
+  },
+  {
+   "at": "8.4",
+   "type": "vs",
+   "kicker": "Primera discrepancia",
+   "no": {
+    "h": "Saber = poder",
+    "d": "dominio sobre la naturaleza"
+   },
+   "yes": {
+    "h": "Saber = verdad",
+    "d": "adecuación de la mente<br>con lo que las cosas son"
+   }
+  },
+  {
+   "at": "8.6",
+   "type": "compare",
+   "kicker": "La inducción de Aristóteles",
+   "a": {
+    "h": "Enumeración",
+    "small": "una suma de casos"
+   },
+   "b": {
+    "h": "Abstracción",
+    "small": "lo que la cosa es"
+   },
+   "arrow": "no era…, sino…"
+  },
+  {
+   "at": "8.7",
+   "type": "big",
+   "kicker": "Segunda discrepancia",
+   "h": "Ni verdaderos ni falsos:<br>solo movimientos distintos",
+   "small": "el materialismo no explica su propio pensamiento"
+  },
+  {
+   "at": "8.8",
+   "type": "pills",
+   "strike": [
+    "un Estado nacido del miedo"
+   ],
+   "h2": "anterior a todo pacto:",
+   "pills": [
+    "el ser humano es <b>social por naturaleza</b>",
+    "una <b>ley natural</b> que el soberano debe respetar"
+   ]
+  },
+  {
+   "at": "9.1",
+   "type": "timeline",
+   "kicker": "Lo que dejan al semestre",
+   "points": [
+    {
+     "y": "Bacon",
+     "t": "partir de la experiencia"
+    },
+    {
+     "y": "Hobbes",
+     "t": "solo cuerpos"
+    },
+    {
+     "y": "Empiristas",
+     "t": "Locke, Berkeley, Hume"
+    },
+    {
+     "y": "Kant",
+     "t": "la crítica"
+    }
+   ],
+   "small": "la experiencia, examinada a fondo, da menos de lo que parecía"
+  }
+ ]
+}

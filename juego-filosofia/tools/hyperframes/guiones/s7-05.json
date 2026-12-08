@@ -1,0 +1,317 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s7-05.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.2",
+   "img": "esc-diderot.jpg",
+   "move": "r"
+  },
+  {
+   "at": "1.4",
+   "img": "e-5.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-kant.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-leibniz.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-confucio.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "e-39.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-kant.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-hume.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.4",
+   "img": "academia/s7-05.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.1",
+   "img": "e-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.6",
+   "img": "academia/sem-7.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.1",
+   "img": "e-38.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.4",
+   "img": "esc-kant.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "sage",
+   "id": "diderot",
+   "h2": "el siglo de las luces: con D'Alembert, la <i>Enciclopedia</i> (1751)",
+   "tag": "reunir todo el saber y someterlo a examen"
+  },
+  {
+   "at": "1.3",
+   "type": "chips",
+   "kicker": "En Escocia",
+   "items": [
+    "Hume",
+    "Adam Smith",
+    "Thomas Reid"
+   ],
+   "small": "en Francia, Voltaire difundió a Newton y a Locke"
+  },
+  {
+   "at": "1.4",
+   "type": "mega",
+   "kicker": "En Alemania",
+   "word": "Aufklärung",
+   "h2": "aclaración · iluminación",
+   "small": "no fue enemiga de la metafísica: quiso hacerla rigurosa"
+  },
+  {
+   "at": "2.1",
+   "type": "quote",
+   "src": "Kant · «¿Qué es la Ilustración?» · 1784",
+   "text": "La salida del ser humano de su minoría de edad, de la que él mismo es culpable."
+  },
+  {
+   "at": "2.3",
+   "type": "vs",
+   "kicker": "No servirse del propio entendimiento sin guía de otro",
+   "no": {
+    "h": "Falta de inteligencia",
+    "d": "no es eso"
+   },
+   "yes": {
+    "h": "Falta de decisión y valor",
+    "d": "por eso es culpable"
+   }
+  },
+  {
+   "at": "2.4",
+   "type": "mega",
+   "kicker": "El lema, tomado de Horacio",
+   "word": "sapere aude",
+   "h2": "atrévete a saber",
+   "small": "ten el valor de servirte de tu propio entendimiento"
+  },
+  {
+   "at": "3.1",
+   "type": "chain",
+   "kicker": "Christian Wolff · 1679–1754",
+   "nodes": [
+    {
+     "h": "Leibniz"
+    },
+    {
+     "h": "Wolff",
+     "small": "matemático"
+    }
+   ],
+   "arrows": [
+    "discípulo independiente"
+   ],
+   "small": "un sistema completo: primero en alemán, luego en latín;<br>creó vocabulario filosófico alemán"
+  },
+  {
+   "at": "3.3",
+   "type": "thesis",
+   "left": "filosofía",
+   "right": "ciencia de lo posible",
+   "small": "método matemático: definiciones precisas, demostraciones encadenadas",
+   "tag": "no contradicción + razón suficiente"
+  },
+  {
+   "at": "4.1",
+   "type": "sage",
+   "id": "confucio",
+   "h2": "Halle, 1721: Wolff alaba la filosofía práctica de los chinos",
+   "tag": "una moral racional, posible sin revelación"
+  },
+  {
+   "at": "4.3",
+   "type": "timeline",
+   "kicker": "Una escena típica de la época",
+   "points": [
+    {
+     "y": "1721",
+     "t": "discurso en Halle"
+    },
+    {
+     "y": "1723",
+     "t": "expulsado de Prusia en 48 horas"
+    },
+    {
+     "y": "1740",
+     "t": "Federico II lo llama de vuelta"
+    }
+   ],
+   "small": "acusado de fatalismo y ateísmo; luego su sistema dominó las universidades"
+  },
+  {
+   "at": "5.1",
+   "type": "list",
+   "kicker": "La arquitectura de la metafísica",
+   "items": [
+    "<b>general · ontología</b> · el ente en cuanto ente",
+    "<b>cosmología racional</b> · el mundo",
+    "<b>psicología racional</b> · el alma",
+    "<b>teología natural</b> · Dios"
+   ]
+  },
+  {
+   "at": "5.3",
+   "type": "mega",
+   "kicker": "Circulaba desde el siglo XVII; Wolff la consagró",
+   "word": "ontología",
+   "small": "mundo, alma y Dios: Kant juzgará la división pieza por pieza"
+  },
+  {
+   "at": "6.1",
+   "type": "sage",
+   "id": "kant",
+   "h2": "Königsberg: nunca se alejó mucho de su ciudad",
+   "tag": "explicó metafísica con el manual de Baumgarten, discípulo de Wolff"
+  },
+  {
+   "at": "6.3",
+   "type": "pills",
+   "kicker": "El Kant precrítico: un wolffiano inquieto",
+   "pills": [
+    "1755 · el sistema solar, desde una nebulosa",
+    "1763 · <i>El único argumento posible</i>",
+    "«la existencia no es un predicado»"
+   ]
+  },
+  {
+   "at": "7.1",
+   "type": "quote",
+   "src": "Kant · <i>Prolegómenos</i> · 1783",
+   "text": "La advertencia de David Hume interrumpió por primera vez mi sueño dogmático.",
+   "tag": "algo lo sacudió"
+  },
+  {
+   "at": "7.3",
+   "type": "sage",
+   "id": "rousseau",
+   "h2": "le enseñó a honrar a los seres humanos",
+   "tag": "según anotó Kant"
+  },
+  {
+   "at": "7.4",
+   "type": "big",
+   "kicker": "1770 · la disertación sobre el mundo sensible y el inteligible",
+   "h": "Casi once años de silencio"
+  },
+  {
+   "at": "7.5",
+   "type": "quote",
+   "src": "Carta a Marcus Herz · 1772",
+   "text": "¿En qué se funda la referencia de nuestras representaciones a sus objetos?",
+   "tag": "la pregunta decisiva"
+  },
+  {
+   "at": "8.1",
+   "type": "compare",
+   "kicker": "Una paradoja, desde Tomás",
+   "a": {
+    "h": "Wolff",
+    "small": "la metafísica que Kant conocía"
+   },
+   "b": {
+    "h": "Tomás",
+    "small": "otra metafísica"
+   },
+   "arrow": "no era la de",
+   "small": "Kant se rebeló contra la metafísica de Wolff"
+  },
+  {
+   "at": "8.3",
+   "type": "term",
+   "kicker": "Wolff",
+   "term": "ciencia de lo posible",
+   "def": "lo que las cosas pueden ser sin contradicción; la existencia, casi un complemento"
+  },
+  {
+   "at": "8.4",
+   "type": "vs",
+   "kicker": "Gilson · <i>El ser y la esencia</i>",
+   "no": {
+    "h": "Ontología de la esencia",
+    "d": "preparada por escolásticos tardíos"
+   },
+   "yes": {
+    "h": "Acto de ser",
+    "d": "lo más íntimo y perfecto<br>de cada cosa (Tomás)"
+   }
+  },
+  {
+   "at": "8.5",
+   "type": "big",
+   "kicker": "Una metafísica al modo de la geometría",
+   "h": "Lejos de lo real, indefensa ante el escepticismo"
+  },
+  {
+   "at": "8.6",
+   "type": "pills",
+   "kicker": "Acepta el desafío de Hume y Kant, no su diagnóstico",
+   "h2": "y comparte el «atrévete a saber»:",
+   "pills": [
+    "pensar por uno mismo",
+    "aprender de los maestros",
+    "la verdad, venga de donde venga"
+   ]
+  },
+  {
+   "at": "9.1",
+   "type": "compare",
+   "kicker": "El dilema",
+   "a": {
+    "h": "Wolff",
+    "small": "pura razón: los sistemas chocan"
+   },
+   "b": {
+    "h": "Hume",
+    "small": "más honrado, pero sin fundamento para Newton"
+   },
+   "arrow": "¿y ahora?"
+  },
+  {
+   "at": "9.4",
+   "type": "mega",
+   "kicker": "La razón ante su propio tribunal",
+   "word": "crítica",
+   "h2": "fuentes · alcance · límites"
+  }
+ ]
+}

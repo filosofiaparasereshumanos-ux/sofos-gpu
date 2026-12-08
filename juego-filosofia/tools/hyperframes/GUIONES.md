@@ -75,3 +75,10 @@ Ficha de la lección (frases numeradas con su duración, glosario, pensadores e 
 6. Tono: el curso es realista (Aristóteles, Tomás de Aquino). Cuando la lección hace la lectura
    realista, darle una escena propia.
 7. Al terminar: `node tools/hyperframes/gen.mjs sN-KK` sin errores y revisar los avisos ⚠.
+
+## Notas prácticas (de la producción de los 80 guiones)
+
+- En `timeline`, textos de punto breves (≤ 16 caracteres por línea) y sin etiquetas HTML.
+- `chain`: hasta 3 nodos cortos por fila. `compare`: evitar palabras largas en mayúsculas.
+- En los `kicker` (versalitas) no poner griego: pierde los acentos al pasar a mayúsculas.
+- El glifo «↛» no existe en la fuente; usar «→ ?».

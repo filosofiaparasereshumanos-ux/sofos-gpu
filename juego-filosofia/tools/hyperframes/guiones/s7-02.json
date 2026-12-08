@@ -1,0 +1,386 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "esc-locke.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "academia/s7-02.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-37.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "academia/sem-7.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.6",
+   "img": "esc-leibniz.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "e-27.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-galileo.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.3",
+   "img": "esc-democrito.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.1",
+   "img": "e-39.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-locke.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.1",
+   "img": "e-5.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.5",
+   "img": "e-27.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.7",
+   "img": "e-3.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "sage",
+   "id": "locke",
+   "h2": "médico · exiliado en Holanda · vuelve tras 1688",
+   "tag": "<i>Dos tratados sobre el gobierno</i> · <i>Carta sobre la tolerancia</i> · <i>Ensayo</i> (1690)"
+  },
+  {
+   "at": "1.3",
+   "type": "chain",
+   "kicker": "El origen del <i>Ensayo</i>",
+   "nodes": [
+    {
+     "h": "Una discusión",
+     "small": "amigos que no avanzan"
+    },
+    {
+     "h": "Examinar",
+     "small": "nuestras capacidades"
+    },
+    {
+     "h": "Delimitar",
+     "small": "qué objetos puede tratar el entendimiento"
+    }
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "pills",
+   "kicker": "Libro primero: contra las ideas innatas",
+   "h2": "si estuvieran grabados en el alma, todos los conocerían",
+   "pills": [
+    "«lo que es, es»",
+    "«es imposible que una cosa sea y no sea a la vez»"
+   ]
+  },
+  {
+   "at": "2.4",
+   "type": "quote",
+   "src": "Locke · <i>Ensayo</i>, libro primero",
+   "text": "Decir que una verdad está impresa en la mente sin que la mente la perciba es casi una contradicción.",
+   "tag": "no niega capacidades naturales, sino ideas ya hechas"
+  },
+  {
+   "at": "3.1",
+   "type": "mega",
+   "kicker": "Un papel en blanco · ¿de dónde viene todo?",
+   "word": "experiencia",
+   "h2": "el material de la razón"
+  },
+  {
+   "at": "3.5",
+   "type": "compare",
+   "kicker": "Dos fuentes de ideas",
+   "a": {
+    "h": "Sensación",
+    "small": "amarillo · calor · duro"
+   },
+   "b": {
+    "h": "Reflexión",
+    "small": "pensar · dudar · querer"
+   },
+   "small": "las cosas externas · las operaciones de la propia mente"
+  },
+  {
+   "at": "3.6",
+   "type": "sage",
+   "id": "leibniz",
+   "quote": "Nada hay en el entendimiento que no haya pasado por los sentidos, excepto el entendimiento mismo.",
+   "tag": "la mente: un mármol con vetas"
+  },
+  {
+   "at": "4.1",
+   "type": "pills",
+   "kicker": "Ideas simples · átomos de la experiencia",
+   "pills": [
+    "se reciben de forma <b>pasiva</b>",
+    "no pueden <b>inventarse</b>",
+    "sin probar la piña, no hay idea de su <b>sabor</b>"
+   ]
+  },
+  {
+   "at": "4.3",
+   "type": "list",
+   "kicker": "Ideas complejas",
+   "h2": "la mente las compone activamente",
+   "items": [
+    "<b>modos</b> · triángulo, gratitud, una docena",
+    "<b>sustancias</b> · hombre, oro, plomo",
+    "<b>relaciones</b> · causa, padre"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "chain",
+   "kicker": "Una distinción heredada",
+   "nodes": [
+    {
+     "h": "Demócrito"
+    },
+    {
+     "h": "Galileo"
+    },
+    {
+     "h": "Boyle"
+    },
+    {
+     "h": "Locke"
+    }
+   ]
+  },
+  {
+   "at": "5.2",
+   "type": "words",
+   "kicker": "Cualidades primarias",
+   "items": [
+    "solidez",
+    "extensión",
+    "figura",
+    "movimiento",
+    "número"
+   ],
+   "small": "inseparables de los cuerpos: nuestras ideas se les parecen"
+  },
+  {
+   "at": "5.3",
+   "type": "pills",
+   "kicker": "Cualidades secundarias",
+   "h2": "poderes de los cuerpos de producir en nosotros sensaciones",
+   "pills": [
+    "colores",
+    "sonidos",
+    "sabores",
+    "olores"
+   ]
+  },
+  {
+   "at": "5.4",
+   "type": "compare",
+   "kicker": "La misma agua",
+   "a": {
+    "h": "Caliente",
+    "small": "para una mano"
+   },
+   "b": {
+    "h": "Fría",
+    "small": "para la otra"
+   }
+  },
+  {
+   "at": "6.1",
+   "type": "chain",
+   "kicker": "¿Qué sostiene las cualidades?",
+   "nodes": [
+    {
+     "h": "Mundo"
+    },
+    {
+     "h": "Elefante"
+    },
+    {
+     "h": "Tortuga"
+    },
+    {
+     "h": "Algo…",
+     "small": "no sabía qué"
+    }
+   ]
+  },
+  {
+   "at": "6.4",
+   "type": "term",
+   "kicker": "Sustancia según Locke",
+   "term": "un «no sé qué»",
+   "def": "un soporte supuesto de cualidades: existe, pero no tenemos de ella una idea clara"
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "Segunda edición · 1694",
+   "h": "La identidad personal"
+  },
+  {
+   "at": "7.2",
+   "type": "thesis",
+   "id": "locke",
+   "left": "persona",
+   "right": "conciencia",
+   "small": "no la sustancia: llega hasta donde la conciencia alcanza hacia atrás"
+  },
+  {
+   "at": "7.4",
+   "type": "compare",
+   "a": {
+    "h": "Príncipe",
+    "small": "alma y recuerdos"
+   },
+   "b": {
+    "h": "Zapatero",
+    "small": "el cuerpo"
+   },
+   "arrow": "entra en",
+   "note": "ese hombre sería el príncipe",
+   "small": "«persona», un término forense: responsabilidad y castigo"
+  },
+  {
+   "at": "8.1",
+   "type": "vs",
+   "kicker": "Butler y Reid objetan",
+   "no": {
+    "h": "La memoria constituye",
+    "d": "la identidad"
+   },
+   "yes": {
+    "h": "La memoria supone",
+    "d": "la identidad"
+   }
+  },
+  {
+   "at": "8.3",
+   "type": "chain",
+   "kicker": "El general de Reid",
+   "nodes": [
+    {
+     "h": "General"
+    },
+    {
+     "h": "Oficial"
+    },
+    {
+     "h": "Niño azotado"
+    }
+   ],
+   "arrows": [
+    "recuerda",
+    "recuerda"
+   ],
+   "small": "el general no recuerda al niño: ¿sería y no sería la misma persona?"
+  },
+  {
+   "at": "8.4",
+   "type": "pills",
+   "kicker": "La herencia de Locke",
+   "h2": "explicar el conocimiento desde la experiencia… y dos grietas",
+   "pills": [
+    "la <b>sustancia</b>",
+    "el <b>yo</b>"
+   ]
+  },
+  {
+   "at": "9.1",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "Locke acierta: no hay ideas innatas",
+   "tag": "<i>Sobre el alma</i>: la inteligencia, una tablilla sin escribir"
+  },
+  {
+   "at": "9.2",
+   "type": "vs",
+   "kicker": "Pero el realismo discrepa",
+   "no": {
+    "h": "Conocemos ideas",
+    "d": "y desde ellas intentamos<br>llegar a las cosas (Locke)"
+   },
+   "yes": {
+    "h": "Conocemos cosas",
+    "d": "la idea es aquello por lo que<br>conocemos (Tomás)"
+   }
+  },
+  {
+   "at": "9.5",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Mente"
+    },
+    {
+     "h": "Idea",
+     "small": "un cuadro en medio"
+    },
+    {
+     "h": "Mundo"
+    }
+   ],
+   "arrows": [
+    "→",
+    "¿se parece?"
+   ],
+   "small": "lo que Berkeley y Hume explotarán"
+  },
+  {
+   "at": "9.6",
+   "type": "compare",
+   "kicker": "La sustancia",
+   "a": {
+    "h": "Locke",
+    "small": "soporte oculto tras las cualidades"
+   },
+   "b": {
+    "h": "Realismo",
+    "small": "la cosa misma que entendemos"
+   }
+  },
+  {
+   "at": "9.7",
+   "type": "quote",
+   "src": "Boecio · definición de persona",
+   "text": "Sustancia individual de naturaleza racional.",
+   "tag": "la persona no se reduce a la memoria: sigue siendo la misma aunque olvide"
+  }
+ ]
+}
