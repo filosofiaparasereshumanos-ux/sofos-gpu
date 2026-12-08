@@ -25,7 +25,7 @@ export function cargar() {
   vm.runInContext(files.filter((f) => existsSync(join(ROOT, 'src', f))).map((f) => readFileSync(join(ROOT, 'src', f), 'utf8')).join('\n') + '\nglobalThis.A = ACADEMIA;', ctx);
   const A = ctx.A;
   const T = JSON.parse(readFileSync(join(ROOT, 'academia/tiempos.json'), 'utf8'));
-  const S = {}; const re = /id:\s*'([\w-]+)',\s*name:\s*'([^']+)'(?:,\s*short:\s*'([^']*)')?(?:,\s*dates:\s*'([^']*)')?/g; let m;
+  const S = {}; const re = /id:\s*'([\w-]+)',(?:\s*\w+:\s*(?:true|false|\d+),)*\s*name:\s*'([^']+)'(?:,\s*short:\s*'([^']*)')?(?:,\s*dates:\s*'([^']*)')?/g; let m;
   for (const f of readdirSync(join(ROOT, 'src')).filter((f) => f.endsWith('.js'))) { const t = readFileSync(join(ROOT, 'src', f), 'utf8'); while ((m = re.exec(t))) if (!S[m[1]]) S[m[1]] = { name: m[2], short: m[3] || m[2], dates: m[4] || '' }; }
   return { A, T, S };
 }
