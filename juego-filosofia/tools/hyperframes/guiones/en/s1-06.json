@@ -1,0 +1,35 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "esc-zaratustra.jpg", "move": "in" },
+    { "at": "2.1", "img": "e-21.jpg", "move": "up" },
+    { "at": "3.1", "img": "academia/s1-06.jpg", "move": "l" },
+    { "at": "4.1", "img": "esc-zaratustra.jpg", "move": "out" },
+    { "at": "5.1", "img": "e-23.jpg", "move": "in" },
+    { "at": "5.2", "img": "esc-ciro.jpg", "move": "r" },
+    { "at": "6.1", "img": "e-21.jpg", "move": "out" },
+    { "at": "6.3", "img": "esc-mani.jpg", "move": "l" },
+    { "at": "6.4", "img": "esc-agustin.jpg", "move": "r" },
+    { "at": "7.1", "img": "academia/sem-1.jpg", "move": "in" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "sage", "id": "zaratustra", "dates": "date much disputed", "h2": "whom the Greeks called Zoroaster", "tag": "the Iranian plateau" },
+    { "at": "1.2", "type": "timeline", "kicker": "A much-disputed date", "points": [ { "y": "1500–1000", "t": "BC · from the archaic language of his hymns" }, { "y": "6th c. BC", "t": "according to other scholars" } ] },
+    { "at": "1.3", "type": "big", "kicker": "What we have in his own voice", "h": "The Gathas", "small": "seventeen hymns included in the Avesta, the sacred book of Zoroastrianism" },
+    { "at": "2.1", "type": "term", "kicker": "An insight both moral and cosmic", "term": "Ahura Mazda", "def": "the “Wise Lord”, the good creator" },
+    { "at": "2.3", "type": "vs", "kicker": "A conflict runs through the world", "no": { "h": "Druj", "d": "the lie, deception" }, "yes": { "h": "Asha", "d": "truth, right order" } },
+    { "at": "2.4", "type": "compare", "a": { "h": "MAAT", "small": "Egypt · order" }, "b": { "h": "ASHA", "small": "Persia · order in struggle" }, "arrow": "a new emphasis" },
+    { "at": "3.1", "type": "pills", "kicker": "The decisive point · Yasna 30", "h2": "two primordial spirits, twins", "pills": [ "one chose the <b>good</b>", "the other chose <b>evil</b>" ] },
+    { "at": "3.3", "type": "quote", "src": "Zarathustra · Yasna 30", "text": "Hear with your ears what is best, and consider it with a clear mind; let each man choose for himself.", "tag": "every human being must choose, with his own mind" },
+    { "at": "3.5", "type": "big", "h": "Human dignity:<br>the freedom to choose the good" },
+    { "at": "4.1", "type": "eq", "kicker": "The triad all its faithful know", "terms": [ { "gr": "humata", "me": "good thoughts" }, { "gr": "hukhta", "me": "good words" }, { "gr": "hvarshta", "me": "good deeds" } ] },
+    { "at": "4.2", "type": "checks", "h2": "Thinking well is not enough: one must…", "items": [ "speak the truth", "act justly" ] },
+    { "at": "4.3", "type": "chain", "kicker": "The history of the world has a direction", "nodes": [ { "h": "the good will triumph" }, { "h": "a judgment" }, { "h": "the renewal", "small": "of the world" } ] },
+    { "at": "5.1", "type": "chips", "kicker": "Ideas that appear later", "items": [ "the last judgment", "the resurrection", "a savior", "the battle of good and evil" ], "small": "in late Judaism, Christianity and Islam" },
+    { "at": "5.2", "type": "sage", "id": "ciro", "h2": "allowed the Jews exiled in Babylon to return to Jerusalem", "tag": "how much is owed to Persian influence? · debated" },
+    { "at": "6.1", "type": "big", "kicker": "A question that will run through the centuries", "h": "Where does evil come from?" },
+    { "at": "6.2", "type": "term", "term": "the problem of evil", "def": "if there is a good creator, why is there evil in the world?" },
+    { "at": "6.3", "type": "chain", "kicker": "Dualism: two opposed principles", "nodes": [ { "h": "the Gathas", "small": "dualism? disputed" }, { "h": "Mani", "small": "3rd century · explicit" }, { "h": "Augustine", "small": "a Manichaean before his conversion" } ] },
+    { "at": "6.4", "type": "sage", "id": "agustin", "h2": "evil is not a substance but a privation of good", "tag": "we will study it in semester 4" },
+    { "at": "7.1", "type": "chips", "kicker": "In the game: Persia", "items": [ "Zarathustra", "Cyrus", "Mani" ] }
+  ]
+}

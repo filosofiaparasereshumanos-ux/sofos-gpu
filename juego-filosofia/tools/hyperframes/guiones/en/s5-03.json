@@ -1,0 +1,357 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s5-03.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.4",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "academia/sem-5.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.2",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.3",
+   "img": "esc-avicena.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "e-1.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.3",
+   "img": "esc-socrates.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "e-27.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "e-34.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "e-26.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.3",
+   "img": "academia/s5-03.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "Roccasecca, near Aquino",
+   "tag": "c. 1225 · between Rome and Naples · a noble family"
+  },
+  {
+   "at": "1.2",
+   "type": "timeline",
+   "kicker": "Education",
+   "points": [
+    {
+     "y": "Age 5",
+     "t": "oblate at the abbey of Monte Cassino"
+    },
+    {
+     "y": "Naples",
+     "t": "studies the arts and comes to know Aristotle"
+    }
+   ],
+   "small": "at the university founded by Frederick II"
+  },
+  {
+   "at": "1.4",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "1244",
+     "small": "joins the Dominicans"
+    },
+    {
+     "h": "Held",
+     "small": "about a year, by his brothers"
+    },
+    {
+     "h": "Freed",
+     "small": "follows Albert the Great"
+    }
+   ],
+   "small": "to Paris and to Cologne"
+  },
+  {
+   "at": "2.1",
+   "type": "timeline",
+   "kicker": "A master’s life",
+   "points": [
+    {
+     "y": "1252–1256",
+     "t": "bachelor in Paris: lectures on the Sentences"
+    },
+    {
+     "y": "1256",
+     "t": "master"
+    },
+    {
+     "y": "Italy",
+     "t": "teaches in several cities"
+    },
+    {
+     "y": "1268–1272",
+     "t": "in Paris again"
+    },
+    {
+     "y": "Naples",
+     "t": "teaches there too"
+    }
+   ]
+  },
+  {
+   "at": "2.3",
+   "type": "chips",
+   "kicker": "His works",
+   "items": [
+    "<i>Summa contra Gentiles</i>",
+    "<i>Summa Theologiae</i>",
+    "disputed questions",
+    "commentaries on Aristotle"
+   ],
+   "hl": [
+    1
+   ]
+  },
+  {
+   "at": "2.4",
+   "type": "big",
+   "kicker": "March 7, 1274 · abbey of Fossanova",
+   "h": "He dies on his way to the Council of Lyon",
+   "small": "not yet fifty · canonized in 1323"
+  },
+  {
+   "at": "3.1",
+   "type": "mega",
+   "kicker": "A youthful work · Paris, 1252–1256",
+   "word": "being · essence",
+   "h2": "the short treatise <i>On Being and Essence</i>",
+   "small": "written for his Dominican brothers"
+  },
+  {
+   "at": "3.2",
+   "type": "sage",
+   "id": "aristoteles",
+   "quote": "A small error at the beginning becomes great at the end.",
+   "tag": "the sentence that opens the treatise"
+  },
+  {
+   "at": "3.3",
+   "type": "sage",
+   "id": "avicena",
+   "quote": "Being and essence are the first things the intellect conceives.",
+   "tag": "quoted by Thomas"
+  },
+  {
+   "at": "3.4",
+   "type": "list",
+   "kicker": "So it is fitting to clarify",
+   "items": [
+    "what those names mean",
+    "how they are found in different things",
+    "how they relate to genus, species, and difference"
+   ]
+  },
+  {
+   "at": "4.1",
+   "type": "list",
+   "kicker": "Two senses of “being,” following Aristotle",
+   "items": [
+    "<b>1</b> · what exists: divided into the ten categories",
+    "<b>2</b> · the truth of a proposition: “blindness <em>is</em>”"
+   ]
+  },
+  {
+   "at": "4.4",
+   "type": "term",
+   "kicker": "Taken from the first sense",
+   "term": "essence",
+   "def": "what the definition signifies: that by which a thing is what it is · also quiddity, form, or nature"
+  },
+  {
+   "at": "5.1",
+   "type": "eq",
+   "kicker": "In composite substances",
+   "terms": [
+    {
+     "gr": "matter"
+    },
+    {
+     "gr": "form"
+    }
+   ],
+   "result": {
+    "gr": "essence",
+    "me": "not just the soul"
+   }
+  },
+  {
+   "at": "5.2",
+   "type": "vs",
+   "kicker": "What enters the definition…",
+   "no": {
+    "h": "this matter",
+    "d": "the particular one"
+   },
+   "yes": {
+    "h": "common matter",
+    "d": "shared by all"
+   }
+  },
+  {
+   "at": "5.3",
+   "type": "sage",
+   "id": "socrates",
+   "h2": "this individual, through these bones and this flesh",
+   "tag": "designated matter: the principle of individuation"
+  },
+  {
+   "at": "6.1",
+   "type": "pills",
+   "kicker": "The nature in itself, following Avicenna",
+   "strike": [
+    "one",
+    "many",
+    "universal",
+    "singular"
+   ],
+   "h2": "considered <em>absolutely</em>, it is none of these",
+   "pills": [
+    "human nature"
+   ]
+  },
+  {
+   "at": "6.3",
+   "type": "compare",
+   "kicker": "It exists in two ways",
+   "a": {
+    "h": "IN INDIVIDUALS",
+    "small": "singular"
+   },
+   "b": {
+    "h": "IN THE INTELLECT",
+    "small": "universal"
+   },
+   "arrow": "abstraction"
+  },
+  {
+   "at": "6.4",
+   "type": "mega",
+   "kicker": "Facing the problem of universals",
+   "word": "realism",
+   "h2": "moderate",
+   "small": "the Thomistic answer"
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "Chapter four · the central argument",
+   "h": "Whatever is not part of the essence comes from outside"
+  },
+  {
+   "at": "7.3",
+   "type": "words",
+   "kicker": "I can understand what is…",
+   "items": [
+    "a man",
+    "a phoenix"
+   ],
+   "small": "…and not know whether it exists in reality"
+  },
+  {
+   "at": "7.4",
+   "type": "thesis",
+   "left": "essence",
+   "op": "≠",
+   "right": "being",
+   "small": "unless a thing’s essence is its very being:<br>such a thing could only be one and first"
+  },
+  {
+   "at": "7.6",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Everything else",
+     "small": "has received being"
+    },
+    {
+     "h": "God",
+     "small": "that which is being alone"
+    }
+   ],
+   "arrows": [
+    "caused by →"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "eq",
+   "kicker": "Even angels, which have no matter",
+   "terms": [
+    {
+     "gr": "essence",
+     "me": "potency"
+    },
+    {
+     "gr": "being",
+     "me": "act"
+    }
+   ]
+  },
+  {
+   "at": "8.2",
+   "type": "vs",
+   "kicker": "Thomas parts ways with other masters",
+   "no": {
+    "h": "Matter in spirits",
+    "d": "to distinguish them from God"
+   },
+   "yes": {
+    "h": "Essence and being",
+    "d": "potency and act"
+   },
+   "soft": true
+  },
+  {
+   "at": "8.3",
+   "type": "list",
+   "kicker": "An honest caveat: specialists debate",
+   "items": [
+    "is grasping an essence without its existence enough?",
+    "or does the real distinction need God’s uniqueness?"
+   ]
+  }
+ ]
+}

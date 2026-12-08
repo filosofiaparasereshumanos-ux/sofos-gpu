@@ -1,0 +1,789 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s3-02.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.7",
+   "img": "esc-epicuro.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-2.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.5",
+   "img": "e-32.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.1",
+   "img": "e-22.jpg",
+   "move": "out"
+  },
+  {
+   "at": "3.4",
+   "img": "academia/sem-3.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.8",
+   "img": "e-37.jpg",
+   "move": "up"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-democrito.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.5",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-b-rerum-natura.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.4",
+   "img": "esc-lucrecio.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.6",
+   "img": "esc-ciceron.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.5",
+   "img": "e-23.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-b-meneceo.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-epicuro.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.1",
+   "img": "e-25.jpg",
+   "move": "up"
+  },
+  {
+   "at": "10.5",
+   "img": "academia/s3-02.jpg",
+   "move": "r"
+  },
+  {
+   "at": "11.1",
+   "img": "e-28.jpg",
+   "move": "out"
+  },
+  {
+   "at": "12.3",
+   "img": "esc-seneca.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.6",
+   "img": "esc-marx.jpg",
+   "move": "r"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.8",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "14.1",
+   "img": "e-3.jpg",
+   "move": "out"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-b-etica.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.8",
+   "img": "academia/sem-3.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "quote",
+   "src": "Hesiod, read by Epicurus at fourteen",
+   "text": "First of all Chaos came to be.",
+   "tag": "and the boy asked: “and Chaos, what did it come from?” · told by Sextus Empiricus"
+  },
+  {
+   "at": "1.4",
+   "type": "big",
+   "kicker": "“That is not your business, but the philosophers’”",
+   "h": "Then I must go<br>to the philosophers",
+   "small": "reaching the causes so as not to be at the mercy of myths"
+  },
+  {
+   "at": "1.7",
+   "type": "timeline",
+   "kicker": "He studied with Nausiphanes, a follower of Democritus",
+   "points": [
+    {
+     "y": "Samos",
+     "t": "grows up"
+    },
+    {
+     "y": "Mytilene",
+     "t": "teaches"
+    },
+    {
+     "y": "Lampsacus",
+     "t": "teaches"
+    },
+    {
+     "y": "306",
+     "t": "the Garden"
+    },
+    {
+     "y": "270",
+     "t": "dies"
+    }
+   ],
+   "small": "with lifelong friends: Metrodorus and Hermarchus, who succeeded him"
+  },
+  {
+   "at": "2.1",
+   "type": "quote",
+   "src": "Letter to Idomeneus, in Diogenes Laertius",
+   "text": "The blessed day that is also the last of my life."
+  },
+  {
+   "at": "2.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Against all this stands…",
+   "a": {
+    "h": "Pain",
+    "small": "of bladder and bowels, so intense it cannot get worse"
+   },
+   "b": {
+    "h": "The joy of the soul",
+    "small": "remembering their conversations together"
+   },
+   "small": "and he asks him to look after the children of Metrodorus"
+  },
+  {
+   "at": "2.5",
+   "type": "pills",
+   "kicker": "What the letter shows",
+   "strike": [
+    "a pleasant bodily sensation"
+   ],
+   "h2": "Epicurean pleasure includes…",
+   "pills": [
+    "memory",
+    "friendship",
+    "serenity in the face of pain"
+   ]
+  },
+  {
+   "at": "2.6",
+   "type": "big",
+   "kicker": "His will, which also survives",
+   "h": "Gather every month,<br>on the twentieth",
+   "small": "in his memory and in that of Metrodorus"
+  },
+  {
+   "at": "3.1",
+   "type": "chips",
+   "kicker": "Of three hundred works attributed, what remains",
+   "items": [
+    "three letters",
+    "<i>Principal Doctrines</i>"
+   ],
+   "small": "copied by Diogenes Laertius"
+  },
+  {
+   "at": "3.3",
+   "type": "term",
+   "kicker": "1888 · Vatican Library",
+   "term": "Vatican Sayings",
+   "def": "another collection of maxims, found in a manuscript"
+  },
+  {
+   "at": "3.4",
+   "type": "chain",
+   "kicker": "Herculaneum, buried by Vesuvius in 79",
+   "nodes": [
+    {
+     "h": "carbonized papyri"
+    },
+    {
+     "h": "library of Philodemus",
+     "small": "the Epicurean of Gadara"
+    },
+    {
+     "h": "<i>On Nature</i>",
+     "small": "fragments read with imaging techniques"
+    }
+   ]
+  },
+  {
+   "at": "3.5",
+   "type": "big",
+   "kicker": "Oenoanda, present-day Turkey · 2nd c. AD",
+   "h": "The doctrine carved<br>on the wall of a portico",
+   "small": "few schools worked so hard to spread their teaching"
+  },
+  {
+   "at": "4.1",
+   "type": "list",
+   "kicker": "The canonic, from kanón: rule",
+   "h2": "Three criteria of truth",
+   "items": [
+    "<b>sensations</b>: always true",
+    "<b>preconceptions</b>",
+    "<b>feelings</b>: pleasure and pain"
+   ]
+  },
+  {
+   "at": "4.4",
+   "type": "term",
+   "kicker": "Without them we could neither search nor name",
+   "term": "prolépseis",
+   "def": "general notions formed by repeated experience: the idea of man or of god"
+  },
+  {
+   "at": "4.5",
+   "type": "big",
+   "kicker": "Feelings: the criteria of action",
+   "h": "Where does error<br>come from?",
+   "small": "from the opinion we add to sensation"
+  },
+  {
+   "at": "4.8",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The square tower that looks round from afar",
+   "a": {
+    "h": "Sight",
+    "small": "does not lie: it brings the worn-down image"
+   },
+   "b": {
+    "h": "I",
+    "small": "err if I assert without waiting for confirmation"
+   },
+   "note": "naive on some points, sensible in its respect for experience"
+  },
+  {
+   "at": "5.1",
+   "type": "checks",
+   "h2": "<i>Letter to Herodotus</i> · first principle",
+   "items": [
+    "nothing comes from what is not: else all would come from all",
+    "nothing perishes into what is not: else all would have perished"
+   ]
+  },
+  {
+   "at": "5.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Second: the whole is bodies and void",
+   "a": {
+    "h": "Bodies",
+    "small": "sensation bears witness"
+   },
+   "b": {
+    "h": "Void",
+    "small": "motion requires it"
+   }
+  },
+  {
+   "at": "5.5",
+   "type": "term",
+   "kicker": "Infinite in number, in an infinite void: infinite worlds",
+   "term": "á-tomos",
+   "def": "what is not cut: the element that can no longer be divided"
+  },
+  {
+   "at": "5.7",
+   "type": "thesis",
+   "id": "epicuro",
+   "left": "atom",
+   "op": "=",
+   "right": "size + shape + weight",
+   "small": "weight explains why they move",
+   "tag": "Epicurus corrects Democritus"
+  },
+  {
+   "at": "6.1",
+   "type": "vs",
+   "kicker": "Parénklisis, clinamen: the swerve",
+   "no": {
+    "h": "All falling alike",
+    "d": "like raindrops: they would never collide"
+   },
+   "yes": {
+    "h": "Swerving a minimal amount",
+    "d": "at an undetermined time and place"
+   }
+  },
+  {
+   "at": "6.4",
+   "type": "sage",
+   "id": "lucrecio",
+   "quote": "Where would that will wrested from the fates come from, by which we go where pleasure leads us?",
+   "tag": "the moral reason for the swerve"
+  },
+  {
+   "at": "6.5",
+   "type": "mega",
+   "kicker": "A memorable expression",
+   "word": "fatis avolsa voluntas",
+   "h2": "the will wrested from the fates"
+  },
+  {
+   "at": "6.6",
+   "type": "sage",
+   "id": "ciceron",
+   "h2": "“A childish fiction”",
+   "tag": "<i>On Ends</i> · and in <i>On Fate</i>: an effect without a cause"
+  },
+  {
+   "at": "6.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Scholars still debate",
+   "a": {
+    "h": "In every free act",
+    "small": "a swerve in each choice"
+   },
+   "b": {
+    "h": "Only in general",
+    "small": "it breaks the chain of fate"
+   }
+  },
+  {
+   "at": "7.1",
+   "type": "chain",
+   "kicker": "The soul: a breath mixed with heat",
+   "nodes": [
+    {
+     "h": "very fine parts",
+     "small": "throughout the organism"
+    },
+    {
+     "h": "gives sensation",
+     "small": "sheltered by the body"
+    },
+    {
+     "h": "scatters",
+     "small": "and no longer feels"
+    }
+   ]
+  },
+  {
+   "at": "7.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Lucretius distinguishes",
+   "a": {
+    "h": "animus",
+    "small": "the mind: in the chest, it thinks"
+   },
+   "b": {
+    "h": "anima",
+    "small": "the soul: through the limbs"
+   }
+  },
+  {
+   "at": "7.5",
+   "type": "pills",
+   "kicker": "The gods live in the metakósmia, between the worlds",
+   "strike": [
+    "worry",
+    "anger",
+    "favor"
+   ],
+   "h2": "these belong to weakness: the gods <em>do not concern themselves with us</em>",
+   "pills": [
+    "living beings",
+    "incorruptible",
+    "blessed"
+   ]
+  },
+  {
+   "at": "7.8",
+   "type": "quote",
+   "src": "Epicurus · a surprising definition",
+   "text": "The impious man is not the one who does away with the gods of the many, but the one who attributes to the gods the opinions of the many."
+  },
+  {
+   "at": "8.1",
+   "type": "mega",
+   "kicker": "<i>Letter to Menoeceus</i> · the ethics",
+   "word": "ἡδονή",
+   "h2": "hedoné · pleasure",
+   "small": "every living being seeks it from birth"
+  },
+  {
+   "at": "8.3",
+   "type": "compare",
+   "kicker": "Two kinds of pleasure",
+   "a": {
+    "h": "Kinetic",
+    "small": "drinking when you are thirsty"
+   },
+   "b": {
+    "h": "Katastematic",
+    "small": "from katástema, state: no longer thirsty"
+   },
+   "arrow": "the higher"
+  },
+  {
+   "at": "8.7",
+   "type": "quote",
+   "src": "Epicurus · a maxim",
+   "text": "The limit of pleasure is the removal of all pain.",
+   "tag": "once the pain of want is removed, the pleasure of the flesh no longer increases: it is only varied"
+  },
+  {
+   "at": "8.8",
+   "type": "vs",
+   "kicker": "Counterintuitive and profound",
+   "no": {
+    "h": "More pleasure",
+    "d": "the refined banquet"
+   },
+   "yes": {
+    "h": "A different pleasure",
+    "d": "no more than bread to the hungry"
+   }
+  },
+  {
+   "at": "9.1",
+   "type": "big",
+   "kicker": "The great Epicurean strategy",
+   "h": "Not increasing goods:<br>reducing needs",
+   "small": "natural wealth is limited; the wealth of empty opinions, infinite"
+  },
+  {
+   "at": "9.3",
+   "type": "quote",
+   "src": "Epicurus, who lived on bread and water, to a friend",
+   "text": "Send me a little pot of cheese, so that I can have a feast whenever I like."
+  },
+  {
+   "at": "9.4",
+   "type": "vs",
+   "kicker": "Autárkeia: Epicurus is not an ascetic",
+   "no": {
+    "h": "Always using little",
+    "d": "that is not the point"
+   },
+   "yes": {
+    "h": "Content with little",
+    "d": "when you do not have much, without depending on abundance"
+   }
+  },
+  {
+   "at": "9.7",
+   "type": "list",
+   "kicker": "The rule of everything: a calculation",
+   "items": [
+    "reject a pleasure that brings a greater pain",
+    "accept a pain that brings a greater pleasure",
+    "the measure: <b>prudence</b>, more precious than philosophy"
+   ]
+  },
+  {
+   "at": "10.1",
+   "type": "thesis",
+   "left": "justice",
+   "op": "=",
+   "right": "pact of utility",
+   "small": "neither to harm nor be harmed · no justice in itself, prior to agreements"
+  },
+  {
+   "at": "10.3",
+   "type": "big",
+   "kicker": "A forerunner of modern contractualism?",
+   "h": "Injustice is bad<br>for fear of punishment",
+   "small": "for fear of not escaping the notice of those who punish"
+  },
+  {
+   "at": "10.5",
+   "type": "quote",
+   "src": "Epicurus · friendship, higher than justice",
+   "text": "Of all the things wisdom provides for happiness, the greatest is friendship."
+  },
+  {
+   "at": "10.7",
+   "type": "big",
+   "kicker": "<i>Vatican Sayings</i>",
+   "h": "Friendship dances around<br>the inhabited world",
+   "small": "announcing to all of us that we should wake up to happiness"
+  },
+  {
+   "at": "10.8",
+   "type": "compare",
+   "sym": true,
+   "kicker": "An interesting tension",
+   "a": {
+    "h": "It begins",
+    "small": "from utility"
+   },
+   "b": {
+    "h": "It is desirable",
+    "small": "for its own sake"
+   },
+   "small": "Cicero, <i>On Ends</i> I: how to reconcile the two"
+  },
+  {
+   "at": "11.1",
+   "type": "steps",
+   "src": "Death, in three steps",
+   "items": [
+    "good and evil lie in sensation",
+    "death is the privation of sensation",
+    "it is not an evil for the one who dies"
+   ],
+   "small": "the dilemma: when we exist, death is not present; when it is, we do not exist"
+  },
+  {
+   "at": "11.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Lucretius: symmetry",
+   "a": {
+    "h": "Before birth",
+    "small": "an infinite time that did us no harm"
+   },
+   "b": {
+    "h": "Death",
+    "small": "a mirror of that time"
+   }
+  },
+  {
+   "at": "11.5",
+   "type": "vs",
+   "kicker": "The strongest objection: privation",
+   "no": {
+    "h": "An evil because it is felt",
+    "d": "as Epicurus assumes"
+   },
+   "yes": {
+    "h": "An evil because it takes goods",
+    "d": "like a betrayal we never discover"
+   }
+  },
+  {
+   "at": "11.7",
+   "type": "big",
+   "kicker": "The symmetry fails",
+   "h": "We do not look forward to the past<br>as to the future",
+   "small": "but Epicurus is right: an exaggerated fear of death can ruin a life"
+  },
+  {
+   "at": "12.1",
+   "type": "big",
+   "kicker": "A stormy reception",
+   "h": "Cicero criticizes him<br>respectfully",
+   "small": "<i>On Ends</i>: the Epicurean Torquatus sets it out, Cicero refutes it"
+  },
+  {
+   "at": "12.3",
+   "type": "sage",
+   "id": "seneca",
+   "h2": "Into the enemy camp, not as a deserter but as a scout",
+   "tag": "the early <i>Letters to Lucilius</i>"
+  },
+  {
+   "at": "12.4",
+   "type": "compare",
+   "kicker": "Rejected for denying providence and immortality",
+   "a": {
+    "h": "Epicurean",
+    "small": "the disciple of the Garden"
+   },
+   "b": {
+    "h": "Pleasure seeker",
+    "small": "the synonym"
+   },
+   "arrow": "unjustly"
+  },
+  {
+   "at": "12.5",
+   "type": "checks",
+   "h2": "Gassendi, 17th century: atoms…",
+   "items": [
+    "created by God",
+    "without a random swerve",
+    "with an immortal soul"
+   ]
+  },
+  {
+   "at": "12.6",
+   "type": "sage",
+   "id": "marx",
+   "h2": "Doctoral dissertation, 1841: Democritus and Epicurus",
+   "tag": "he admired the swerve as an affirmation of freedom"
+  },
+  {
+   "at": "13.1",
+   "type": "checks",
+   "h2": "The realist assessment: <em>what is true</em>",
+   "items": [
+    "much suffering comes from false opinions",
+    "and from desires without limit"
+   ]
+  },
+  {
+   "at": "13.4",
+   "type": "pills",
+   "kicker": "He is right that…",
+   "pills": [
+    "friendship is among the greatest goods",
+    "prudence orders life",
+    "one does not live well in fear"
+   ]
+  },
+  {
+   "at": "13.7",
+   "type": "big",
+   "kicker": "His central thesis",
+   "h": "Is pleasure the good?",
+   "small": "it does not withstand Aristotle’s analysis"
+  },
+  {
+   "at": "13.8",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "Pleasure is not the end: it completes and accompanies activity",
+   "quote": "Like the bloom of youth in the young.",
+   "tag": "we do not see in order to enjoy seeing; we enjoy because we see well"
+  },
+  {
+   "at": "13.10",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "happiness",
+   "op": "=",
+   "right": "possession of the good",
+   "small": "delight is a consequence, not the end",
+   "tag": "<i>Summa Theologiae</i> I-II, q. 2, a. 6"
+  },
+  {
+   "at": "14.1",
+   "type": "big",
+   "kicker": "The second problem: the physics",
+   "h": "Atoms that know<br>the universal and necessary?",
+   "small": "such as that the whole is greater than the part"
+  },
+  {
+   "at": "14.3",
+   "type": "vs",
+   "kicker": "Aristotle · <i>On the Soul</i> III",
+   "no": {
+    "h": "A bodily nature",
+    "d": "could not receive all forms"
+   },
+   "yes": {
+    "h": "Intellect not mixed",
+    "d": "with the body"
+   }
+  },
+  {
+   "at": "14.4",
+   "type": "chain",
+   "kicker": "Thomas · I, q. 75, a. 2 and a. 6",
+   "nodes": [
+    {
+     "h": "subsistent form"
+    },
+    {
+     "h": "understands without an organ"
+    },
+    {
+     "h": "does not perish",
+     "small": "with the body"
+    }
+   ]
+  },
+  {
+   "at": "14.8",
+   "type": "big",
+   "kicker": "Chance does not save freedom",
+   "h": "A swerve without a cause:<br>an accident that happens to me",
+   "small": "it would not be my doing"
+  },
+  {
+   "at": "14.10",
+   "type": "thesis",
+   "left": "freedom",
+   "op": "←",
+   "right": "reason",
+   "small": "no finite good exhausts my desire for the good",
+   "tag": "Thomas · I, q. 83, a. 1"
+  },
+  {
+   "at": "15.1",
+   "type": "term",
+   "kicker": "Aristotle, <i>Ethics</i> III: death, the most fearful thing",
+   "term": "πέρας · péras",
+   "def": "a limit: for the dead there seems to be nothing good or bad any longer"
+  },
+  {
+   "at": "15.3",
+   "type": "vs",
+   "kicker": "Thomas: fortitude · II-II, q. 123, a. 4",
+   "no": {
+    "h": "Not fearing death",
+    "d": "that is not the virtue"
+   },
+   "yes": {
+    "h": "Facing it rightly",
+    "d": "when a greater good demands it"
+   }
+  },
+  {
+   "at": "15.6",
+   "type": "big",
+   "kicker": "The fear of death",
+   "h": "Not a false opinion:<br>a natural inclination",
+   "small": "and if the soul survives, it points to the meaning of one’s whole life"
+  },
+  {
+   "at": "15.8",
+   "type": "duo",
+   "a": "aristoteles",
+   "b": "tomas",
+   "small": "the best of Epicurus: few needs, friends, no useless fears;<br>and corrected:",
+   "big": "pleasure accompanies the good"
+  }
+ ],
+ "fin": "Now, to read the Letter to Menoeceus and Lucretius with your own eyes."
+}

@@ -1,0 +1,857 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-6.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "esc-schopenhauer.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "obras/caminante.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-kant.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.6",
+   "img": "e-13.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.1",
+   "img": "e-27.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-37.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.5",
+   "img": "esc-aristoteles.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.1",
+   "img": "obras/grito.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "obras/noche-estrellada.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.9",
+   "img": "e-26.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-kierkegaard.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.5",
+   "img": "e-23.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.1",
+   "img": "academia/sem-8.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.1",
+   "img": "e-38.jpg",
+   "move": "r"
+  },
+  {
+   "at": "10.4",
+   "img": "e-35.jpg",
+   "move": "out"
+  },
+  {
+   "at": "11.1",
+   "img": "esc-kierkegaard.jpg",
+   "move": "out"
+  },
+  {
+   "at": "12.1",
+   "img": "esc-marx.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.1",
+   "img": "e-25.jpg",
+   "move": "l"
+  },
+  {
+   "at": "14.1",
+   "img": "academia/s8-01.jpg",
+   "move": "out"
+  },
+  {
+   "at": "14.5",
+   "img": "esc-hegel.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.7",
+   "img": "esc-agustin.jpg",
+   "move": "r"
+  },
+  {
+   "at": "16.1",
+   "img": "esc-tomas.jpg",
+   "move": "l"
+  },
+  {
+   "at": "16.9",
+   "img": "e-31.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Berlin, 1820 · at the same hour",
+   "a": {
+    "h": "Hegel",
+    "small": "fills the lecture hall"
+   },
+   "b": {
+    "h": "A young doctor",
+    "small": "only a handful come to hear him"
+   },
+   "small": "he chose that hour deliberately: the result, a disaster"
+  },
+  {
+   "at": "1.5",
+   "type": "sage",
+   "id": "schopenhauer",
+   "h2": "He never forgave Hegel, or university philosophy",
+   "tag": "1831: Hegel dies of cholera; his system seemed the last word"
+  },
+  {
+   "at": "1.8",
+   "type": "chips",
+   "kicker": "Three who did not believe it",
+   "items": [
+    "a solitary pessimist",
+    "a Danish Christian",
+    "a revolutionary in London"
+   ],
+   "small": "a suspicion: absolute reason had left out something essential about life"
+  },
+  {
+   "at": "2.1",
+   "type": "chain",
+   "kicker": "Danzig, 1788",
+   "nodes": [
+    {
+     "h": "Commerce",
+     "small": "son of a wealthy merchant"
+    },
+    {
+     "h": "Weimar",
+     "small": "Johanna’s salon; Goethe"
+    },
+    {
+     "h": "Philosophy",
+     "small": "after his father’s death"
+    }
+   ]
+  },
+  {
+   "at": "2.4",
+   "type": "big",
+   "kicker": "1819 · his major work",
+   "h": "<i>The World as Will<br>and Representation</i>",
+   "small": "before it, in 1813, the essay on the fourfold root of the principle of sufficient reason · it hardly sold"
+  },
+  {
+   "at": "2.6",
+   "type": "timeline",
+   "kicker": "Thirty years in Frankfurt",
+   "points": [
+    {
+     "y": "income",
+     "t": "poodle and flute"
+    },
+    {
+     "y": "1851",
+     "t": "Parerga"
+    },
+    {
+     "y": "1860",
+     "t": "read across Europe"
+    }
+   ],
+   "small": "artists, musicians and writers"
+  },
+  {
+   "at": "3.1",
+   "type": "quote",
+   "src": "Schopenhauer · <i>The World…</i> § 1",
+   "text": "“Die Welt ist meine Vorstellung”: the world is my representation.",
+   "tag": "Vorstellung: what is placed in front of you"
+  },
+  {
+   "at": "3.3",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "A sun, an earth",
+    "d": "we do not know them as such"
+   },
+   "yes": {
+    "h": "An eye, a hand",
+    "d": "that sees a sun, that touches an earth"
+   }
+  },
+  {
+   "at": "3.5",
+   "type": "eq",
+   "kicker": "Kant’s forms",
+   "terms": [
+    {
+     "gr": "space"
+    },
+    {
+     "gr": "time"
+    },
+    {
+     "gr": "causality"
+    }
+   ],
+   "result": {
+    "gr": "Satz vom Grunde",
+    "me": "the principle of sufficient reason"
+   }
+  },
+  {
+   "at": "3.6",
+   "type": "big",
+   "kicker": "<i>Principium individuationis</i>",
+   "h": "The veil of Maya",
+   "small": "space and time make us see separate individuals where, at bottom, there are none"
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "Kant: the thing in itself is unknowable",
+   "h": "Locked inside our<br>representations?",
+   "small": "Schopenhauer believes he has found a door: one’s own body"
+  },
+  {
+   "at": "4.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "§ 18 · the body is given in two ways",
+   "a": {
+    "h": "From outside",
+    "small": "an object among objects: weight, shape, laws of physics"
+   },
+   "b": {
+    "h": "From within",
+    "small": "lived as willing"
+   }
+  },
+  {
+   "at": "4.7",
+   "type": "vs",
+   "no": {
+    "h": "Will → movement",
+    "d": "as cause and effect"
+   },
+   "yes": {
+    "h": "One single thing",
+    "d": "seen from inside and from outside"
+   },
+   "kicker": "Raising the arm"
+  },
+  {
+   "at": "4.10",
+   "type": "list",
+   "kicker": "By analogy",
+   "h2": "The same force I feel as willing is at work in…",
+   "items": [
+    "gravity",
+    "the magnet",
+    "the growing plant",
+    "the instinct of the animal"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "pills",
+   "kicker": "The Wille, the will",
+   "strike": [
+    "a conscious faculty",
+    "reasonable ends"
+   ],
+   "h2": "The ground of all things",
+   "pills": [
+    "a blind drive",
+    "without goal",
+    "outside space and time",
+    "one and the same"
+   ]
+  },
+  {
+   "at": "5.4",
+   "type": "big",
+   "kicker": "Intelligence appears late",
+   "h": "A lamp<br>the will lights",
+   "small": "to make use of it in the higher animals"
+  },
+  {
+   "at": "5.5",
+   "type": "compare",
+   "kicker": "The decisive reversal",
+   "a": {
+    "h": "Plato, Aristotle, Thomas",
+    "small": "the will follows the intellect: we want what we know as good"
+   },
+   "b": {
+    "h": "Schopenhauer",
+    "small": "first we want; then reason manufactures motives"
+   },
+   "arrow": "the other way around",
+   "small": "Freud, who read him, would say something similar about the unconscious"
+  },
+  {
+   "at": "6.1",
+   "type": "vs",
+   "kicker": "The famous pessimism",
+   "no": {
+    "h": "A bad mood",
+    "d": "not a matter of temperament"
+   },
+   "yes": {
+    "h": "A metaphysical consequence",
+    "d": "a willing without a goal: no achievement satisfies it"
+   }
+  },
+  {
+   "at": "6.3",
+   "type": "chain",
+   "kicker": "The cycle of desire",
+   "nodes": [
+    {
+     "h": "lack",
+     "small": "and lack hurts"
+    },
+    {
+     "h": "achievement",
+     "small": "the pleasure is short-lived"
+    },
+    {
+     "h": "boredom",
+     "small": "almost worse"
+    }
+   ],
+   "small": "the new phone that, a week later, no longer makes you feel anything"
+  },
+  {
+   "at": "6.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "§ 57 · life, a pendulum",
+   "a": {
+    "h": "Pain",
+    "small": "in hell, all sufferings"
+   },
+   "b": {
+    "h": "Boredom",
+    "small": "all that was left for heaven"
+   },
+   "small": "happiness, only negative: a brief pause in pain"
+  },
+  {
+   "at": "7.1",
+   "type": "steps",
+   "src": "A way out? · from lesser to greater",
+   "items": [
+    "art",
+    "compassion",
+    "the denial of the will"
+   ]
+  },
+  {
+   "at": "7.4",
+   "type": "pills",
+   "kicker": "1 · Art",
+   "h2": "The pure subject of knowing, who gazes without desiring",
+   "pills": [
+    "the eternal Ideas",
+    "music copies the will itself",
+    "Wagner revered him"
+   ]
+  },
+  {
+   "at": "7.6",
+   "type": "mega",
+   "kicker": "2 · Compassion",
+   "word": "Mitleid",
+   "h2": "seeing through the veil of Maya: in another’s pain, my own pain",
+   "small": "the Upanishads: <i>tat tvam asi</i>, that thou art"
+  },
+  {
+   "at": "7.9",
+   "type": "big",
+   "kicker": "3 · The denial of the will",
+   "h": "The ascetic and the saint<br>cease to will",
+   "small": "Christian, Hindu or Buddhist · the book ends with the word <b>nothing</b>"
+  },
+  {
+   "at": "8.1",
+   "type": "sage",
+   "id": "kierkegaard",
+   "h2": "Copenhagen · the youngest of seven children",
+   "tag": "a pious, melancholy father: intense faith and guilt hard to bear"
+  },
+  {
+   "at": "8.3",
+   "type": "big",
+   "kicker": "1840 · 1841",
+   "h": "Regine Olsen",
+   "small": "he broke off the engagement, sure he could not make her happy: a wound in all his work"
+  },
+  {
+   "at": "8.5",
+   "type": "timeline",
+   "kicker": "Books under pseudonyms",
+   "points": [
+    {
+     "y": "1843",
+     "t": "Either/Or"
+    },
+    {
+     "y": "1843",
+     "t": "Fear and Trembling"
+    },
+    {
+     "y": "1844",
+     "t": "Anxiety"
+    },
+    {
+     "y": "1846",
+     "t": "Postscript"
+    },
+    {
+     "y": "1849",
+     "t": "Sickness unto Death"
+    }
+   ]
+  },
+  {
+   "at": "8.6",
+   "type": "duo",
+   "a": "kierkegaard",
+   "b": "socrates",
+   "small": "Indirect communication, like Socrates:",
+   "big": "the reader must decide for himself"
+  },
+  {
+   "at": "9.1",
+   "type": "quote",
+   "src": "Kierkegaard · Gilleleje journal, 1835",
+   "text": "A truth that is true for me.",
+   "tag": "not relativism: a truth that does not transform me is of no use to me"
+  },
+  {
+   "at": "9.5",
+   "type": "thesis",
+   "id": "kierkegaard",
+   "left": "subjectivity",
+   "op": "=",
+   "right": "truth",
+   "small": "not only what I believe, but how: with what passion and commitment",
+   "tag": "<i>Postscript</i>"
+  },
+  {
+   "at": "9.7",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Logical system",
+    "small": "possible: logic deals with what does not change"
+   },
+   "b": {
+    "h": "System of existence",
+    "small": "impossible: to exist is to become, to decide"
+   },
+   "small": "like someone who builds a palace and lives in a shed next to it"
+  },
+  {
+   "at": "10.1",
+   "type": "pills",
+   "kicker": "1 · The aesthetic stage",
+   "h2": "The seducer lives for the moment",
+   "pills": [
+    "collects experiences",
+    "flees commitment",
+    "weariness",
+    "unrecognized despair"
+   ]
+  },
+  {
+   "at": "10.3",
+   "type": "big",
+   "kicker": "2 · Ethical · Judge Wilhelm",
+   "h": "He chooses<br>himself",
+   "small": "duties, fidelities, marriage"
+  },
+  {
+   "at": "10.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "3 · Religious · <i>Fear and Trembling</i>",
+   "a": {
+    "h": "Tragic hero",
+    "small": "Agamemnon: a general good everyone understands"
+   },
+   "b": {
+    "h": "Knight of faith",
+    "small": "Abraham obeys God alone"
+   },
+   "small": "Johannes de Silentio: the knight of faith cannot explain himself to anyone"
+  },
+  {
+   "at": "10.6",
+   "type": "term",
+   "kicker": "Teleological suspension of the ethical",
+   "term": "Spring",
+   "def": "the leap: between stages there is no logical transition. Its subject, <i>den Enkelte</i>: the single individual before God."
+  },
+  {
+   "at": "11.1",
+   "type": "vs",
+   "soft": true,
+   "kicker": "1 · Anxiety, Angest",
+   "no": {
+    "h": "Fear",
+    "d": "has a definite object"
+   },
+   "yes": {
+    "h": "Anxiety",
+    "d": "relation to the possible, to the nothing of what is not yet"
+   }
+  },
+  {
+   "at": "11.4",
+   "type": "thesis",
+   "id": "kierkegaard",
+   "left": "anxiety",
+   "op": "=",
+   "right": "the dizziness of freedom",
+   "small": "the dizziness is not only in the abyss, but also in the eye"
+  },
+  {
+   "at": "11.6",
+   "type": "chain",
+   "kicker": "2 · <i>The Sickness unto Death</i>",
+   "nodes": [
+    {
+     "h": "finite",
+     "small": "and infinite"
+    },
+    {
+     "h": "temporal",
+     "small": "and eternal"
+    },
+    {
+     "h": "freedom",
+     "small": "and necessity"
+    }
+   ],
+   "small": "the self: the relation that relates itself to itself"
+  },
+  {
+   "at": "11.8",
+   "type": "compare",
+   "a": {
+    "h": "To despair",
+    "small": "not to will to be oneself, or to will it by force, without God"
+   },
+   "b": {
+    "h": "To rest",
+    "small": "to rest transparently in the power that established it"
+   }
+  },
+  {
+   "at": "12.1",
+   "type": "sage",
+   "id": "marx",
+   "h2": "Trier, 1818 · a Young Hegelian in Berlin",
+   "tag": "1841 dissertation on Democritus and Epicurus; then a journalist"
+  },
+  {
+   "at": "12.4",
+   "type": "big",
+   "kicker": "Paris, 1844",
+   "h": "The <i>Manuscripts</i><br>and Friedrich Engels",
+   "small": "an industrialist’s son: lifelong friend and financial support"
+  },
+  {
+   "at": "12.5",
+   "type": "timeline",
+   "kicker": "Expelled from several countries",
+   "points": [
+    {
+     "y": "1848",
+     "t": "Manifesto"
+    },
+    {
+     "y": "1849",
+     "t": "London"
+    },
+    {
+     "y": "1867",
+     "t": "Capital, I"
+    },
+    {
+     "y": "1883",
+     "t": "dies"
+    }
+   ],
+   "small": "poverty and the British Museum library · Engels edited the remaining volumes"
+  },
+  {
+   "at": "13.1",
+   "type": "mega",
+   "kicker": "<i>Manuscripts</i> of 1844",
+   "word": "Entfremdung",
+   "h2": "alienation, or estrangement",
+   "small": "the worker, all the poorer the more wealth he produces"
+  },
+  {
+   "at": "13.3",
+   "type": "list",
+   "kicker": "The worker, cut off…",
+   "items": [
+    "from his product: an alien power",
+    "from his activity: free only in eating, drinking, sleeping",
+    "from his species-being, <i>Gattungswesen</i>",
+    "from other people"
+   ]
+  },
+  {
+   "at": "13.6",
+   "type": "quote",
+   "src": "Marx, on religion",
+   "text": "The sigh of the oppressed creature.",
+   "tag": "not the cause, but the symptom"
+  },
+  {
+   "at": "13.7",
+   "type": "vs",
+   "kicker": "<i>Theses on Feuerbach</i>",
+   "no": {
+    "h": "Contemplative materialism",
+    "d": "earlier materialism"
+   },
+   "yes": {
+    "h": "Praxis",
+    "d": "sensuous activity that transforms the world and itself"
+   }
+  },
+  {
+   "at": "13.10",
+   "type": "thesis",
+   "id": "marx",
+   "left": "human essence",
+   "op": "=",
+   "right": "social relations",
+   "tag": "sixth thesis"
+  },
+  {
+   "at": "14.1",
+   "type": "chain",
+   "kicker": "Preface of 1859 · historical materialism",
+   "nodes": [
+    {
+     "h": "productive forces",
+     "small": "a stage of development"
+    },
+    {
+     "h": "relations of production",
+     "small": "to produce their life"
+    }
+   ],
+   "arrows": [
+    "correspond to them"
+   ]
+  },
+  {
+   "at": "14.3",
+   "type": "compare",
+   "a": {
+    "h": "Basis",
+    "small": "the economic base"
+   },
+   "b": {
+    "h": "Überbau",
+    "small": "legal, political, ideological superstructure"
+   },
+   "arrow": "rising on it",
+   "note": "forces against property relations: an epoch of revolution"
+  },
+  {
+   "at": "14.5",
+   "type": "duo",
+   "a": "hegel",
+   "b": "marx",
+   "small": "<i>Capital</i>: the dialectic was standing on its head",
+   "big": "turn it right side up: the rational kernel"
+  },
+  {
+   "at": "14.6",
+   "type": "list",
+   "kicker": "Enormous debates",
+   "items": [
+    "history: a determined process or a free work?",
+    "does the superstructure merely reflect the base?",
+    "20th century: regimes that cost millions of lives"
+   ]
+  },
+  {
+   "at": "15.1",
+   "type": "checks",
+   "h2": "The realist assessment, fairly: to Schopenhauer",
+   "items": [
+    "a deep gaze into suffering",
+    "an ethics of compassion",
+    "that many rationalists forgot"
+   ]
+  },
+  {
+   "at": "15.3",
+   "type": "quote",
+   "src": "Thomas Aquinas · <i>Summa</i> I-II, q. 2, a. 8",
+   "text": "It is impossible that the happiness of man should consist in any created good."
+  },
+  {
+   "at": "15.6",
+   "type": "vs",
+   "kicker": "From the same restlessness",
+   "no": {
+    "h": "A blind willing",
+    "d": "as the ground of reality"
+   },
+   "yes": {
+    "h": "An infinite Good",
+    "d": "for which the heart is made"
+   }
+  },
+  {
+   "at": "15.7",
+   "type": "sage",
+   "id": "agustin",
+   "quote": "Our heart is restless until it rests in you."
+  },
+  {
+   "at": "15.8",
+   "type": "thesis",
+   "left": "evil",
+   "op": "=",
+   "right": "privation of good",
+   "small": "every being, insofar as it is, is good: evil is not a first force",
+   "tag": "<i>Summa</i> I, q. 48, a. 1"
+  },
+  {
+   "at": "15.11",
+   "type": "compare",
+   "kicker": "The will, rational appetite",
+   "a": {
+    "h": "Intellect",
+    "small": "knows the good"
+   },
+   "b": {
+    "h": "Will",
+    "small": "wills it"
+   },
+   "arrow": "follows"
+  },
+  {
+   "at": "16.1",
+   "type": "pills",
+   "kicker": "To Kierkegaard we owe",
+   "strike": [
+    "a moment of the system"
+   ],
+   "pills": [
+    "the singular person",
+    "faith as a serious decision"
+   ]
+  },
+  {
+   "at": "16.2",
+   "type": "quote",
+   "src": "Thomas · <i>Summa</i> I, q. 1, a. 8, ad 2",
+   "text": "Grace does not destroy nature, but perfects it.",
+   "tag": "faith is no leap without support: it surpasses reason, it does not contradict it"
+  },
+  {
+   "at": "16.6",
+   "type": "vs",
+   "kicker": "On Abraham · I-II, q. 100, a. 8, ad 3",
+   "no": {
+    "h": "Suspension of the ethical",
+    "d": "there is none"
+   },
+   "yes": {
+    "h": "A higher order",
+    "d": "Lord of life and death: he did not consent to a homicide"
+   }
+  },
+  {
+   "at": "16.9",
+   "type": "big",
+   "kicker": "On Marx · II-II, q. 66, a. 2 and 7",
+   "h": "In extreme need,<br>all things are common",
+   "small": "realism acknowledges the denunciation: the use of goods should be common"
+  },
+  {
+   "at": "16.13",
+   "type": "thesis",
+   "left": "person",
+   "op": "=",
+   "right": "an individual substance of a rational nature",
+   "small": "not just an ensemble of social relations",
+   "tag": "<i>Summa</i> I, q. 29, a. 1"
+  },
+  {
+   "at": "16.16",
+   "type": "compare",
+   "a": {
+    "h": "Understand",
+    "small": "the world, first"
+   },
+   "b": {
+    "h": "Transform",
+    "small": "the world, well"
+   },
+   "arrow": "before"
+  }
+ ],
+ "fin": "Now, let’s read Schopenhauer, Kierkegaard and Marx in their own words."
+}

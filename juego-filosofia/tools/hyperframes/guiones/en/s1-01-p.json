@@ -1,0 +1,789 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-0.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.7",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-solon.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.3",
+   "img": "esc-pitagoras.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-platon.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.10",
+   "img": "esc-socrates.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.1",
+   "img": "obras/escuela-atenas.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "4.7",
+   "img": "e-34.jpg",
+   "move": "up"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "e-1.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "academia/s1-01.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.1",
+   "img": "e-29.jpg",
+   "move": "up"
+  },
+  {
+   "at": "10.1",
+   "img": "esc-tales.jpg",
+   "move": "l"
+  },
+  {
+   "at": "11.1",
+   "img": "e-7.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.6",
+   "img": "e-1.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.2",
+   "img": "esc-descartes.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.6",
+   "img": "esc-heidegger.jpg",
+   "move": "out"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.1",
+   "img": "e-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "15.7",
+   "img": "academia/sem-1.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "chips",
+   "kicker": "The key words",
+   "items": [
+    "wonder",
+    "myth",
+    "logos",
+    "arché"
+   ],
+   "small": "now, the place and moment they began to work together"
+  },
+  {
+   "at": "1.3",
+   "type": "timeline",
+   "kicker": "Ionia · 6th c. BC",
+   "points": [
+    {
+     "y": "Miletus",
+     "t": "a wealthy port"
+    },
+    {
+     "y": "Black Sea",
+     "t": "colonies"
+    },
+    {
+     "y": "Lydia, Egypt",
+     "t": "contacts"
+    },
+    {
+     "y": "Babylon",
+     "t": "calendars"
+    }
+   ]
+  },
+  {
+   "at": "1.6",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Priestly caste",
+    "d": "knowledge as a secret"
+   },
+   "yes": {
+    "h": "Greece",
+    "d": "Homer and Hesiod: great authority, but not untouchable"
+   }
+  },
+  {
+   "at": "1.7",
+   "type": "eq",
+   "kicker": "The first material condition",
+   "terms": [
+    {
+     "gr": "σχολή",
+     "tr": "scholé",
+     "me": "leisure"
+    }
+   ],
+   "result": {
+    "gr": "school",
+    "me": "time free from urgency"
+   }
+  },
+  {
+   "at": "2.1",
+   "type": "big",
+   "kicker": "A young word",
+   "h": "“philosophizing,”<br>out of the desire to see",
+   "small": "Herodotus: Croesus welcomes Solon"
+  },
+  {
+   "at": "2.3",
+   "type": "list",
+   "kicker": "Pythagoras and the festival at Olympia",
+   "h2": "To the great festival some go…",
+   "items": [
+    "to compete for glory",
+    "to buy and sell",
+    "and the best, only to <b>watch</b>"
+   ]
+  },
+  {
+   "at": "2.6",
+   "type": "eq",
+   "terms": [
+    {
+     "gr": "θεωρός",
+     "tr": "theorós",
+     "me": "spectator"
+    }
+   ],
+   "result": {
+    "gr": "θεωρία",
+    "tr": "theoría",
+    "me": "looking to understand, not to use"
+   }
+  },
+  {
+   "at": "2.8",
+   "type": "vs",
+   "no": {
+    "h": "Wise",
+    "d": "belongs only to a god"
+   },
+   "yes": {
+    "h": "Lover of wisdom",
+    "d": "Plato, <i>Phaedrus</i>"
+   }
+  },
+  {
+   "at": "3.1",
+   "type": "sage",
+   "id": "platon",
+   "h2": "The <i>Symposium</i>: what Diotima taught Socrates",
+   "tag": "Diotima, a wise woman from Mantinea"
+  },
+  {
+   "at": "3.3",
+   "type": "eq",
+   "kicker": "Eros, an intermediary",
+   "terms": [
+    {
+     "gr": "Πόρος",
+     "tr": "Poros",
+     "me": "resource"
+    },
+    {
+     "gr": "Πενία",
+     "tr": "Penía",
+     "me": "poverty"
+    }
+   ],
+   "result": {
+    "gr": "Ἔρως",
+    "tr": "Eros",
+    "me": "always in need, always seeking"
+   }
+  },
+  {
+   "at": "3.6",
+   "type": "steps",
+   "src": "Diotima · who philosophizes?",
+   "items": [
+    "the ignorant: thinks himself sufficient",
+    "those in between",
+    "the god: already wise"
+   ]
+  },
+  {
+   "at": "3.8",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Not possession",
+    "small": "the god"
+   },
+   "b": {
+    "h": "nor emptiness",
+    "small": "the ignorant"
+   },
+   "small": "a <b>conscious lack</b>: it knows what it is missing and so desires it"
+  },
+  {
+   "at": "3.10",
+   "type": "sage",
+   "id": "socrates",
+   "h2": "His only advantage: not thinking he knows what he does not know",
+   "tag": "<i>Apology</i>"
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "The <i>Theaetetus</i> passage, in context",
+   "h": "6 dice: more than 4<br>and fewer than 12",
+   "small": "how can a thing grow larger and smaller without changing?"
+  },
+  {
+   "at": "4.3",
+   "type": "pills",
+   "kicker": "Theaetetus admits",
+   "h2": "Socrates does not reassure him: <em>he congratulates him</em>",
+   "pills": [
+    "wonder",
+    "dizziness",
+    "the beginning of philosophy"
+   ]
+  },
+  {
+   "at": "4.6",
+   "type": "chain",
+   "kicker": "A learned joke",
+   "nodes": [
+    {
+     "h": "Thaumas",
+     "small": "θαῦμα · marvel"
+    },
+    {
+     "h": "Iris",
+     "small": "the rainbow"
+    },
+    {
+     "h": "messenger",
+     "small": "between gods and men"
+    }
+   ],
+   "arrows": [
+    "father of",
+    "→"
+   ],
+   "small": "Hesiod, <i>Theogony</i>"
+  },
+  {
+   "at": "4.8",
+   "type": "term",
+   "kicker": "Wonder is a páthos",
+   "term": "πάθος",
+   "def": "something undergone: we do not manufacture it; it happens to us before what is real"
+  },
+  {
+   "at": "5.1",
+   "type": "quote",
+   "src": "Aristotle · <i>Metaphysics</i> I, 1",
+   "text": "All human beings by nature desire to know.",
+   "tag": "pántes ánthropoi toû eidénai orégontai phýsei"
+  },
+  {
+   "at": "5.4",
+   "type": "big",
+   "kicker": "The proof",
+   "h": "We love to see,<br>even when it is of no use"
+  },
+  {
+   "at": "5.5",
+   "type": "steps",
+   "src": "The ladder of knowledge",
+   "items": [
+    "sensation · memory",
+    "experience · empeiría",
+    "art · téchne",
+    "science and wisdom"
+   ]
+  },
+  {
+   "at": "5.10",
+   "type": "compare",
+   "a": {
+    "h": "Experience",
+    "small": "it helped Callias and Socrates"
+   },
+   "b": {
+    "h": "Art",
+    "small": "it helps all bilious people with fever"
+   },
+   "arrow": "universal judgment",
+   "small": "the medical example"
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "Aristotle’s honesty",
+   "h": "For acting, the experienced<br>often succeed more",
+   "small": "the physician does not cure man in general, but Callias"
+  },
+  {
+   "at": "6.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "τὸ ὅτι",
+    "small": "the that · the experienced"
+   },
+   "b": {
+    "h": "τὸ διότι",
+    "small": "the why · the cause"
+   },
+   "small": "that is why we call the one who has art wiser"
+  },
+  {
+   "at": "6.7",
+   "type": "checks",
+   "h2": "The one who knows…",
+   "items": [
+    "knows the cause, like the <i>architékton</i>",
+    "does not act out of mere habit",
+    "can <b>teach</b>"
+   ]
+  },
+  {
+   "at": "6.9",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "The senses",
+    "d": "fire is hot"
+   },
+   "yes": {
+    "h": "Science",
+    "d": "why it is"
+   }
+  },
+  {
+   "at": "7.1",
+   "type": "list",
+   "kicker": "What everyone thinks of the wise",
+   "h2": "Six traits",
+   "items": [
+    "knows all things, as far as possible",
+    "knows what is difficult",
+    "is more exact",
+    "teaches the causes",
+    "seeks knowledge for its own sake",
+    "commands, does not obey"
+   ]
+  },
+  {
+   "at": "7.9",
+   "type": "big",
+   "kicker": "All converge on a single science",
+   "h": "The science of first<br>principles and causes"
+  },
+  {
+   "at": "7.10",
+   "type": "words",
+   "kicker": "That is why this science is",
+   "items": [
+    "universal",
+    "difficult",
+    "exact",
+    "ruling"
+   ],
+   "small": "it knows the end: the good of each thing"
+  },
+  {
+   "at": "8.1",
+   "type": "steps",
+   "src": "<i>Metaphysics</i> I, 2 · wonder appears again",
+   "items": [
+    "the strange things closest at hand",
+    "the moon and the sun",
+    "the generation of the whole"
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "term",
+   "kicker": "Left without a path",
+   "term": "διαπορεῖν",
+   "def": "to be in aporia: whoever is puzzled and wonders recognizes he is ignorant"
+  },
+  {
+   "at": "8.5",
+   "type": "thesis",
+   "left": "philómythos",
+   "op": "≈",
+   "right": "philosopher",
+   "small": "myth is made of wondrous things",
+   "tag": "myth is not the enemy of philosophy but its relative"
+  },
+  {
+   "at": "8.7",
+   "type": "big",
+   "kicker": "Knowledge for its own sake",
+   "h": "The only free science",
+   "small": "as free as the man who exists for himself and not for another"
+  },
+  {
+   "at": "9.1",
+   "type": "vs",
+   "no": {
+    "h": "Simonides",
+    "d": "only a god could have this privilege"
+   },
+   "yes": {
+    "h": "Aristotle",
+    "d": "the divine is not envious: poets tell many lies"
+   }
+  },
+  {
+   "at": "9.4",
+   "type": "list",
+   "kicker": "Wisdom is divine",
+   "h2": "in two senses",
+   "items": [
+    "it is the knowledge God would have in the highest degree",
+    "it is about the divine, cause and principle"
+   ]
+  },
+  {
+   "at": "9.5",
+   "type": "big",
+   "h": "All are more necessary.<br>None is better."
+  },
+  {
+   "at": "9.6",
+   "type": "compare",
+   "a": {
+    "h": "wonder",
+    "small": "the diagonal is not measured by the side"
+   },
+   "b": {
+    "h": "understanding",
+    "small": "the opposite would astonish a geometer"
+   },
+   "small": "wonder is not the goal, but <b>the door</b>"
+  },
+  {
+   "at": "10.1",
+   "type": "thesis",
+   "id": "tales",
+   "left": "ἀρχή",
+   "right": "ὕδωρ",
+   "small": "Aristotle reconstructs his reasons"
+  },
+  {
+   "at": "10.3",
+   "type": "checks",
+   "h2": "perhaps (ἴσως) he took it from seeing that…",
+   "items": [
+    "the nourishment of all things is moist",
+    "heat lives from the moist",
+    "seeds have a moist nature"
+   ]
+  },
+  {
+   "at": "10.5",
+   "type": "duo",
+   "a": "tales",
+   "b": "platon",
+   "small": "Oceanus and Tethys, parents of everything:",
+   "big": "had the poets already said it?"
+  },
+  {
+   "at": "10.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "The well",
+    "small": "Plato: the Thracian servant girl laughs"
+   },
+   "b": {
+    "h": "The presses",
+    "small": "Aristotle: he grew rich, when he wanted to"
+   },
+   "small": "two opposite stories about Thales"
+  },
+  {
+   "at": "11.1",
+   "type": "compare",
+   "kicker": "The modern debate",
+   "a": {
+    "h": "MYTH",
+    "small": "superstition"
+   },
+   "b": {
+    "h": "LOGOS",
+    "small": "reason"
+   },
+   "arrow": "linear progress",
+   "note": "⚠ today almost no one accepts it without qualification",
+   "small": "Wilhelm Nestle, <i>From Mythos to Logos</i> (1940)"
+  },
+  {
+   "at": "11.5",
+   "type": "chain",
+   "kicker": "Cornford",
+   "nodes": [
+    {
+     "h": "something undifferentiated"
+    },
+    {
+     "h": "separation of opposites"
+    },
+    {
+     "h": "cosmology"
+    }
+   ],
+   "small": "the pattern of the theogonies: Hesiod, the <i>Enuma Elish</i>"
+  },
+  {
+   "at": "11.6",
+   "type": "big",
+   "kicker": "Vernant, 1962",
+   "h": "Philosophy is born<br>with the polis and the agora",
+   "small": "power is placed at the center, in full view of all"
+  },
+  {
+   "at": "11.7",
+   "type": "quote",
+   "src": "Aristotle · <i>Metaphysics</i> XII",
+   "text": "The ancients handed down a truth in the form of myth: that the divine encompasses the whole of nature.",
+   "tag": "the rest was added to persuade the multitude"
+  },
+  {
+   "at": "12.1",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Wonder",
+    "d": "something is given to us and surpasses us"
+   },
+   "yes": {
+    "h": "Methodical doubt",
+    "d": "Descartes: distrust what is given to us"
+   }
+  },
+  {
+   "at": "12.5",
+   "type": "words",
+   "kicker": "Jaspers · three origins",
+   "items": [
+    "wonder",
+    "doubt",
+    "limit situations"
+   ],
+   "small": "death, guilt, suffering"
+  },
+  {
+   "at": "12.6",
+   "type": "sage",
+   "id": "heidegger",
+   "h2": "The páthos of the <i>Theaetetus</i> as an attunement that opens us to being"
+  },
+  {
+   "at": "12.7",
+   "type": "big",
+   "kicker": "Josef Pieper",
+   "h": "Without leisure<br>there is no contemplation",
+   "small": "a culture of useful work alone loses the capacity for wonder"
+  },
+  {
+   "at": "13.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "The assessment from realism",
+   "tag": "he commented on the <i>Metaphysics</i> line by line"
+  },
+  {
+   "at": "13.4",
+   "type": "quote",
+   "src": "Thomas Aquinas · <i>Summa Theologiae</i>",
+   "text": "There is in man a natural desire to know the cause when he sees the effect, and from this wonder arises in men."
+  },
+  {
+   "at": "13.5",
+   "type": "chain",
+   "kicker": "Wonder is not a vague feeling",
+   "nodes": [
+    {
+     "h": "effect"
+    },
+    {
+     "h": "wonder"
+    },
+    {
+     "h": "cause"
+    }
+   ],
+   "arrows": [
+    "the intellect sees",
+    "sets out"
+   ]
+  },
+  {
+   "at": "13.6",
+   "type": "steps",
+   "src": "The desire does not rest",
+   "items": [
+    "knowing that God exists",
+    "knowing what he is",
+    "seeing the divine essence"
+   ],
+   "small": "man’s perfect happiness"
+  },
+  {
+   "at": "14.1",
+   "type": "vs",
+   "no": {
+    "h": "A war",
+    "d": "superstition against reason"
+   },
+   "yes": {
+    "h": "A slow advance",
+    "d": "“little by little and, as it were, step by step”"
+   }
+  },
+  {
+   "at": "14.4",
+   "type": "steps",
+   "src": "The ancient philosophers",
+   "items": [
+    "matter",
+    "forms",
+    "the cause of being"
+   ]
+  },
+  {
+   "at": "14.5",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Myth",
+    "small": "can contain truth, even if it says it badly"
+   },
+   "b": {
+    "h": "Logos",
+    "small": "says it better, but does not invent it"
+   }
+  },
+  {
+   "at": "14.7",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "first",
+   "op": "→",
+   "right": "being",
+   "small": "before we doubt something, we have already known it as something that is",
+   "tag": "<i>Disputed Questions on Truth</i>"
+  },
+  {
+   "at": "15.1",
+   "type": "vs",
+   "kicker": "Ordering wonder",
+   "no": {
+    "h": "curiositas",
+    "d": "knowing out of vanity, not directed to its end"
+   },
+   "yes": {
+    "h": "studiositas",
+    "d": "the virtuous desire to know"
+   }
+  },
+  {
+   "at": "15.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Spectacle",
+    "small": "consumed, it looks for no causes"
+   },
+   "b": {
+    "h": "Philosophy",
+    "small": "asks why"
+   },
+   "small": "not all wonder is philosophical"
+  },
+  {
+   "at": "15.5",
+   "type": "big",
+   "kicker": "Realism completes Aristotle",
+   "h": "The first cause<br>knows and wills",
+   "small": "not merely an impersonal principle"
+  },
+  {
+   "at": "15.7",
+   "type": "chain",
+   "kicker": "Philosophizing: a complete human path",
+   "nodes": [
+    {
+     "h": "wonder",
+     "small": "that we undergo"
+    },
+    {
+     "h": "search",
+     "small": "for the causes"
+    },
+    {
+     "h": "contemplation",
+     "small": "that fulfills us"
+    }
+   ]
+  }
+ ],
+ "fin": "Now, read Aristotle and Plato with your own eyes."
+}

@@ -1,0 +1,850 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "esc-kant.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.7",
+   "img": "e-5.jpg",
+   "move": "r"
+  },
+  {
+   "at": "1.8",
+   "img": "esc-rousseau.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-leibniz.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.5",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-hume.jpg",
+   "move": "out"
+  },
+  {
+   "at": "3.6",
+   "img": "e-25.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.3",
+   "img": "esc-tales.jpg",
+   "move": "up"
+  },
+  {
+   "at": "4.4",
+   "img": "esc-galileo.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-copernico.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "5.7",
+   "img": "academia/s7-06.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "e-37.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "e-29.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "e-27.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.1",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "10.1",
+   "img": "e-38.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.1",
+   "img": "e-6.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.1",
+   "img": "esc-einstein.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.7",
+   "img": "academia/sem-7.jpg",
+   "move": "out"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.1",
+   "img": "e-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "14.7",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-b-suma.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.10",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "sage",
+   "id": "kant",
+   "h2": "Königsberg, East Prussia",
+   "tag": "fourth child of a modest harness maker"
+  },
+  {
+   "at": "1.3",
+   "type": "list",
+   "kicker": "The formative years",
+   "items": [
+    "a Pietist mother: a memory of uprightness",
+    "tutor in noble households",
+    "fifteen years teaching without a fixed salary"
+   ]
+  },
+  {
+   "at": "1.5",
+   "type": "chips",
+   "kicker": "He taught everything",
+   "items": [
+    "logic",
+    "metaphysics",
+    "physics",
+    "geography",
+    "anthropology"
+   ],
+   "small": "only in 1770, at forty-six, the chair of logic and metaphysics"
+  },
+  {
+   "at": "1.7",
+   "type": "big",
+   "kicker": "A regular life",
+   "h": "The neighbors set their clocks<br>by his walks",
+   "small": "he never married, hardly ever left his province"
+  },
+  {
+   "at": "2.1",
+   "type": "timeline",
+   "kicker": "The precritical period",
+   "points": [
+    {
+     "y": "1755",
+     "t": "a nebula"
+    },
+    {
+     "y": "1770",
+     "t": "the dissertation"
+    },
+    {
+     "y": "1772",
+     "t": "letter to Herz"
+    }
+   ],
+   "small": "a metaphysician of the school of Leibniz and Wolff, and a good physicist"
+  },
+  {
+   "at": "2.2",
+   "type": "compare",
+   "kicker": "The dissertation of 1770",
+   "a": {
+    "h": "Already",
+    "small": "space and time, forms of sensibility"
+   },
+   "b": {
+    "h": "Still",
+    "small": "the understanding knows things as they are"
+   },
+   "sym": true,
+   "small": "then eleven years of publishing almost nothing"
+  },
+  {
+   "at": "2.5",
+   "type": "quote",
+   "src": "Kant · letter to Marcus Herz, 1772",
+   "text": "On what is the relation grounded between what we call a representation in us and its object?"
+  },
+  {
+   "at": "2.6",
+   "type": "chain",
+   "kicker": "The puzzle",
+   "nodes": [
+    {
+     "h": "object"
+    },
+    {
+     "h": "representation"
+    }
+   ],
+   "arrows": [
+    "do they agree?"
+   ],
+   "small": "the <i>Critique of Pure Reason</i>: the long and difficult answer to that letter"
+  },
+  {
+   "at": "3.1",
+   "type": "sage",
+   "id": "hume",
+   "h2": "interrupted Kant’s dogmatic slumber",
+   "tag": "<i>Prolegomena</i>, 1783"
+  },
+  {
+   "at": "3.2",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Cause and effect",
+   "no": {
+    "h": "Necessities",
+    "d": "are not seen in experience"
+   },
+   "yes": {
+    "h": "Sequences",
+    "d": "are all we see"
+   }
+  },
+  {
+   "at": "3.3",
+   "type": "list",
+   "kicker": "Kant generalizes the problem",
+   "items": [
+    "where do mathematics and physics get their necessity?",
+    "what is left of metaphysics?",
+    "God and the soul, without any experience"
+   ]
+  },
+  {
+   "at": "3.6",
+   "type": "eq",
+   "kicker": "The title says it all",
+   "terms": [
+    {
+     "gr": "κρίνειν",
+     "tr": "krínein",
+     "me": "to separate, to judge"
+    }
+   ],
+   "result": {
+    "gr": "Crítica",
+    "me": "a judgment of reason upon itself"
+   }
+  },
+  {
+   "at": "3.8",
+   "type": "big",
+   "kicker": "Preface of 1781",
+   "h": "A tribunal of reason",
+   "small": "not by decree, but according to its own eternal laws"
+  },
+  {
+   "at": "4.1",
+   "type": "steps",
+   "src": "Preface of 1787 · the secure path",
+   "items": [
+    "logic: Aristotle",
+    "mathematics: the isosceles triangle",
+    "physics: Galileo and Torricelli"
+   ]
+  },
+  {
+   "at": "4.3",
+   "type": "vs",
+   "kicker": "Thales “or anything else”",
+   "no": {
+    "h": "Reading the figure",
+    "d": "properties in what is drawn"
+   },
+   "yes": {
+    "h": "Constructing it",
+    "d": "according to what he himself thought into it"
+   }
+  },
+  {
+   "at": "4.4",
+   "type": "sage",
+   "id": "galileo",
+   "h2": "Balls down the inclined plane, with a chosen weight",
+   "tag": "a light dawned on all"
+  },
+  {
+   "at": "4.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Reason before nature",
+   "a": {
+    "h": "Pupil",
+    "small": "repeats whatever the teacher wants"
+   },
+   "b": {
+    "h": "Judge",
+    "small": "compels the witnesses to answer"
+   },
+   "small": "reason grasps only what it produces itself according to its own design"
+  },
+  {
+   "at": "5.1",
+   "type": "thesis",
+   "left": "objects",
+   "op": "→",
+   "right": "our knowledge",
+   "small": "let us try in metaphysics what proved fruitful in mathematics and physics",
+   "tag": "let us suppose that objects conform to our knowledge"
+  },
+  {
+   "at": "5.4",
+   "type": "sage",
+   "id": "copernico",
+   "h2": "he made the spectator revolve and left the stars at rest"
+  },
+  {
+   "at": "5.5",
+   "type": "compare",
+   "kicker": "Important note",
+   "a": {
+    "h": "Preface",
+    "small": "a hypothesis, a trial"
+   },
+   "b": {
+    "h": "Body of the work",
+    "small": "apodictic, that is, necessary proof"
+   },
+   "arrow": "an experiment of reason"
+  },
+  {
+   "at": "5.7",
+   "type": "list",
+   "kicker": "How? In two ways",
+   "items": [
+    "<b>Aesthetic</b>: space and time, forms of intuition",
+    "<b>Dialectic</b>: appearances as things in themselves → contradiction",
+    "if the hypothesis avoids it, it is confirmed"
+   ]
+  },
+  {
+   "at": "6.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Judgments",
+   "a": {
+    "h": "Analytic",
+    "small": "<i>Erläuterungsurteile</i> · explicative"
+   },
+   "b": {
+    "h": "Synthetic",
+    "small": "<i>Erweiterungsurteile</i> · ampliative"
+   },
+   "small": "clarify what is already thought in the subject, or add what it did not contain"
+  },
+  {
+   "at": "6.4",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "A posteriori",
+    "d": "its source is experience"
+   },
+   "yes": {
+    "h": "A priori",
+    "d": "independent of all experience"
+   }
+  },
+  {
+   "at": "6.7",
+   "type": "pills",
+   "kicker": "What experience does not give",
+   "h2": "it teaches only that something is thus…",
+   "pills": [
+    "not that it could not be otherwise",
+    "only comparative universality",
+    "by induction: “so far”"
+   ]
+  },
+  {
+   "at": "6.10",
+   "type": "term",
+   "kicker": "Pay attention to the phrase",
+   "term": "a priori",
+   "def": "not earlier in time, but prior in grounding"
+  },
+  {
+   "at": "7.1",
+   "type": "mega",
+   "kicker": "The decisive thesis",
+   "word": "synthetic a priori",
+   "h2": "this is what mathematics consists of"
+  },
+  {
+   "at": "7.2",
+   "type": "thesis",
+   "left": "7 + 5",
+   "op": "=",
+   "right": "12",
+   "small": "go beyond the concept and turn to intuition: fingers, dots",
+   "tag": "with large numbers it is easier to see"
+  },
+  {
+   "at": "7.4",
+   "type": "words",
+   "kicker": "Also synthetic a priori",
+   "items": [
+    "straight: quality · shortest: quantity",
+    "in every change matter is conserved"
+   ]
+  },
+  {
+   "at": "7.6",
+   "type": "duo",
+   "a": "kant",
+   "b": "hume",
+   "small": "he thought only of causality; had he seen mathematics…",
+   "big": "he would have refrained from that conclusion"
+  },
+  {
+   "at": "8.1",
+   "type": "words",
+   "kicker": "Four German words",
+   "items": [
+    "<i>Anschauung</i> · intuition",
+    "<i>Begriff</i> · concept",
+    "<i>Sinnlichkeit</i> · sensibility",
+    "<i>Verstand</i> · understanding"
+   ]
+  },
+  {
+   "at": "8.2",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Intuition",
+    "small": "immediate, to a single object"
+   },
+   "b": {
+    "h": "Concept",
+    "small": "by means of common marks"
+   },
+   "small": "sensibility: receiving by being affected · understanding: thinking"
+  },
+  {
+   "at": "8.5",
+   "type": "term",
+   "term": "Erscheinung",
+   "def": "appearance: the undetermined object of an empirical intuition"
+  },
+  {
+   "at": "8.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "In the appearance",
+   "a": {
+    "h": "Matter",
+    "small": "sensation: the red, the heat, the hardness"
+   },
+   "b": {
+    "h": "Form",
+    "small": "orders the manifold in relations"
+   },
+   "small": "form cannot come from sensation: it is that in which sensations are ordered"
+  },
+  {
+   "at": "8.10",
+   "type": "vs",
+   "soft": true,
+   "kicker": "A warning",
+   "no": {
+    "h": "Transcendent",
+    "d": "goes beyond experience"
+   },
+   "yes": {
+    "h": "Transcendental",
+    "d": "makes it possible"
+   }
+  },
+  {
+   "at": "9.1",
+   "type": "list",
+   "kicker": "Exposition of space · second edition",
+   "items": [
+    "not empirical: I already presuppose it",
+    "necessary: I cannot represent its absence",
+    "pure intuition: only one space",
+    "an infinite given magnitude"
+   ]
+  },
+  {
+   "at": "9.4",
+   "type": "chain",
+   "kicker": "Third: not a general concept",
+   "nodes": [
+    {
+     "h": "one space"
+    },
+    {
+     "h": "particular spaces",
+     "small": "limitations within it"
+    }
+   ],
+   "arrows": [
+    "limited into"
+   ]
+  },
+  {
+   "at": "9.6",
+   "type": "chain",
+   "kicker": "Transcendental exposition",
+   "nodes": [
+    {
+     "h": "geometry",
+     "small": "synthetic a priori"
+    },
+    {
+     "h": "space",
+     "small": "form of outer sense"
+    },
+    {
+     "h": "in the subject",
+     "small": "prior to all perception"
+    }
+   ],
+   "arrows": [
+    "possible only if",
+    "→"
+   ]
+  },
+  {
+   "at": "10.1",
+   "type": "vs",
+   "kicker": "Time, in parallel",
+   "no": {
+    "h": "Something on its own",
+    "d": "nor a determination of things"
+   },
+   "yes": {
+    "h": "Inner sense",
+    "d": "the intuition of ourselves"
+   }
+  },
+  {
+   "at": "10.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Immediate",
+    "small": "of inner appearances"
+   },
+   "b": {
+    "h": "Mediate",
+    "small": "of outer ones"
+   },
+   "small": "every representation is a determination of the mind: so time applies to everything"
+  },
+  {
+   "at": "10.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two formulas",
+   "a": {
+    "h": "Empirical reality",
+    "small": "every object of the senses is in them"
+   },
+   "b": {
+    "h": "Transcendental ideality",
+    "small": "without our sensibility, they are nothing"
+   }
+  },
+  {
+   "at": "10.8",
+   "type": "vs",
+   "no": {
+    "h": "Schein",
+    "d": "mere illusion"
+   },
+   "yes": {
+    "h": "Appearance",
+    "d": "the way it is given depends on the one who receives it"
+   }
+  },
+  {
+   "at": "11.1",
+   "type": "big",
+   "kicker": "Lambert and Mendelssohn, on 1770",
+   "h": "Changes are real:<br>time is real",
+   "small": "Kant: real, yes, as the form of inner intuition"
+  },
+  {
+   "at": "11.4",
+   "type": "chain",
+   "kicker": "The review of 1782",
+   "nodes": [
+    {
+     "h": "Garve and Feder",
+     "small": "anonymous review"
+    },
+    {
+     "h": "“like Berkeley”"
+    },
+    {
+     "h": "Prolegomena",
+     "small": "and the Refutation of Idealism"
+    }
+   ],
+   "arrows": [
+    "accuses",
+    "Kant is indignant"
+   ]
+  },
+  {
+   "at": "11.7",
+   "type": "big",
+   "kicker": "Trendelenburg · the neglected alternative",
+   "h": "Our forms…<br>and also of things?",
+   "small": "Kant never clearly ruled out that possibility"
+  },
+  {
+   "at": "12.1",
+   "type": "chips",
+   "kicker": "Non-Euclidean geometries · 19th century",
+   "items": [
+    "Gauss",
+    "Lobachevsky",
+    "Bolyai",
+    "Riemann",
+    "Einstein"
+   ],
+   "hl": [
+    4
+   ],
+   "small": "without the parallel postulate; general relativity uses them"
+  },
+  {
+   "at": "12.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Was Kant refuted?",
+   "a": {
+    "h": "Kantians",
+    "small": "space as we intuit it"
+   },
+   "b": {
+    "h": "Helmholtz",
+    "small": "physical geometry is empirical"
+   }
+  },
+  {
+   "at": "12.7",
+   "type": "chips",
+   "kicker": "An immense afterlife",
+   "items": [
+    "Reinhold",
+    "Fichte",
+    "Marburg",
+    "Baden",
+    "20th century"
+   ],
+   "small": "the subject contributes forms to experience: for or against"
+  },
+  {
+   "at": "13.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "Assessing fairly: knowledge is not a passive mirror",
+   "tag": "the scholastics knew this"
+  },
+  {
+   "at": "13.4",
+   "type": "quote",
+   "src": "Aquinas · <i>Summa Theologiae</i> I, q. 12, a. 4",
+   "text": "What is known is in the knower according to the mode of the knower."
+  },
+  {
+   "at": "13.9",
+   "type": "checks",
+   "h2": "Kant is right against Hume",
+   "items": [
+    "there are necessary and universal cognitions",
+    "accumulating cases does not explain them"
+   ]
+  },
+  {
+   "at": "13.11",
+   "type": "big",
+   "kicker": "But the realist asks",
+   "h": "Why should the mode of knowing<br>shut us up in appearance?"
+  },
+  {
+   "at": "13.12",
+   "type": "vs",
+   "kicker": "I, q. 85, a. 2",
+   "no": {
+    "h": "id quod",
+    "d": "what is known"
+   },
+   "yes": {
+    "h": "id quo",
+    "d": "that by which the thing is known"
+   }
+  },
+  {
+   "at": "13.15",
+   "type": "big",
+   "h": "A window,<br>not a wall"
+  },
+  {
+   "at": "14.1",
+   "type": "steps",
+   "src": "<i>On Truth</i>, q. 1, a. 2 · the measure",
+   "items": [
+    "divine intellect: measures",
+    "natural things: measured and measuring",
+    "our intellect: measured"
+   ],
+   "small": "only for God is knowing a making"
+  },
+  {
+   "at": "14.6",
+   "type": "compare",
+   "a": {
+    "h": "Finite subject",
+    "small": "sets the conditions of the object"
+   },
+   "b": {
+    "h": "Fichte",
+    "small": "will push it to the extreme"
+   },
+   "arrow": "an almost creative role"
+  },
+  {
+   "at": "14.7",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "Another path for space and time",
+   "tag": "<i>Physics</i> IV"
+  },
+  {
+   "at": "14.8",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>Physics</i> IV, 4 and 11",
+   "a": {
+    "h": "Place",
+    "small": "limit of the containing body"
+   },
+   "b": {
+    "h": "Time",
+    "small": "number of motion with respect to before and after"
+   },
+   "small": "not the subject’s spectacles: measures formed from real extension and change"
+  },
+  {
+   "at": "14.9",
+   "type": "big",
+   "kicker": "<i>Physics</i> IV, 14",
+   "h": "Would there be time<br>with no soul to number it?",
+   "small": "time’s relation to the soul is already in Aristotle"
+  },
+  {
+   "at": "15.1",
+   "type": "chain",
+   "kicker": "How do I know 7 + 5 is always 12?",
+   "nodes": [
+    {
+     "h": "sensible things"
+    },
+    {
+     "h": "intelligible quantity"
+    },
+    {
+     "h": "necessary relations",
+     "small": "which it does not invent"
+    }
+   ],
+   "arrows": [
+    "abstracts",
+    "grasps"
+   ],
+   "small": "I, q. 85, a. 1, ad 2"
+  },
+  {
+   "at": "15.6",
+   "type": "thesis",
+   "left": "first",
+   "op": "→",
+   "right": "being",
+   "small": "first principles, like non-contradiction, are known in its notion",
+   "tag": "<i>On Truth</i> q. 1, a. 1 · <i>Metaphysics</i> IV, 3"
+  },
+  {
+   "at": "15.9",
+   "type": "vs",
+   "no": {
+    "h": "The subject puts it there",
+    "d": "Kant’s answer"
+   },
+   "yes": {
+    "h": "It discovers it",
+    "d": "in what things are"
+   },
+   "kicker": "Necessity"
+  },
+  {
+   "at": "15.10",
+   "type": "quote",
+   "src": "Étienne Gilson · <i>Methodical Realism</i>, 1935",
+   "text": "Whoever begins with thought will hardly reach things."
+  },
+  {
+   "at": "15.11",
+   "type": "compare",
+   "kicker": "Summary",
+   "a": {
+    "h": "A question",
+    "small": "legitimate and profound"
+   },
+   "b": {
+    "h": "An answer",
+    "small": "separates the mind from being"
+   },
+   "arrow": "the price"
+  }
+ ],
+ "fin": "Now read Kant in the Critique and judge for yourself whether representation is a window or a wall."
+}

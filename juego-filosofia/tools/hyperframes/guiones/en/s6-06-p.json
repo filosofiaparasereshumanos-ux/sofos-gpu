@@ -1,0 +1,834 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "esc-b-meditaciones.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "esc-hobbes.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-descartes.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.8",
+   "img": "e-27.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "e-37.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.6",
+   "img": "e-3.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "e-5.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "6.1",
+   "img": "e-23.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "e-38.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "e-29.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.7",
+   "img": "esc-anselmo.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.1",
+   "img": "academia/s6-06.jpg",
+   "move": "out"
+  },
+  {
+   "at": "10.1",
+   "img": "e-18.jpg",
+   "move": "up"
+  },
+  {
+   "at": "10.5",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "11.1",
+   "img": "e-24.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.1",
+   "img": "esc-descartes.jpg",
+   "move": "r"
+  },
+  {
+   "at": "13.1",
+   "img": "e-5.jpg",
+   "move": "l"
+  },
+  {
+   "at": "13.4",
+   "img": "esc-spinoza.jpg",
+   "move": "up"
+  },
+  {
+   "at": "13.5",
+   "img": "e-7.jpg",
+   "move": "out"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.7",
+   "img": "e-3.jpg",
+   "move": "r"
+  },
+  {
+   "at": "15.5",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.7",
+   "img": "academia/sem-6.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "From the skeleton to a slow walk-through",
+   "h": "The Latin text in front of us<br>and the critics at the table",
+   "small": "the ones Descartes himself called in"
+  },
+  {
+   "at": "1.3",
+   "type": "chain",
+   "kicker": "Paris, 1641 · dedicated to the Sorbonne",
+   "nodes": [
+    {
+     "h": "Descartes",
+     "small": "the manuscript"
+    },
+    {
+     "h": "Mersenne",
+     "small": "Minim friar"
+    },
+    {
+     "h": "half the learned world",
+     "small": "objections"
+    }
+   ],
+   "arrows": [
+    "entrusts it to",
+    "circulates it"
+   ]
+  },
+  {
+   "at": "1.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "An unprecedented book",
+   "a": {
+    "h": "6 meditations",
+    "small": "short"
+   },
+   "b": {
+    "h": "6 objections",
+    "small": "with the author’s replies"
+   }
+  },
+  {
+   "at": "1.6",
+   "type": "chips",
+   "kicker": "The objectors",
+   "items": [
+    "Caterus",
+    "Hobbes",
+    "Arnauld",
+    "Gassendi"
+   ],
+   "hl": [
+    2
+   ],
+   "small": "reading them alone is hearing only one side of an argument"
+  },
+  {
+   "at": "2.1",
+   "type": "thesis",
+   "left": "clear and distinct",
+   "op": "→",
+   "right": "true",
+   "small": "the only thing that assures me I am a thinking thing",
+   "tag": "the general rule"
+  },
+  {
+   "at": "2.6",
+   "type": "quote",
+   "src": "Descartes · Third Meditation",
+   "text": "A reason for doubting “very slight and, so to speak, metaphysical.”",
+   "tag": "as long as I do not know whether there is a God who could deceive me"
+  },
+  {
+   "at": "2.8",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Putting thoughts in order",
+   "a": {
+    "h": "Ideas",
+    "small": "like images: a man, a chimera, the sky, an angel, God"
+   },
+   "b": {
+    "h": "Something more",
+    "small": "willing, fearing, affirming, denying"
+   }
+  },
+  {
+   "at": "2.10",
+   "type": "vs",
+   "no": {
+    "h": "In ideas",
+    "d": "taken in themselves, they are not false"
+   },
+   "yes": {
+    "h": "In judgments",
+    "d": "I affirm that an idea resembles something outside me"
+   }
+  },
+  {
+   "at": "3.1",
+   "type": "vs",
+   "kicker": "The path of the senses is closed off",
+   "no": {
+    "h": "“Nature teaches me”",
+    "d": "a spontaneous impulse"
+   },
+   "yes": {
+    "h": "Lumen naturale",
+    "d": "the natural light shows the truth"
+   }
+  },
+  {
+   "at": "3.2",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two realities of the idea",
+   "a": {
+    "h": "Formal",
+    "small": "as a mode of thinking: all equal"
+   },
+   "b": {
+    "h": "Objective",
+    "small": "what it represents: infinite > finite, substance > accident"
+   }
+  },
+  {
+   "at": "3.6",
+   "type": "term",
+   "kicker": "Inherited from Scotus and Suárez",
+   "term": "esse obiectivum",
+   "def": "the being a thing has insofar as it is present as an object before the intellect"
+  },
+  {
+   "at": "3.7",
+   "type": "list",
+   "kicker": "First replies · the ingenious machine",
+   "h2": "Where did he get that ingenuity?",
+   "items": [
+    "he saw it somewhere else",
+    "he has a great deal of knowledge",
+    "or a great deal of ingenuity"
+   ]
+  },
+  {
+   "at": "4.1",
+   "type": "thesis",
+   "left": "cause",
+   "op": "≥",
+   "right": "effect",
+   "small": "nothing comes from nothing; the more perfect does not come from the less perfect",
+   "tag": "manifest by the natural light"
+  },
+  {
+   "at": "4.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A stone that begins to exist",
+   "a": {
+    "h": "Formally",
+    "small": "in the same way"
+   },
+   "b": {
+    "h": "Eminently",
+    "small": "in a higher way"
+   },
+   "small": "its cause must contain everything that is in the stone"
+  },
+  {
+   "at": "4.4",
+   "type": "big",
+   "kicker": "The same holds for ideas",
+   "h": "The idea of heat<br>requires a cause",
+   "small": "with at least as much reality as I conceive in the heat"
+  },
+  {
+   "at": "4.5",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "an idea",
+     "small": "that I cannot contain"
+    },
+    {
+     "h": "something else",
+     "small": "its cause"
+    },
+    {
+     "h": "I am not alone",
+     "small": "in the world"
+    }
+   ],
+   "arrows": [
+    "requires",
+    "→"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "words",
+   "kicker": "The idea of God",
+   "big": "substance",
+   "items": [
+    "infinite",
+    "independent",
+    "supremely intelligent",
+    "powerful"
+   ]
+  },
+  {
+   "at": "5.2",
+   "type": "vs",
+   "kicker": "Descartes denies it forcefully",
+   "no": {
+    "h": "Infinite = negation",
+    "d": "as darkness is the negation of light"
+   },
+   "yes": {
+    "h": "Infinite first",
+    "d": "its perception is in a certain way prior to that of the finite"
+   }
+  },
+  {
+   "at": "5.5",
+   "type": "big",
+   "kicker": "I doubt and desire: I lack something",
+   "h": "My imperfection shows<br>against the background of a perfection",
+   "small": "the idea of a more perfect being to compare myself with"
+  },
+  {
+   "at": "5.7",
+   "type": "checks",
+   "h2": "On the infinite",
+   "items": [
+    "I do not comprehend it: it cannot be encompassed",
+    "it is enough that I understand it",
+    "its idea: the clearest, most distinct and truest"
+   ]
+  },
+  {
+   "at": "6.1",
+   "type": "list",
+   "kicker": "Second proof",
+   "h2": "Where does my existence come from?",
+   "items": [
+    "not from myself",
+    "I would have given myself all perfections"
+   ]
+  },
+  {
+   "at": "6.4",
+   "type": "chain",
+   "kicker": "A thesis about time",
+   "nodes": [
+    {
+     "h": "a moment ago",
+     "small": "I existed"
+    },
+    {
+     "h": "now",
+     "small": "do I exist?"
+    }
+   ],
+   "arrows": [
+    "does not follow"
+   ],
+   "small": "conserving and creating are distinguished only by reason"
+  },
+  {
+   "at": "6.6",
+   "type": "compare",
+   "a": {
+    "h": "Continuous creation",
+    "small": "God causes me to exist at each instant"
+   },
+   "b": {
+    "h": "Malebranche",
+    "small": "occasionalism, at the end of the semester"
+   },
+   "arrow": "prepares",
+   "small": "his idea in me: the craftsman’s mark on his work"
+  },
+  {
+   "at": "7.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Fourth Meditation · why am I mistaken?",
+   "a": {
+    "h": "Intellect",
+    "small": "finite"
+   },
+   "b": {
+    "h": "Will",
+    "small": "no limits within its domain"
+   }
+  },
+  {
+   "at": "7.4",
+   "type": "quote",
+   "src": "Descartes · Fourth Meditation",
+   "text": "The will is what makes me understand that I bear in myself the image and likeness of God.",
+   "tag": "recall the dispute between Molina and Báñez"
+  },
+  {
+   "at": "7.6",
+   "type": "vs",
+   "kicker": "What it is to be free",
+   "no": {
+    "h": "Indifference",
+    "d": "leaning to one side or the other"
+   },
+   "yes": {
+    "h": "Inclination",
+    "d": "the more I see the true and the good, the more freely I choose"
+   }
+  },
+  {
+   "at": "7.8",
+   "type": "steps",
+   "src": "Grades of freedom",
+   "items": [
+    "indifference: a defect of knowledge",
+    "evidence of the true and the good",
+    "grace and knowledge: they increase it"
+   ],
+   "small": "error: a privation in the misuse of the will"
+  },
+  {
+   "at": "8.1",
+   "type": "pills",
+   "kicker": "Fifth Meditation · essences",
+   "h2": "True and immutable natures",
+   "pills": [
+    "the triangle",
+    "I do not invent them",
+    "properties I did not put in"
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "thesis",
+   "left": "supremely perfect being",
+   "op": "=",
+   "right": "exists",
+   "small": "as two right angles from the triangle, the valley from the mountain",
+   "tag": "second proof of God"
+  },
+  {
+   "at": "8.5",
+   "type": "big",
+   "kicker": "The objection, anticipated",
+   "h": "No mountain without a valley,<br>so are there mountains?"
+  },
+  {
+   "at": "8.6",
+   "type": "compare",
+   "a": {
+    "h": "My thought",
+    "small": "does not impose necessity"
+   },
+   "b": {
+    "h": "The thing",
+    "small": "its necessity determines my thought"
+   },
+   "arrow": "the other way round"
+  },
+  {
+   "at": "8.7",
+   "type": "duo",
+   "a": "anselmo",
+   "b": "tomas",
+   "small": "Caterus promptly reminds him:",
+   "big": "Thomas Aquinas already rejected a similar argument"
+  },
+  {
+   "at": "9.1",
+   "type": "chain",
+   "kicker": "The circle · fourth objections, Arnauld",
+   "nodes": [
+    {
+     "h": "Clear and distinct",
+     "small": "is true"
+    },
+    {
+     "h": "God exists",
+     "small": "I perceive it so"
+    }
+   ],
+   "arrows": [
+    "⇄"
+   ],
+   "small": "each certainty rests on the other"
+  },
+  {
+   "at": "9.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The way out · second replies",
+   "a": {
+    "h": "I perceive now",
+    "small": "present evidence"
+   },
+   "b": {
+    "h": "I remember",
+    "small": "what I perceived"
+   }
+  },
+  {
+   "at": "9.5",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Present evidence",
+    "d": "the cogito, a demonstration before my eyes: needs no guarantor"
+   },
+   "yes": {
+    "h": "What God guarantees",
+    "d": "the knowledge of remembered conclusions"
+   }
+  },
+  {
+   "at": "9.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Interpreters still argue",
+   "a": {
+    "h": "It works",
+    "small": "some think it does"
+   },
+   "b": {
+    "h": "It closes again",
+    "small": "if the evil genius reached present evidence too"
+   }
+  },
+  {
+   "at": "10.1",
+   "type": "chain",
+   "kicker": "Sixth Meditation · real distinction",
+   "nodes": [
+    {
+     "h": "I understand one",
+     "small": "without the other"
+    },
+    {
+     "h": "God can",
+     "small": "set them apart"
+    },
+    {
+     "h": "soul ≠ body"
+    }
+   ]
+  },
+  {
+   "at": "10.3",
+   "type": "big",
+   "kicker": "Arnauld, again",
+   "h": "I grasp a right triangle<br>without the hypotenuse rule",
+   "small": "and yet that property belongs to it"
+  },
+  {
+   "at": "10.4",
+   "type": "quote",
+   "src": "Descartes · Sixth Meditation",
+   "text": "I am not in my body as a pilot in his ship."
+  },
+  {
+   "at": "10.5",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "The image of the pilot, as an open question",
+   "tag": "<i>On the Soul</i>, book two"
+  },
+  {
+   "at": "11.1",
+   "type": "timeline",
+   "kicker": "Elisabeth of Bohemia",
+   "points": [
+    {
+     "y": "1618",
+     "t": "born"
+    },
+    {
+     "y": "1620",
+     "t": "White Mountain"
+    },
+    {
+     "y": "The Hague",
+     "t": "exile"
+    }
+   ],
+   "small": "daughter of the “Winter King”; languages, mathematics and philosophy"
+  },
+  {
+   "at": "11.5",
+   "type": "list",
+   "kicker": "May 1643 · a model of precision",
+   "h2": "Every motion is produced by…",
+   "items": [
+    "the impulse of what moves",
+    "the way it pushes",
+    "the shape of its surface"
+   ]
+  },
+  {
+   "at": "11.7",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "contact",
+     "small": "impulse and push"
+    },
+    {
+     "h": "extension",
+     "small": "shape"
+    },
+    {
+     "h": "and the soul?",
+     "small": "has neither"
+    }
+   ],
+   "small": "she asks for a more particular definition of the soul · later, abbess of Herford"
+  },
+  {
+   "at": "12.1",
+   "type": "words",
+   "kicker": "The primitive notions",
+   "big": "patterns",
+   "items": [
+    "being, number, duration",
+    "extension: the body",
+    "thought: the soul",
+    "union: both together"
+   ],
+   "small": "on the union depends the soul’s power to move the body"
+  },
+  {
+   "at": "12.3",
+   "type": "big",
+   "h": "The mistake: explaining<br>one notion by another",
+   "small": "Elisabeth was not convinced"
+  },
+  {
+   "at": "12.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "June 28, 1643 · what belongs to the union",
+   "a": {
+    "h": "Intellect",
+    "small": "knows it obscurely"
+   },
+   "b": {
+    "h": "Senses",
+    "small": "know it very clearly"
+   },
+   "small": "those who never philosophize do not doubt that the soul moves the body"
+  },
+  {
+   "at": "12.7",
+   "type": "quote",
+   "src": "Descartes to Elisabeth",
+   "text": "The human mind cannot conceive at the same time, and distinctly, both the difference between soul and body and their union.",
+   "tag": "one would have to conceive them as a single thing and as two"
+  },
+  {
+   "at": "13.1",
+   "type": "timeline",
+   "kicker": "A correspondence that produced a book",
+   "points": [
+    {
+     "y": "1643",
+     "t": "first letter"
+    },
+    {
+     "y": "1649",
+     "t": "still going"
+    }
+   ],
+   "small": "<i>The Passions of the Soul</i>, in fact dedicated to her questions"
+  },
+  {
+   "at": "13.2",
+   "type": "mega",
+   "kicker": "In the middle of the brain",
+   "word": "pineal",
+   "h2": "the principal seat of interaction between soul and body",
+   "small": "it convinced almost no one"
+  },
+  {
+   "at": "13.4",
+   "type": "chips",
+   "kicker": "They accept the starting point and deny interaction",
+   "items": [
+    "Spinoza",
+    "Malebranche",
+    "Leibniz"
+   ],
+   "small": "each in his own way"
+  },
+  {
+   "at": "13.5",
+   "type": "big",
+   "kicker": "Gilbert Ryle, 20th century",
+   "h": "“The ghost<br>in the machine”",
+   "small": "and Elisabeth, recognized today as a philosopher in her own right"
+  },
+  {
+   "at": "14.1",
+   "type": "checks",
+   "h2": "Assessment · first, what is true",
+   "items": [
+    "the intellect is not a bodily organ",
+    "the infinite and evidence are not shapes and motions",
+    "the mind’s reflection on itself"
+   ]
+  },
+  {
+   "at": "14.3",
+   "type": "duo",
+   "a": "descartes",
+   "b": "tomas",
+   "small": "freedom as adherence to the known good:",
+   "big": "all the freer the more it is moved by the good"
+  },
+  {
+   "at": "14.4",
+   "type": "big",
+   "kicker": "A noble intention",
+   "h": "Knowledge rests on God,<br>the source of all truth"
+  },
+  {
+   "at": "14.5",
+   "type": "list",
+   "kicker": "But the realist sees",
+   "h2": "three problems",
+   "items": [
+    "the starting point",
+    "the order of knowing",
+    "the unity of the human being"
+   ]
+  },
+  {
+   "at": "14.7",
+   "type": "sage",
+   "id": "tomas",
+   "quote": "Even if one understands what the name signifies, it does not follow that God exists in reality, but only in the apprehension of the intellect.",
+   "tag": "<i>Summa Theologiae</i> I, q. 2, a. 1"
+  },
+  {
+   "at": "15.1",
+   "type": "compare",
+   "kicker": "The order of knowing · q. 84, a. 7",
+   "a": {
+    "h": "Senses",
+    "small": "material things"
+   },
+   "b": {
+    "h": "Intellect",
+    "small": "its proper object: the essence of those things"
+   },
+   "arrow": "starting from"
+  },
+  {
+   "at": "15.3",
+   "type": "term",
+   "kicker": "The intelligible species · q. 85, a. 2",
+   "term": "id quo intelligitur",
+   "def": "not what we know, but that by which we know the thing"
+  },
+  {
+   "at": "15.4",
+   "type": "big",
+   "kicker": "If ideas become the object",
+   "h": "The world is left<br>on the other side of a wall",
+   "small": "and a truthful God is needed to leap over it"
+  },
+  {
+   "at": "15.5",
+   "type": "thesis",
+   "id": "aristoteles",
+   "left": "soul",
+   "op": "=",
+   "right": "form of the body",
+   "small": "we do not ask whether the wax and its shape are one",
+   "tag": "the unity of the human being"
+  },
+  {
+   "at": "15.7",
+   "type": "quote",
+   "src": "Thomas Aquinas · <i>Summa Theologiae</i> I, q. 76, a. 1",
+   "text": "It is the same human being who perceives that he understands and that he senses."
+  },
+  {
+   "at": "15.8",
+   "type": "compare",
+   "a": {
+    "h": "Descartes",
+    "small": "half admitted it"
+   },
+   "b": {
+    "h": "Realism",
+    "small": "says it in full"
+   },
+   "arrow": "what was separated was one",
+   "small": "Elisabeth’s question arises from separating what in reality is one"
+  }
+ ],
+ "fin": "Now read the third and sixth meditations and Elisabeth’s letters with your own eyes."
+}

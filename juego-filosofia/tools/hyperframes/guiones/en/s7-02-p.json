@@ -1,0 +1,791 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "esc-locke.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "e-18.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.2",
+   "img": "esc-newton.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.4",
+   "img": "academia/s7-02.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.1",
+   "img": "e-27.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-descartes.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.5",
+   "img": "e-31.jpg",
+   "move": "up"
+  },
+  {
+   "at": "5.1",
+   "img": "e-37.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.4",
+   "img": "academia/sem-7.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "e-25.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "e-4.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.1",
+   "img": "e-29.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.6",
+   "img": "e-38.jpg",
+   "move": "r"
+  },
+  {
+   "at": "10.1",
+   "img": "esc-locke.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.8",
+   "img": "esc-hume.jpg",
+   "move": "out"
+  },
+  {
+   "at": "11.1",
+   "img": "obras/pensador.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.1",
+   "img": "e-22.jpg",
+   "move": "l"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.4",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.1",
+   "img": "e-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "15.1",
+   "img": "obras/creacion-adan.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.5",
+   "img": "e-39.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "sage",
+   "id": "locke",
+   "h2": "Westminster and Christ Church, Oxford",
+   "tag": "a scholastic teaching, full of verbal disputes"
+  },
+  {
+   "at": "1.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Medicine and experimental philosophy",
+   "a": {
+    "h": "Robert Boyle",
+    "small": "the chemist of corpuscles"
+   },
+   "b": {
+    "h": "Thomas Sydenham",
+    "small": "observation at the patient’s bedside"
+   }
+  },
+  {
+   "at": "1.5",
+   "type": "timeline",
+   "kicker": "Physician and exile",
+   "points": [
+    {
+     "y": "1667",
+     "t": "with Lord Ashley"
+    },
+    {
+     "y": "1668",
+     "t": "saves his life"
+    },
+    {
+     "y": "1683",
+     "t": "flees to Holland"
+    }
+   ],
+   "small": "a liver operation · in Holland he finishes the <i>Essay</i>"
+  },
+  {
+   "at": "1.7",
+   "type": "pills",
+   "kicker": "Locke thinks like a physician",
+   "h2": "and in the epistle to the reader, a calculated modesty",
+   "pills": [
+    "observes",
+    "describes",
+    "distrusts words"
+   ]
+  },
+  {
+   "at": "2.2",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The commonwealth of learning",
+   "a": {
+    "h": "Master builders",
+    "small": "Boyle, Sydenham, Huygens, the incomparable Newton"
+   },
+   "b": {
+    "h": "An under-laborer",
+    "small": "<i>under-laborer</i>: removes the rubbish from the path"
+   }
+  },
+  {
+   "at": "2.3",
+   "type": "words",
+   "kicker": "Inquiring into human knowledge",
+   "items": [
+    "its origin",
+    "its certainty",
+    "its extent"
+   ]
+  },
+  {
+   "at": "2.4",
+   "type": "quote",
+   "src": "Locke · <i>Essay</i>, introduction",
+   "text": "The candle that is set up in us shines bright enough for all our purposes.",
+   "tag": "not knowing everything, but what concerns our conduct"
+  },
+  {
+   "at": "2.6",
+   "type": "vs",
+   "soft": true,
+   "kicker": "A change of tone",
+   "no": {
+    "h": "What are things?",
+    "d": "the first question of classical metaphysics"
+   },
+   "yes": {
+    "h": "How far can we reach?",
+    "d": "the reach of our understanding"
+   }
+  },
+  {
+   "at": "3.1",
+   "type": "term",
+   "kicker": "A decision about vocabulary",
+   "term": "idea",
+   "def": "whatever is the object of the understanding when a person thinks: what used to be called phantasm, notion, or species"
+  },
+  {
+   "at": "3.4",
+   "type": "compare",
+   "a": {
+    "h": "Species",
+    "small": "scholasticism: a means by which the thing is known"
+   },
+   "b": {
+    "h": "Idea",
+    "small": "Locke: the very object the mind has before it"
+   },
+   "arrow": "not a technical detail"
+  },
+  {
+   "at": "3.6",
+   "type": "big",
+   "kicker": "<i>The way of ideas</i>",
+   "h": "Not trees and stones:<br>ideas of trees and stones",
+   "small": "what we know immediately"
+  },
+  {
+   "at": "3.8",
+   "type": "chain",
+   "kicker": "Bishop Edward Stillingfleet fears",
+   "nodes": [
+    {
+     "h": "the way of ideas"
+    },
+    {
+     "h": "substance"
+    },
+    {
+     "h": "the Trinity"
+    }
+   ],
+   "arrows": [
+    "destroys",
+    "and with it"
+   ]
+  },
+  {
+   "at": "4.1",
+   "type": "chips",
+   "kicker": "A subtler critique",
+   "items": [
+    "Descartes",
+    "the Cambridge Platonists",
+    "Lord Herbert of Cherbury"
+   ],
+   "hl": [
+    2
+   ],
+   "small": "Herbert: five common notions of religion, engraved in all men"
+  },
+  {
+   "at": "4.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A dilemma",
+   "a": {
+    "h": "Actual knowledge",
+    "small": "then children should have them"
+   },
+   "b": {
+    "h": "Mere capacity",
+    "small": "then everything we will know would be innate"
+   },
+   "small": "the word “innate” would be emptied of meaning"
+  },
+  {
+   "at": "4.5",
+   "type": "pills",
+   "kicker": "Travelers’ reports",
+   "h2": "peoples with very different moral customs",
+   "pills": [
+    "no practical principles accepted by all"
+   ]
+  },
+  {
+   "at": "4.6",
+   "type": "vs",
+   "kicker": "Morality is not arbitrary",
+   "no": {
+    "h": "A printed code",
+    "d": "engraved from birth"
+   },
+   "yes": {
+    "h": "Reason demonstrates it",
+    "d": "starting from experience"
+   }
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "Reflection",
+   "h": "A kind of<br>internal sense",
+   "small": "it does not deal with external objects, but resembles sensation"
+  },
+  {
+   "at": "5.3",
+   "type": "steps",
+   "src": "Ideas arrive little by little",
+   "items": [
+    "the child receives sensations",
+    "much later",
+    "notices its own operations"
+   ]
+  },
+  {
+   "at": "5.4",
+   "type": "vs",
+   "kicker": "Against the Cartesians",
+   "no": {
+    "h": "Descartes",
+    "d": "the soul is a thing that thinks: it always thinks"
+   },
+   "yes": {
+    "h": "Locke",
+    "d": "no experience of thinking in deep sleep"
+   }
+  },
+  {
+   "at": "5.7",
+   "type": "thesis",
+   "left": "thinking",
+   "op": "≠",
+   "right": "the essence of the soul",
+   "small": "an operation: the soul does not always think, as the body does not always move"
+  },
+  {
+   "at": "6.1",
+   "type": "words",
+   "kicker": "Mixed modes",
+   "items": [
+    "gratitude",
+    "sacrilege",
+    "murder"
+   ],
+   "small": "they copy no model: the mind joins simple ideas and gives them a name"
+  },
+  {
+   "at": "6.3",
+   "type": "quote",
+   "src": "Locke · <i>Essay</i>, book four",
+   "text": "Where there is no property there is no injustice.",
+   "tag": "as certain as any demonstration in Euclid: morality, a demonstrative science"
+  },
+  {
+   "at": "6.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "An attractive thesis, at a price",
+   "a": {
+    "h": "Coherence",
+    "small": "of our definitions"
+   },
+   "b": {
+    "h": "Conformity",
+    "small": "with human nature"
+   },
+   "small": "does this ground morality, or merely put it in order?"
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "Two examples from the text",
+   "h": "Porphyry has no<br>color in the dark",
+   "small": "a texture able to produce the sensation of red when light bounces off it"
+  },
+  {
+   "at": "7.3",
+   "type": "chain",
+   "kicker": "The argument from fire",
+   "nodes": [
+    {
+     "h": "at a distance",
+     "small": "warmth"
+    },
+    {
+     "h": "closer up",
+     "small": "pain"
+    }
+   ],
+   "small": "no one says the pain is in the fire: why the warmth?"
+  },
+  {
+   "at": "7.6",
+   "type": "words",
+   "kicker": "Boyle’s corpuscular hypothesis",
+   "items": [
+    "size",
+    "shape",
+    "motion"
+   ],
+   "small": "invisible particles; everything else is their effect on us"
+  },
+  {
+   "at": "7.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Molyneux’s problem",
+   "a": {
+    "h": "A cube…",
+    "small": "known by touch"
+   },
+   "b": {
+    "h": "…or a sphere?",
+    "small": "now seen for the first time"
+   },
+   "small": "a man born blind recovers his sight: could he tell them apart just by looking? Locke: no"
+  },
+  {
+   "at": "8.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "From “I know not what” to book three",
+   "a": {
+    "h": "Real essence",
+    "small": "the internal constitution from which the properties flow"
+   },
+   "b": {
+    "h": "Nominal essence",
+    "small": "the complex idea we attach to a name"
+   }
+  },
+  {
+   "at": "8.5",
+   "type": "pills",
+   "kicker": "Gold",
+   "h2": "its nominal essence; the real one is unknown to us",
+   "pills": [
+    "yellow",
+    "weight",
+    "malleability",
+    "fusibility"
+   ]
+  },
+  {
+   "at": "8.7",
+   "type": "big",
+   "kicker": "Our idea of man",
+   "h": "The clock at Strasbourg",
+   "small": "a gaping countryman sees the hands move and hears the hour, without knowing the springs"
+  },
+  {
+   "at": "8.8",
+   "type": "thesis",
+   "left": "species",
+   "op": "=",
+   "right": "the work of the understanding",
+   "small": "how we sort things"
+  },
+  {
+   "at": "9.1",
+   "type": "term",
+   "kicker": "Book four",
+   "term": "knowledge",
+   "def": "the perception of the agreement or disagreement between two ideas"
+  },
+  {
+   "at": "9.3",
+   "type": "steps",
+   "src": "Three degrees",
+   "items": [
+    "intuitive · white is not black",
+    "demonstrative · as in geometry",
+    "sensitive · things outside us"
+   ]
+  },
+  {
+   "at": "9.6",
+   "type": "compare",
+   "kicker": "The gravest question, honestly posed",
+   "a": {
+    "h": "Ideas",
+    "small": "all the mind knows"
+   },
+   "b": {
+    "h": "Things",
+    "small": "outside us"
+   },
+   "arrow": "conformity?",
+   "small": "knowledge is real only insofar as they agree"
+  },
+  {
+   "at": "9.8",
+   "type": "big",
+   "h": "What will be<br>the criterion?",
+   "small": "the mind perceives nothing but its own ideas"
+  },
+  {
+   "at": "10.1",
+   "type": "chain",
+   "kicker": "First answer",
+   "nodes": [
+    {
+     "h": "things",
+     "small": "act upon us"
+    },
+    {
+     "h": "simple ideas",
+     "small": "the mind, passive, does not manufacture them"
+    }
+   ],
+   "arrows": [
+    "produce"
+   ],
+   "small": "in that sense, they agree with them"
+  },
+  {
+   "at": "10.3",
+   "type": "quote",
+   "src": "Locke · common sense, with humor",
+   "text": "Whoever sees a candle burning and has tested its flame with his finger will hardly doubt that it exists outside him and does him harm."
+  },
+  {
+   "at": "10.5",
+   "type": "big",
+   "kicker": "The certainty of the senses",
+   "h": "As great as<br>our condition requires",
+   "small": "as great as our frame allows"
+  },
+  {
+   "at": "10.7",
+   "type": "compare",
+   "kicker": "Not a skeptic",
+   "a": {
+    "h": "Mind",
+    "small": "this bank"
+   },
+   "b": {
+    "h": "World",
+    "small": "the other bank"
+   },
+   "arrow": "a bridge over the idea",
+   "small": "a realist who placed an intermediary and then tries to cross it"
+  },
+  {
+   "at": "10.8",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Locke",
+     "small": "the bridge"
+    },
+    {
+     "h": "Berkeley",
+     "small": "does not hold"
+    },
+    {
+     "h": "Hume",
+     "small": "no bank on the other side"
+    }
+   ]
+  },
+  {
+   "at": "11.2",
+   "type": "list",
+   "kicker": "Identity: three questions",
+   "items": [
+    "<b>a mass of matter</b> · the same particles",
+    "<b>a plant or animal</b> · one organized life",
+    "<b>the same man</b> · the same living body"
+   ]
+  },
+  {
+   "at": "11.6",
+   "type": "big",
+   "kicker": "The same person is something else",
+   "h": "The parrot of Prince<br>Maurice of Nassau",
+   "small": "it was said to converse sensibly"
+  },
+  {
+   "at": "11.8",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Man",
+    "small": "a bodily shape as well as a thought"
+   },
+   "b": {
+    "h": "Person",
+    "small": "a being that recognizes itself as the same at different times"
+   },
+   "small": "even if a parrot reasoned, we would not call it a man"
+  },
+  {
+   "at": "11.10",
+   "type": "pills",
+   "kicker": "No shared consciousness",
+   "h2": "two persons in one man",
+   "pills": [
+    "the day man",
+    "the night man"
+   ]
+  },
+  {
+   "at": "12.1",
+   "type": "thesis",
+   "id": "locke",
+   "left": "person",
+   "op": "→",
+   "right": "consciousness",
+   "small": "which substance thinks in us? The question becomes secondary",
+   "tag": "a consequence that scandalized"
+  },
+  {
+   "at": "12.3",
+   "type": "quote",
+   "src": "Locke · <i>Essay</i>",
+   "text": "We cannot know whether God has not given certain systems of matter the capacity to think.",
+   "tag": "he does not claim matter thinks: we cannot prove the contrary"
+  },
+  {
+   "at": "12.5",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Stillingfleet",
+    "small": "a danger to the immortality of the soul"
+   },
+   "b": {
+    "h": "Voltaire",
+    "small": "<i>Philosophical Letters</i>: celebrates that boldness"
+   }
+  },
+  {
+   "at": "12.6",
+   "type": "big",
+   "kicker": "The following century",
+   "h": "Condillac’s statue",
+   "small": "receives the senses one by one: empiricism all the way"
+  },
+  {
+   "at": "12.7",
+   "type": "quote",
+   "src": "Thomas Reid, against the “ideal theory”",
+   "text": "If we know only ideas, skepticism is inevitable."
+  },
+  {
+   "at": "13.1",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "The assessment from realism",
+   "tag": "<i>On the Soul</i> III: a tablet on which nothing is actually written"
+  },
+  {
+   "at": "13.4",
+   "type": "quote",
+   "src": "Thomas Aquinas · <i>Summa Theologiae</i> I, q. 79, a. 2",
+   "text": "The human intellect is at first like a blank tablet on which nothing is written."
+  },
+  {
+   "at": "13.5",
+   "type": "term",
+   "kicker": "What Locke did not see · first",
+   "term": "agent intellect",
+   "def": "it does not merely receive: it illuminates what is sensible and abstracts the intelligible from it"
+  },
+  {
+   "at": "13.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Second · the middle way",
+   "a": {
+    "h": "Ready-made ideas",
+    "small": "innatism"
+   },
+   "b": {
+    "h": "Passive tablet",
+    "small": "Locke"
+   },
+   "small": "the natural habit of principles: known as soon as their terms are understood"
+  },
+  {
+   "at": "14.1",
+   "type": "quote",
+   "src": "Thomas · <i>Summa</i> I, q. 85, a. 2",
+   "text": "The intelligible species is not what is understood, but that by which the intellect understands.",
+   "tag": "what is understood first is the thing"
+  },
+  {
+   "at": "14.4",
+   "type": "big",
+   "kicker": "If this order is reversed",
+   "h": "The question of the criterion<br>has no answer",
+   "small": "to compare the idea with the thing we would have to know the thing without the idea"
+  },
+  {
+   "at": "14.5",
+   "type": "checks",
+   "h2": "Locke sees something true about essence",
+   "items": [
+    "the essential principles are unknown to us",
+    "we use accidental differences",
+    "Thomas grants it in his commentary on <i>On the Soul</i>"
+   ]
+  },
+  {
+   "at": "14.7",
+   "type": "vs",
+   "kicker": "Accidents, for the realist",
+   "no": {
+    "h": "A veil",
+    "d": "that hides the essence"
+   },
+   "yes": {
+    "h": "Manifestations",
+    "d": "through what the thing does, we know what it is"
+   }
+  },
+  {
+   "at": "15.1",
+   "type": "term",
+   "kicker": "Finally, the person",
+   "term": "person",
+   "def": "individual substance of a rational nature (Boethius); for Thomas, what is most perfect in all of nature"
+  },
+  {
+   "at": "15.3",
+   "type": "thesis",
+   "left": "consciousness",
+   "op": "=",
+   "right": "operation",
+   "small": "of the person, not its foundation"
+  },
+  {
+   "at": "15.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Locke’s intuition",
+    "small": "responsibility requires continuity"
+   },
+   "b": {
+    "h": "The realist answer",
+    "small": "the newborn, the sleeper, the one who lost his memory: persons"
+   },
+   "small": "with all their dignity"
+  },
+  {
+   "at": "15.5",
+   "type": "compare",
+   "kicker": "Hold on to this synthesis",
+   "a": {
+    "h": "Experience",
+    "small": "the way realism shares"
+   },
+   "b": {
+    "h": "The idea in the middle",
+    "small": "between the mind and the world"
+   },
+   "arrow": "but he traveled it with"
+  },
+  {
+   "at": "15.6",
+   "type": "chips",
+   "kicker": "In the reading · the <i>Essay</i>",
+   "items": [
+    "II, 1, 2",
+    "II, 23, 2",
+    "II, 27, 9"
+   ],
+   "small": "how he stumbles over the difficulty, and how honestly he confesses it"
+  }
+ ],
+ "fin": "Now, read Locke’s Essay and see how honestly he confesses his difficulty."
+}

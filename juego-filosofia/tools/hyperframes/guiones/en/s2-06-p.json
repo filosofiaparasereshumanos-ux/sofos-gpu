@@ -1,0 +1,780 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s2-06.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "esc-platon.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "e-7.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.4",
+   "img": "esc-aristoteles.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-heraclito.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.6",
+   "img": "academia/sem-2.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.1",
+   "img": "e-29.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-34.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.1",
+   "img": "obras/pensador.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "e-38.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.1",
+   "img": "e-1.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.3",
+   "img": "esc-socrates.jpg",
+   "move": "out"
+  },
+  {
+   "at": "10.1",
+   "img": "e-31.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.4",
+   "img": "e-21.jpg",
+   "move": "r"
+  },
+  {
+   "at": "11.1",
+   "img": "e-27.jpg",
+   "move": "up"
+  },
+  {
+   "at": "12.1",
+   "img": "e-18.jpg",
+   "move": "l"
+  },
+  {
+   "at": "13.1",
+   "img": "e-37.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.3",
+   "img": "e-2.jpg",
+   "move": "r"
+  },
+  {
+   "at": "13.6",
+   "img": "esc-b-republica.jpg",
+   "move": "out"
+  },
+  {
+   "at": "14.1",
+   "img": "e-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "14.5",
+   "img": "esc-kant.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.5",
+   "img": "esc-b-suma.jpg",
+   "move": "up"
+  },
+  {
+   "at": "16.1",
+   "img": "esc-platon.jpg",
+   "move": "r"
+  },
+  {
+   "at": "16.5",
+   "img": "e-39.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "timeline",
+   "kicker": "Athens, around 367 BC",
+   "points": [
+    {
+     "y": "Stagira",
+     "t": "a young man arrives"
+    },
+    {
+     "y": "the Academy",
+     "t": "the most prestigious"
+    },
+    {
+     "y": "Plato",
+     "t": "about sixty"
+    },
+    {
+     "y": "Sicily",
+     "t": "Plato’s journey"
+    }
+   ]
+  },
+  {
+   "at": "1.3",
+   "type": "chips",
+   "kicker": "His first works, for the public",
+   "items": [
+    "<i>Protrepticus</i>",
+    "<i>Eudemus</i>",
+    "<i>On the Ideas</i>"
+   ],
+   "hl": [
+    2
+   ],
+   "small": "of the last, summaries in Alexander of Aphrodisias"
+  },
+  {
+   "at": "1.5",
+   "type": "big",
+   "kicker": "Not an outsider’s reaction",
+   "h": "A debate inside<br>the Academy",
+   "small": "other students also proposed different versions of the theory"
+  },
+  {
+   "at": "2.1",
+   "type": "chain",
+   "kicker": "Werner Jaeger, 1923",
+   "nodes": [
+    {
+     "h": "Platonic"
+    },
+    {
+     "h": "critical"
+    },
+    {
+     "h": "empirical research"
+    }
+   ],
+   "small": "reading Aristotle as a development"
+  },
+  {
+   "at": "2.2",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Three neat periods",
+    "d": "today almost no one accepts it as it stands"
+   },
+   "yes": {
+    "h": "Mixed layers",
+    "d": "the treatises mix different periods"
+   }
+  },
+  {
+   "at": "2.3",
+   "type": "chain",
+   "kicker": "What comes through: a method",
+   "nodes": [
+    {
+     "h": "endoxa",
+     "small": "reputable opinions"
+    },
+    {
+     "h": "aporiai",
+     "small": "the difficulties"
+    },
+    {
+     "h": "solution",
+     "small": "only then"
+    }
+   ]
+  },
+  {
+   "at": "2.7",
+   "type": "big",
+   "kicker": "<i>Metaphysics</i> III",
+   "h": "You cannot untie<br>a knot you do not know",
+   "small": "hence book I is a history of earlier philosophy"
+  },
+  {
+   "at": "3.1",
+   "type": "sage",
+   "id": "heraclito",
+   "h2": "Cratylus, his extreme follower: everything sensible flows",
+   "tag": "and there is no knowledge of what flows"
+  },
+  {
+   "at": "3.3",
+   "type": "sage",
+   "id": "socrates",
+   "h2": "sought the universal and fixed thought on definitions",
+   "tag": "in moral questions"
+  },
+  {
+   "at": "3.4",
+   "type": "eq",
+   "kicker": "Plato joins the two legacies",
+   "terms": [
+    {
+     "gr": "Cratylus",
+     "me": "the sensible changes without ceasing"
+    },
+    {
+     "gr": "Socrates",
+     "me": "there are stable definitions"
+    }
+   ],
+   "result": {
+    "gr": "Ideas",
+    "me": "non-sensible realities"
+   }
+  },
+  {
+   "at": "3.6",
+   "type": "vs",
+   "kicker": "<i>Metaphysics</i> XIII",
+   "no": {
+    "h": "Separating the universal",
+    "d": "the work of Socrates’s successors"
+   },
+   "yes": {
+    "h": "Seeking the universal",
+    "d": "the great Socratic achievement"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "First objection · almost a joke",
+   "h": "Doubling things<br>to count them better",
+   "small": "just as many other things, equal in number"
+  },
+  {
+   "at": "4.4",
+   "type": "vs",
+   "kicker": "To explain is…",
+   "no": {
+    "h": "To multiply",
+    "d": "the realities that need explaining"
+   },
+   "yes": {
+    "h": "To reduce",
+    "d": "the unknown to the known"
+   }
+  },
+  {
+   "at": "4.5",
+   "type": "list",
+   "kicker": "The Horse itself",
+   "h2": "Two problems instead of one",
+   "items": [
+    "the horse",
+    "its Idea",
+    "and on top of that, the relation between them"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "checks",
+   "no": true,
+   "h2": "What do the Ideas contribute to sensible things?",
+   "items": [
+    "they do not cause their motion or change",
+    "they do not help us know them: not their substance",
+    "they add nothing to their being: not in them"
+   ]
+  },
+  {
+   "at": "5.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "What works by looking to the Ideas?",
+   "a": {
+    "h": "The <i>Timaeus</i>",
+    "small": "a divine craftsman: a myth"
+   },
+   "b": {
+    "h": "Nature",
+    "small": "a man begets a man"
+   }
+  },
+  {
+   "at": "5.10",
+   "type": "thesis",
+   "left": "coming to be",
+   "op": "←",
+   "right": "efficient cause",
+   "small": "form alone is not enough: nothing comes to be unless something sets it in motion",
+   "tag": "whether or not there is an eternal model of Socrates"
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "<i>On the Ideas</i> · <i>Metaphysics</i>",
+   "h": "The third man<br>argument",
+   "small": "its structure is simple"
+  },
+  {
+   "at": "6.3",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Socrates and Callias",
+     "small": "participate in Man"
+    },
+    {
+     "h": "Man himself",
+     "small": "a perfect man"
+    },
+    {
+     "h": "a third man",
+     "small": "and so on to infinity"
+    }
+   ],
+   "arrows": [
+    "something in common →",
+    "→"
+   ],
+   "small": "Plato himself raised something similar in the <i>Parmenides</i>"
+  },
+  {
+   "at": "6.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The diagnosis · <i>Sophistical Refutations</i>",
+   "a": {
+    "h": "tóde ti",
+    "small": "an individual “this”"
+   },
+   "b": {
+    "h": "toiónde",
+    "small": "a “such,” a way of being"
+   },
+   "small": "being a man is not another individual: it is what each one is"
+  },
+  {
+   "at": "7.1",
+   "type": "vs",
+   "kicker": "<i>Nicomachean Ethics</i>",
+   "no": {
+    "h": "The Idea of the Good",
+    "d": "one and common"
+   },
+   "yes": {
+    "h": "The good",
+    "d": "is said in as many ways as being"
+   }
+  },
+  {
+   "at": "7.4",
+   "type": "list",
+   "kicker": "The good, in each category",
+   "items": [
+    "substance: God, intelligence",
+    "quality: the virtues",
+    "quantity: the right measure",
+    "relation: the useful",
+    "time: the right moment",
+    "place: the suitable dwelling"
+   ]
+  },
+  {
+   "at": "7.6",
+   "type": "big",
+   "kicker": "Even if that separate Good existed",
+   "h": "Ethics deals with<br>attainable goods",
+   "small": "the doctor heals not health in itself, but this man’s health"
+  },
+  {
+   "at": "8.1",
+   "type": "eq",
+   "kicker": "From the agora to logic",
+   "terms": [
+    {
+     "gr": "κατηγορεῖν",
+     "tr": "kategoreîn",
+     "me": "to accuse in public"
+    }
+   ],
+   "result": {
+    "gr": "κατηγορία",
+    "tr": "kategoría",
+    "me": "to say something of something: to predicate"
+   }
+  },
+  {
+   "at": "8.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A fourfold division",
+   "a": {
+    "h": "Said of",
+    "small": "“man,” of Socrates"
+   },
+   "b": {
+    "h": "Is in",
+    "small": "this white, in his body"
+   },
+   "small": "two criteria that intersect"
+  },
+  {
+   "at": "8.7",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Both",
+    "d": "knowledge: in the soul and said of grammar"
+   },
+   "yes": {
+    "h": "Neither",
+    "d": "this man, this horse"
+   }
+  },
+  {
+   "at": "8.9",
+   "type": "mega",
+   "kicker": "Primary substance",
+   "word": "οὐσία",
+   "h2": "ousía · the ultimate subject",
+   "small": "without primary substances, nothing else could possibly exist"
+  },
+  {
+   "at": "9.3",
+   "type": "checks",
+   "h2": "Three features of substance",
+   "items": [
+    "it has no contrary",
+    "it does not admit of more and less",
+    "remaining one, it receives contraries"
+   ]
+  },
+  {
+   "at": "9.7",
+   "type": "compare",
+   "a": {
+    "h": "sitting · healthy"
+   },
+   "b": {
+    "h": "standing · sick"
+   },
+   "arrow": "the same Socrates",
+   "small": "the seed of physics: what persists through change"
+  },
+  {
+   "at": "9.9",
+   "type": "term",
+   "kicker": "Accidents",
+   "term": "symbebekóta",
+   "def": "what befalls something: ways of being of substance"
+  },
+  {
+   "at": "10.1",
+   "type": "chain",
+   "kicker": "<i>On Interpretation</i>",
+   "nodes": [
+    {
+     "h": "spoken sounds",
+     "small": "change from people to people"
+    },
+    {
+     "h": "affections of the soul",
+     "small": "the same for everyone"
+    },
+    {
+     "h": "things",
+     "small": "the same for everyone"
+    }
+   ],
+   "arrows": [
+    "symbols of",
+    "likenesses of"
+   ]
+  },
+  {
+   "at": "10.4",
+   "type": "big",
+   "kicker": "A very strong realist thesis",
+   "h": "The Greek and the Persian<br>think the same horse",
+   "small": "because the horse is the same"
+  },
+  {
+   "at": "10.5",
+   "type": "compare",
+   "a": {
+    "h": "“man”",
+    "small": "neither true nor false"
+   },
+   "b": {
+    "h": "“man walks”",
+    "small": "true or false"
+   },
+   "arrow": "combining",
+   "small": "truth lies in judgment, which joins or separates"
+  },
+  {
+   "at": "11.1",
+   "type": "term",
+   "kicker": "Three terms and two premises",
+   "term": "middle term",
+   "def": "méson: in both premises, gone in the conclusion, it links the extremes"
+  },
+  {
+   "at": "11.4",
+   "type": "list",
+   "kicker": "First figure · Barbara",
+   "h2": "a perfect syllogism",
+   "items": [
+    "A is predicated of every B",
+    "B is predicated of every C",
+    "<b>then</b>, necessarily, A of every C"
+   ]
+  },
+  {
+   "at": "11.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>Topics</i> · <i>Sophistical Refutations</i>",
+   "a": {
+    "h": "Instrument",
+    "small": "of science"
+   },
+   "b": {
+    "h": "Defense",
+    "small": "against the deception of fallacies"
+   },
+   "small": "logic is born with two faces"
+  },
+  {
+   "at": "12.1",
+   "type": "quote",
+   "src": "Aristotle · <i>Posterior Analytics</i>",
+   "text": "We think we know something without qualification when we know the cause by which the thing is, know that it is its cause, and know that it cannot be otherwise.",
+   "tag": "the goal of logic: science"
+  },
+  {
+   "at": "12.4",
+   "type": "pills",
+   "kicker": "Science is demonstration",
+   "h2": "a syllogism whose premises are",
+   "pills": [
+    "true",
+    "primary",
+    "immediate",
+    "causes of the conclusion"
+   ]
+  },
+  {
+   "at": "12.5",
+   "type": "chain",
+   "kicker": "A problem",
+   "nodes": [
+    {
+     "h": "conclusion"
+    },
+    {
+     "h": "premises"
+    },
+    {
+     "h": "premises of the premises"
+    }
+   ],
+   "arrows": [
+    "←",
+    "←"
+   ],
+   "small": "demonstrate to infinity?"
+  },
+  {
+   "at": "12.6",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Demonstration",
+    "d": "not all knowledge is demonstrative"
+   },
+   "yes": {
+    "h": "Nous",
+    "d": "the intelligence that grasps the first principles"
+   }
+  },
+  {
+   "at": "12.8",
+   "type": "checks",
+   "no": true,
+   "h2": "The first principles are not…",
+   "items": [
+    "innate",
+    "remembered from another life, as Plato thought"
+   ]
+  },
+  {
+   "at": "13.1",
+   "type": "steps",
+   "src": "<i>Posterior Analytics</i> II, 19",
+   "items": [
+    "sensation",
+    "memory",
+    "experience",
+    "art and science"
+   ],
+   "small": "once the universal has come to rest in the soul"
+  },
+  {
+   "at": "13.3",
+   "type": "big",
+   "kicker": "One of his most beautiful images",
+   "h": "One soldier stops,<br>then another, and another…",
+   "small": "until the formation is restored: so the universal appears"
+  },
+  {
+   "at": "13.5",
+   "type": "duo",
+   "a": "platon",
+   "b": "aristoteles",
+   "small": "Epagogé, induction. The senses:",
+   "big": "shadows to escape, or the ground of the universal?"
+  },
+  {
+   "at": "14.1",
+   "type": "big",
+   "kicker": "Porphyry · <i>Isagoge</i> · 3rd century",
+   "h": "Do genera and species exist in themselves or only in thought?",
+   "small": "from that question the dispute over universals would be born"
+  },
+  {
+   "at": "14.3",
+   "type": "timeline",
+   "kicker": "The reception",
+   "points": [
+    {
+     "y": "3rd c.",
+     "t": "Porphyry"
+    },
+    {
+     "y": "6th c.",
+     "t": "Boethius translates"
+    },
+    {
+     "y": "12th c.",
+     "t": "the new logic"
+    }
+   ],
+   "small": "for six centuries, the old logic was nearly all the West knew of him"
+  },
+  {
+   "at": "14.5",
+   "type": "duo",
+   "a": "kant",
+   "b": "russell",
+   "small": "Kant: not a step backward or forward.",
+   "big": "Frege and Russell: relations and quantifiers"
+  },
+  {
+   "at": "15.1",
+   "type": "checks",
+   "h2": "Realism recognizes its foundations",
+   "items": [
+    "form, in things",
+    "the individual, primary subject of being",
+    "the universal, starting from the sensible"
+   ]
+  },
+  {
+   "at": "15.4",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "The concept is not what we know, but that by which we know the thing",
+   "tag": "the assessment from realism"
+  },
+  {
+   "at": "15.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>Summa Theologiae</i> I, q. 85, a. 2",
+   "a": {
+    "h": "id quo",
+    "small": "that by which something is understood"
+   },
+   "b": {
+    "h": "id quod",
+    "small": "what is understood"
+   },
+   "small": "the intelligible species is <b>id quo</b>"
+  },
+  {
+   "at": "15.6",
+   "type": "quote",
+   "src": "Thomas Aquinas · prologue to the <i>Posterior Analytics</i>",
+   "text": "Logic is the art that directs the very act of reason, so that the human being may proceed in it with order, with ease and without error."
+  },
+  {
+   "at": "16.1",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Realism also corrects",
+   "no": {
+    "h": "The letter",
+    "d": "of the Platonists, which Aristotle criticizes"
+   },
+   "yes": {
+    "h": "The intention",
+    "d": "fairness toward Plato"
+   }
+  },
+  {
+   "at": "16.3",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "by participation",
+   "op": "←",
+   "right": "by essence",
+   "small": "everything that exists in any way exists from God",
+   "tag": "<i>Summa</i> I, q. 44, a. 1 · and the exemplars, in the divine mind"
+  },
+  {
+   "at": "16.5",
+   "type": "quote",
+   "src": "Thomas Aquinas · <i>On the Heavens</i> I, lecture 22",
+   "text": "The study of philosophy does not aim at knowing what men have thought, but at how the truth of things stands.",
+   "tag": "a friend of Plato, but a greater friend of truth"
+  },
+  {
+   "at": "16.7",
+   "type": "big",
+   "kicker": "Aristotle’s moral lesson",
+   "h": "Gratitude to the teacher:<br>seeking the truth he sought"
+  }
+ ],
+ "fin": "Now, read Aristotle in his sources: the Ethics, the Metaphysics, the Categories and the Analytics."
+}

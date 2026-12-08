@@ -1,0 +1,281 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s2-09.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "e-34.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "e-26.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "e-34.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.3",
+   "img": "esc-avicena.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "academia/sem-2.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-averroes.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.7",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The <i>Metaphysics</i> has two names",
+   "a": {
+    "h": "Science of being",
+    "small": "qua being · the study of substance"
+   },
+   "b": {
+    "h": "Theological science",
+    "small": "the highest substance, separate and unmoved"
+   }
+  },
+  {
+   "at": "1.3",
+   "type": "term",
+   "kicker": "If only natural substances existed…",
+   "term": "physics",
+   "def": "would be first philosophy. Is there an eternal, unmoved substance? Book Lambda answers"
+  },
+  {
+   "at": "2.1",
+   "type": "big",
+   "kicker": "<i>Physics</i>, book VIII",
+   "h": "Motion and time neither begin nor end",
+   "small": "any beginning would presuppose a before, and before there would already be time"
+  },
+  {
+   "at": "2.3",
+   "type": "steps",
+   "src": "The argument",
+   "items": [
+    "an eternal motion: the revolution of the heavens",
+    "whatever is moved is moved by another",
+    "one cannot go on to infinity",
+    "a first mover that moves without being moved"
+   ]
+  },
+  {
+   "at": "2.6",
+   "type": "thesis",
+   "left": "first mover",
+   "op": "=",
+   "right": "pure act",
+   "small": "no potency, no matter: otherwise it might not move"
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "How does something unmoved move?",
+   "h": "It moves as the beloved does",
+   "small": "as the desirable and the intelligible move, without themselves being moved"
+  },
+  {
+   "at": "3.4",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "The first heaven",
+     "small": "revolves, striving toward its perfection"
+    },
+    {
+     "h": "The other motions",
+     "small": "depend on that revolution"
+    }
+   ]
+  },
+  {
+   "at": "3.5",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Creator of the world",
+    "d": "for Aristotle, the world is eternal"
+   },
+   "yes": {
+    "h": "Final cause",
+    "d": "that toward which everything tends"
+   }
+  },
+  {
+   "at": "3.6",
+   "type": "quote",
+   "src": "Aristotle · <i>Metaphysics</i> Lambda",
+   "text": "On such a principle depend the heavens and nature."
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "What does the first mover do?",
+   "h": "It lives",
+   "small": "and its life is the best: the activity of the intellect"
+  },
+  {
+   "at": "4.3",
+   "type": "mega",
+   "kicker": "What does it think? The most excellent: itself",
+   "word": "νόησις νοήσεως",
+   "h2": "nóesis noéseos · thinking of thinking",
+   "small": "nothing inferior, and no change of object"
+  },
+  {
+   "at": "4.6",
+   "type": "pills",
+   "kicker": "Aristotle calls it god",
+   "h2": "it always enjoys the good we attain only at times",
+   "pills": [
+    "does it know the world? The <b>medievals</b> will debate it"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "mega",
+   "kicker": "An honest clarification · Lambda 8",
+   "word": "47 · 55",
+   "h2": "unmoved movers, as many as the celestial motions",
+   "small": "following the astronomers of his time · their relation to the first is obscure"
+  },
+  {
+   "at": "5.3",
+   "type": "chips",
+   "kicker": "The argument will be taken up by…",
+   "items": [
+    "Avicenna",
+    "Maimonides",
+    "Thomas Aquinas"
+   ],
+   "hl": [
+    2
+   ],
+   "small": "his first way, from motion, is directly inspired by it"
+  },
+  {
+   "at": "6.1",
+   "type": "term",
+   "kicker": "<i>On the Soul</i> · hylomorphism in living things",
+   "term": "the soul",
+   "def": "form of the body: the first act of a natural body that has life in potency, an organized body"
+  },
+  {
+   "at": "6.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Are they one? We should not ask",
+   "a": {
+    "h": "The wax",
+    "small": "the body"
+   },
+   "b": {
+    "h": "The stamped shape",
+    "small": "the soul"
+   },
+   "small": "if the eye were an animal, sight would be its soul"
+  },
+  {
+   "at": "7.1",
+   "type": "steps",
+   "src": "Grades of soul",
+   "items": [
+    "nutritive<br><i>plants</i>",
+    "sensitive<br><i>animals</i>",
+    "intellect · νοῦς<br><i>the human being</i>"
+   ]
+  },
+  {
+   "at": "7.5",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "To sense",
+     "small": "to receive the sensible form without the matter"
+    },
+    {
+     "h": "To understand",
+     "small": "to receive the intelligible forms"
+    }
+   ],
+   "arrows": [
+    "in a similar way"
+   ],
+   "small": "as wax receives the signet ring’s mark without the iron or the gold"
+  },
+  {
+   "at": "7.6",
+   "type": "quote",
+   "src": "Aristotle · <i>On the Soul</i>",
+   "text": "The soul is, in a way, all things."
+  },
+  {
+   "at": "8.1",
+   "type": "big",
+   "kicker": "Book III, chapter 5 · barely a page",
+   "h": "One of the most commented-on texts in history"
+  },
+  {
+   "at": "8.2",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Becomes all things",
+    "small": "one intellect"
+   },
+   "b": {
+    "h": "Makes all things",
+    "small": "as light makes colors pass into act"
+   }
+  },
+  {
+   "at": "8.3",
+   "type": "term",
+   "kicker": "separate · impassible · unmixed · act by essence",
+   "term": "agent intellect",
+   "def": "it alone is immortal and eternal; so the tradition will name it"
+  },
+  {
+   "at": "8.5",
+   "type": "list",
+   "kicker": "What is the agent intellect?",
+   "items": [
+    "God? · <i>Alexander of Aphrodisias</i>",
+    "one for all? · <i>Averroes</i>",
+    "a power of each soul? · <i>Thomas</i>"
+   ]
+  }
+ ]
+}

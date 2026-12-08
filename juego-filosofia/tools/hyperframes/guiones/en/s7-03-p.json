@@ -1,0 +1,803 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s7-03.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.4",
+   "img": "e-22.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-27.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.6",
+   "img": "e-23.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "e-29.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "academia/sem-7.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.5",
+   "img": "e-28.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "e-37.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.1",
+   "img": "e-38.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.6",
+   "img": "e-7.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "e-39.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.1",
+   "img": "e-26.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.9",
+   "img": "esc-newton.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.1",
+   "img": "e-5.jpg",
+   "move": "up"
+  },
+  {
+   "at": "10.1",
+   "img": "e-1.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.1",
+   "img": "e-8.jpg",
+   "move": "r"
+  },
+  {
+   "at": "11.5",
+   "img": "e-18.jpg",
+   "move": "out"
+  },
+  {
+   "at": "12.2",
+   "img": "esc-hume.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.4",
+   "img": "esc-kant.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-tomas.jpg",
+   "move": "up"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.6",
+   "img": "e-3.jpg",
+   "move": "out"
+  },
+  {
+   "at": "15.3",
+   "img": "esc-tomas.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.6",
+   "img": "academia/s7-03.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "A rare case",
+   "h": "Everything important,<br>before the age of twenty-eight"
+  },
+  {
+   "at": "1.2",
+   "type": "timeline",
+   "kicker": "Trinity College, Dublin",
+   "points": [
+    {
+     "y": "age 15",
+     "t": "enters Trinity"
+    },
+    {
+     "y": "1707–1708",
+     "t": "two notebooks"
+    }
+   ],
+   "small": "the <i>Philosophical Commentaries</i>: a young man testing an idea in a thousand ways"
+  },
+  {
+   "at": "1.4",
+   "type": "quote",
+   "src": "Berkeley · <i>Philosophical Commentaries</i>",
+   "text": "Existence is percipi or percipere.",
+   "tag": "and he warns himself: speak carefully so as not to give scandal"
+  },
+  {
+   "at": "1.5",
+   "type": "list",
+   "kicker": "Almost everything is already in the notebooks",
+   "items": [
+    "the rejection of matter",
+    "the critique of abstract ideas",
+    "the defense of common sense"
+   ]
+  },
+  {
+   "at": "1.6",
+   "type": "pills",
+   "kicker": "A mission",
+   "h2": "to undo the errors of the philosophers that fed…",
+   "pills": [
+    "skepticism",
+    "atheism"
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "thesis",
+   "left": "distance",
+   "op": "≠",
+   "right": "what is seen",
+   "small": "<i>New Theory of Vision</i>, 1709: prepares the ground without saying everything"
+  },
+  {
+   "at": "2.3",
+   "type": "chain",
+   "kicker": "How we judge distance",
+   "nodes": [
+    {
+     "h": "lights and colors",
+     "small": "what we see"
+    },
+    {
+     "h": "touch and muscles",
+     "small": "the eyes converging"
+    },
+    {
+     "h": "distance",
+     "small": "by association"
+    }
+   ]
+  },
+  {
+   "at": "2.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Different kinds",
+   "a": {
+    "h": "Sight",
+    "small": "lights and colors"
+   },
+   "b": {
+    "h": "Touch",
+    "small": "the solid, the distant"
+   },
+   "small": "only experience relates them · Molyneux: the blind man would not recognize the cube"
+  },
+  {
+   "at": "2.6",
+   "type": "quote",
+   "src": "Berkeley · <i>New Theory of Vision</i>",
+   "text": "Visual ideas are like a language with which the Author of nature tells us what we will touch.",
+   "tag": "what will do us good and what will harm us"
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "<i>Principles</i>, 1710 · with irony",
+   "h": "We first raise a dust<br>and then complain we cannot see"
+  },
+  {
+   "at": "3.3",
+   "type": "vs",
+   "kicker": "The dust: abstract ideas",
+   "no": {
+    "h": "General ideas",
+    "d": "in the mind: there are none"
+   },
+   "yes": {
+    "h": "General terms",
+    "d": "those we do have"
+   }
+  },
+  {
+   "at": "3.6",
+   "type": "compare",
+   "kicker": "The geometer",
+   "a": {
+    "h": "A black line",
+    "small": "an inch long: particular"
+   },
+   "b": {
+    "h": "Sign of all lines",
+    "small": "its color and length play no part"
+   },
+   "arrow": "works as",
+   "small": "what is general is not in the idea, but in its use as a sign"
+  },
+  {
+   "at": "4.1",
+   "type": "list",
+   "kicker": "The architecture of the argument · first",
+   "h2": "the objects of human knowledge are ideas",
+   "items": [
+    "those imprinted by the senses",
+    "those of our operations",
+    "those of memory and imagination"
+   ]
+  },
+  {
+   "at": "4.3",
+   "type": "pills",
+   "kicker": "An apple",
+   "h2": "a collection of ideas gathered under one name",
+   "pills": [
+    "color",
+    "taste",
+    "smell",
+    "shape",
+    "consistency"
+   ]
+  },
+  {
+   "at": "4.4",
+   "type": "words",
+   "kicker": "Second · what perceives them",
+   "items": [
+    "mind",
+    "spirit",
+    "soul",
+    "self"
+   ]
+  },
+  {
+   "at": "4.5",
+   "type": "chain",
+   "kicker": "Third",
+   "nodes": [
+    {
+     "h": "houses, mountains, rivers",
+     "small": "we perceive them"
+    },
+    {
+     "h": "ideas",
+     "small": "are what we perceive"
+    },
+    {
+     "h": "contradiction",
+     "small": "an unperceived idea"
+    }
+   ]
+  },
+  {
+   "at": "4.6",
+   "type": "checks",
+   "h2": "Notice:",
+   "items": [
+    "the argument is valid",
+    "with Locke’s premises, the conclusion follows",
+    "the whole discussion turns on the second premise"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "Closing off the exits",
+   "h": "What if outside there are things<br>like our ideas?",
+   "small": "of which they would be copies"
+  },
+  {
+   "at": "5.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A dilemma",
+   "a": {
+    "h": "Perceivable",
+    "small": "then they are ideas: we have won"
+   },
+   "b": {
+    "h": "Imperceptible",
+    "small": "a color like something invisible?"
+   },
+   "small": "an idea can only resemble another idea"
+  },
+  {
+   "at": "5.8",
+   "type": "pills",
+   "kicker": "Try it",
+   "strike": [
+    "color",
+    "any other sensible quality"
+   ],
+   "h2": "a body extended and moving, without…",
+   "pills": [
+    "you cannot"
+   ]
+  },
+  {
+   "at": "5.10",
+   "type": "thesis",
+   "left": "color in the mind",
+   "op": "→",
+   "right": "shape too",
+   "small": "extension without qualities is an impossible abstraction"
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "A third argument",
+   "h": "Even if bodies existed,<br>how could we know it?",
+   "small": "it anticipates very current debates"
+  },
+  {
+   "at": "6.3",
+   "type": "checks",
+   "no": true,
+   "h2": "We could not know it…",
+   "items": [
+    "by the senses: they give us only ideas",
+    "by reason: there is no necessary connection",
+    "dreams and delusions: ideas without bodies"
+   ]
+  },
+  {
+   "at": "6.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A thought experiment",
+   "a": {
+    "h": "You",
+    "small": "among external bodies"
+   },
+   "b": {
+    "h": "Another intelligence",
+    "small": "without bodies, the same series of sensations"
+   },
+   "small": "it would have exactly the same reasons to believe in bodies"
+  },
+  {
+   "at": "6.8",
+   "type": "words",
+   "kicker": "The conclusion",
+   "items": [
+    "with bodies: we could not know it",
+    "without bodies: the same reasons"
+   ],
+   "small": "the ancestor of many science fiction films"
+  },
+  {
+   "at": "7.1",
+   "type": "mega",
+   "kicker": "Section twenty-three",
+   "word": "master argument",
+   "h2": "he stakes everything: conceive an object existing without being perceived"
+  },
+  {
+   "at": "7.3",
+   "type": "pills",
+   "kicker": "“Nothing is easier”",
+   "h2": "with no one to see them",
+   "pills": [
+    "trees in a park",
+    "books in a closet"
+   ]
+  },
+  {
+   "at": "7.4",
+   "type": "big",
+   "kicker": "Berkeley replies",
+   "h": "You yourself are thinking<br>of them the whole time",
+   "small": "you form ideas and omit to form that of anyone who perceives them"
+  },
+  {
+   "at": "7.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The confusion, according to the critics",
+   "a": {
+    "h": "The act",
+    "small": "of conceiving: obviously mine"
+   },
+   "b": {
+    "h": "The content",
+    "small": "may be an unperceived tree"
+   },
+   "small": "that I think of a tree does not make the tree a thought"
+  },
+  {
+   "at": "8.1",
+   "type": "pills",
+   "kicker": "Who causes anything?",
+   "strike": [
+    "ideas: passive, inert"
+   ],
+   "h2": "one idea cannot produce another",
+   "pills": [
+    "only spirits act"
+   ]
+  },
+  {
+   "at": "8.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Imagination",
+    "small": "I call up ideas at will"
+   },
+   "b": {
+    "h": "Senses",
+    "small": "in broad daylight I do not choose what I see"
+   },
+   "small": "another spirit produces them"
+  },
+  {
+   "at": "8.6",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Of spirit",
+   "no": {
+    "h": "Idea",
+    "d": "passive: of spirit there is none"
+   },
+   "yes": {
+    "h": "Notion",
+    "d": "of active spirit · 2nd edition, 1734"
+   }
+  },
+  {
+   "at": "8.7",
+   "type": "big",
+   "kicker": "Natural laws, for science",
+   "h": "The regular grammar<br>of the divine language",
+   "small": "not hidden forces in matter"
+  },
+  {
+   "at": "8.9",
+   "type": "sage",
+   "id": "newton",
+   "h2": "His forces: useful mathematical hypotheses, not real causes",
+   "tag": "Berkeley, <i>On Motion</i> (1721)"
+  },
+  {
+   "at": "9.1",
+   "type": "big",
+   "kicker": "He raises the objections himself",
+   "h": "Is not everything real<br>banished from the world?"
+  },
+  {
+   "at": "9.3",
+   "type": "checks",
+   "h2": "No, he says:",
+   "items": [
+    "what I see and touch really exists",
+    "I deny only what philosophers call matter",
+    "the rest of mankind will not miss it"
+   ]
+  },
+  {
+   "at": "9.5",
+   "type": "quote",
+   "src": "His motto",
+   "text": "Think with the learned and speak with the vulgar.",
+   "tag": "do we eat ideas? It is more in keeping with usage to call them things"
+  },
+  {
+   "at": "9.8",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The paradox",
+   "a": {
+    "h": "Ally",
+    "small": "of the common man: so he saw himself"
+   },
+   "b": {
+    "h": "Extravagant",
+    "small": "so the common man has taken him"
+   }
+  },
+  {
+   "at": "10.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>Three Dialogues</i> · London, 1713",
+   "a": {
+    "h": "Hylas",
+    "small": "from <i>hýle</i>, matter: the friend of matter"
+   },
+   "b": {
+    "h": "Philonous",
+    "small": "from <i>philos</i> and <i>nous</i>: the friend of mind"
+   }
+  },
+  {
+   "at": "10.5",
+   "type": "big",
+   "kicker": "Hylas accuses",
+   "h": "Philonous, a skeptic",
+   "small": "skeptic: one who doubts the reality of sensible things"
+  },
+  {
+   "at": "10.6",
+   "type": "thesis",
+   "left": "the skeptic",
+   "op": "=",
+   "right": "the materialist",
+   "small": "he places an unknown substance behind and cannot prove it resembles it",
+   "tag": "end of the third dialogue"
+  },
+  {
+   "at": "10.7",
+   "type": "pills",
+   "kicker": "The best way in",
+   "h2": "Hylas asks the questions of a sensible reader",
+   "pills": [
+    "the <i>Dialogues</i>"
+   ]
+  },
+  {
+   "at": "11.1",
+   "type": "timeline",
+   "kicker": "A man of projects",
+   "points": [
+    {
+     "y": "Bermuda",
+     "t": "a college"
+    },
+    {
+     "y": "1729",
+     "t": "Rhode Island"
+    },
+    {
+     "y": "1731",
+     "t": "returns"
+    }
+   ],
+   "small": "he waited for the funds promised by Parliament, which never came"
+  },
+  {
+   "at": "11.4",
+   "type": "quote",
+   "src": "Berkeley · poem on the arts and learning in America",
+   "text": "Westward the course of empire takes its way.",
+   "tag": "it gave its name to the California city of Berkeley"
+  },
+  {
+   "at": "11.5",
+   "type": "big",
+   "kicker": "<i>The Analyst</i> · 1734",
+   "h": "“The ghosts of<br>departed quantities”",
+   "small": "Newton’s infinitesimals: no less obscure than the mysteries of faith"
+  },
+  {
+   "at": "11.6",
+   "type": "pills",
+   "kicker": "Bishop of Cloyne by then",
+   "pills": [
+    "tar-water",
+    "a universal remedy"
+   ]
+  },
+  {
+   "at": "12.2",
+   "type": "sage",
+   "id": "hume",
+   "quote": "They admit of no answer and produce no conviction.",
+   "h2": "Berkeley, an involuntary skeptic",
+   "tag": "note to the <i>Enquiry</i>"
+  },
+  {
+   "at": "12.4",
+   "type": "sage",
+   "id": "kant",
+   "h2": "He called it “dogmatic idealism” and set himself apart from it",
+   "tag": "<i>Critique of Pure Reason</i>, 2nd edition"
+  },
+  {
+   "at": "12.5",
+   "type": "thesis",
+   "id": "mill",
+   "left": "matter",
+   "op": "=",
+   "right": "a permanent possibility of sensation",
+   "small": "hence the phenomenalism of the twentieth century"
+  },
+  {
+   "at": "12.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "He wanted to save",
+    "small": "common sense and the existence of God"
+   },
+   "b": {
+    "h": "He inspired",
+    "small": "those who wanted neither"
+   }
+  },
+  {
+   "at": "13.1",
+   "type": "checks",
+   "h2": "From realism, what Berkeley gets right",
+   "items": [
+    "against Locke: if we know ideas, hidden matter is idle",
+    "the abstract idea as a blurred image: an accurate critique"
+   ]
+  },
+  {
+   "at": "13.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "It does not touch Aristotle or Thomas",
+   "a": {
+    "h": "Phantasm",
+    "small": "the image: always particular"
+   },
+   "b": {
+    "h": "Concept",
+    "small": "what the thing is: without color or size"
+   }
+  },
+  {
+   "at": "13.8",
+   "type": "quote",
+   "src": "Thomas Aquinas · <i>Summa</i> I, q. 85, a. 1",
+   "text": "To abstract is not to lie: to consider one thing without another is not to assert that it exists without it.",
+   "tag": "Berkeley’s geometer uses a concept, not just a sign"
+  },
+  {
+   "at": "14.1",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "The central point: do we perceive ideas?",
+   "tag": "<i>Metaphysics</i> IV, 5: if only the sensed existed, nothing would exist without animate beings"
+  },
+  {
+   "at": "14.4",
+   "type": "quote",
+   "src": "Aristotle · <i>Metaphysics</i> IV, 5",
+   "text": "Sensation is not the sensation of itself: there is something other than it which is prior.",
+   "tag": "what moves is by nature prior to what is moved"
+  },
+  {
+   "at": "14.5",
+   "type": "chain",
+   "kicker": "The realist answer",
+   "nodes": [
+    {
+     "h": "something"
+    },
+    {
+     "h": "acts"
+    },
+    {
+     "h": "perceiving"
+    }
+   ],
+   "small": "to perceive is always to perceive something, which acts before it is perceived"
+  },
+  {
+   "at": "14.6",
+   "type": "steps",
+   "src": "Thomas · <i>Disputed Questions on Truth</i>, q. 1, a. 2",
+   "items": [
+    "our intellect",
+    "natural things",
+    "the divine intellect"
+   ],
+   "small": "things measure our intellect and are measured by the divine one"
+  },
+  {
+   "at": "14.8",
+   "type": "vs",
+   "kicker": "Things do depend on a Mind",
+   "no": {
+    "h": "Because it perceives them",
+    "d": "Berkeley"
+   },
+   "yes": {
+    "h": "Because it gives them being",
+    "d": "realism"
+   }
+  },
+  {
+   "at": "15.1",
+   "type": "big",
+   "kicker": "Causality remains",
+   "h": "God, the only agent;<br>nature, signs"
+  },
+  {
+   "at": "15.3",
+   "type": "quote",
+   "src": "Thomas · <i>Summa contra Gentiles</i> III, 69",
+   "text": "To take perfection away from creatures is to take perfection away from the power of God.",
+   "tag": "God gives things being and the dignity of being causes"
+  },
+  {
+   "at": "15.4",
+   "type": "thesis",
+   "left": "fire",
+   "op": "→",
+   "right": "really burns",
+   "small": "even though its power comes from God"
+  },
+  {
+   "at": "15.6",
+   "type": "compare",
+   "kicker": "Hold on to this synthesis",
+   "a": {
+    "h": "Locke",
+    "small": "the idea between the mind and things"
+   },
+   "b": {
+    "h": "Berkeley",
+    "small": "the most consistent of his heirs"
+   },
+   "arrow": "where it leads"
+  },
+  {
+   "at": "15.7",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Realism does not refute him…",
+   "no": {
+    "h": "by kicking a stone",
+    "d": "like Johnson"
+   },
+   "yes": {
+    "h": "by correcting the starting point",
+    "d": "the premise, not the conclusion"
+   }
+  },
+  {
+   "at": "15.8",
+   "type": "chips",
+   "kicker": "In the reading · the <i>Principles</i>",
+   "items": [
+    "§ 3",
+    "§ 8",
+    "§ 30"
+   ],
+   "small": "look for the premise you would accept and the one you would not"
+  }
+ ],
+ "fin": "Now, read Berkeley’s Principles looking for the premise you would accept and the one you would not."
+}

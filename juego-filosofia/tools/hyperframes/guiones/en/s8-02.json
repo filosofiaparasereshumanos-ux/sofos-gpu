@@ -1,0 +1,317 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "esc-nietzsche.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "academia/s8-02.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "e-6.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-platon.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "e-1.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-nietzsche.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "obras/caminante.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "academia/sem-8.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.5",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-heidegger.jpg",
+   "move": "r"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "sage",
+   "id": "nietzsche",
+   "h2": "professor of philology at Basel at twenty-four",
+   "tag": "a passionate reader of Schopenhauer, later his critic"
+  },
+  {
+   "at": "1.3",
+   "type": "pills",
+   "strike": [
+    "treatises"
+   ],
+   "h2": "he writes in",
+   "pills": [
+    "aphorisms",
+    "poems",
+    "parables"
+   ]
+  },
+  {
+   "at": "1.4",
+   "type": "timeline",
+   "points": [
+    {
+     "y": "1844",
+     "t": "born"
+    },
+    {
+     "y": "1882",
+     "t": "The Gay Science"
+    },
+    {
+     "y": "1889",
+     "t": "collapse in Turin"
+    },
+    {
+     "y": "1900",
+     "t": "dies"
+    }
+   ],
+   "small": "among the most read and most misquoted works"
+  },
+  {
+   "at": "2.1",
+   "type": "big",
+   "kicker": "<i>The Gay Science</i> · 1882",
+   "h": "A madman with a lantern in broad daylight",
+   "small": "he walks into the marketplace crying that he is looking for God"
+  },
+  {
+   "at": "2.2",
+   "type": "quote",
+   "src": "the madman, before those who do not believe",
+   "text": "God is dead, and we have killed him."
+  },
+  {
+   "at": "2.4",
+   "type": "vs",
+   "no": {
+    "h": "An argument",
+    "d": "against the existence of God"
+   },
+   "yes": {
+    "h": "A cultural diagnosis",
+    "d": "Europe no longer lives from its faith… and has not realized it"
+   }
+  },
+  {
+   "at": "3.1",
+   "type": "term",
+   "term": "Nihilism",
+   "def": "if the ultimate foundation collapses, the highest values lose their value: morality, truth and meaning are left in midair"
+  },
+  {
+   "at": "3.3",
+   "type": "big",
+   "kicker": "He does not celebrate it lightly",
+   "h": "The greatest and most dangerous event of the age",
+   "small": "passing through it without falling into despair"
+  },
+  {
+   "at": "4.1",
+   "type": "compare",
+   "kicker": "The root of the problem: Plato",
+   "a": {
+    "h": "TRUE WORLD",
+    "small": "the Ideas"
+   },
+   "b": {
+    "h": "APPARENT WORLD",
+    "small": "the earthly, the body, becoming"
+   },
+   "arrow": "looks down on"
+  },
+  {
+   "at": "4.3",
+   "type": "quote",
+   "src": "Nietzsche · <i>Beyond Good and Evil</i>",
+   "text": "Christianity is Platonism for the people."
+  },
+  {
+   "at": "4.4",
+   "type": "thesis",
+   "left": "metaphysics",
+   "right": "world × 2",
+   "small": "a doubling of the world, born of a weariness with life"
+  },
+  {
+   "at": "5.1",
+   "type": "list",
+   "kicker": "<i>Twilight of the Idols</i> · the true world…",
+   "items": [
+    "attainable by the wise",
+    "promised to the pious",
+    "merely thought",
+    "unknown",
+    "superfluous",
+    "abolished"
+   ]
+  },
+  {
+   "at": "5.2",
+   "type": "pills",
+   "strike": [
+    "true world",
+    "apparent world"
+   ],
+   "h2": "only <em>this</em> world remains",
+   "pills": [
+    "with no outside tribunal to judge it"
+   ]
+  },
+  {
+   "at": "6.1",
+   "type": "vs",
+   "kicker": "What remains? The will to power",
+   "no": {
+    "h": "Dominating others"
+   },
+   "yes": {
+    "h": "Growing and surpassing itself",
+    "d": "the drive of all life to give form and to interpret"
+   }
+  },
+  {
+   "at": "6.4",
+   "type": "chain",
+   "kicker": "Careful with one source",
+   "nodes": [
+    {
+     "h": "posthumous notes"
+    },
+    {
+     "h": "Elisabeth",
+     "small": "his sister"
+    },
+    {
+     "h": "<i>The Will to Power</i>",
+     "small": "not published by Nietzsche"
+    }
+   ],
+   "small": "scholars debate how far it represents his thought"
+  },
+  {
+   "at": "6.5",
+   "type": "chips",
+   "kicker": "Solid ground: the published works",
+   "items": [
+    "<i>Thus Spoke Zarathustra</i>",
+    "<i>Beyond Good and Evil</i>"
+   ]
+  },
+  {
+   "at": "7.1",
+   "type": "mega",
+   "kicker": "The other great idea",
+   "word": "eternal return",
+   "h2": "this life, once more and countless times more, with nothing new",
+   "small": "the demon of <i>The Gay Science</i>"
+  },
+  {
+   "at": "7.3",
+   "type": "vs",
+   "kicker": "What would you answer?",
+   "no": {
+    "h": "Curse him",
+    "d": "throw yourself down"
+   },
+   "yes": {
+    "h": "“I have never heard anything more divine”"
+   }
+  },
+  {
+   "at": "7.4",
+   "type": "term",
+   "kicker": "The heaviest weight",
+   "term": "amor fati",
+   "def": "love of fate: loving your life just as it is"
+  },
+  {
+   "at": "8.1",
+   "type": "checks",
+   "h2": "And the realist? The diagnosis is right:",
+   "items": [
+    "a culture that stops believing does not know what it lives for",
+    "a morality without foundation collapses"
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "big",
+   "kicker": "He is also right",
+   "h": "No contempt for the body and the earth",
+   "small": "but realism disputes his reading of history"
+  },
+  {
+   "at": "8.5",
+   "type": "duo",
+   "a": "aristoteles",
+   "b": "tomas",
+   "small": "their metaphysics does not double the world:",
+   "big": "it seeks the being of this world"
+  },
+  {
+   "at": "8.7",
+   "type": "compare",
+   "kicker": "Christianity is not Platonism for the people",
+   "a": {
+    "h": "GOD CREATES",
+    "small": "matter"
+   },
+   "b": {
+    "h": "BECOMES INCARNATE",
+    "small": "in it"
+   }
+  },
+  {
+   "at": "8.8",
+   "type": "thesis",
+   "left": "truth",
+   "right": "conformity",
+   "small": "of the mind with what is, not will to power",
+   "tag": "if everything is interpretation, so is Nietzsche’s own thesis"
+  },
+  {
+   "at": "9.1",
+   "type": "sage",
+   "id": "heidegger",
+   "h2": "Nietzsche: the last metaphysician or the end of metaphysics?",
+   "tag": "an open debate"
+  },
+  {
+   "at": "9.3",
+   "type": "words",
+   "kicker": "Asking what being is, no longer innocently",
+   "items": [
+    "who is asking?",
+    "and why?"
+   ]
+  }
+ ]
+}

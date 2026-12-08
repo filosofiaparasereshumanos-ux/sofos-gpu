@@ -1,0 +1,260 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s1-03.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "e-14.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "obras/tutankamon.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-ptahhotep.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "e-14.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.3",
+   "img": "esc-heraclito.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "obras/nefertiti.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-platon.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.3",
+   "img": "esc-ptahhotep.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "pills",
+   "kicker": "The Nile valley · three thousand years",
+   "h2": "a civilization that thought with enormous depth…",
+   "pills": [
+    "order",
+    "justice",
+    "life after death"
+   ]
+  },
+  {
+   "at": "1.2",
+   "type": "words",
+   "kicker": "Its central concept",
+   "big": "Maat",
+   "items": [
+    "truth",
+    "justice",
+    "balance",
+    "order of the cosmos"
+   ]
+  },
+  {
+   "at": "2.2",
+   "type": "big",
+   "kicker": "She was depicted as a goddess",
+   "h": "with an ostrich feather"
+  },
+  {
+   "at": "2.3",
+   "type": "vs",
+   "kicker": "The pharaoh must uphold Maat",
+   "no": {
+    "h": "Isfet",
+    "d": "chaos"
+   },
+   "yes": {
+    "h": "Maat",
+    "d": "order"
+   }
+  },
+  {
+   "at": "2.4",
+   "type": "checks",
+   "h2": "Each person must live according to Maat",
+   "items": [
+    "tell the truth",
+    "not oppress others",
+    "share with the hungry"
+   ]
+  },
+  {
+   "at": "2.5",
+   "type": "thesis",
+   "left": "natural order",
+   "op": "=",
+   "right": "moral order",
+   "small": "the same principle sustains the course of the sun and just conduct"
+  },
+  {
+   "at": "2.6",
+   "type": "chain",
+   "kicker": "That unity will reappear",
+   "nodes": [
+    {
+     "h": "Maat",
+     "small": "Egypt"
+    },
+    {
+     "h": "the Stoics"
+    },
+    {
+     "h": "natural law",
+     "small": "scholasticism"
+    }
+   ]
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "The Book of the Dead",
+   "h": "The heart, on the scale",
+   "small": "against the feather of Maat"
+  },
+  {
+   "at": "3.2",
+   "type": "checks",
+   "no": true,
+   "h2": "The negative confession",
+   "items": [
+    "I have done no injustice",
+    "I have not stolen",
+    "I have not killed",
+    "I have caused no tears",
+    "I have not taken milk from children"
+   ]
+  },
+  {
+   "at": "3.3",
+   "type": "big",
+   "h": "The worth of a life<br>is measured by its conduct"
+  },
+  {
+   "at": "4.1",
+   "type": "term",
+   "kicker": "Written wisdom",
+   "term": "sebayt",
+   "def": "“teaching” or “instruction”: a master or a father gives advice"
+  },
+  {
+   "at": "4.2",
+   "type": "sage",
+   "id": "ptahhotep",
+   "h2": "The <i>Instruction of Ptahhotep</i>",
+   "tag": "attributed to a vizier of the Old Kingdom · later manuscripts"
+  },
+  {
+   "at": "4.3",
+   "type": "quote",
+   "src": "Ptahhotep, to his son",
+   "text": "Do not be proud of your knowledge; consult the ignorant as well as the wise… no artist possesses perfection.",
+   "tag": "a lesson in intellectual humility"
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "The Memphite Theology",
+   "h": "The Shabaka Stone",
+   "small": "around the 8th c. BC · claims to copy an ancient original"
+  },
+  {
+   "at": "5.2",
+   "type": "chain",
+   "kicker": "Ptah creates the world",
+   "nodes": [
+    {
+     "h": "the heart",
+     "small": "conceives"
+    },
+    {
+     "h": "the tongue",
+     "small": "names"
+    },
+    {
+     "h": "things",
+     "small": "exist"
+    }
+   ]
+  },
+  {
+   "at": "5.3",
+   "type": "duo",
+   "a": "heraclito",
+   "b": "juan",
+   "small": "creating through the word",
+   "big": "the logos"
+  },
+  {
+   "at": "6.1",
+   "type": "mega",
+   "kicker": "Dialogue of a Man Weary of Life with His…",
+   "word": "ba",
+   "h2": "his soul",
+   "small": "an inner debate about suffering and death"
+  },
+  {
+   "at": "6.2",
+   "type": "compare",
+   "kicker": "Perhaps the first philosophical dialogue?",
+   "a": {
+    "h": "one voice"
+   },
+   "b": {
+    "h": "another voice"
+   },
+   "arrow": "they reason",
+   "small": "is life worth living?"
+  },
+  {
+   "at": "7.1",
+   "type": "chips",
+   "kicker": "Did they travel to Egypt?",
+   "items": [
+    "Thales",
+    "Pythagoras",
+    "Plato"
+   ],
+   "small": "according to Herodotus and Diogenes Laertius"
+  },
+  {
+   "at": "7.2",
+   "type": "vs",
+   "no": {
+    "h": "Every journey",
+    "d": "we cannot verify it"
+   },
+   "yes": {
+    "h": "Admiration",
+    "d": "Greece looked to Egypt with admiration"
+   }
+  },
+  {
+   "at": "7.3",
+   "type": "sage",
+   "id": "ptahhotep",
+   "h2": "The world of Africa awaits you",
+   "tag": "in the game · with other sages of the continent"
+  }
+ ]
+}

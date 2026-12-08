@@ -1,0 +1,346 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s4-07.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.2",
+   "img": "esc-anselmo.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.4",
+   "img": "academia/sem-4.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.3",
+   "img": "esc-agustin.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "e-35.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.4",
+   "img": "e-37.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "6.1",
+   "img": "e-28.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-anselmo.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.3",
+   "img": "esc-descartes.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.4",
+   "img": "esc-kant.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.5",
+   "img": "e-7.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-tomas.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.8",
+   "img": "e-22.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "Around the year one thousand",
+   "h": "Europe regains its strength",
+   "small": "in monasteries and cathedral schools the study of dialectic revives"
+  },
+  {
+   "at": "1.2",
+   "type": "sage",
+   "id": "anselmo",
+   "h2": "born in Aosta, in northern Italy"
+  },
+  {
+   "at": "1.3",
+   "type": "timeline",
+   "kicker": "From Aosta to Canterbury",
+   "points": [
+    {
+     "y": "1033",
+     "t": "born in Aosta"
+    },
+    {
+     "y": "Bec",
+     "t": "prior and abbot"
+    },
+    {
+     "y": "1093",
+     "t": "archbishop of Canterbury"
+    },
+    {
+     "y": "1109",
+     "t": "dies"
+    }
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "vs",
+   "kicker": "<i>Monologion</i> · Anselm inaugurates a style",
+   "no": {
+    "h": "The authority of Scripture",
+    "d": "he does not rely on it"
+   },
+   "yes": {
+    "h": "By reasons alone",
+    "d": "but from within faith"
+   }
+  },
+  {
+   "at": "2.4",
+   "type": "mega",
+   "kicker": "The title he first had in mind",
+   "word": "Fides quaerens intellectum",
+   "h2": "faith seeking understanding"
+  },
+  {
+   "at": "2.5",
+   "type": "quote",
+   "src": "Anselm",
+   "text": "I do not seek to understand in order to believe, but I believe in order to understand; for I also believe this: that unless I believed, I would not understand."
+  },
+  {
+   "at": "3.1",
+   "type": "chain",
+   "kicker": "Faith does not replace reason",
+   "nodes": [
+    {
+     "h": "Faith",
+     "small": "whoever loves what he believes…"
+    },
+    {
+     "h": "Reason",
+     "small": "…wants to understand it"
+    }
+   ],
+   "arrows": [
+    "→ sets it in motion →"
+   ],
+   "small": "reason shows the coherence, and even the necessity, of what is believed"
+  },
+  {
+   "at": "3.3",
+   "type": "duo",
+   "a": "agustin",
+   "b": "anselmo",
+   "small": "nothing that does not agree with Augustine",
+   "big": "reason within faith"
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "<i>Proslogion</i> · c. 1077",
+   "h": "A single argument that suffices by itself",
+   "small": "he found it just when he was despairing of ever finding it"
+  },
+  {
+   "at": "4.3",
+   "type": "quote",
+   "src": "The Psalm",
+   "text": "The fool has said in his heart, there is no God."
+  },
+  {
+   "at": "4.4",
+   "type": "term",
+   "kicker": "Even the fool understands…",
+   "term": "Something than which nothing greater can be thought",
+   "def": "What he understands is in his understanding, even if he does not believe it exists in reality."
+  },
+  {
+   "at": "5.1",
+   "type": "chain",
+   "kicker": "Suppose it is in the understanding alone…",
+   "nodes": [
+    {
+     "h": "Only thought",
+     "small": "in the understanding"
+    },
+    {
+     "h": "Thought and real",
+     "small": "which is greater"
+    }
+   ],
+   "arrows": [
+    "→ could be thought →"
+   ]
+  },
+  {
+   "at": "5.3",
+   "type": "checks",
+   "h2": "A contradiction. Therefore it exists beyond doubt…",
+   "items": [
+    "in the understanding",
+    "in reality",
+    "it cannot even be thought not to exist"
+   ]
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "The first objection",
+   "h": "Gaunilo, a monk of Marmoutier",
+   "small": "a short text on behalf of the fool"
+  },
+  {
+   "at": "6.3",
+   "type": "mega",
+   "kicker": "Imagine an island in the ocean…",
+   "word": "the lost island",
+   "h2": "richer and more delightful than all other lands",
+   "small": "does it exist because it is the most excellent? No one would believe it"
+  },
+  {
+   "at": "6.5",
+   "type": "list",
+   "kicker": "Gaunilo’s objections",
+   "items": [
+    "the same pattern would prove anything at all",
+    "do we truly understand what the formula says?"
+   ]
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "Intellectual honesty",
+   "h": "Objection and reply, copied together with the <i>Proslogion</i>"
+  },
+  {
+   "at": "7.2",
+   "type": "vs",
+   "kicker": "Anselm’s reply",
+   "no": {
+    "h": "The most excellent island",
+    "d": "always a limited thing"
+   },
+   "yes": {
+    "h": "The greatest thinkable",
+    "d": "the only thing to which the argument applies"
+   }
+  },
+  {
+   "at": "8.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "He rejects it: not everyone understands God in this way",
+   "tag": "nor would it follow that he exists: we do not know his essence"
+  },
+  {
+   "at": "8.3",
+   "type": "duo",
+   "a": "descartes",
+   "b": "leibniz",
+   "big": "reformulate it"
+  },
+  {
+   "at": "8.4",
+   "type": "sage",
+   "id": "kant",
+   "h2": "He calls it the “ontological argument”",
+   "tag": "existence is not a real predicate: it adds nothing to the concept"
+  },
+  {
+   "at": "8.5",
+   "type": "big",
+   "kicker": "20th century · Alvin Plantinga",
+   "h": "Restated with modal logic",
+   "small": "few nine-hundred-year-old arguments are still so alive"
+  },
+  {
+   "at": "9.1",
+   "type": "pills",
+   "kicker": "What would Thomas Aquinas say?",
+   "h2": "He would admire the idea of God as the greatest that can be thought",
+   "pills": [
+    "the goal at which all the proofs aim"
+   ]
+  },
+  {
+   "at": "9.3",
+   "type": "vs",
+   "soft": true,
+   "kicker": "<i>Summa Theologiae</i> · “God exists” is self-evident…",
+   "no": {
+    "h": "To us",
+    "d": "we do not know the divine essence"
+   },
+   "yes": {
+    "h": "In itself",
+    "d": "in God, essence and being are the same"
+   }
+  },
+  {
+   "at": "9.6",
+   "type": "chain",
+   "kicker": "Analyzing a concept is not enough",
+   "nodes": [
+    {
+     "h": "Concept",
+     "small": "the greatest thinkable"
+    },
+    {
+     "h": "Understanding",
+     "small": "this does follow"
+    },
+    {
+     "h": "Reality?",
+     "small": "what the fool denies"
+    }
+   ],
+   "arrows": [
+    "→",
+    "✕"
+   ]
+  },
+  {
+   "at": "9.8",
+   "type": "chips",
+   "kicker": "For realism, from the things we see",
+   "items": [
+    "motion",
+    "causes",
+    "contingency"
+   ],
+   "small": "knowledge begins with the senses · the road of the five ways"
+  }
+ ]
+}

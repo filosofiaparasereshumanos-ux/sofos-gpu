@@ -1,0 +1,820 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.4",
+   "img": "academia/sem-5.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "academia/s5-01.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.4",
+   "img": "e-25.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "e-38.jpg",
+   "move": "up"
+  },
+  {
+   "at": "4.1",
+   "img": "e-35.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.8",
+   "img": "e-16.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-avicena.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.3",
+   "img": "esc-averroes.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "e-37.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.5",
+   "img": "e-22.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.1",
+   "img": "e-23.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.4",
+   "img": "e-39.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.1",
+   "img": "e-26.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.5",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "11.1",
+   "img": "e-29.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.3",
+   "img": "e-3.jpg",
+   "move": "out"
+  },
+  {
+   "at": "12.1",
+   "img": "e-27.jpg",
+   "move": "up"
+  },
+  {
+   "at": "12.4",
+   "img": "esc-b-suma.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.1",
+   "img": "e-4.jpg",
+   "move": "r"
+  },
+  {
+   "at": "13.3",
+   "img": "esc-descartes.jpg",
+   "move": "l"
+  },
+  {
+   "at": "14.1",
+   "img": "obras/escuela-atenas.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "14.6",
+   "img": "esc-aristoteles.jpg",
+   "move": "out"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.6",
+   "img": "academia/sem-5.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "pills",
+   "kicker": "12th century · a renaissance",
+   "h2": "Before the thirteenth century",
+   "pills": [
+    "cities grow",
+    "cathedral and monastery schools",
+    "the ancient authors return"
+   ]
+  },
+  {
+   "at": "1.3",
+   "type": "chain",
+   "kicker": "A saying that became proverbial",
+   "nodes": [
+    {
+     "h": "Bernard",
+     "small": "Chartres, c. 1120"
+    },
+    {
+     "h": "his disciples",
+     "small": "his school"
+    },
+    {
+     "h": "John of Salisbury",
+     "small": "<i>Metalogicon</i>, 1159"
+    }
+   ],
+   "arrows": [
+    "teaches",
+    "train"
+   ]
+  },
+  {
+   "at": "1.5",
+   "type": "big",
+   "kicker": "Dwarfs on the shoulders of giants",
+   "h": "Their greatness<br>lifts us up",
+   "small": "humility before tradition and confidence that we can move forward"
+  },
+  {
+   "at": "2.1",
+   "type": "chips",
+   "kicker": "Paris · several schools",
+   "items": [
+    "cathedral of Notre-Dame",
+    "hill of Sainte-Geneviève",
+    "abbey of Saint-Victor"
+   ],
+   "hl": [
+    1
+   ],
+   "small": "Peter Abelard taught at Sainte-Geneviève"
+  },
+  {
+   "at": "2.2",
+   "type": "vs",
+   "no": {
+    "h": "A decree",
+    "d": "no one founded the University of Paris"
+   },
+   "yes": {
+    "h": "A guild",
+    "d": "c. 1200, masters and students as a single body"
+   }
+  },
+  {
+   "at": "2.4",
+   "type": "big",
+   "kicker": "1200 · the privilege of Philip Augustus",
+   "h": "Only church<br>judges",
+   "small": "after a brawl in which the royal provost’s men killed students"
+  },
+  {
+   "at": "2.5",
+   "type": "term",
+   "kicker": "The corporation’s weapon",
+   "term": "cessatio",
+   "def": "the strike: suspension of lectures"
+  },
+  {
+   "at": "2.7",
+   "type": "timeline",
+   "kicker": "The great strike",
+   "points": [
+    {
+     "y": "1229",
+     "t": "carnival brawl"
+    },
+    {
+     "y": "1229–1231",
+     "t": "away from Paris"
+    },
+    {
+     "y": "1231",
+     "t": "Parens scientiarum"
+    }
+   ]
+  },
+  {
+   "at": "3.1",
+   "type": "list",
+   "kicker": "Statutes of Robert of Courçon · 1215",
+   "h2": "A long, tightly regulated path",
+   "items": [
+    "arts: not before age <b>twenty-one</b>",
+    "and with six years of study",
+    "theology: not before <b>thirty-five</b>"
+   ]
+  },
+  {
+   "at": "3.3",
+   "type": "steps",
+   "src": "The student’s path",
+   "items": [
+    "arts, at 14 or 15",
+    "bachelor, apprentice",
+    "<i>licentia docendi</i>",
+    "<i>inceptio</i>: master"
+   ]
+  },
+  {
+   "at": "3.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A double root",
+   "a": {
+    "h": "The license",
+    "small": "from the chancellor: church authority"
+   },
+   "b": {
+    "h": "Admission",
+    "small": "from colleagues: the inaugural lecture"
+   },
+   "small": "that double root explains many tensions of the age"
+  },
+  {
+   "at": "4.1",
+   "type": "words",
+   "kicker": "Peter the Chanter · <i>Verbum abbreviatum</i>",
+   "items": [
+    "lecturing",
+    "disputing",
+    "preaching"
+   ],
+   "small": "the three duties of the master of theology"
+  },
+  {
+   "at": "4.3",
+   "type": "steps",
+   "src": "A house of learning",
+   "items": [
+    "lecturing: the foundation",
+    "disputation: the walls",
+    "preaching: the roof"
+   ]
+  },
+  {
+   "at": "4.5",
+   "type": "chain",
+   "kicker": "Notice the order",
+   "nodes": [
+    {
+     "h": "read",
+     "small": "an authoritative text"
+    },
+    {
+     "h": "dispute",
+     "small": "its difficulties"
+    },
+    {
+     "h": "preach",
+     "small": "the truth for the sake of life"
+    }
+   ]
+  },
+  {
+   "at": "4.8",
+   "type": "checks",
+   "h2": "The medieval university did not separate…",
+   "items": [
+    "research from teaching",
+    "teaching from service"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "chips",
+   "kicker": "Since Boethius",
+   "items": [
+    "<i>Categories</i>",
+    "<i>On Interpretation</i>",
+    "Porphyry’s <i>Isagoge</i>"
+   ],
+   "small": "part of Aristotle’s logic"
+  },
+  {
+   "at": "5.3",
+   "type": "compare",
+   "a": {
+    "h": "logica vetus",
+    "small": "the old logic"
+   },
+   "b": {
+    "h": "logica nova",
+    "small": "<i>Analytics</i>, <i>Topics</i>, <i>Sophistical Refutations</i>"
+   },
+   "arrow": "12th century"
+  },
+  {
+   "at": "5.5",
+   "type": "pills",
+   "kicker": "Then came",
+   "h2": "the books on nature and the <i>Metaphysics</i>",
+   "pills": [
+    "<i>Physics</i>",
+    "<i>On the Heavens</i>",
+    "<i>On the Soul</i>",
+    "<i>Metaphysics</i>"
+   ]
+  },
+  {
+   "at": "5.7",
+   "type": "big",
+   "kicker": "First route · from the Greek",
+   "h": "James of Venice,<br>Robert Grosseteste",
+   "small": "the bishop of Lincoln translated the <i>Nicomachean Ethics</i> c. 1246"
+  },
+  {
+   "at": "5.8",
+   "type": "mega",
+   "kicker": "Second route · from the Arabic",
+   "word": "Toledo",
+   "h2": "reconquered in 1085",
+   "small": "Christians, Jews, and Muslims side by side"
+  },
+  {
+   "at": "6.1",
+   "type": "chain",
+   "kicker": "Avicenna’s <i>On the Soul</i>, four hands at work",
+   "nodes": [
+    {
+     "h": "Avendauth",
+     "small": "speaks each word in the vernacular"
+    },
+    {
+     "h": "Gundissalinus",
+     "small": "renders it into Latin"
+    }
+   ]
+  },
+  {
+   "at": "6.2",
+   "type": "big",
+   "kicker": "Gerard of Cremona · died in Toledo in 1187",
+   "h": "More than seventy works",
+   "small": "among them Ptolemy’s <i>Almagest</i>, which he had gone there to find"
+  },
+  {
+   "at": "6.3",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Michael Scot spreads Averroes",
+   "no": {
+    "h": "Very literal",
+    "d": "sometimes obscure"
+   },
+   "yes": {
+    "h": "Compare versions",
+    "d": "and ask for better ones"
+   }
+  },
+  {
+   "at": "6.5",
+   "type": "compare",
+   "kicker": "William of Moerbeke · Flemish Dominican",
+   "a": {
+    "h": "Secondhand",
+    "small": "versions from the Arabic"
+   },
+   "b": {
+    "h": "From the Greek",
+    "small": "revised and completed"
+   },
+   "arrow": "1260s and 1270s"
+  },
+  {
+   "at": "7.1",
+   "type": "checks",
+   "no": true,
+   "h2": "Why the new Aristotle caused unease",
+   "items": [
+    "an eternal world",
+    "a first mover that thinks itself",
+    "in Averroes: a single intellect for all"
+   ]
+  },
+  {
+   "at": "7.3",
+   "type": "duo",
+   "a": "aristoteles",
+   "b": "averroes",
+   "small": "and in Paris, pantheistic heresies:",
+   "big": "Amalric of Bène<br>and David of Dinant"
+  },
+  {
+   "at": "7.5",
+   "type": "big",
+   "kicker": "Synod of Paris · 1210",
+   "h": "The books on natural<br>philosophy banned",
+   "small": "but the ban was local"
+  },
+  {
+   "at": "7.7",
+   "type": "quote",
+   "src": "University of Toulouse · circular letter, 1229",
+   "text": "There they could hear the books on nature that were forbidden in Paris.",
+   "tag": "a newly founded university inviting students"
+  },
+  {
+   "at": "8.1",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "Gregory IX: subtler than a simple condemnation",
+   "tag": "1231 · examine and purge of error"
+  },
+  {
+   "at": "8.2",
+   "type": "quote",
+   "src": "Gregory IX · watchword to the commission of three masters",
+   "text": "That what is useful should not be spoiled by what is useless.",
+   "tag": "the commission never bore fruit, but the watchword marks a path"
+  },
+  {
+   "at": "8.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Paris",
+    "small": "the ban"
+   },
+   "b": {
+    "h": "Oxford",
+    "small": "Aristotle taught freely"
+   },
+   "small": "no ban was in force in Oxford"
+  },
+  {
+   "at": "8.5",
+   "type": "list",
+   "kicker": "Arts faculty · March 1255",
+   "h2": "The books that must be read",
+   "items": [
+    "the <i>Physics</i>",
+    "the <i>Metaphysics</i>",
+    "<i>On the Soul</i>",
+    "and nearly everything else"
+   ]
+  },
+  {
+   "at": "8.6",
+   "type": "timeline",
+   "kicker": "In forty-five years",
+   "points": [
+    {
+     "y": "1210",
+     "t": "suspect author"
+    },
+    {
+     "y": "1255",
+     "t": "required reading"
+    }
+   ]
+  },
+  {
+   "at": "9.1",
+   "type": "big",
+   "kicker": "The third force: the friars",
+   "h": "Preaching<br>required study",
+   "small": "Dominic de Guzmán, a Castilian canon, founds an order of preachers"
+  },
+  {
+   "at": "9.3",
+   "type": "mega",
+   "kicker": "Paris · 1217",
+   "word": "Saint-Jacques",
+   "small": "the convent of the first Dominicans"
+  },
+  {
+   "at": "9.4",
+   "type": "compare",
+   "a": {
+    "h": "Franciscans",
+    "small": "at first, wary of books"
+   },
+   "b": {
+    "h": "Chairs",
+    "small": "soon followed the same path"
+   },
+   "arrow": "Francis of Assisi"
+  },
+  {
+   "at": "9.6",
+   "type": "timeline",
+   "kicker": "Chairs for the friars",
+   "points": [
+    {
+     "y": "1229",
+     "t": "Roland of Cremona"
+    },
+    {
+     "y": "later",
+     "t": "John of Saint-Giles"
+    },
+    {
+     "y": "c. 1236",
+     "t": "Alexander of Hales"
+    }
+   ]
+  },
+  {
+   "at": "10.1",
+   "type": "checks",
+   "no": true,
+   "h2": "Uncomfortable competitors for the seculars",
+   "items": [
+    "they did not join the strikes",
+    "they obeyed their order",
+    "they attracted the best students"
+   ]
+  },
+  {
+   "at": "10.3",
+   "type": "big",
+   "kicker": "William of Saint-Amour · 1256",
+   "h": "The perils of the<br>last times",
+   "small": "the mendicants as false apostles; is it lawful to live on alms while teaching?"
+  },
+  {
+   "at": "10.5",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "<i>Against Those Who Attack the Worship of God</i>",
+   "tag": "just over thirty · Bonaventure defends evangelical poverty"
+  },
+  {
+   "at": "10.6",
+   "type": "chain",
+   "kicker": "No quiet cloister",
+   "nodes": [
+    {
+     "h": "Alexander IV",
+     "small": "condemns the book"
+    },
+    {
+     "h": "1257",
+     "small": "Thomas and Bonaventure, masters"
+    }
+   ]
+  },
+  {
+   "at": "11.1",
+   "type": "big",
+   "kicker": "The method, the most lasting legacy",
+   "h": "Authoritative texts<br>do not always agree"
+  },
+  {
+   "at": "11.3",
+   "type": "mega",
+   "kicker": "Peter Abelard · c. 1120",
+   "word": "Sic et non",
+   "h2": "“yes and no”",
+   "small": "some 150 questions with quotations that seemed opposed"
+  },
+  {
+   "at": "11.4",
+   "type": "list",
+   "kicker": "The rules of the prologue",
+   "h2": "Before declaring a contradiction, check…",
+   "items": [
+    "whether a word has different senses",
+    "whether the text is authentic or apocryphal",
+    "whether a copyist corrupted it",
+    "whether the author retracted it",
+    "whether he teaches or merely offers an opinion"
+   ]
+  },
+  {
+   "at": "11.5",
+   "type": "thesis",
+   "left": "discord",
+   "op": "→",
+   "right": "concord",
+   "small": "Gratian: <i>Concord of Discordant Canons</i>",
+   "tag": "the disputed question is the mature form of this effort"
+  },
+  {
+   "at": "12.1",
+   "type": "chain",
+   "kicker": "An ordinary disputation, a public event",
+   "nodes": [
+    {
+     "h": "master",
+     "small": "proposes the question"
+    },
+    {
+     "h": "respondens",
+     "small": "a bachelor answers"
+    },
+    {
+     "h": "opponentes",
+     "small": "raise objections"
+    }
+   ]
+  },
+  {
+   "at": "12.3",
+   "type": "term",
+   "kicker": "The master’s final word",
+   "term": "determinatio",
+   "def": "takes up the arguments, sets out his solution, and answers each objection"
+  },
+  {
+   "at": "12.5",
+   "type": "list",
+   "kicker": "The skeleton of an article of the Summa",
+   "items": [
+    "<b>utrum</b> · “whether”",
+    "<b>videtur quod</b> · “it seems that”",
+    "<b>sed contra</b> · “but on the contrary”",
+    "<b>respondeo dicendum quod</b>",
+    "replies to each objection"
+   ]
+  },
+  {
+   "at": "12.10",
+   "type": "big",
+   "kicker": "In the reading",
+   "h": "The first article<br>of the Summa",
+   "small": "a complete article"
+  },
+  {
+   "at": "13.1",
+   "type": "pills",
+   "kicker": "The method had its detractors",
+   "h2": "The humanists, from Petrarch to Erasmus",
+   "pills": [
+    "rough Latin",
+    "subtleties"
+   ]
+  },
+  {
+   "at": "13.3",
+   "type": "sage",
+   "id": "descartes",
+   "h2": "Start from scratch and distrust all authority",
+   "tag": "educated by Jesuits"
+  },
+  {
+   "at": "13.4",
+   "type": "vs",
+   "no": {
+    "h": "Angels on a pin",
+    "d": "appears in no known scholastic text"
+   },
+   "yes": {
+    "h": "A caricature",
+    "d": "seems a jibe by later polemicists"
+   }
+  },
+  {
+   "at": "13.5",
+   "type": "big",
+   "kicker": "A more serious criticism",
+   "h": "Virtuosity<br>in distinctions",
+   "small": "multiplying problems instead of solving them"
+  },
+  {
+   "at": "13.6",
+   "type": "chips",
+   "kicker": "20th-century historians",
+   "items": [
+    "Martin Grabmann",
+    "Marie-Dominique Chenu"
+   ],
+   "small": "the method’s vitality and rational rigor"
+  },
+  {
+   "at": "14.1",
+   "type": "big",
+   "kicker": "The assessment from realism",
+   "h": "An Aristotelian<br>foundation",
+   "small": "not a medieval one"
+  },
+  {
+   "at": "14.3",
+   "type": "quote",
+   "src": "Aristotle · <i>Metaphysics</i> III",
+   "text": "Those who want to get clear of a problem would do well first to go through the difficulties thoroughly."
+  },
+  {
+   "at": "14.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two words from the same root",
+   "a": {
+    "h": "aporía",
+    "small": "the impasse, the road with no way out"
+   },
+   "b": {
+    "h": "euporía",
+    "small": "the good passage"
+   },
+   "small": "the difficulty is like a knot: whoever does not know it cannot untie it"
+  },
+  {
+   "at": "14.6",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Without going through the difficulties",
+    "d": "walking without knowing where he is going"
+   },
+   "yes": {
+    "h": "Having gone through them",
+    "d": "knows whether he has found what he sought"
+   }
+  },
+  {
+   "at": "14.7",
+   "type": "thesis",
+   "left": "hear both parties",
+   "op": "→",
+   "right": "decide better",
+   "small": "like a judge",
+   "tag": "the disputed question is that, turned into an institution"
+  },
+  {
+   "at": "15.1",
+   "type": "quote",
+   "src": "Thomas Aquinas · commentary on <i>On the Heavens</i>",
+   "text": "The study of philosophy does not aim at knowing what people have thought, but at how the truth of things stands."
+  },
+  {
+   "at": "15.3",
+   "type": "compare",
+   "kicker": "The criterion for judging scholasticism",
+   "a": {
+    "h": "Authority",
+    "small": "a starting point: no one thinks alone"
+   },
+   "b": {
+    "h": "Understanding",
+    "small": "why something is true"
+   },
+   "arrow": "the master",
+   "small": "or the listener will go away empty"
+  },
+  {
+   "at": "15.5",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "The danger",
+    "d": "opinions upon opinions"
+   },
+   "yes": {
+    "h": "The glory",
+    "d": "listening to the opponent"
+   }
+  },
+  {
+   "at": "15.6",
+   "type": "words",
+   "kicker": "Because they believed that truth",
+   "items": [
+    "exists",
+    "is one",
+    "reason can draw near to it"
+   ],
+   "small": "that confidence is what public discussion most lacks today"
+  }
+ ],
+ "fin": "Now read Abelard, Thomas, and the bull of 1231 with your own eyes."
+}

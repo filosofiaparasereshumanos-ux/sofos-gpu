@@ -1,0 +1,227 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s1-05.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-confucio.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "e-12.jpg",
+   "move": "up"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-laozi.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-12.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-zhuangzi.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "academia/sem-1.jpg",
+   "move": "r"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "China · 6th–3rd c. BC",
+   "h": "The Hundred Schools",
+   "small": "in an age of wars between kingdoms"
+  },
+  {
+   "at": "1.2",
+   "type": "duo",
+   "a": "confucio",
+   "b": "laozi",
+   "small": "they marked East Asia",
+   "big": "Confucianism<br>and Daoism"
+  },
+  {
+   "at": "2.1",
+   "type": "sage",
+   "id": "confucio",
+   "h2": "“Master Kong”",
+   "tag": "his disciples collected his teachings in the <i>Analects</i>"
+  },
+  {
+   "at": "2.3",
+   "type": "compare",
+   "kicker": "His question",
+   "a": {
+    "h": "What is the cosmos?",
+    "small": "not so much…"
+   },
+   "b": {
+    "h": "How to live together?",
+    "small": "…but"
+   },
+   "small": "his answer turns on three ideas"
+  },
+  {
+   "at": "2.5",
+   "type": "term",
+   "kicker": "1 · humaneness",
+   "term": "ren",
+   "def": "humaneness or benevolence: treating others humanely"
+  },
+  {
+   "at": "2.6",
+   "type": "mega",
+   "kicker": "2 · the rites",
+   "word": "li",
+   "h2": "courtesy and respect",
+   "small": "the forms that give shape to relationships"
+  },
+  {
+   "at": "2.7",
+   "type": "vs",
+   "kicker": "3 · junzi, the noble or exemplary person",
+   "no": {
+    "h": "by birth"
+   },
+   "yes": {
+    "h": "by character"
+   }
+  },
+  {
+   "at": "3.1",
+   "type": "quote",
+   "src": "Confucius, to a disciple who asks for a single word",
+   "text": "Shu, reciprocity: what you do not wish for yourself, do not do to others."
+  },
+  {
+   "at": "3.2",
+   "type": "big",
+   "h": "The golden rule",
+   "small": "one of its earliest formulations"
+  },
+  {
+   "at": "3.3",
+   "type": "checks",
+   "no": true,
+   "h2": "Study",
+   "items": [
+    "learning without thinking is useless",
+    "thinking without learning is dangerous"
+   ]
+  },
+  {
+   "at": "4.1",
+   "type": "sage",
+   "id": "laozi",
+   "h2": "“the old master” · the <i>Daodejing</i>",
+   "tag": "an almost legendary figure · a book composed over several centuries"
+  },
+  {
+   "at": "4.3",
+   "type": "quote",
+   "src": "<i>Daodejing</i> · opening",
+   "text": "The Dao that can be named is not the eternal Dao; the name that can be named is not the eternal name.",
+   "tag": "pure metaphysics"
+  },
+  {
+   "at": "5.1",
+   "type": "mega",
+   "kicker": "Dao · the way",
+   "word": "道",
+   "h2": "the ineffable principle",
+   "small": "from which everything arises and to which everything returns"
+  },
+  {
+   "at": "5.2",
+   "type": "big",
+   "kicker": "It does not act by forcing",
+   "h": "Like water",
+   "small": "the softest overcomes the hardest"
+  },
+  {
+   "at": "5.3",
+   "type": "term",
+   "term": "wu wei",
+   "def": "action without forcing, in harmony with the natural course of things"
+  },
+  {
+   "at": "5.4",
+   "type": "eq",
+   "kicker": "Opposites do not destroy each other: they generate each other",
+   "terms": [
+    {
+     "gr": "yin"
+    },
+    {
+     "gr": "yang"
+    }
+   ]
+  },
+  {
+   "at": "6.1",
+   "type": "sage",
+   "id": "zhuangzi",
+   "h2": "Daoism, carried into a brilliant irony",
+   "tag": "4th c. BC"
+  },
+  {
+   "at": "6.2",
+   "type": "big",
+   "kicker": "Zhuangzi’s dream",
+   "h": "A butterfly,<br>fluttering about happily"
+  },
+  {
+   "at": "6.3",
+   "type": "compare",
+   "kicker": "On waking, he did not know if he was…",
+   "a": {
+    "h": "Zhuangzi",
+    "small": "who dreamed of being a butterfly"
+   },
+   "b": {
+    "h": "a butterfly",
+    "small": "dreaming of being Zhuangzi"
+   },
+   "arrow": "or…?"
+  },
+  {
+   "at": "6.4",
+   "type": "duo",
+   "a": "zhuangzi",
+   "b": "descartes",
+   "small": "reality and appearance",
+   "big": "centuries before"
+  },
+  {
+   "at": "7.1",
+   "type": "list",
+   "kicker": "A difference in emphasis",
+   "items": [
+    "<b>Confucius</b>: the human order, through virtue and the rites",
+    "<b>Laozi</b>: the ineffable ground of everything"
+   ]
+  },
+  {
+   "at": "7.2",
+   "type": "chips",
+   "kicker": "Two faces of the philosophical question",
+   "items": [
+    "Ethics",
+    "Metaphysics"
+   ],
+   "small": "in the game’s world of China, these masters are waiting for you"
+  }
+ ]
+}

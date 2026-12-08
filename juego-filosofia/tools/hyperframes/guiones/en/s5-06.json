@@ -1,0 +1,281 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "esc-platon.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "1.4",
+   "img": "academia/s5-06.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-tomas.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "academia/sem-5.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "academia/s5-06.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "e-34.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-averroes.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.3",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "academia/s5-06.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.5",
+   "img": "esc-dante.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "sage",
+   "id": "platon",
+   "h2": "the soul is the true person",
+   "tag": "the body: almost an instrument or a prison"
+  },
+  {
+   "at": "1.3",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "the soul is the form of the body, its first act",
+   "tag": "how could it survive the body?"
+  },
+  {
+   "at": "1.4",
+   "type": "eq",
+   "kicker": "Thomas wants both · <i>Summa Theologiae</i> I, q. 75–89",
+   "terms": [
+    {
+     "gr": "unity",
+     "me": "Aristotelian, of the human being"
+    },
+    {
+     "gr": "immortality",
+     "me": "of the soul"
+    }
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "pills",
+   "kicker": "The human soul, principle of intellectual activity",
+   "pills": [
+    "incorporeal",
+    "subsistent"
+   ]
+  },
+  {
+   "at": "2.2",
+   "type": "big",
+   "kicker": "Thomas’s own example",
+   "h": "The sick person’s bitter tongue perceives nothing sweet",
+   "small": "a bodily organ would prevent the intellect from knowing all bodies"
+  },
+  {
+   "at": "2.3",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Acts by itself"
+    },
+    {
+     "h": "Subsists by itself"
+    },
+    {
+     "h": "Incorruptible",
+     "small": "it has no matter"
+    }
+   ],
+   "small": "the intellectual soul"
+  },
+  {
+   "at": "3.1",
+   "type": "checks",
+   "h2": "Yet that intellect is the <em>form of the body</em>",
+   "items": [
+    "the one who senses is the one who understands",
+    "each of us experiences that he himself understands",
+    "so it is the form of <em>this</em> man"
+   ]
+  },
+  {
+   "at": "3.4",
+   "type": "compare",
+   "kicker": "On the horizon, on the boundary",
+   "a": {
+    "h": "the corporeal"
+   },
+   "b": {
+    "h": "the incorporeal"
+   },
+   "arrow": "the soul",
+   "small": "it gives being to the body and yet exceeds it · <i>Summa contra Gentiles</i>"
+  },
+  {
+   "at": "4.1",
+   "type": "mega",
+   "kicker": "A thesis that caused a scandal",
+   "word": "one form",
+   "h2": "the intellective soul",
+   "small": "gives at once being, life, sensation, and understanding"
+  },
+  {
+   "at": "4.2",
+   "type": "list",
+   "kicker": "The reaction",
+   "items": [
+    "many masters, especially Franciscans: several forms",
+    "1277 · at Oxford, condemned by Archbishop Robert Kilwardby"
+   ]
+  },
+  {
+   "at": "4.4",
+   "type": "quote",
+   "src": "Thomas · commentary on the first letter to the Corinthians",
+   "text": "My soul is not I.",
+   "tag": "the separated soul is not the person"
+  },
+  {
+   "at": "5.1",
+   "type": "term",
+   "kicker": "Knowledge begins with the senses",
+   "term": "<i>phántasma</i>",
+   "def": "the sensory image: from it the intellect sets out to know the essence of material things"
+  },
+  {
+   "at": "5.3",
+   "type": "big",
+   "h": "Turning to images",
+   "small": "as long as we live in the body, even to think what we already know"
+  },
+  {
+   "at": "5.4",
+   "type": "quote",
+   "src": "Axiom of the schools, of Aristotelian origin",
+   "text": "Nothing is in the intellect that was not first in the senses."
+  },
+  {
+   "at": "6.1",
+   "type": "compare",
+   "kicker": "An active power is needed",
+   "a": {
+    "h": "POTENTIALLY",
+    "small": "sensory images"
+   },
+   "b": {
+    "h": "ACTUALLY",
+    "small": "the intelligible species"
+   },
+   "arrow": "agent intellect",
+   "small": "as light makes colors visible · the possible intellect receives it and understands"
+  },
+  {
+   "at": "6.4",
+   "type": "duo",
+   "a": "avicena",
+   "b": "averroes",
+   "small": "powers of each soul",
+   "big": "against"
+  },
+  {
+   "at": "7.1",
+   "type": "sage",
+   "id": "averroes",
+   "h2": "one possible intellect for all human beings",
+   "tag": "that is how Siger of Brabant read Aristotle"
+  },
+  {
+   "at": "7.3",
+   "type": "big",
+   "kicker": "1270 · <i>On the Unity of the Intellect against the Averroists</i>",
+   "h": "If the intellect were one and separate…",
+   "small": "it could not be said that <em>this</em> man understands"
+  },
+  {
+   "at": "7.4",
+   "type": "vs",
+   "kicker": "The final challenge",
+   "no": {
+    "h": "In corners",
+    "d": "before boys"
+   },
+   "yes": {
+    "h": "In writing",
+    "d": "against his treatise"
+   },
+   "soft": true
+  },
+  {
+   "at": "7.5",
+   "type": "mega",
+   "kicker": "That same December · Bishop Stephen Tempier",
+   "word": "13",
+   "h2": "propositions condemned",
+   "small": "among them, the unity of the intellect"
+  },
+  {
+   "at": "8.1",
+   "type": "pills",
+   "kicker": "A historiographical caveat",
+   "strike": [
+    "Latin Averroism"
+   ],
+   "h2": "a 19th-century label · Van Steenberghen preferred",
+   "pills": [
+    "radical Aristotelianism"
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "list",
+   "kicker": "Moreover",
+   "items": [
+    "no one defended a “double truth”: it was an accusation",
+    "Siger later modified his positions"
+   ]
+  },
+  {
+   "at": "8.5",
+   "type": "sage",
+   "id": "dante",
+   "h2": "places Siger in the heaven of the wise",
+   "tag": "<i>Paradiso</i>, canto X · introduced by Thomas himself"
+  }
+ ]
+}

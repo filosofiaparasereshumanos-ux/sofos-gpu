@@ -1,0 +1,353 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s5-09.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "academia/sem-5.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "e-29.jpg",
+   "move": "up"
+  },
+  {
+   "at": "4.1",
+   "img": "e-34.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "academia/s5-09.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.3",
+   "img": "esc-avicena.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "e-3.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "e-38.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.3",
+   "img": "esc-anselmo.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-tomas.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.5",
+   "img": "e-23.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.1",
+   "img": "e-34.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.2",
+   "img": "esc-ockham.jpg",
+   "move": "r"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "mega",
+   "kicker": "Duns, Scotland · around 1265 or 1266",
+   "word": "Scotus",
+   "h2": "John Duns Scotus"
+  },
+  {
+   "at": "1.2",
+   "type": "timeline",
+   "kicker": "A Franciscan between Oxford and Paris",
+   "points": [
+    {
+     "y": "1291",
+     "t": "ordained a priest"
+    },
+    {
+     "y": "Oxford · Paris",
+     "t": "teaches"
+    },
+    {
+     "y": "1303",
+     "t": "leaves Paris: sides with the pope against Philip the Fair"
+    },
+    {
+     "y": "1308",
+     "t": "dies in Cologne, in November"
+    }
+   ],
+   "small": "just over forty years old"
+  },
+  {
+   "at": "1.3",
+   "type": "chips",
+   "kicker": "The Subtle Doctor · his main works",
+   "items": [
+    "commentaries on the Sentences",
+    "questions on the <i>Metaphysics</i>",
+    "<i>Treatise on the First Principle</i>"
+   ],
+   "hl": [
+    0
+   ],
+   "small": "the most polished version of the commentary: the <i>Ordinatio</i>"
+  },
+  {
+   "at": "2.1",
+   "type": "big",
+   "kicker": "He writes after 1277",
+   "h": "Arguing with Henry of Ghent",
+   "small": "secular master in Paris"
+  },
+  {
+   "at": "2.2",
+   "type": "mega",
+   "kicker": "First great thesis",
+   "word": "univocity",
+   "h2": "of the concept of being"
+  },
+  {
+   "at": "2.3",
+   "type": "checks",
+   "no": true,
+   "h2": "Without a common core between God and creatures…",
+   "items": [
+    "we could not know God naturally from creatures",
+    "analogy alone would leave us no concept to reason with"
+   ]
+  },
+  {
+   "at": "3.1",
+   "type": "term",
+   "kicker": "His definition",
+   "term": "univocal",
+   "def": "a concept so much one that affirming and denying it of the same thing is a contradiction, and it can serve as the middle term of a syllogism"
+  },
+  {
+   "at": "3.3",
+   "type": "list",
+   "kicker": "The argument",
+   "items": [
+    "a philosopher is certain something is a <b>being</b>…",
+    "…and doubts: finite or infinite? created or uncreated?",
+    "so there is a concept of being common to both"
+   ]
+  },
+  {
+   "at": "4.1",
+   "type": "vs",
+   "kicker": "Beware of a misunderstanding",
+   "no": {
+    "h": "The same in reality",
+    "d": "God and creatures"
+   },
+   "yes": {
+    "h": "A common concept",
+    "d": "in reality: infinite being and finite being"
+   }
+  },
+  {
+   "at": "4.3",
+   "type": "mega",
+   "kicker": "The most perfect concept we can have of God",
+   "word": "infinite being"
+  },
+  {
+   "at": "4.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "An open debate",
+   "a": {
+    "h": "to blame",
+    "small": "for modern secularization, say some"
+   },
+   "b": {
+    "h": "a caricature",
+    "small": "for other Scotus scholars"
+   }
+  },
+  {
+   "at": "5.1",
+   "type": "pills",
+   "kicker": "Second thesis · individuation",
+   "strike": [
+    "matter",
+    "quantity"
+   ],
+   "h2": "do not explain why this individual is <em>this one</em>"
+  },
+  {
+   "at": "5.3",
+   "type": "sage",
+   "id": "avicena",
+   "h2": "the common nature has a unity of its own, less than numerical",
+   "tag": "for example, humanity · Scotus follows Avicenna"
+  },
+  {
+   "at": "5.4",
+   "type": "mega",
+   "kicker": "What contracts it to this individual",
+   "word": "haecceitas",
+   "h2": "from <i>haec</i>, “this” · the ultimate reality of the being",
+   "small": "a positive entity · in the <i>Ordinatio</i>, “individual entity”"
+  },
+  {
+   "at": "6.1",
+   "type": "chain",
+   "kicker": "Third thesis · the formal distinction",
+   "nodes": [
+    {
+     "h": "real",
+     "small": "between two things"
+    },
+    {
+     "h": "formal",
+     "small": "prior to any act of the intellect"
+    },
+    {
+     "h": "conceptual",
+     "small": "introduced by the mind"
+    }
+   ],
+   "arrows": [
+    "·",
+    "·"
+   ],
+   "small": "two formalities of one thing, distinct by nature, inseparable"
+  },
+  {
+   "at": "6.3",
+   "type": "chips",
+   "kicker": "He applies it to…",
+   "items": [
+    "common nature and haecceity",
+    "powers of the soul",
+    "divine attributes"
+   ]
+  },
+  {
+   "at": "7.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Fourth thesis · the primacy of the will",
+   "a": {
+    "h": "nature",
+    "small": "determined to act in one way"
+   },
+   "b": {
+    "h": "will",
+    "small": "determines itself: to will or not to will"
+   }
+  },
+  {
+   "at": "7.3",
+   "type": "vs",
+   "soft": true,
+   "kicker": "From Anselm: two affections of the will",
+   "no": {
+    "h": "The advantageous",
+    "d": "seeks one’s own good"
+   },
+   "yes": {
+    "h": "Justice",
+    "d": "loves the good for its own sake"
+   }
+  },
+  {
+   "at": "7.4",
+   "type": "big",
+   "kicker": "Freedom",
+   "h": "Tempering the first by the second",
+   "small": "and the world is contingent: it depends on God’s free will"
+  },
+  {
+   "at": "8.1",
+   "type": "checks",
+   "h2": "What a Thomist grants him",
+   "items": [
+    "without something common we could not reason about God",
+    "the value of the individual",
+    "freedom"
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "being is not a genus",
+   "tag": "the differences are also being · its unity is that of analogy"
+  },
+  {
+   "at": "8.5",
+   "type": "list",
+   "kicker": "A risk",
+   "items": [
+    "being abstracted from every mode: the poorest of ideas",
+    "being is no longer thought of as act",
+    "Gilson: a shift toward a metaphysics of essence"
+   ]
+  },
+  {
+   "at": "8.7",
+   "type": "vs",
+   "no": {
+    "h": "Formal distinction",
+    "d": "does not seem necessary"
+   },
+   "yes": {
+    "h": "Conceptual distinction",
+    "d": "with a foundation in things"
+   }
+  },
+  {
+   "at": "8.8",
+   "type": "big",
+   "kicker": "For the realist",
+   "h": "Free because the intellect knows the good",
+   "small": "the will is not separated from reason"
+  },
+  {
+   "at": "9.1",
+   "type": "steps",
+   "src": "A first principle, first in…",
+   "small": "then he shows that it is infinite",
+   "items": [
+    "efficient causality",
+    "finality",
+    "eminence"
+   ]
+  },
+  {
+   "at": "9.2",
+   "type": "sage",
+   "id": "ockham",
+   "h2": "reducing entities to a minimum",
+   "tag": "a Franciscan like Scotus · Scotus, beatified in 1993"
+  }
+ ]
+}

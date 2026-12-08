@@ -1,0 +1,791 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "esc-b-suma.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "e-39.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.1",
+   "img": "e-38.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "e-30.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.8",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "obras/jardin-delicias.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "academia/s5-07.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.4",
+   "img": "cos-sol.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.1",
+   "img": "e-23.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.6",
+   "img": "e-1.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.4",
+   "img": "esc-agustin.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "academia/sem-5.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.6",
+   "img": "e-2.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.1",
+   "img": "e-25.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.6",
+   "img": "esc-tomas.jpg",
+   "move": "out"
+  },
+  {
+   "at": "10.1",
+   "img": "e-29.jpg",
+   "move": "l"
+  },
+  {
+   "at": "10.7",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "11.5",
+   "img": "e-31.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.1",
+   "img": "e-37.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.5",
+   "img": "e-32.jpg",
+   "move": "up"
+  },
+  {
+   "at": "13.1",
+   "img": "e-8.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.5",
+   "img": "esc-hume.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.3",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.4",
+   "img": "obras/creacion-adan.jpg",
+   "move": "zoom"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "timeline",
+   "kicker": "The second part of the Summa",
+   "points": [
+    {
+     "y": "1269",
+     "t": "Paris"
+    },
+    {
+     "y": "1272",
+     "t": "writing completed"
+    }
+   ],
+   "small": "second term as master, amid Averroists and secular masters"
+  },
+  {
+   "at": "1.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "I-II",
+    "small": "general principles of human action"
+   },
+   "b": {
+    "h": "II-II",
+    "small": "the virtues, one by one"
+   },
+   "small": "together, more than three hundred questions"
+  },
+  {
+   "at": "1.5",
+   "type": "compare",
+   "kicker": "Its place in the plan of the work",
+   "a": {
+    "h": "First part",
+    "small": "all things come forth from God"
+   },
+   "b": {
+    "h": "Second part",
+    "small": "the rational creature returns to him"
+   },
+   "arrow": "movement"
+  },
+  {
+   "at": "1.7",
+   "type": "eq",
+   "kicker": "Marie-Dominique Chenu",
+   "terms": [
+    {
+     "gr": "exitus",
+     "me": "going out"
+    },
+    {
+     "gr": "reditus",
+     "me": "returning"
+    }
+   ],
+   "result": {
+    "gr": "morality",
+    "me": "is that return"
+   }
+  },
+  {
+   "at": "2.1",
+   "type": "big",
+   "kicker": "Prologue of the I-II · man, image of God",
+   "h": "Principle of<br>his own works",
+   "small": "free choice and mastery over his acts: ethics begins with freedom"
+  },
+  {
+   "at": "2.4",
+   "type": "vs",
+   "kicker": "First question · two kinds of actions",
+   "no": {
+    "h": "<i>actus hominis</i>",
+    "d": "absent-mindedly scratching, growing"
+   },
+   "yes": {
+    "h": "<i>actus humani</i>",
+    "d": "from deliberate will: only these are moral"
+   }
+  },
+  {
+   "at": "2.7",
+   "type": "thesis",
+   "left": "good",
+   "op": "=",
+   "right": "character of an end",
+   "small": "every human act is done for an end, because the object of the will is the good"
+  },
+  {
+   "at": "2.8",
+   "type": "list",
+   "kicker": "No infinite regress in ends",
+   "h2": "If there were no ultimate end…",
+   "items": [
+    "nothing would be desired",
+    "no action would be completed",
+    "desire would always remain empty"
+   ]
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "Article 7 · a precious distinction",
+   "h": "Do all have<br>the same ultimate end?"
+  },
+  {
+   "at": "3.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "They agree",
+    "small": "on the notion of end: happiness"
+   },
+   "b": {
+    "h": "They disagree",
+    "small": "on where they place it: wealth, pleasure, power"
+   }
+  },
+  {
+   "at": "3.5",
+   "type": "words",
+   "kicker": "He explains it with taste",
+   "big": "the sweet",
+   "items": [
+    "the sweetness of wine",
+    "the sweetness of honey"
+   ],
+   "small": "the best is what most pleases the healthiest palate"
+  },
+  {
+   "at": "3.8",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "The virtuous person is the rule and measure in moral matters",
+   "tag": "he does not invent the good: he perceives it without distortion"
+  },
+  {
+   "at": "4.1",
+   "type": "vs",
+   "kicker": "Second question · the review of goods",
+   "soft": true,
+   "no": {
+    "h": "Artificial riches",
+    "d": "money: it serves only for something else"
+   },
+   "yes": {
+    "h": "Natural riches",
+    "d": "like food"
+   }
+  },
+  {
+   "at": "4.3",
+   "type": "list",
+   "kicker": "None is enough",
+   "items": [
+    "honors: more in the one who honors",
+    "fame: fragile and often false",
+    "power: it can be used for evil",
+    "health: we share it with animals",
+    "pleasure: it accompanies, not constitutes",
+    "knowledge and virtue: participated"
+   ]
+  },
+  {
+   "at": "4.4",
+   "type": "big",
+   "kicker": "Article 8 · the universal good",
+   "h": "Only God can fill<br>the human will",
+   "small": "every creature has a participated goodness"
+  },
+  {
+   "at": "5.1",
+   "type": "compare",
+   "kicker": "Third question · the act it consists in",
+   "a": {
+    "h": "Intellect",
+    "small": "vision: the essential"
+   },
+   "b": {
+    "h": "Will",
+    "small": "joy, its complement"
+   },
+   "arrow": "follows"
+  },
+  {
+   "at": "5.3",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Dominicans",
+    "d": "happiness lies in vision"
+   },
+   "yes": {
+    "h": "Scotus",
+    "d": "happiness lies above all in love"
+   }
+  },
+  {
+   "at": "5.4",
+   "type": "chain",
+   "kicker": "A beautiful argument",
+   "nodes": [
+    {
+     "h": "effect"
+    },
+    {
+     "h": "desire",
+     "small": "what is the cause?"
+    },
+    {
+     "h": "cause"
+    }
+   ],
+   "arrows": [
+    "known",
+    "seeks"
+   ]
+  },
+  {
+   "at": "5.6",
+   "type": "term",
+   "kicker": "Where philosophy begins",
+   "term": "<i>thaumázein</i>",
+   "def": "wonder: whoever sees an eclipse does not rest until he knows why it happens"
+  },
+  {
+   "at": "5.8",
+   "type": "steps",
+   "src": "The desire of the intellect",
+   "items": [
+    "knows creatures",
+    "knows that God exists",
+    "sees the essence of the first cause"
+   ],
+   "small": "happiness is wonder fulfilled"
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "One of the great debates of Thomism",
+   "h": "Does nature demand<br>gratuitous grace?"
+  },
+  {
+   "at": "6.3",
+   "type": "term",
+   "kicker": "Cajetan · 16th century",
+   "term": "pure nature",
+   "def": "natural desire is merely an openness, with a proportionate natural end"
+  },
+  {
+   "at": "6.4",
+   "type": "big",
+   "kicker": "Henri de Lubac · <i>Surnaturel</i>, 1946",
+   "h": "That reading<br>betrayed Thomas",
+   "small": "it separated nature from grace too sharply · the debate remains open"
+  },
+  {
+   "at": "6.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Imperfect",
+    "small": "in this life, Aristotle’s"
+   },
+   "b": {
+    "h": "Perfect",
+    "small": "exceeds nature"
+   },
+   "small": "question 62: the theological virtues are needed"
+  },
+  {
+   "at": "7.1",
+   "type": "eq",
+   "kicker": "Let us turn to the virtues",
+   "terms": [
+    {
+     "gr": "ἕξις",
+     "tr": "héxis",
+     "me": "a stable quality"
+    },
+    {
+     "gr": "habitus",
+     "me": "hard to lose"
+    }
+   ],
+   "result": {
+    "gr": "virtue",
+    "me": "a good operative habit"
+   }
+  },
+  {
+   "at": "7.4",
+   "type": "sage",
+   "id": "agustin",
+   "h2": "A good quality of the mind, which no one uses badly, which God works in us without us",
+   "tag": "Thomas: the last clause holds only for infused virtues"
+  },
+  {
+   "at": "7.6",
+   "type": "mega",
+   "kicker": "The mean",
+   "word": "mesótēs",
+   "h2": "not mediocrity: the measure of reason",
+   "small": "the brave person, between rashness and cowardice"
+  },
+  {
+   "at": "8.1",
+   "type": "term",
+   "kicker": "Prudence, with Aristotle",
+   "term": "<i>recta ratio agibilium</i>",
+   "def": "right reason about what is to be done"
+  },
+  {
+   "at": "8.3",
+   "type": "mega",
+   "kicker": "Without it, blind inclinations",
+   "word": "auriga virtutum",
+   "h2": "the charioteer that holds the reins of the virtues"
+  },
+  {
+   "at": "8.4",
+   "type": "chain",
+   "kicker": "Question 65 · the virtues connected",
+   "nodes": [
+    {
+     "h": "just"
+    },
+    {
+     "h": "temperate"
+    },
+    {
+     "h": "prudent"
+    }
+   ],
+   "arrows": [
+    "requires",
+    "requires"
+   ],
+   "small": "prudence needs well-ordered appetites"
+  },
+  {
+   "at": "8.6",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Good temperament",
+    "d": "generous or brave, but without prudence"
+   },
+   "yes": {
+    "h": "Virtue",
+    "d": "a strong horse with a rider"
+   }
+  },
+  {
+   "at": "8.7",
+   "type": "thesis",
+   "left": "charity",
+   "op": "=",
+   "right": "form of the virtues",
+   "small": "in the supernatural order, it orders them to the ultimate end"
+  },
+  {
+   "at": "9.1",
+   "type": "big",
+   "kicker": "Questions 90 to 108",
+   "h": "The treatise on law",
+   "small": "one of the most influential texts in the history of law"
+  },
+  {
+   "at": "9.4",
+   "type": "quote",
+   "src": "Ulpian, Roman jurist · the objection",
+   "text": "What pleases the prince has the force of law.",
+   "tag": "Thomas does not simply reject it: he interprets it"
+  },
+  {
+   "at": "9.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Regulated by reason",
+    "small": "the prince’s will is law"
+   },
+   "b": {
+    "h": "Without reason",
+    "small": "iniquity rather than law"
+   },
+   "small": "a whole theory of power fits in that sentence"
+  },
+  {
+   "at": "9.9",
+   "type": "eq",
+   "terms": [
+    {
+     "gr": "ligare",
+     "me": "to bind"
+    }
+   ],
+   "result": {
+    "gr": "lex",
+    "me": "rule and measure of acts: the first rule is reason"
+   },
+   "kicker": "Not force in legal form: reason with authority"
+  },
+  {
+   "at": "10.1",
+   "type": "term",
+   "kicker": "Question 94, article 2",
+   "term": "self-evident",
+   "def": "the predicate is included in the notion of the subject"
+  },
+  {
+   "at": "10.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "To everyone",
+    "small": "the whole is greater than the part"
+   },
+   "b": {
+    "h": "To the wise",
+    "small": "angels do not occupy place"
+   }
+  },
+  {
+   "at": "10.5",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Being",
+    "small": "intellect · principle of non-contradiction"
+   },
+   "b": {
+    "h": "The good",
+    "small": "practical reason · first precept"
+   },
+   "small": "the good is what all things seek"
+  },
+  {
+   "at": "10.7",
+   "type": "big",
+   "kicker": "The order of natural inclinations",
+   "h": "Not a written code:<br>reason reading nature"
+  },
+  {
+   "at": "11.1",
+   "type": "checks",
+   "h2": "Article 4 · the same for everyone?",
+   "items": [
+    "common principles: the same in truth and in being known",
+    "particular conclusions: in most cases"
+   ]
+  },
+  {
+   "at": "11.5",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Returning the weapons",
+    "d": "to one who demands them to attack his country"
+   },
+   "yes": {
+    "h": "Returning what was entrusted",
+    "d": "the general rule"
+   }
+  },
+  {
+   "at": "11.7",
+   "type": "pills",
+   "kicker": "Knowledge can be darkened",
+   "pills": [
+    "passion",
+    "bad habit",
+    "a bad disposition"
+   ],
+   "h2": "Julius Caesar: among the Germans theft was not considered unjust"
+  },
+  {
+   "at": "11.9",
+   "type": "vs",
+   "kicker": "A modern objection, answered in advance",
+   "no": {
+    "h": "There is no natural law",
+    "d": "because customs vary"
+   },
+   "yes": {
+    "h": "Reason can be corrupted",
+    "d": "and must be educated"
+   }
+  },
+  {
+   "at": "12.1",
+   "type": "big",
+   "kicker": "Question 96, article 2",
+   "h": "Human law does not prohibit<br>every vice",
+   "small": "it is given to a multitude not perfect in virtue"
+  },
+  {
+   "at": "12.3",
+   "type": "checks",
+   "h2": "Only the most serious",
+   "items": [
+    "those that harm others",
+    "without whose prohibition society cannot survive",
+    "murder, theft"
+   ]
+  },
+  {
+   "at": "12.4",
+   "type": "compare",
+   "a": {
+    "h": "Perfect virtue all at once",
+    "small": "demanded by law"
+   },
+   "b": {
+    "h": "Worse evils",
+    "small": "unable to fulfill it"
+   },
+   "arrow": "the imperfect",
+   "small": "like new wine bursting old wineskins"
+  },
+  {
+   "at": "12.5",
+   "type": "term",
+   "kicker": "The complement of this realism",
+   "term": "epieikeia",
+   "def": "equity: following the legislator’s intention when the letter would defeat its purpose"
+  },
+  {
+   "at": "13.1",
+   "type": "chips",
+   "kicker": "16th century · the School of Salamanca",
+   "items": [
+    "Francisco de Vitoria",
+    "indigenous peoples of the Americas",
+    "law of nations"
+   ],
+   "hl": [
+    0
+   ]
+  },
+  {
+   "at": "13.3",
+   "type": "mega",
+   "kicker": "Hugo Grotius, 1625",
+   "word": "etiamsi daremus",
+   "h2": "even if we were to grant that God does not exist",
+   "small": "a natural law without theological foundation"
+  },
+  {
+   "at": "13.5",
+   "type": "sage",
+   "id": "hume",
+   "h2": "One cannot deduce ought from is",
+   "tag": "and positivism separated law from morality"
+  },
+  {
+   "at": "13.6",
+   "type": "quote",
+   "src": "Gustav Radbruch · 1946, after Nazism",
+   "text": "Extreme injustice is not law.",
+   "tag": "without naming it, Thomas’s old thesis"
+  },
+  {
+   "at": "14.1",
+   "type": "big",
+   "kicker": "Let us evaluate",
+   "h": "Here Thomas is<br>realism itself",
+   "small": "to see what is true in him and defend it from his critics"
+  },
+  {
+   "at": "14.3",
+   "type": "quote",
+   "src": "Aristotle · opening of the <i>Nicomachean Ethics</i>",
+   "text": "The good is that at which all things aim."
+  },
+  {
+   "at": "14.4",
+   "type": "vs",
+   "kicker": "Against Hume",
+   "no": {
+    "h": "A neutral fact",
+    "d": "from which ought would be deduced"
+   },
+   "yes": {
+    "h": "Nature",
+    "d": "a principle of movement toward an end grasped as good"
+   }
+  },
+  {
+   "at": "14.5",
+   "type": "compare",
+   "kicker": "<i>Ethics</i>, book five",
+   "sym": true,
+   "a": {
+    "h": "Naturally just",
+    "small": "“has the same force everywhere”"
+   },
+   "b": {
+    "h": "Legally just",
+    "small": "what is enacted"
+   }
+  },
+  {
+   "at": "14.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Not from outside",
+    "small": "an imposition"
+   },
+   "b": {
+    "h": "From within",
+    "small": "a light that makes us provident"
+   },
+   "small": "natural law, a participation in divine reason"
+  },
+  {
+   "at": "15.1",
+   "type": "big",
+   "kicker": "Honest about the limits",
+   "h": "He sometimes misapplied<br>his own principles",
+   "small": "he accepted slavery as an addition of the law of nations, though he denied it was natural"
+  },
+  {
+   "at": "15.3",
+   "type": "vs",
+   "no": {
+    "h": "A closed catalog",
+    "d": "fixed once and for all"
+   },
+   "yes": {
+    "h": "A living reason",
+    "d": "that progresses in its conclusions"
+   }
+  },
+  {
+   "at": "15.4",
+   "type": "thesis",
+   "left": "faith",
+   "op": "+",
+   "right": "reason",
+   "small": "one author, God: they cannot contradict each other",
+   "tag": "if they clash, there is an error in the reasoning"
+  },
+  {
+   "at": "15.7",
+   "type": "chain",
+   "kicker": "This confidence does not humiliate reason",
+   "nodes": [
+    {
+     "h": "not falling silent"
+    },
+    {
+     "h": "thinking"
+    },
+    {
+     "h": "all the way through"
+    }
+   ]
+  }
+ ],
+ "fin": "Now, read Thomas: the treatise on law and the relation between faith and reason, in his own words."
+}

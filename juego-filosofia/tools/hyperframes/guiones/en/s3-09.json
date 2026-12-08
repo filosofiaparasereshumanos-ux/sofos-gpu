@@ -1,0 +1,326 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s3-09.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "1.6",
+   "img": "esc-parmenides.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "e-34.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "academia/sem-3.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.5",
+   "img": "esc-agustin.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "e-30.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.3",
+   "img": "esc-platon.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "e-26.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.3",
+   "img": "obras/david.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.5",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.7",
+   "img": "esc-agustin.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.1",
+   "img": "e-26.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.4",
+   "img": "e-3.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "mega",
+   "word": "νοῦς",
+   "h2": "Nous · the Intellect",
+   "small": "second hypostasis: already multiple, but perfectly unified"
+  },
+  {
+   "at": "1.3",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "thought thinking itself",
+   "tag": "like the unmoved mover of last semester"
+  },
+  {
+   "at": "1.4",
+   "type": "thesis",
+   "left": "Ideas",
+   "right": "the Intellect’s thought",
+   "small": "Plato’s Ideas are not outside it: they are its content",
+   "tag": "the decisive thing Plotinus adds"
+  },
+  {
+   "at": "1.6",
+   "type": "sage",
+   "id": "parmenides",
+   "quote": "Thinking and being are the same."
+  },
+  {
+   "at": "2.1",
+   "type": "chain",
+   "kicker": "Third hypostasis: the bridge",
+   "nodes": [
+    {
+     "h": "intelligible world"
+    },
+    {
+     "h": "the Soul"
+    },
+    {
+     "h": "sensible world"
+    }
+   ],
+   "small": "as World Soul, it organizes and gives life to the cosmos: beautiful and ordered"
+  },
+  {
+   "at": "2.3",
+   "type": "big",
+   "kicker": "Our souls, of the same family",
+   "h": "One part of the soul never descended",
+   "small": "it remains in the intelligible world · Iamblichus and Proclus will reject this"
+  },
+  {
+   "at": "3.1",
+   "type": "pills",
+   "kicker": "The lowest rung: matter",
+   "h2": "where the power coming from the One runs out",
+   "pills": [
+    "without form",
+    "without quality",
+    "pure indeterminacy",
+    "privation",
+    "a kind of non-being"
+   ]
+  },
+  {
+   "at": "3.4",
+   "type": "vs",
+   "kicker": "<i>On the Origin of Evils</i>: the first evil",
+   "no": {
+    "h": "A force competing with the Good"
+   },
+   "yes": {
+    "h": "Total absence of good",
+    "d": "cause of the soul’s weakness and its fall into vice"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "A difficult and disputed thesis",
+   "h": "Does evil come from the Good?",
+   "small": "if matter ultimately proceeds from the One…"
+  },
+  {
+   "at": "4.3",
+   "type": "list",
+   "kicker": "Plotinus answers",
+   "items": [
+    "matter, the necessary final term of the procession",
+    "as a light that moves away ends in darkness",
+    "moral evil: the soul turns toward matter",
+    "and forgets its origin"
+   ]
+  },
+  {
+   "at": "4.5",
+   "type": "sage",
+   "id": "agustin",
+   "h2": "evil as privation",
+   "tag": "taken up with important modifications"
+  },
+  {
+   "at": "5.1",
+   "type": "term",
+   "kicker": "The most widespread theory, the Stoics’",
+   "term": "beauty = symmetry",
+   "def": "proportion of parts · Plotinus discusses it in <i>On Beauty</i>, his first treatise"
+  },
+  {
+   "at": "5.3",
+   "type": "chips",
+   "kicker": "Then these would not be beautiful…",
+   "items": [
+    "a simple color",
+    "the light of the sun",
+    "gold",
+    "a flash of lightning",
+    "a virtuous action",
+    "a piece of knowledge"
+   ],
+   "small": "beauty must be something deeper"
+  },
+  {
+   "at": "6.1",
+   "type": "chain",
+   "kicker": "Something is beautiful when…",
+   "nodes": [
+    {
+     "h": "form",
+     "small": "coming from the Intellect"
+    },
+    {
+     "h": "unity",
+     "small": "gathers what is scattered"
+    },
+    {
+     "h": "joy",
+     "small": "the soul recognizes something akin"
+    }
+   ]
+  },
+  {
+   "at": "6.3",
+   "type": "steps",
+   "src": "A reworking of Plato’s <i>Symposium</i>",
+   "small": "the Good, source of all beauty",
+   "items": [
+    "bodies",
+    "actions and virtues",
+    "the soul and the Intellect",
+    "the Good"
+   ]
+  },
+  {
+   "at": "7.1",
+   "type": "quote",
+   "src": "Plotinus · fleeing to the beloved homeland, like Odysseus",
+   "text": "Not on foot, nor by chariot, nor by ship: we must close our eyes and awaken another way of seeing, which everyone has and few use."
+  },
+  {
+   "at": "7.3",
+   "type": "list",
+   "kicker": "Like the sculptor: sculpt your own statue",
+   "items": [
+    "cut away what is excess",
+    "straighten what is crooked",
+    "smooth what is rough",
+    "until the radiance of virtue shines"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "checks",
+   "h2": "Realism thanks Plotinus for",
+   "items": [
+    "his vision of beauty",
+    "his call to inner purification"
+   ]
+  },
+  {
+   "at": "8.2",
+   "type": "compare",
+   "kicker": "But his thesis about matter cannot be accepted",
+   "a": {
+    "h": "MATTER"
+   },
+   "b": {
+    "h": "PRIVATION"
+   },
+   "arrow": "≠",
+   "sym": true,
+   "small": "Aristotle, <i>Physics</i> I: the Platonists confused them"
+  },
+  {
+   "at": "8.4",
+   "type": "term",
+   "kicker": "Prime matter",
+   "term": "pure potency",
+   "def": "the capacity to receive forms, ordered to the good as the imperfect to its perfection"
+  },
+  {
+   "at": "8.5",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "evil is not a nature: it is the privation of a due good",
+   "tag": "blindness is an evil, but the eye that suffers it is good"
+  },
+  {
+   "at": "8.7",
+   "type": "vs",
+   "kicker": "Augustine: all creation, matter included, is good",
+   "no": {
+    "h": "Prison of the soul"
+   },
+   "yes": {
+    "h": "Natural companion",
+    "d": "the soul is the form of the body"
+   }
+  },
+  {
+   "at": "9.1",
+   "type": "quote",
+   "src": "Plotinus",
+   "text": "No eye ever saw the sun without first becoming like the sun; nor will a soul see beauty without first becoming beautiful.",
+   "tag": "contemplation transforms the one who contemplates"
+  },
+  {
+   "at": "9.3",
+   "type": "chips",
+   "kicker": "A philosophical mysticism, without rites, that will influence",
+   "items": [
+    "Augustine",
+    "Pseudo-Dionysius",
+    "the medieval mystics",
+    "Marsilio Ficino"
+   ],
+   "small": "up to the Florentine Renaissance"
+  },
+  {
+   "at": "9.4",
+   "type": "big",
+   "kicker": "Next week, the last of the semester",
+   "h": "From Neoplatonism to the Middle Ages"
+  }
+ ]
+}

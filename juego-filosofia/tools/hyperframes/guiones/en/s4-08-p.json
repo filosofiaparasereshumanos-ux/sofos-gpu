@@ -1,0 +1,819 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s4-08.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-29.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "e-23.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-anselmo.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.3",
+   "img": "esc-socrates.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.1",
+   "img": "academia/sem-4.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-platon.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.7",
+   "img": "e-25.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.1",
+   "img": "e-37.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.6",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "9.1",
+   "img": "e-30.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.1",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "11.1",
+   "img": "esc-avicena.jpg",
+   "move": "r"
+  },
+  {
+   "at": "11.5",
+   "img": "esc-ockham.jpg",
+   "move": "l"
+  },
+  {
+   "at": "11.6",
+   "img": "e-7.jpg",
+   "move": "up"
+  },
+  {
+   "at": "12.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.3",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.6",
+   "img": "e-27.jpg",
+   "move": "out"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-b-suma.jpg",
+   "move": "up"
+  },
+  {
+   "at": "13.3",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.6",
+   "img": "e-25.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.1",
+   "img": "academia/sem-4.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.4",
+   "img": "e-39.jpg",
+   "move": "up"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "timeline",
+   "kicker": "A few lines",
+   "points": [
+    {
+     "y": "c. 270",
+     "t": "Porphyry"
+    }
+   ],
+   "small": "an <i>Introduction</i> (<i>Eisagoge</i>) to Aristotle’s <i>Categories</i>"
+  },
+  {
+   "at": "1.3",
+   "type": "list",
+   "kicker": "Three questions Porphyry will not address",
+   "h2": "“a very lofty matter”",
+   "items": [
+    "do they subsist in reality or only in thought?",
+    "if they subsist, corporeal or incorporeal?",
+    "if incorporeal, separate or in sensible things?"
+   ]
+  },
+  {
+   "at": "1.7",
+   "type": "chain",
+   "kicker": "How they reached the center of teaching",
+   "nodes": [
+    {
+     "h": "Porphyry",
+     "small": "in Greek"
+    },
+    {
+     "h": "Boethius",
+     "small": "translates and comments twice"
+    },
+    {
+     "h": "the schools",
+     "small": "every student of logic"
+    }
+   ]
+  },
+  {
+   "at": "1.9",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Universal",
+    "small": "what is said of many"
+   },
+   "b": {
+    "h": "Singular",
+    "small": "what is said of one alone"
+   }
+  },
+  {
+   "at": "2.1",
+   "type": "big",
+   "kicker": "Boethius, second commentary · the difficulty",
+   "h": "Genera<br>cannot be things",
+   "small": "what is common to many, whole in each, cannot be one; and if many, another genus without end"
+  },
+  {
+   "at": "2.4",
+   "type": "pills",
+   "kicker": "But neither…",
+   "strike": [
+    "mere thoughts"
+   ],
+   "h2": "A thought that does not correspond to the thing is empty and false",
+   "pills": [
+    "the way out?"
+   ]
+  },
+  {
+   "at": "2.6",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Two ways of thinking something otherwise than it is",
+   "no": {
+    "h": "Joining",
+    "d": "man and horse in a centaur: false"
+   },
+   "yes": {
+    "h": "Separating",
+    "d": "the geometer thinks the line without the body: no falsehood"
+   }
+  },
+  {
+   "at": "2.9",
+   "type": "thesis",
+   "id": "aristoteles",
+   "left": "in things",
+   "op": "·",
+   "right": "understood apart",
+   "small": "they subsist in sensible things, but are understood apart from them",
+   "tag": "in essence, Aristotle’s solution"
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "Why did it impassion the 11th and 12th centuries?",
+   "h": "Far more than logic<br>was at stake"
+  },
+  {
+   "at": "3.3",
+   "type": "list",
+   "kicker": "If there are only names and individuals…",
+   "items": [
+    "how did all humanity sin in Adam?",
+    "how are three Persons one God?",
+    "what is science, which deals with the universal, about?"
+   ]
+  },
+  {
+   "at": "3.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two ways of reading Porphyry",
+   "a": {
+    "h": "in re",
+    "small": "in the thing"
+   },
+   "b": {
+    "h": "in voce",
+    "small": "in the word"
+   }
+  },
+  {
+   "at": "3.7",
+   "type": "pills",
+   "kicker": "Roscelin of Compiègne",
+   "h2": "Only one letter, to his former student Abelard: nothing about universals",
+   "pills": [
+    "known through his opponents",
+    "not always impartial witnesses"
+   ]
+  },
+  {
+   "at": "3.10",
+   "type": "thesis",
+   "left": "universal",
+   "op": "=",
+   "right": "flatus vocis?",
+   "small": "“a breath of the voice”: an attributed formula, to be read with caution"
+  },
+  {
+   "at": "4.1",
+   "type": "sage",
+   "id": "anselmo",
+   "h2": "His harshest critic: “heretics of dialectic”",
+   "tag": "<i>Letter on the Incarnation of the Word</i>"
+  },
+  {
+   "at": "4.3",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Anselm’s diagnosis",
+   "no": {
+    "h": "Reason wrapped in images",
+    "d": "color as a body, wisdom as the soul"
+   },
+   "yes": {
+    "h": "Freeing itself from them",
+    "d": "what they cannot do"
+   }
+  },
+  {
+   "at": "4.4",
+   "type": "quote",
+   "src": "Anselm · <i>On the Incarnation of the Word</i> 1 (paraphrase)",
+   "text": "Whoever does not yet understand how many men are, in the species, one man, how will he grasp that many persons are one God?"
+  },
+  {
+   "at": "4.5",
+   "type": "checks",
+   "h2": "Anselm’s position",
+   "items": [
+    "there is something real common to individuals",
+    "the mind can think it without images",
+    "the intellect rises above the sensible"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "The opposite extreme",
+   "h": "William of Champeaux",
+   "small": "cathedral school of Paris; later founds the abbey of Saint-Victor"
+  },
+  {
+   "at": "5.2",
+   "type": "term",
+   "kicker": "His first theory",
+   "term": "Material essence realism",
+   "def": "One and the same essence, man, whole and at once in each individual: Socrates and Plato differ only by their accidents."
+  },
+  {
+   "at": "5.3",
+   "type": "duo",
+   "a": "socrates",
+   "b": "platon",
+   "small": "if the same essence is whole in both…",
+   "big": "at once in Rome and in Athens?"
+  },
+  {
+   "at": "5.5",
+   "type": "compare",
+   "kicker": "<i>History of My Calamities</i>",
+   "a": {
+    "h": "By essence",
+    "small": "“animal”, rational and irrational at once"
+   },
+   "b": {
+    "h": "By indifference",
+    "small": "they do not differ in being men"
+   },
+   "arrow": "William corrects"
+  },
+  {
+   "at": "6.1",
+   "type": "chips",
+   "kicker": "Peter Abelard on universals",
+   "items": [
+    "a <i>Dialectica</i>",
+    "<i>Logica Ingredientibus</i>",
+    "<i>Logica Nostrorum petitioni sociorum</i>"
+   ],
+   "hl": [
+    1
+   ],
+   "small": "the <i>Ingredientibus</i>, named after its opening word, c. 1120"
+  },
+  {
+   "at": "6.2",
+   "type": "chain",
+   "kicker": "From a definition by Aristotle",
+   "nodes": [
+    {
+     "h": "predicated of many"
+    },
+    {
+     "h": "only what is said is predicated"
+    },
+    {
+     "h": "universality: words"
+    }
+   ],
+   "small": "a thing cannot be predicated of anything"
+  },
+  {
+   "at": "6.6",
+   "type": "eq",
+   "kicker": "Abelard draws careful distinctions",
+   "terms": [
+    {
+     "gr": "vox",
+     "me": "sound: a physical, individual noise"
+    },
+    {
+     "gr": "sermo",
+     "me": "the word that signifies"
+    }
+   ],
+   "result": {
+    "gr": "institution",
+    "me": "imposed to name many"
+   }
+  },
+  {
+   "at": "6.9",
+   "type": "vs",
+   "no": {
+    "h": "Vocalism",
+    "d": "the vibrating air"
+   },
+   "yes": {
+    "h": "Sermonism",
+    "d": "the name with its meaning"
+   }
+  },
+  {
+   "at": "7.1",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Arbitrary names? Abelard’s finest point",
+   "no": {
+    "h": "“The man”",
+    "d": "as a common thing"
+   },
+   "yes": {
+    "h": "“Being a man”",
+    "d": "neither a thing, nor nothing"
+   }
+  },
+  {
+   "at": "7.6",
+   "type": "mega",
+   "kicker": "The state or condition of man",
+   "word": "status",
+   "h2": "the common cause of the same name"
+  },
+  {
+   "at": "7.7",
+   "type": "chain",
+   "kicker": "A legal example",
+   "nodes": [
+    {
+     "h": "refused to go to court"
+    },
+    {
+     "h": "was flogged"
+    }
+   ],
+   "arrows": [
+    "cause →"
+   ],
+   "small": "“refusing to go” is not a thing, and yet it causes the punishment"
+  },
+  {
+   "at": "7.9",
+   "type": "big",
+   "kicker": "Being a man objectively grounds the name",
+   "h": "Convention chooses the word,<br>it does not invent the likeness"
+  },
+  {
+   "at": "8.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "What happens in the mind?",
+   "a": {
+    "h": "“man”",
+    "small": "a confused image of many"
+   },
+   "b": {
+    "h": "“Socrates”",
+    "small": "a proper and singular conception"
+   }
+  },
+  {
+   "at": "8.3",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Is that concept false? Abelard, like Boethius",
+   "no": {
+    "h": "Judging it exists that way",
+    "d": "that would be false"
+   },
+   "yes": {
+    "h": "Understanding otherwise",
+    "d": "not false"
+   }
+  },
+  {
+   "at": "8.5",
+   "type": "sage",
+   "id": "platon",
+   "h2": "This is how Abelard interprets the Ideas",
+   "tag": "confused in us: perfect models in the mind of God"
+  },
+  {
+   "at": "8.7",
+   "type": "big",
+   "kicker": "A fourth question",
+   "h": "“There is no rose”",
+   "small": "makes sense even if all roses have disappeared"
+  },
+  {
+   "at": "9.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Meanwhile",
+   "a": {
+    "h": "Paris",
+    "small": "argues about logic"
+   },
+   "b": {
+    "h": "Chartres",
+    "small": "reads Plato"
+   }
+  },
+  {
+   "at": "9.2",
+   "type": "steps",
+   "src": "Bernard of Chartres, c. 1120",
+   "items": [
+    "eternal Ideas in the divine mind",
+    "native forms, copies united to matter"
+   ]
+  },
+  {
+   "at": "9.3",
+   "type": "eq",
+   "kicker": "Thierry of Chartres · the Trinity with arithmetic",
+   "terms": [
+    {
+     "gr": "unity"
+    },
+    {
+     "gr": "equality",
+     "me": "of unity"
+    }
+   ],
+   "result": {
+    "gr": "connection",
+    "me": "he also explains creation according to physics"
+   }
+  },
+  {
+   "at": "9.4",
+   "type": "thesis",
+   "left": "world soul",
+   "op": "≈",
+   "right": "Holy Spirit?",
+   "small": "William of Conches, glossing the <i>Timaeus</i>, went so far as to suggest it"
+  },
+  {
+   "at": "9.5",
+   "type": "pills",
+   "kicker": "Gilbert of Poitiers · examined at Reims, 1148",
+   "h2": "A shared conviction",
+   "pills": [
+    "nature has a rational order",
+    "it is worth investigating"
+   ]
+  },
+  {
+   "at": "10.1",
+   "type": "timeline",
+   "kicker": "John of Salisbury, the best witness",
+   "points": [
+    {
+     "y": "1136",
+     "t": "hears Abelard"
+    },
+    {
+     "y": "Sainte-Geneviève",
+     "t": "first rudiments"
+    },
+    {
+     "y": "Chartres",
+     "t": "bishop"
+    }
+   ],
+   "small": "an Englishman who studied in France · <i>Metalogicon</i>"
+  },
+  {
+   "at": "10.3",
+   "type": "chips",
+   "kicker": "The catalog of the <i>Metalogicon</i> · universals are in…",
+   "items": [
+    "vocal sounds · Roscelin",
+    "meaningful words · Abelard",
+    "concepts",
+    "states",
+    "the Ideas · Bernard",
+    "native forms · Gilbert",
+    "the collection of individuals"
+   ]
+  },
+  {
+   "at": "10.5",
+   "type": "big",
+   "kicker": "John’s irony",
+   "h": "The world has grown old<br>over this question",
+   "small": "more time than the Caesars needed to conquer and rule the world"
+  },
+  {
+   "at": "11.1",
+   "type": "big",
+   "kicker": "It did not end in the 12th century",
+   "h": "The whole of Aristotle arrives,<br>with Avicenna"
+  },
+  {
+   "at": "11.3",
+   "type": "sage",
+   "id": "avicena",
+   "h2": "The nature in itself: neither universal nor singular",
+   "tag": "distinct from its existence in things and in the mind · Thomas will take it up"
+  },
+  {
+   "at": "11.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "14th century",
+   "a": {
+    "h": "Duns Scotus",
+    "small": "common nature, a unity less than numerical"
+   },
+   "b": {
+    "h": "Ockham",
+    "small": "only individuals: the universal is a sign"
+   }
+  },
+  {
+   "at": "11.6",
+   "type": "words",
+   "kicker": "The question is still alive: are properties…?",
+   "items": [
+    "universals",
+    "sets of individuals",
+    "particular qualities"
+   ],
+   "small": "human nature, universal rights: if they name nothing real, why do they bind everyone?"
+  },
+  {
+   "at": "12.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "The assessment from realism",
+   "tag": "Abelard is right against William of Champeaux"
+  },
+  {
+   "at": "12.3",
+   "type": "quote",
+   "src": "Aristotle · <i>Metaphysics</i> VII",
+   "text": "No universal is a substance.",
+   "tag": "a thing identical and whole in many leads to contradictions · that is not Thomas’s realism"
+  },
+  {
+   "at": "12.6",
+   "type": "list",
+   "kicker": "<i>On Being and Essence</i>, ch. 3",
+   "h2": "Three ways of considering humanity",
+   "items": [
+    "in itself",
+    "in individuals",
+    "in the intellect"
+   ]
+  },
+  {
+   "at": "12.7",
+   "type": "vs",
+   "soft": true,
+   "kicker": "In itself, absolutely",
+   "no": {
+    "h": "If it included plurality",
+    "d": "Socrates could not be one"
+   },
+   "yes": {
+    "h": "If it included unity",
+    "d": "it could not be in Plato"
+   }
+  },
+  {
+   "at": "12.8",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "In individuals",
+    "small": "singularized: this flesh and these bones"
+   },
+   "b": {
+    "h": "In the intellect",
+    "small": "abstracted: it receives universality"
+   },
+   "small": "the universal as such is in the mind; what is thought, in things"
+  },
+  {
+   "at": "13.1",
+   "type": "quote",
+   "src": "Thomas · <i>Summa Theologiae</i> I, q. 85, a. 2 (paraphrase)",
+   "text": "The nature itself exists only in singulars; but being understood, abstracted, or universal is in the intellect."
+  },
+  {
+   "at": "13.2",
+   "type": "big",
+   "kicker": "<i>Summa Theologiae</i> I, q. 85, a. 1",
+   "h": "The intellect<br>that abstracts does not lie",
+   "small": "it does not judge that the nature exists separately: it considers it without its individual conditions"
+  },
+  {
+   "at": "13.3",
+   "type": "checks",
+   "h2": "Abelard is right",
+   "items": [
+    "the universal as such is the work of mind and language",
+    "he seeks a real foundation: the status"
+   ]
+  },
+  {
+   "at": "13.4",
+   "type": "vs",
+   "kicker": "But he leaves the foundation in the shadows",
+   "no": {
+    "h": "A causing nothing",
+    "d": "being a man, as if it were not something of the thing"
+   },
+   "yes": {
+    "h": "The very nature",
+    "d": "of Socrates, real in him"
+   }
+  },
+  {
+   "at": "14.1",
+   "type": "compare",
+   "kicker": "A difference about the concept",
+   "a": {
+    "h": "Abelard",
+    "small": "a confused image of many"
+   },
+   "b": {
+    "h": "Thomas",
+    "small": "the quiddity, grasped by the agent intellect"
+   },
+   "arrow": "not a weakened image"
+  },
+  {
+   "at": "14.4",
+   "type": "thesis",
+   "left": "man",
+   "op": "=",
+   "right": "rational animal",
+   "small": "the definition gives the essence more clearly than any image"
+  },
+  {
+   "at": "14.5",
+   "type": "checks",
+   "h2": "Moderate realism saves at once",
+   "items": [
+    "the individuality of the real, against William",
+    "the objectivity of knowledge, against nominalism"
+   ]
+  },
+  {
+   "at": "14.6",
+   "type": "big",
+   "kicker": "Not a useful convention",
+   "h": "Dignity names something<br>each one really is",
+   "small": "the legacy Thomas receives: not a pastime of dialecticians"
+  },
+  {
+   "at": "15.1",
+   "type": "chain",
+   "kicker": "Keep this synthesis",
+   "nodes": [
+    {
+     "h": "words"
+    },
+    {
+     "h": "concepts"
+    },
+    {
+     "h": "things"
+    }
+   ],
+   "arrows": [
+    "·",
+    "·"
+   ],
+   "small": "the dispute over universals asks about their relation"
+  },
+  {
+   "at": "15.3",
+   "type": "list",
+   "kicker": "Each position in a diagram",
+   "items": [
+    "<b>Roscelin</b> · sound",
+    "<b>William</b> · a thing identical in all",
+    "<b>Abelard</b> · the name grounded in a common state",
+    "<b>Chartres</b> · the Ideas and the native forms"
+   ]
+  },
+  {
+   "at": "15.4",
+   "type": "big",
+   "kicker": "Moderate realism integrates the best",
+   "h": "Only individuals,<br>with a real nature",
+   "small": "which the intellect grasps and thinks as common · Aristotle and Thomas"
+  },
+  {
+   "at": "15.5",
+   "type": "chips",
+   "kicker": "In the reading · read with a pencil",
+   "items": [
+    "Boethius",
+    "Anselm",
+    "Abelard",
+    "John of Salisbury"
+   ],
+   "small": "the problem, the dialecticians, the victory over the teacher, taking stock"
+  }
+ ],
+ "fin": "Now read Anselm, Abelard and John of Salisbury with a pencil in hand: each position fits in a diagram."
+}

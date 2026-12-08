@@ -1,0 +1,761 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-6.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "esc-schopenhauer.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "obras/laocoonte.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.4",
+   "img": "esc-socrates.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "academia/s8-02.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.5",
+   "img": "e-27.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-diogenes.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.8",
+   "img": "e-34.jpg",
+   "move": "up"
+  },
+  {
+   "at": "5.1",
+   "img": "e-22.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.4",
+   "img": "esc-buda.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "e-37.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.8",
+   "img": "esc-nietzsche.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-platon.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.4",
+   "img": "obras/tutankamon.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "obras/escuela-atenas.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "8.4",
+   "img": "esc-kant.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.1",
+   "img": "e-25.jpg",
+   "move": "out"
+  },
+  {
+   "at": "10.1",
+   "img": "esc-nietzsche.jpg",
+   "move": "r"
+  },
+  {
+   "at": "11.1",
+   "img": "obras/pensador.jpg",
+   "move": "up"
+  },
+  {
+   "at": "12.1",
+   "img": "e-28.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.1",
+   "img": "e-7.jpg",
+   "move": "l"
+  },
+  {
+   "at": "13.5",
+   "img": "esc-heidegger.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.8",
+   "img": "e-29.jpg",
+   "move": "r"
+  },
+  {
+   "at": "15.10",
+   "img": "e-3.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "timeline",
+   "kicker": "Röcken, Saxony",
+   "points": [
+    {
+     "y": "1844",
+     "t": "born"
+    },
+    {
+     "y": "age 4",
+     "t": "his father dies"
+    },
+    {
+     "y": "Pforta",
+     "t": "boarding school"
+    },
+    {
+     "y": "Bonn · Leipzig",
+     "t": "philology"
+    }
+   ],
+   "small": "son of a Lutheran pastor, raised among pious women"
+  },
+  {
+   "at": "1.3",
+   "type": "sage",
+   "id": "schopenhauer",
+   "h2": "1865: in a secondhand bookshop, a book read in one sitting",
+   "tag": "<i>The World as Will and Representation</i>"
+  },
+  {
+   "at": "1.4",
+   "type": "big",
+   "kicker": "Basel, 1869",
+   "h": "Full professor<br>at twenty-four",
+   "small": "recommended by Ritschl, before formally finishing his doctorate · intense friendship with Wagner"
+  },
+  {
+   "at": "1.6",
+   "type": "compare",
+   "kicker": "This week",
+   "a": {
+    "h": "Devoted",
+    "small": "to Schopenhauer and to Wagner"
+   },
+   "b": {
+    "h": "Break",
+    "small": "with both, and with the whole tradition"
+   }
+  },
+  {
+   "at": "2.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>The Birth of Tragedy</i> · 1872",
+   "a": {
+    "h": "Apollonian",
+    "small": "form, measure, beautiful appearance"
+   },
+   "b": {
+    "h": "Dionysian",
+    "small": "intoxication that dissolves the individual"
+   },
+   "small": "Greek tragedy is born from their tension"
+  },
+  {
+   "at": "2.3",
+   "type": "big",
+   "kicker": "Facing the horror of existence",
+   "h": "They did not run away:<br>they transfigured it into art"
+  },
+  {
+   "at": "2.4",
+   "type": "sage",
+   "id": "socrates",
+   "h2": "The “theoretical man”: reason can penetrate being and correct it",
+   "tag": "for Nietzsche, decline begins: the concept against instinct"
+  },
+  {
+   "at": "2.6",
+   "type": "chain",
+   "kicker": "A damaged career",
+   "nodes": [
+    {
+     "h": "outrage",
+     "small": "among the philologists"
+    },
+    {
+     "h": "illness",
+     "small": "migraines, eyes, stomach"
+    },
+    {
+     "h": "1879",
+     "small": "gives up his chair"
+    }
+   ],
+   "small": "then a wanderer: Sils-Maria, Genoa, Nice, Turin… a book a year"
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "<i>Twilight of the Idols</i>",
+   "h": "Philosophizing<br>“with a hammer”",
+   "small": "aphorisms, parables, poems, polemics: tapping the idols to hear whether they ring hollow"
+  },
+  {
+   "at": "3.4",
+   "type": "list",
+   "kicker": "Genealogy",
+   "h2": "He does not ask whether a value is true, but…",
+   "items": [
+    "where does it come from?",
+    "who needed it?",
+    "what for?"
+   ]
+  },
+  {
+   "at": "3.5",
+   "type": "quote",
+   "src": "<i>On Truth and Lie in an Extra-Moral Sense</i> · 1873",
+   "text": "Truths are worn-out metaphors that we have forgotten are metaphors.",
+   "tag": "coins that have lost their stamp and now count only as metal"
+  },
+  {
+   "at": "3.6",
+   "type": "big",
+   "kicker": "Perspectivism",
+   "h": "There is no eye<br>without a point of view",
+   "small": "“there are no facts, only interpretations”: from the posthumous notebooks, quote with caution"
+  },
+  {
+   "at": "4.1",
+   "type": "sage",
+   "id": "diogenes",
+   "h2": "<i>The Gay Science</i> § 125: a lantern in broad daylight",
+   "tag": "like Diogenes the Cynic, who went looking for a man"
+  },
+  {
+   "at": "4.4",
+   "type": "list",
+   "kicker": "In the marketplace, before those who no longer believe",
+   "h2": "They laugh at the madman:",
+   "items": [
+    "has God gotten lost?",
+    "is he hiding?",
+    "has he emigrated?"
+   ]
+  },
+  {
+   "at": "4.8",
+   "type": "words",
+   "kicker": "Three cosmic images",
+   "items": [
+    "drinking up the sea",
+    "wiping away the horizon",
+    "unchaining the earth from its sun"
+   ],
+   "small": "God was the horizon, the up and the down: without him we keep falling, with no idea which way"
+  },
+  {
+   "at": "4.14",
+   "type": "compare",
+   "kicker": "The madman has come too early",
+   "a": {
+    "h": "The event",
+    "small": "is on its way"
+   },
+   "b": {
+    "h": "Human ears",
+    "small": "it has not yet reached them"
+   }
+  },
+  {
+   "at": "5.1",
+   "type": "vs",
+   "kicker": "The paradox of comfortable atheists",
+   "no": {
+    "h": "Take God away and leave everything in place",
+    "d": "morality, science, truth, dignity"
+   },
+   "yes": {
+    "h": "Impossible",
+    "d": "thinks Nietzsche"
+   }
+  },
+  {
+   "at": "5.4",
+   "type": "sage",
+   "id": "buda",
+   "h2": "§ 108: after his death, his shadow was shown for centuries in a cave",
+   "tag": "God is dead: his shadow too must be overcome"
+  },
+  {
+   "at": "5.5",
+   "type": "big",
+   "kicker": "§ 343 · the greatest recent event",
+   "h": "Belief in the Christian God<br>has become unbelievable",
+   "small": "it drags along the whole of European morality, built on that faith"
+  },
+  {
+   "at": "5.7",
+   "type": "pills",
+   "kicker": "For a few free spirits",
+   "pills": [
+    "a dawn",
+    "the sea lies open again"
+   ]
+  },
+  {
+   "at": "6.1",
+   "type": "quote",
+   "src": "Notebooks of 1887 · nihilism",
+   "text": "The highest values lose their value; the goal is missing, the answer to “what for?” is missing."
+  },
+  {
+   "at": "6.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Passive",
+    "small": "weariness that resigns itself and looks for anesthesia"
+   },
+   "b": {
+    "h": "Active",
+    "small": "destroys what is decayed to make room for the new"
+   }
+  },
+  {
+   "at": "6.4",
+   "type": "chain",
+   "kicker": "It comes not from outside, but from within",
+   "nodes": [
+    {
+     "h": "truthfulness",
+     "small": "a Christian demand"
+    },
+    {
+     "h": "conscience",
+     "small": "grown scrupulous"
+    },
+    {
+     "h": "against faith",
+     "small": "which can no longer stand"
+    }
+   ]
+  },
+  {
+   "at": "6.6",
+   "type": "big",
+   "h": "The most uncanny of guests<br>is already at the door",
+   "small": "Nietzsche does not celebrate this crisis lightly"
+  },
+  {
+   "at": "6.8",
+   "type": "sage",
+   "id": "nietzsche",
+   "h2": "“The first complete nihilist”",
+   "tag": "the greatest danger of the age: go through it to the end to come out the other side"
+  },
+  {
+   "at": "7.1",
+   "type": "duo",
+   "a": "platon",
+   "b": "nietzsche",
+   "small": "Where did it all begin? <i>Beyond Good and Evil</i>, 1886:",
+   "big": "“Christianity is Platonism for the people”"
+  },
+  {
+   "at": "7.4",
+   "type": "mega",
+   "kicker": "<i>Twilight of the Idols</i> · 1888",
+   "word": "Egyptianism",
+   "h2": "philosophers turn everything they touch into a mummy",
+   "small": "they hate becoming: what is does not become, and what becomes is not"
+  },
+  {
+   "at": "7.6",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "The senses lie",
+    "d": "the philosophers: being, in a motionless beyond"
+   },
+   "yes": {
+    "h": "Reason falsifies",
+    "d": "Nietzsche: unity, substance, permanence"
+   }
+  },
+  {
+   "at": "7.8",
+   "type": "big",
+   "kicker": "The true world, a symptom",
+   "h": "A tired life<br>taking revenge on the earth"
+  },
+  {
+   "at": "8.1",
+   "type": "thesis",
+   "id": "platon",
+   "left": "true world",
+   "op": "=",
+   "right": "attainable",
+   "small": "1 · for the wise man, who lives in it",
+   "tag": "the history of a fable, in six ironic steps"
+  },
+  {
+   "at": "8.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "2 · Promised",
+    "small": "to the pious: the idea becomes Christian"
+   },
+   "b": {
+    "h": "3 · Imperative",
+    "small": "Kant’s sun, through the fog of Königsberg"
+   }
+  },
+  {
+   "at": "8.5",
+   "type": "list",
+   "items": [
+    "4 · unknown: the cockcrow of positivism",
+    "5 · superfluous: Plato blushes",
+    "6 · the true one abolished, the apparent one abolished"
+   ]
+  },
+  {
+   "at": "8.8",
+   "type": "quote",
+   "src": "<i>Twilight of the Idols</i>",
+   "text": "Incipit Zarathustra.",
+   "tag": "noon, the shortest shadow: metaphysics flows into Nietzsche himself"
+  },
+  {
+   "at": "9.1",
+   "type": "pills",
+   "kicker": "<i>On the Genealogy of Morality</i> · 1887",
+   "h2": "Master morality: they affirm themselves",
+   "pills": [
+    "good: noble, strong, healthy",
+    "bad: poor, inferior"
+   ]
+  },
+  {
+   "at": "9.4",
+   "type": "mega",
+   "kicker": "Slave morality",
+   "word": "ressentiment",
+   "h2": "unable to take revenge in action, they take it in valuation",
+   "small": "the strong are evil; the humble, the patient, the forgiving are good"
+  },
+  {
+   "at": "9.5",
+   "type": "big",
+   "kicker": "The slave revolt in morality",
+   "h": "Resentment<br>becomes creative"
+  },
+  {
+   "at": "9.6",
+   "type": "quote",
+   "src": "Third essay · the ascetic ideal",
+   "text": "Man would rather will nothingness than not will at all.",
+   "tag": "even asceticism is a will, though one turned against life"
+  },
+  {
+   "at": "10.1",
+   "type": "quote",
+   "src": "<i>Thus Spoke Zarathustra</i> · “On Self-Overcoming”",
+   "text": "Wherever I found something living, I found will to power.",
+   "tag": "life: “I am that which must always overcome itself”"
+  },
+  {
+   "at": "10.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>Beyond Good and Evil</i>",
+   "a": {
+    "h": "§ 13",
+    "small": "to discharge strength; self-preservation is an indirect consequence"
+   },
+   "b": {
+    "h": "§ 36",
+    "small": "the world seen from within: will to power and nothing else"
+   }
+  },
+  {
+   "at": "10.5",
+   "type": "timeline",
+   "kicker": "<i>The Will to Power</i>, the book",
+   "points": [
+    {
+     "y": "Elisabeth",
+     "t": "fragments"
+    },
+    {
+     "y": "1967",
+     "t": "Colli, Montinari"
+    }
+   ],
+   "small": "the notebooks in their real order: Nietzsche had abandoned that project"
+  },
+  {
+   "at": "11.1",
+   "type": "mega",
+   "kicker": "Overman or superman",
+   "word": "Übermensch",
+   "h2": "man, a rope between the animal and the overman, over an abyss",
+   "small": "what is great in him: he is a bridge and not a goal"
+  },
+  {
+   "at": "11.3",
+   "type": "big",
+   "kicker": "Zarathustra pleads",
+   "h": "“Remain faithful<br>to the earth”",
+   "small": "do not believe those who speak of hopes beyond this world"
+  },
+  {
+   "at": "11.4",
+   "type": "pills",
+   "kicker": "Its opposite: the last man",
+   "h2": "Everyone wants the same, everyone is the same",
+   "pills": [
+    "has invented happiness",
+    "seeks warmth",
+    "avoids all risk",
+    "little pleasures by day and by night",
+    "blinks"
+   ]
+  },
+  {
+   "at": "11.6",
+   "type": "quote",
+   "src": "the crowd, on hearing Zarathustra",
+   "text": "Give us this last man.",
+   "tag": "a prophetic page on a consumer society, comfortable and without greatness"
+  },
+  {
+   "at": "12.1",
+   "type": "big",
+   "kicker": "His deepest thought",
+   "h": "The eternal return",
+   "small": "<i>Ecce Homo</i>: August 1881, a pyramid-shaped rock near Surlei, in the Engadine"
+  },
+  {
+   "at": "12.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "§ 341",
+    "small": "a demon’s question"
+   },
+   "b": {
+    "h": "The gateway “Moment”",
+    "small": "two eternal paths, backward and forward"
+   },
+   "small": "<i>The Gay Science</i> · <i>Zarathustra</i>, “On the Vision and the Riddle”"
+  },
+  {
+   "at": "12.4",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Interpreters argue",
+   "no": {
+    "h": "A cosmological thesis?",
+    "d": "supported by the physics of his time"
+   },
+   "yes": {
+    "h": "An ethical test?",
+    "d": "could you will your whole life again, without changing anything?"
+   }
+  },
+  {
+   "at": "12.5",
+   "type": "quote",
+   "src": "<i>Ecce Homo</i> · amor fati",
+   "text": "To want nothing to be different, not forward, not backward, not in all eternity.",
+   "tag": "not merely to bear what is necessary, but to love it"
+  },
+  {
+   "at": "13.1",
+   "type": "big",
+   "kicker": "Turin, January 1889",
+   "h": "Eleven years<br>in mental darkness",
+   "small": "cared for by his mother, then by his sister"
+  },
+  {
+   "at": "13.3",
+   "type": "vs",
+   "no": {
+    "h": "Prophet of nationalism",
+    "d": "Elisabeth and the Weimar Archive · 1934, Hitler"
+   },
+   "yes": {
+    "h": "Nietzsche",
+    "d": "despised antisemitism and nationalism"
+   }
+  },
+  {
+   "at": "13.5",
+   "type": "chips",
+   "kicker": "20th-century readers",
+   "items": [
+    "Heidegger",
+    "Bataille",
+    "Camus",
+    "Deleuze",
+    "Foucault"
+   ],
+   "hl": [
+    0
+   ],
+   "small": "Heidegger, in his lecture courses from 1936 to 1946"
+  },
+  {
+   "at": "13.6",
+   "type": "big",
+   "kicker": "Henri de Lubac · <i>The Drama of Atheist Humanism</i>, 1944",
+   "h": "Building man<br>without God",
+   "small": "Nietzsche, the most lucid expression of what then happens"
+  },
+  {
+   "at": "14.1",
+   "type": "checks",
+   "h2": "The realist assessment: what Nietzsche sees well",
+   "items": [
+    "you cannot remove God and keep everything else intact",
+    "morality without foundation: custom that dissolves"
+   ]
+  },
+  {
+   "at": "14.3",
+   "type": "pills",
+   "kicker": "He is also right to denounce",
+   "pills": [
+    "contempt for the body and the earth",
+    "the mediocrity of the last man",
+    "a morality born of resentment"
+   ]
+  },
+  {
+   "at": "14.5",
+   "type": "vs",
+   "kicker": "Max Scheler, 1912",
+   "no": {
+    "h": "Resentment",
+    "d": "bending toward the weak out of envy of the strong"
+   },
+   "yes": {
+    "h": "Superabundance",
+    "d": "authentic Christian love: out of fullness"
+   }
+  },
+  {
+   "at": "14.6",
+   "type": "sage",
+   "id": "tomas",
+   "quote": "Magnanimity tends to great things.",
+   "h2": "and is joined to humility without contradiction",
+   "tag": "the humble do not deny their gifts: they see where they come from · II-II, q. 129, a. 1"
+  },
+  {
+   "at": "15.1",
+   "type": "vs",
+   "kicker": "1 · it does not duplicate the world · I, q. 84, a. 7",
+   "no": {
+    "h": "A motionless beyond",
+    "d": "not what Thomas teaches"
+   },
+   "yes": {
+    "h": "“Existing in the particular”",
+    "d": "the intellect, turned to sensible images"
+   }
+  },
+  {
+   "at": "15.4",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "soul",
+   "op": "=",
+   "right": "form of the body",
+   "small": "one single substance with it",
+   "tag": "<i>Summa</i> I, q. 76, a. 1"
+  },
+  {
+   "at": "15.7",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "Act and potency: invented precisely to explain becoming",
+   "tag": "becoming is not despised"
+  },
+  {
+   "at": "15.8",
+   "type": "vs",
+   "kicker": "2 · <i>Metaphysics</i> IV, 4",
+   "no": {
+    "h": "“Everything is interpretation”",
+    "d": "if it claims to be true, it is no longer just a perspective"
+   },
+   "yes": {
+    "h": "It refutes itself",
+    "d": "like denying non-contradiction"
+   }
+  },
+  {
+   "at": "15.9",
+   "type": "quote",
+   "src": "Aristotle · <i>Metaphysics</i> IV, 7, 1011b26",
+   "text": "To say of what is that it is, and of what is not that it is not.",
+   "tag": "truth is still that"
+  },
+  {
+   "at": "15.10",
+   "type": "compare",
+   "kicker": "Amor fati, corrected · I, q. 22",
+   "a": {
+    "h": "Blind fate",
+    "small": "not what we love"
+   },
+   "b": {
+    "h": "Providence",
+    "small": "that orders all things to the good"
+   }
+  }
+ ],
+ "fin": "Now, let’s read Nietzsche: the madman of The Gay Science and the history of a fable."
+}

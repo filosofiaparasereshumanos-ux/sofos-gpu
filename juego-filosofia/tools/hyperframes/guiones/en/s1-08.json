@@ -1,0 +1,43 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s1-08.jpg", "move": "in" },
+    { "at": "2.1", "img": "esc-pitagoras.jpg", "move": "r" },
+    { "at": "3.1", "img": "e-29.jpg", "move": "up" },
+    { "at": "3.5", "img": "esc-galileo.jpg", "move": "l" },
+    { "at": "4.1", "img": "esc-heraclito.jpg", "move": "in" },
+    { "at": "5.1", "img": "academia/s1-08.jpg", "move": "out" },
+    { "at": "6.1", "img": "esc-heraclito.jpg", "move": "l" },
+    { "at": "7.1", "img": "esc-aristoteles.jpg", "move": "r" },
+    { "at": "7.7", "img": "e-1.jpg", "move": "in" },
+    { "at": "8.1", "img": "academia/sem-1.jpg", "move": "in" },
+    { "at": "8.3", "img": "esc-parmenides.jpg", "move": "out" }
+  ],
+    "beats": [
+    { "at": "1.1", "type": "duo", "a": "pitagoras", "b": "heraclito", "small": "from opposite ends of the Greek world", "big": "number<br>and logos" },
+    { "at": "2.1", "type": "sage", "id": "pitagoras", "h2": "from Samos to Croton, in southern Italy", "tag": "a community: philosophical school and religious brotherhood" },
+    { "at": "2.2", "type": "pills", "kicker": "The man and the legend", "pills": [ "he wrote nothing", "the transmigration of souls", "a life of purification" ] },
+    { "at": "3.1", "type": "mega", "kicker": "Their great insight, according to Aristotle", "word": "everything is number", "small": "the principles of mathematics are the principles of all things" },
+    { "at": "3.2", "type": "words", "kicker": "Consonant intervals = simple ratios", "items": [ "the octave<br><b>1 : 2</b>", "the fifth<br><b>2 : 3</b>", "the fourth<br><b>3 : 4</b>" ] },
+    { "at": "3.3", "type": "big", "kicker": "If music is number…", "h": "Is the whole cosmos<br>a numerical harmony?" },
+    { "at": "3.4", "type": "term", "kicker": "A late, not very reliable report", "term": "κόσμος · kósmos", "def": "order and beauty: what the Pythagoreans supposedly called the universe" },
+    { "at": "3.5", "type": "duo", "a": "pitagoras", "b": "galileo", "small": "modern mathematical physics", "big": "an heir" },
+    { "at": "4.1", "type": "sage", "id": "heraclito", "dates": "around 500 BC", "h2": "“the Obscure”", "tag": "aristocrat · solitary · enigmatic aphorisms" },
+    { "at": "4.2", "type": "vs", "kicker": "The principle is fire", "no": { "h": "inert matter" }, "yes": { "h": "a symbol of ceaseless change" } },
+    { "at": "4.3", "type": "quote", "src": "Heraclitus · fragment 30", "text": "This cosmos, the same for all, was made by no god and no man, but always was, is and will be an ever-living fire, kindling in measures and going out in measures." },
+    { "at": "5.1", "type": "mega", "kicker": "Everything flows", "word": "πάντα ῥεῖ", "h2": "panta rhei" },
+    { "at": "5.2", "type": "quote", "src": "Heraclitus", "text": "Upon those who step into the same rivers, different waters flow.", "tag": "“you cannot step twice into the same river” is a paraphrase by Plutarch" },
+    { "at": "5.4", "type": "term", "kicker": "But change is not chaos", "term": "λόγος · logos", "def": "a reason, a common measure that governs everything" },
+    { "at": "5.6", "type": "list", "kicker": "Opposites are united", "items": [ "the way up and the way down are one and the same", "sickness makes health sweet", "war is the father of all things" ] },
+    { "at": "5.7", "type": "eq", "terms": [ { "gr": "tension", "me": "of contraries" } ], "result": { "gr": "harmony", "me": "like the bow and the lyre" } },
+    { "at": "6.1", "type": "quote", "src": "Heraclitus · fragment 1", "text": "Human beings do not understand this logos, although it is eternal, either before hearing it or after.", "tag": "a reproach" },
+    { "at": "6.2", "type": "big", "kicker": "Fragment 50", "h": "All things are one", "small": "“listening not to me but to the logos, it is wise to acknowledge…”" },
+    { "at": "7.1", "type": "duo", "a": "aristoteles", "b": "tomas", "small": "from realism", "big": "much to be grateful for" },
+    { "at": "7.2", "type": "checks", "h2": "They saw rightly…", "items": [ "the Pythagoreans: nature has measure and proportion", "Heraclitus: change is not chaos, it obeys a logos" ] },
+    { "at": "7.3", "type": "chain", "kicker": "First clarification: number is real, but it is not first", "nodes": [ { "h": "something counted", "small": "a substance with its form" }, { "h": "its quantity", "small": "number" } ], "arrows": [ "has" ], "small": "reducing everything to number: confusing one aspect of reality with the whole" },
+    { "at": "7.6", "type": "thesis", "left": "this river", "op": "=", "right": "this river", "small": "even though its water is different: change needs something that remains", "tag": "second clarification" },
+    { "at": "7.7", "type": "sage", "id": "aristoteles", "h2": "becoming: act and potency", "tag": "a thing cannot both be and not be at the same time and in the same respect" },
+    { "at": "8.1", "type": "list", "kicker": "Two searches", "items": [ "<b>Pythagoras</b>: the permanent numerical structure", "<b>Heraclitus</b>: the law of change" ] },
+    { "at": "8.2", "type": "big", "kicker": "Both agree", "h": "Reality has an intelligible order", "small": "accessible to reason, and not to the senses alone" },
+    { "at": "8.3", "type": "sage", "id": "parmenides", "h2": "next week", "tag": "will take that idea to its extreme" }
+  ]
+}

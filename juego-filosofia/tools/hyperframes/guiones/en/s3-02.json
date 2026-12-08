@@ -1,0 +1,356 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "esc-epicuro.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "academia/s3-02.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-democrito.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "e-34.jpg",
+   "move": "up"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-b-meneceo.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-epicuro.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "academia/sem-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-lucrecio.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.2",
+   "img": "esc-b-rerum-natura.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.4",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.6",
+   "img": "e-1.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-epicuro.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.4",
+   "img": "e-2.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "sage",
+   "id": "epicuro",
+   "h2": "born on Samos, to Athenian parents",
+   "tag": "around 306 he buys a house with a garden in Athens: the Garden"
+  },
+  {
+   "at": "1.3",
+   "type": "pills",
+   "kicker": "The Garden",
+   "h2": "a community of friends who lived simply",
+   "pills": [
+    "it admitted <b>women</b>",
+    "and <b>slaves</b>",
+    "Leontion",
+    "Themista"
+   ]
+  },
+  {
+   "at": "1.4",
+   "type": "list",
+   "kicker": "Of his very numerous works, what survives",
+   "items": [
+    "three letters",
+    "two collections of maxims",
+    "fragments"
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "thesis",
+   "id": "democrito",
+   "left": "everything",
+   "right": "atoms + void",
+   "small": "nothing comes from nothing, nothing is reduced to nothing",
+   "tag": "Epicurus takes up atomism to free us from fear"
+  },
+  {
+   "at": "2.4",
+   "type": "pills",
+   "kicker": "Also compounds of atoms",
+   "pills": [
+    "the <b>soul</b>: fine atoms that scatter at death",
+    "the <b>gods</b>: happy between the worlds, unconcerned with us"
+   ]
+  },
+  {
+   "at": "3.1",
+   "type": "mega",
+   "kicker": "A correction to Democritus",
+   "word": "clinamen",
+   "h2": "the swerve"
+  },
+  {
+   "at": "3.2",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "fall",
+     "small": "by their weight"
+    },
+    {
+     "h": "slight swerve",
+     "small": "undetermined time and place"
+    },
+    {
+     "h": "collisions",
+     "small": "bodies are formed"
+    }
+   ],
+   "small": "without it, says Lucretius: an infinite chain of causes, no free will"
+  },
+  {
+   "at": "3.4",
+   "type": "duo",
+   "a": "lucrecio",
+   "b": "ciceron",
+   "small": "not in the texts of Epicurus:<br>we know it from",
+   "big": "other testimonies"
+  },
+  {
+   "at": "4.1",
+   "type": "thesis",
+   "left": "pleasure",
+   "right": "beginning and end",
+   "small": "of the happy life",
+   "tag": "Epicurus is a hedonist"
+  },
+  {
+   "at": "4.3",
+   "type": "vs",
+   "kicker": "Beware of the caricature · <i>Letter to Menoeceus</i>",
+   "no": {
+    "h": "Pleasures of the dissolute",
+    "d": "the excitement of the moment"
+   },
+   "yes": {
+    "h": "Not suffering",
+    "d": "no pain in the body, no disturbance in the soul"
+   }
+  },
+  {
+   "at": "4.5",
+   "type": "eq",
+   "terms": [
+    {
+     "gr": "ἀπονία",
+     "tr": "aponía",
+     "me": "no pain in the body"
+    },
+    {
+     "gr": "ἀταραξία",
+     "tr": "ataraxia",
+     "me": "no disturbance in the soul"
+    }
+   ],
+   "result": {
+    "gr": "pleasure",
+    "me": "the serene state of someone who lacks nothing"
+   }
+  },
+  {
+   "at": "5.1",
+   "type": "list",
+   "kicker": "Epicurus classifies desires",
+   "items": [
+    "<b>natural and necessary</b> · eating when hungry",
+    "<b>natural, not necessary</b> · fine delicacies",
+    "<b>empty</b> · unlimited wealth, power, fame"
+   ]
+  },
+  {
+   "at": "5.5",
+   "type": "checks",
+   "h2": "The sage…",
+   "items": [
+    "satisfies the first",
+    "enjoys the second in moderation",
+    "eliminates the third"
+   ]
+  },
+  {
+   "at": "5.6",
+   "type": "quote",
+   "src": "Epicurus",
+   "text": "Bread and water give the highest pleasure to someone who needs them.",
+   "tag": "prudence, which weighs pleasures and pains, is more precious than philosophy"
+  },
+  {
+   "at": "6.1",
+   "type": "chain",
+   "kicker": "Against the greatest fear",
+   "nodes": [
+    {
+     "h": "good and evil",
+     "small": "lie in sensation"
+    },
+    {
+     "h": "death",
+     "small": "deprivation of sensation"
+    }
+   ],
+   "arrows": [
+    "but"
+   ]
+  },
+  {
+   "at": "6.3",
+   "type": "big",
+   "kicker": "Death is nothing to us",
+   "h": "While we exist, death is not;<br>when death is, we are not.",
+   "small": "Lucretius: the eternity after death mirrors the eternity before birth"
+  },
+  {
+   "at": "7.1",
+   "type": "list",
+   "kicker": "Tetrapharmakos · the fourfold remedy (Philodemus of Gadara)",
+   "items": [
+    "the gods are not to be feared",
+    "death is not to be feared",
+    "the good is easy to obtain",
+    "evil is easy to endure"
+   ]
+  },
+  {
+   "at": "7.2",
+   "type": "timeline",
+   "kicker": "Titus Lucretius Carus · <i>On the Nature of Things</i>",
+   "points": [
+    {
+     "y": "1st c. BC",
+     "t": "the whole system in a great Latin poem"
+    },
+    {
+     "y": "1417",
+     "t": "rediscovered by Poggio Bracciolini"
+    },
+    {
+     "y": "Renaissance",
+     "t": "atomism spreads"
+    }
+   ],
+   "small": "how much did it influence modern science? A disputed question"
+  },
+  {
+   "at": "8.1",
+   "type": "checks",
+   "h2": "Realism respects his <em>honesty</em>",
+   "items": [
+    "he wanted to free human beings from fear",
+    "his critique of empty desires is still wise"
+   ]
+  },
+  {
+   "at": "8.2",
+   "type": "big",
+   "kicker": "But his physics cannot support his ethics",
+   "h": "Can a collision of particles be true?"
+  },
+  {
+   "at": "8.4",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "the intellect grasps the universal and the necessary",
+   "tag": "the soul is not atoms that scatter: it is the form of the body, capable of subsisting"
+  },
+  {
+   "at": "8.5",
+   "type": "vs",
+   "kicker": "Chance does not save freedom",
+   "no": {
+    "h": "An uncaused deviation",
+    "d": "just another accident"
+   },
+   "yes": {
+    "h": "A choice",
+    "d": "that is freedom"
+   }
+  },
+  {
+   "at": "8.6",
+   "type": "sage",
+   "id": "aristoteles",
+   "quote": "Pleasure crowns good action the way the bloom of youth crowns the young.",
+   "h2": "<i>Nicomachean Ethics</i>",
+   "tag": "what makes us happy is the true good; pleasure comes along with it"
+  },
+  {
+   "at": "9.1",
+   "type": "chips",
+   "kicker": "Heavily attacked",
+   "items": [
+    "Stoics",
+    "Platonists",
+    "Christians"
+   ],
+   "small": "they saw in it the denial of providence and immortality"
+  },
+  {
+   "at": "9.2",
+   "type": "mega",
+   "kicker": "A retired life among friends, without useless fears",
+   "word": "“live unnoticed”",
+   "h2": "its motto"
+  },
+  {
+   "at": "9.4",
+   "type": "compare",
+   "kicker": "Next week: the Stoics",
+   "a": {
+    "h": "CHANCE",
+    "small": "of atoms"
+   },
+   "b": {
+    "h": "LIVING BEING",
+    "small": "governed by reason"
+   },
+   "arrow": "the cosmos"
+  }
+ ]
+}

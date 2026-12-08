@@ -1,0 +1,793 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "esc-hume.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.4",
+   "img": "e-5.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "academia/s7-04.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.5",
+   "img": "e-34.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "e-37.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.5",
+   "img": "esc-newton.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.1",
+   "img": "e-28.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "academia/sem-7.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.1",
+   "img": "e-27.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.9",
+   "img": "e-22.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "e-18.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.6",
+   "img": "e-29.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-hume.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.1",
+   "img": "e-26.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.1",
+   "img": "e-17.jpg",
+   "move": "r"
+  },
+  {
+   "at": "10.4",
+   "img": "obras/caminante.jpg",
+   "move": "out"
+  },
+  {
+   "at": "11.1",
+   "img": "e-35.jpg",
+   "move": "up"
+  },
+  {
+   "at": "11.4",
+   "img": "academia/s7-04.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.1",
+   "img": "e-6.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.6",
+   "img": "esc-kant.jpg",
+   "move": "r"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.7",
+   "img": "esc-tomas.jpg",
+   "move": "up"
+  },
+  {
+   "at": "14.1",
+   "img": "obras/escuela-atenas.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-tomas.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.6",
+   "img": "e-39.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "sage",
+   "id": "hume",
+   "h2": "A crisis of youth: they wanted him a lawyer, like his father",
+   "tag": "only philosophy and letters attracted him"
+  },
+  {
+   "at": "1.3",
+   "type": "quote",
+   "src": "Hume, in a letter",
+   "text": "A new scene of thought.",
+   "tag": "around eighteen; then months of illness: low spirits, palpitations"
+  },
+  {
+   "at": "1.4",
+   "type": "timeline",
+   "kicker": "From commerce to France",
+   "points": [
+    {
+     "y": "Bristol",
+     "t": "a merchant"
+    },
+    {
+     "y": "Reims",
+     "t": "cheap living"
+    },
+    {
+     "y": "La Flèche",
+     "t": "writes the Treatise"
+    }
+   ]
+  },
+  {
+   "at": "1.6",
+   "type": "vs",
+   "soft": true,
+   "kicker": "A therapeutic component",
+   "no": {
+    "h": "Unbridled speculation",
+    "d": "makes one ill"
+   },
+   "yes": {
+    "h": "Common life",
+    "d": "cures"
+   }
+  },
+  {
+   "at": "2.1",
+   "type": "big",
+   "kicker": "The subtitle of the <i>Treatise</i>",
+   "h": "The experimental method<br>in moral subjects",
+   "small": "moral, in the 18th century: knowledge, passions, customs, politics"
+  },
+  {
+   "at": "2.3",
+   "type": "compare",
+   "a": {
+    "h": "The frontier",
+    "small": "taking the towns one by one"
+   },
+   "b": {
+    "h": "The capital",
+    "small": "human nature"
+   },
+   "arrow": "march straight to",
+   "small": "all the sciences, even mathematics, depend on the science of man"
+  },
+  {
+   "at": "2.5",
+   "type": "quote",
+   "src": "Hume · <i>Abstract</i> (1740, anonymous)",
+   "text": "The cement of the universe, at least for us.",
+   "tag": "the principles of the association of ideas: his claim to a glorious name"
+  },
+  {
+   "at": "3.1",
+   "type": "words",
+   "kicker": "Three principles of association",
+   "items": [
+    "resemblance",
+    "contiguity",
+    "cause and effect"
+   ]
+  },
+  {
+   "at": "3.2",
+   "type": "list",
+   "kicker": "An example of each",
+   "items": [
+    "a portrait → the original",
+    "a room → the adjoining ones",
+    "a wound → the pain that follows"
+   ]
+  },
+  {
+   "at": "3.5",
+   "type": "duo",
+   "a": "newton",
+   "b": "hume",
+   "small": "a gentle force, not an iron law:",
+   "big": "the attraction between ideas"
+  },
+  {
+   "at": "3.7",
+   "type": "vs",
+   "kicker": "The key to everything that follows",
+   "no": {
+    "h": "Reasoning",
+    "d": "what we believed was the work of reason…"
+   },
+   "yes": {
+    "h": "Imagination and habit",
+    "d": "association is a mechanism of the imagination"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "eq",
+   "kicker": "The copy principle, a razor",
+   "terms": [
+    {
+     "gr": "gold",
+     "me": "an idea we already had"
+    },
+    {
+     "gr": "mountain",
+     "me": "another idea"
+    }
+   ],
+   "result": {
+    "gr": "golden mountain",
+    "me": "imagining is only joining"
+   }
+  },
+  {
+   "at": "4.3",
+   "type": "words",
+   "kicker": "All the creative power of the mind",
+   "items": [
+    "compounding",
+    "transposing",
+    "augmenting",
+    "diminishing"
+   ],
+   "small": "the materials of the senses"
+  },
+  {
+   "at": "4.4",
+   "type": "steps",
+   "src": "Even the idea of God",
+   "items": [
+    "our operations",
+    "intelligence, wisdom, goodness",
+    "augmented without limit"
+   ]
+  },
+  {
+   "at": "4.5",
+   "type": "term",
+   "kicker": "The rule",
+   "term": "from what impression is it derived?",
+   "def": "just ask it whenever we suspect a philosophical term is used without meaning"
+  },
+  {
+   "at": "4.7",
+   "type": "chips",
+   "kicker": "A passport of impressions, or leave the country",
+   "items": [
+    "substance",
+    "the soul",
+    "cause as power",
+    "a good part of metaphysics"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "Section four · induction",
+   "h": "The bread I ate<br>before nourished me",
+   "small": "a humble example"
+  },
+  {
+   "at": "5.4",
+   "type": "compare",
+   "a": {
+    "h": "I have found",
+    "small": "such an object, always with such an effect"
+   },
+   "b": {
+    "h": "I foresee",
+    "small": "similar objects, similar effects"
+   },
+   "arrow": "what joins them?"
+  },
+  {
+   "at": "5.6",
+   "type": "checks",
+   "no": true,
+   "h2": "They are not joined by…",
+   "items": [
+    "a demonstration: the contrary is conceivable",
+    "experience: it assumes the future will resemble the past",
+    "that would be reasoning in a circle"
+   ]
+  },
+  {
+   "at": "5.8",
+   "type": "vs",
+   "kicker": "The expectation is not founded on reason",
+   "no": {
+    "h": "Going hungry",
+    "d": "not an invitation to that"
+   },
+   "yes": {
+    "h": "The foundation",
+    "d": "a question about it"
+   }
+  },
+  {
+   "at": "6.1",
+   "type": "mega",
+   "kicker": "If not reason, what is it?",
+   "word": "custom"
+  },
+  {
+   "at": "6.3",
+   "type": "chain",
+   "kicker": "A man who arrives suddenly in this world",
+   "nodes": [
+    {
+     "h": "a succession",
+     "small": "no cause"
+    },
+    {
+     "h": "much experience"
+    },
+    {
+     "h": "expects the other",
+     "small": "on seeing one"
+    }
+   ],
+   "small": "nothing has changed in the objects; he has changed"
+  },
+  {
+   "at": "6.7",
+   "type": "thesis",
+   "left": "believing",
+   "op": "=",
+   "right": "a feeling",
+   "small": "not one more idea, but a way of conceiving it: more vivid, firmer, steadier",
+   "tag": "not a conclusion"
+  },
+  {
+   "at": "6.9",
+   "type": "big",
+   "kicker": "The reason of animals",
+   "h": "The dog that runs<br>from the raised stick",
+   "small": "infers as we do, without syllogisms"
+  },
+  {
+   "at": "6.11",
+   "type": "quote",
+   "src": "Hume · <i>Enquiry</i>",
+   "text": "Nature has not entrusted so necessary an operation to the slow deductions of our reason.",
+   "tag": "but to a sure instinct"
+  },
+  {
+   "at": "7.1",
+   "type": "checks",
+   "no": true,
+   "h2": "Section seven: the impression of power is not…",
+   "items": [
+    "in bodies: we see one thing follow another, not the tie",
+    "in the will: though we seem to feel ourselves move our arm"
+   ]
+  },
+  {
+   "at": "7.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Tongue and fingers",
+    "small": "we move them"
+   },
+   "b": {
+    "h": "Heart and liver",
+    "small": "no; nor the paralyzed man his arm"
+   },
+   "small": "if we felt the power, we would know its limits"
+  },
+  {
+   "at": "7.6",
+   "type": "quote",
+   "src": "Hume · <i>Enquiry</i>, section seven",
+   "text": "They seem conjoined, but never connected.",
+   "tag": "we can never observe any tie between them"
+  },
+  {
+   "at": "7.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two definitions of cause",
+   "a": {
+    "h": "Conjunction",
+    "small": "constant, of similar objects"
+   },
+   "b": {
+    "h": "Transition",
+    "small": "of the mind: from one object to the thought of the other"
+   },
+   "small": "necessity is in the mind, not in things"
+  },
+  {
+   "at": "8.1",
+   "type": "quote",
+   "src": "The first definition adds",
+   "text": "Or, in other words, where, if the first object had not been, the second never had existed.",
+   "tag": "a much-discussed detail"
+  },
+  {
+   "at": "8.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Not at all the same thing",
+   "a": {
+    "h": "What has happened",
+    "small": "constant conjunction"
+   },
+   "b": {
+    "h": "What would have happened",
+    "small": "seems to point to a real dependence"
+   }
+  },
+  {
+   "at": "8.5",
+   "type": "big",
+   "kicker": "Twentieth century",
+   "h": "Theories of causation<br>from that second phrase"
+  },
+  {
+   "at": "8.6",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Some recent interpreters",
+   "no": {
+    "h": "He denied powers",
+    "d": "in things"
+   },
+   "yes": {
+    "h": "He denied knowing them",
+    "d": "only that we could know them"
+   }
+  },
+  {
+   "at": "8.7",
+   "type": "checks",
+   "h2": "More nuanced than the textbook says",
+   "items": [
+    "his central thesis: the origin of our ideas",
+    "its relation to metaphysics is still debated"
+   ]
+  },
+  {
+   "at": "9.1",
+   "type": "big",
+   "kicker": "Appendix to the <i>Treatise</i> · 1740",
+   "h": "In a labyrinth",
+   "small": "he knows neither how to correct his opinions on the self nor how to make them consistent"
+  },
+  {
+   "at": "9.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two principles: he can neither reconcile nor give them up",
+   "a": {
+    "h": "Distinct existences",
+    "small": "all our distinct perceptions"
+   },
+   "b": {
+    "h": "No connection",
+    "small": "the mind never perceives a real connection among them"
+   }
+  },
+  {
+   "at": "9.4",
+   "type": "chain",
+   "kicker": "What makes them belong to one self?",
+   "nodes": [
+    {
+     "h": "loose perceptions"
+    },
+    {
+     "h": "association"
+    },
+    {
+     "h": "…in a mind"
+    }
+   ],
+   "small": "but association happens in a mind"
+  },
+  {
+   "at": "9.6",
+   "type": "pills",
+   "kicker": "One of the most honest confessions",
+   "h2": "in the <i>Enquiry</i>, rewritten years later…",
+   "pills": [
+    "the section on the self disappears"
+   ]
+  },
+  {
+   "at": "10.1",
+   "type": "pills",
+   "kicker": "End of book one · philosophical melancholy",
+   "h2": "he feels like…",
+   "pills": [
+    "a strange, solitary monster",
+    "cast out from all human company"
+   ]
+  },
+  {
+   "at": "10.3",
+   "type": "list",
+   "kicker": "Reason cannot dispel the clouds; nature can",
+   "h2": "and his speculations seem cold and ridiculous to him",
+   "items": [
+    "he dines",
+    "plays backgammon",
+    "converses with his friends"
+   ]
+  },
+  {
+   "at": "10.4",
+   "type": "quote",
+   "src": "Hume · <i>Enquiry</i> · nature speaks",
+   "text": "Be a philosopher, but, amidst all your philosophy, be still a man."
+  },
+  {
+   "at": "10.5",
+   "type": "term",
+   "kicker": "Not one more thesis, but an attitude",
+   "term": "mitigated skepticism",
+   "def": "distrusting grand constructions, confining oneself to common life and accepting that we believe more than we can justify"
+  },
+  {
+   "at": "11.1",
+   "type": "thesis",
+   "left": "belief",
+   "op": "∝",
+   "right": "evidence",
+   "small": "the wise man proportions his belief to the evidence",
+   "tag": "section ten: miracles"
+  },
+  {
+   "at": "11.3",
+   "type": "quote",
+   "src": "Hume · <i>Enquiry</i> X",
+   "text": "No testimony is enough to prove a miracle, unless its falsehood would be even more miraculous than the fact it tries to prove.",
+   "tag": "a miracle: a violation of laws set by firm and unalterable experience"
+  },
+  {
+   "at": "11.4",
+   "type": "timeline",
+   "kicker": "The scandal and its costs",
+   "points": [
+    {
+     "y": "1745",
+     "t": "no chair"
+    },
+    {
+     "y": "1751",
+     "t": "Glasgow, no chair either"
+    },
+    {
+     "y": "1779",
+     "t": "Dialogues"
+    }
+   ],
+   "small": "Edinburgh, Glasgow · the <i>Dialogues</i>, posthumous, against the argument from design"
+  },
+  {
+   "at": "11.6",
+   "type": "chips",
+   "kicker": "Librarian and historian",
+   "items": [
+    "<i>History of England</i>",
+    "embassy secretary",
+    "<i>le bon David</i>"
+   ],
+   "hl": [
+    2
+   ],
+   "small": "so they called him in Paris"
+  },
+  {
+   "at": "12.1",
+   "type": "big",
+   "kicker": "1776",
+   "h": "A serene death",
+   "small": "Boswell, disconcerted: he did not believe in another life and was serene"
+  },
+  {
+   "at": "12.3",
+   "type": "quote",
+   "src": "Adam Smith, his great friend",
+   "text": "As nearly to the idea of a perfectly wise and virtuous man as perhaps the nature of human frailty will permit."
+  },
+  {
+   "at": "12.5",
+   "type": "chain",
+   "kicker": "Thomas Reid, in Aberdeen",
+   "nodes": [
+    {
+     "h": "Locke’s premises"
+    },
+    {
+     "h": "Hume’s conclusions"
+    },
+    {
+     "h": "revise the premises"
+    }
+   ],
+   "small": "thus was born the Scottish philosophy of common sense"
+  },
+  {
+   "at": "12.6",
+   "type": "words",
+   "kicker": "An immediate reception",
+   "items": [
+    "Kant awakes from his slumber",
+    "Vienna: Hume’s fork against metaphysics"
+   ]
+  },
+  {
+   "at": "13.1",
+   "type": "big",
+   "h": "The assessment<br>from realism",
+   "small": "let us begin by acknowledging what is true"
+  },
+  {
+   "at": "13.2",
+   "type": "checks",
+   "h2": "Hume is right…",
+   "items": [
+    "causality is not seen as a color is seen",
+    "against rationalism, which deduced effects like theorems",
+    "his humility before the limits of reason is healthy"
+   ]
+  },
+  {
+   "at": "13.5",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "To know is to know the cause",
+   "tag": "<i>Posterior Analytics</i>: grasped not by the eye, but by the intellect"
+  },
+  {
+   "at": "13.7",
+   "type": "quote",
+   "src": "Thomas Aquinas · <i>Summa</i> I, q. 44",
+   "text": "Whatever has being by participation, and not by essence, is necessarily caused by another.",
+   "tag": "habit does not teach that: reason understands it"
+  },
+  {
+   "at": "14.1",
+   "type": "big",
+   "kicker": "<i>Posterior Analytics</i> II, 19",
+   "h": "An army<br>in a rout",
+   "small": "one soldier makes a stand, then another, until order is restored"
+  },
+  {
+   "at": "14.3",
+   "type": "steps",
+   "src": "How the universal is born",
+   "items": [
+    "perceptions",
+    "memory",
+    "experience",
+    "the universal"
+   ],
+   "small": "not a sum of cases: understanding what the thing is"
+  },
+  {
+   "at": "14.5",
+   "type": "thesis",
+   "left": "what fire is",
+   "op": "→",
+   "right": "it belongs to it to burn",
+   "small": "that is why I expect it to burn"
+  },
+  {
+   "at": "14.6",
+   "type": "vs",
+   "kicker": "Realistically",
+   "no": {
+    "h": "Science = custom",
+    "d": "nor mathematical certainty about the physical world"
+   },
+   "yes": {
+    "h": "Always or for the most part",
+    "d": "because matter can impede it"
+   }
+  },
+  {
+   "at": "15.1",
+   "type": "quote",
+   "src": "Thomas · <i>Summa</i> I, q. 76, a. 1",
+   "text": "It is the same man who perceives that he understands and that he senses.",
+   "tag": "the self remains"
+  },
+  {
+   "at": "15.3",
+   "type": "chain",
+   "kicker": "<i>Summa</i> I, q. 87",
+   "nodes": [
+    {
+     "h": "its acts",
+     "small": "not through its essence"
+    },
+    {
+     "h": "perceives that it thinks"
+    },
+    {
+     "h": "that it exists",
+     "small": "with a principle of its acts"
+    }
+   ]
+  },
+  {
+   "at": "15.4",
+   "type": "vs",
+   "no": {
+    "h": "What is seen",
+    "d": "Hume looked for the self as one more perception"
+   },
+   "yes": {
+    "h": "The one who sees",
+    "d": "his theater without a place and his labyrinth show it"
+   }
+  },
+  {
+   "at": "15.6",
+   "type": "words",
+   "kicker": "Without an understanding of natures, they dissolve",
+   "items": [
+    "cause",
+    "science",
+    "the self"
+   ],
+   "small": "Hume carried empiricism to its ultimate limit"
+  },
+  {
+   "at": "15.7",
+   "type": "chips",
+   "kicker": "Realism gives the intellect back its object",
+   "items": [
+    "<i>Enquiry</i> 4 and 12",
+    "<i>Treatise</i> I, 4, 6"
+   ],
+   "small": "in the reading, step by step, a relentless argument"
+  }
+ ],
+ "fin": "Now, follow Hume’s relentless argument in the reading, step by step."
+}

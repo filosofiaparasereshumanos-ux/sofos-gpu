@@ -1,0 +1,42 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s2-04.jpg", "move": "in" },
+    { "at": "2.1", "img": "esc-socrates.jpg", "move": "l" },
+    { "at": "3.1", "img": "e-29.jpg", "move": "r" },
+    { "at": "4.1", "img": "e-26.jpg", "move": "up" },
+    { "at": "5.2", "img": "e-27.jpg", "move": "in" },
+    { "at": "6.1", "img": "e-1.jpg", "move": "l" },
+    { "at": "7.1", "img": "e-30.jpg", "move": "up" },
+    { "at": "8.1", "img": "esc-aristoteles.jpg", "move": "l" },
+    { "at": "8.6", "img": "esc-tomas.jpg", "move": "r" },
+    { "at": "9.1", "img": "academia/sem-2.jpg", "move": "in" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "mega", "kicker": "If the Ideas are not seen, how do we know them?", "word": "ψυχή", "h2": "psyché · the soul", "small": "what thinks, chooses and knows: what we truly are" },
+    { "at": "1.4", "type": "chips", "kicker": "This week, four dialogues", "items": [ "<i>Meno</i>", "<i>Phaedo</i>", "<i>Phaedrus</i>", "<i>Symposium</i>" ] },
+    { "at": "1.5", "type": "list", "kicker": "Three linked doctrines", "items": [ "recollection", "the immortality of the soul", "Eros, a path toward beauty" ] },
+    { "at": "2.1", "type": "compare", "kicker": "<i>Meno</i> · can virtue be taught?", "a": { "h": "I do not know it", "small": "I do not know what to look for" }, "b": { "h": "I find it", "small": "I do not know it was what I sought" }, "small": "the paradox: how will you look for what you do not know?" },
+    { "at": "2.4", "type": "checks", "h2": "A story from priests and poets: the soul…", "items": [ "is immortal", "has been born many times", "has seen everything" ] },
+    { "at": "2.5", "type": "mega", "kicker": "Learning is nothing other than remembering", "word": "ἀνάμνησις", "h2": "anamnesis · recollection" },
+    { "at": "3.1", "type": "big", "kicker": "The test: a young slave who never studied geometry", "h": "How do you double a square?", "small": "obtain one with twice the area" },
+    { "at": "3.3", "type": "vs", "no": { "h": "Double the side", "d": "wrong: the area is quadrupled" }, "yes": { "h": "Acknowledge ignorance", "d": "that is already progress" } },
+    { "at": "3.5", "type": "thesis", "left": "the double", "op": "→", "right": "on the diagonal", "small": "he discovers it himself, without Socrates giving him the answer", "tag": "the truth was in him: the questions only awakened it" },
+    { "at": "4.1", "type": "quote", "src": "<i>Phaedo</i> · the last hours of Socrates", "text": "To philosophize is to practice dying.", "tag": "withdrawing the soul, as far as possible, from the distractions of the body" },
+    { "at": "4.3", "type": "list", "kicker": "Arguments for immortality", "items": [ "<b>opposites</b> · the living comes from the dead, and vice versa", "<b>recollection</b>", "<b>affinity</b> · the soul resembles the Ideas", "<b>life</b> · the soul cannot admit its opposite, death" ] },
+    { "at": "5.1", "type": "big", "kicker": "Simmias and Cebes object forcefully", "h": "The premises must be examined further", "small": "Socrates himself admits it" },
+    { "at": "5.2", "type": "words", "kicker": "<i>Republic</i> and <i>Phaedrus</i> · three parts of the soul", "items": [ "reason", "spirited<br><i>honor</i>", "appetitive<br><i>pleasures</i>" ] },
+    { "at": "5.3", "type": "pills", "kicker": "<i>Phaedrus</i> · the myth of the charioteer", "h2": "a chariot drawn by two winged horses", "pills": [ "the <b>charioteer</b> drives", "one <b>noble</b> and obedient", "the other <b>unruly</b>, pulling downward" ] },
+    { "at": "6.1", "type": "big", "kicker": "<i>Symposium</i> · at the house of the poet Agathon", "h": "Speeches in praise of Eros", "small": "Aristophanes: double beings, split in two, searching for their other half" },
+    { "at": "6.3", "type": "term", "kicker": "The decisive speech: Socrates repeats a wise woman from Mantinea", "term": "Diotima", "def": "did she exist, or is she Plato’s creation? It is debated" },
+    { "at": "6.5", "type": "eq", "kicker": "Eros is not a god but a daímon, an intermediary", "terms": [ { "gr": "Πόρος", "tr": "Poros", "me": "resource" }, { "gr": "Πενία", "tr": "Penía", "me": "poverty" } ], "result": { "gr": "Ἔρως", "tr": "Eros", "me": "their son" } },
+    { "at": "7.1", "type": "compare", "kicker": "Eros, like the philosopher, stands in between", "a": { "h": "Ignorance" }, "b": { "h": "Wisdom" }, "arrow": "lack and searching", "small": "he desires the beautiful because he does not have it" },
+    { "at": "7.2", "type": "list", "kicker": "The ladder of love · Diotima", "items": [ "one beautiful body", "the beauty of all bodies", "that of souls", "that of laws and customs", "that of the branches of knowledge", "<b>the beautiful itself</b>: it neither comes to be nor perishes" ] },
+    { "at": "8.1", "type": "checks", "h2": "From the standpoint of realism, truths worth keeping:", "items": [ "the soul is real and superior to the body in dignity", "the intellect cannot be reduced to sensation", "love can raise us toward beauty itself" ] },
+    { "at": "8.3", "type": "vs", "kicker": "But the realist disagrees", "no": { "h": "Recalling Ideas seen in another life" }, "yes": { "h": "Abstracting the universal", "d": "from what the senses show: learning is discovering" } },
+    { "at": "8.5", "type": "compare", "a": { "h": "Charioteer and chariot", "small": "a soul enclosed in a body" }, "b": { "h": "Unity", "small": "the soul is the form of the body" }, "small": "the person is the whole composite" },
+    { "at": "8.6", "type": "sage", "id": "tomas", "h2": "the intellectual soul survives death, and the body truly belongs to it, not as a prison", "tag": "both immortality and the dignity of the body are preserved" },
+    { "at": "9.1", "type": "steps", "src": "The unity of these doctrines", "items": [ "the senses give the occasion", "the soul recalls the Ideas", "Eros raises us to the beautiful itself" ] },
+    { "at": "9.3", "type": "vs", "kicker": "“Platonic love”", "no": { "h": "A love without desire", "d": "a much later simplification" }, "yes": { "h": "Desire educated and raised up", "d": "for Plato" } },
+    { "at": "9.4", "type": "big", "kicker": "Next week", "h": "Plato criticizes his own theory" }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s4-06.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "e-1.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-4.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.3",
+   "img": "e-26.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.3",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "4.2",
+   "img": "e-35.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.4",
+   "img": "academia/sem-4.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "e-37.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "5.3",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.1",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "e-39.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "e-34.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.3",
+   "img": "e-37.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-tomas.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.5",
+   "img": "e-3.jpg",
+   "move": "r"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "chips",
+   "kicker": "6th century · writings signed “Dionysius”",
+   "items": [
+    "The Divine Names",
+    "The Mystical Theology",
+    "The Celestial Hierarchy",
+    "The Ecclesiastical Hierarchy",
+    "ten letters"
+   ]
+  },
+  {
+   "at": "1.3",
+   "type": "big",
+   "kicker": "For almost a thousand years",
+   "h": "An almost apostolic authority",
+   "small": "believed to be the work of Paul’s disciple"
+  },
+  {
+   "at": "2.1",
+   "type": "timeline",
+   "kicker": "But they are not",
+   "points": [
+    {
+     "y": "Renaissance",
+     "t": "Lorenzo Valla and Erasmus have doubts"
+    },
+    {
+     "y": "1895",
+     "t": "Koch and Stiglmayr: the author depends on Proclus"
+    }
+   ],
+   "small": "his account of evil closely follows a treatise of Proclus"
+  },
+  {
+   "at": "2.3",
+   "type": "mega",
+   "kicker": "Probably a Syrian monk, around the year 500",
+   "word": "Pseudo-Dionysius",
+   "h2": "we do not know his name"
+  },
+  {
+   "at": "3.1",
+   "type": "chain",
+   "kicker": "Neoplatonism and Christianity: a bold synthesis",
+   "nodes": [
+    {
+     "h": "God, the Good",
+     "small": "pours itself out into all things"
+    },
+    {
+     "h": "All things",
+     "small": "return to him"
+    }
+   ],
+   "arrows": [
+    "⇄"
+   ]
+  },
+  {
+   "at": "3.3",
+   "type": "term",
+   "kicker": "A word Dionysius put into circulation",
+   "term": "Hierarchy",
+   "def": "Steps by which the divine light descends: the choirs of angels and the orders of the Church."
+  },
+  {
+   "at": "3.4",
+   "type": "big",
+   "kicker": "The key to his work",
+   "h": "How can we speak about God?",
+   "small": "there are two ways"
+  },
+  {
+   "at": "4.2",
+   "type": "words",
+   "kicker": "Affirmative way · <i>The Divine Names</i>",
+   "items": [
+    "Good",
+    "Being",
+    "Life",
+    "Wisdom"
+   ],
+   "small": "true names: God is the cause of all these"
+  },
+  {
+   "at": "4.4",
+   "type": "pills",
+   "kicker": "Negative way · higher",
+   "strike": [
+    "body",
+    "soul",
+    "number"
+   ],
+   "h2": "God is nothing that we know",
+   "pills": [
+    "not even being, as things are"
+   ]
+  },
+  {
+   "at": "4.5",
+   "type": "mega",
+   "kicker": "Beyond every affirmation and every negation",
+   "word": "superessential",
+   "h2": "more than good, more than being"
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "The soul that ascends toward God",
+   "h": "A luminous darkness",
+   "small": "an unknowing that is the highest knowledge"
+  },
+  {
+   "at": "5.2",
+   "type": "chips",
+   "kicker": "Apophatic theology · apóphasis, “negation”",
+   "items": [
+    "Meister Eckhart",
+    "<i>The Cloud of Unknowing</i>",
+    "John of the Cross"
+   ],
+   "small": "the mark of Dionysius"
+  },
+  {
+   "at": "5.3",
+   "type": "list",
+   "kicker": "Three ways of naming God · the scholastics, Thomas included",
+   "items": [
+    "<b>causality</b> · affirms the perfections he causes",
+    "<b>remotion</b> · denies every limit of him",
+    "<b>eminence</b> · attributes them in the highest degree"
+   ]
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "Three centuries later · the court of Charles the Bald",
+   "h": "John Scotus Eriugena",
+   "small": "Eriugena: “born in Ireland”"
+  },
+  {
+   "at": "6.2",
+   "type": "chips",
+   "kicker": "Around 860 he translates into Latin",
+   "items": [
+    "Dionysius",
+    "Maximus the Confessor",
+    "Gregory of Nyssa"
+   ],
+   "small": "one of the very few in the Latin West who mastered Greek"
+  },
+  {
+   "at": "6.4",
+   "type": "thesis",
+   "left": "true philosophy",
+   "right": "true religion",
+   "small": "and true religion is true philosophy"
+  },
+  {
+   "at": "7.1",
+   "type": "term",
+   "kicker": "<i>Periphyseon</i> · c. 865 · a dialogue between master and student",
+   "term": "On the Division of Nature",
+   "def": "Nature: everything that is and everything that is not. It is divided into four."
+  },
+  {
+   "at": "7.3",
+   "type": "list",
+   "kicker": "The four divisions of nature",
+   "items": [
+    "<b>creates and is not created</b> · God as principle",
+    "<b>is created and creates</b> · primordial causes, ideas in the Word",
+    "<b>is created and does not create</b> · the creatures of space and time",
+    "<b>neither creates nor is created</b> · God as end"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "chain",
+   "kicker": "Coming forth and return",
+   "nodes": [
+    {
+     "h": "God",
+     "small": "principle"
+    },
+    {
+     "h": "All"
+    },
+    {
+     "h": "God",
+     "small": "end"
+    }
+   ],
+   "arrows": [
+    "comes forth →",
+    "→ returns"
+   ],
+   "small": "God can be called “nothing”: he is none of the things that are"
+  },
+  {
+   "at": "8.3",
+   "type": "big",
+   "kicker": "1225 · Pope Honorius III",
+   "h": "Condemns the <i>Periphyseon</i> and orders its copies burned",
+   "small": "his formulas sounded like pantheism"
+  },
+  {
+   "at": "8.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Interpreters still debate",
+   "a": {
+    "h": "A pantheist?",
+    "small": "God and things, confused"
+   },
+   "b": {
+    "h": "Does he distinguish?",
+    "small": "always the Creator from what is created, as he insists"
+   },
+   "arrow": "or"
+  },
+  {
+   "at": "9.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "Negative theology, a lesson in humility",
+   "tag": "no human concept encompasses God · quotes Dionysius hundreds of times"
+  },
+  {
+   "at": "9.2",
+   "type": "big",
+   "kicker": "But negation alone is not enough",
+   "h": "Why do we deny some things and not others?",
+   "small": "if we knew only what God is not"
+  },
+  {
+   "at": "9.4",
+   "type": "term",
+   "kicker": "Thomas · <i>Summa Theologiae</i>",
+   "term": "Analogy",
+   "def": "“Good” or “wise” are said of God truly: the perfection is in him in an eminent way, though our way of expressing it is imperfect."
+  },
+  {
+   "at": "9.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "With Eriugena, the disagreement runs deeper",
+   "a": {
+    "h": "God"
+   },
+   "b": {
+    "h": "Creatures"
+   },
+   "note": "⚠ the boundary becomes blurred",
+   "small": "if nature embraces both and God can even be said to be created in them"
+  },
+  {
+   "at": "9.7",
+   "type": "vs",
+   "kicker": "Thomas: God is…",
+   "no": {
+    "h": "The formal being of things",
+    "d": "he expressly rejects it"
+   },
+   "yes": {
+    "h": "Subsistent being itself",
+    "d": "gives each thing its own being, never confused with it"
+   }
+  }
+ ]
+}

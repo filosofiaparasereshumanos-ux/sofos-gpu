@@ -1,0 +1,344 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s7-06.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.4",
+   "img": "e-5.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-kant.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.4",
+   "img": "esc-copernico.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "academia/sem-7.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "e-29.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.1",
+   "img": "e-37.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.4",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "8.1",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.6",
+   "img": "e-28.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.7",
+   "img": "esc-newton.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-kant.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "timeline",
+   "kicker": "<i>Critique of Pure Reason</i>",
+   "points": [
+    {
+     "y": "1781",
+     "t": "first edition · A"
+    },
+    {
+     "y": "1787",
+     "t": "second edition · B"
+    }
+   ],
+   "small": "cited by letter and page number · Kant was fifty-seven"
+  },
+  {
+   "at": "1.4",
+   "type": "vs",
+   "kicker": "What do they have that metaphysics lacks?",
+   "no": {
+    "h": "Metaphysics",
+    "d": "once queen of the sciences,<br>now a battlefield"
+   },
+   "yes": {
+    "h": "Mathematics and physics",
+    "d": "advance with a sure step"
+   }
+  },
+  {
+   "at": "2.1",
+   "type": "compare",
+   "kicker": "Preface to the second edition",
+   "a": {
+    "h": "Until now",
+    "small": "knowledge conforms to objects"
+   },
+   "b": {
+    "h": "Kant tries",
+    "small": "objects conform to our knowledge"
+   },
+   "arrow": "the opposite",
+   "small": "on that assumption, every attempt to know them a priori failed"
+  },
+  {
+   "at": "2.4",
+   "type": "sage",
+   "id": "copernico",
+   "h2": "instead of having the stars revolve, he tried having the observer revolve",
+   "tag": "“Copernican turn”: the expression comes from the interpreters"
+  },
+  {
+   "at": "3.1",
+   "type": "vs",
+   "kicker": "This does not mean…",
+   "no": {
+    "h": "Inventing things",
+    "d": "the subject does not create objects"
+   },
+   "yes": {
+    "h": "Conditions of the subject",
+    "d": "every object of our experience<br>presents itself under them"
+   }
+  },
+  {
+   "at": "3.3",
+   "type": "big",
+   "kicker": "An imperfect comparison",
+   "h": "Glasses we can never take off",
+   "small": "we know something a priori about all objects of possible experience… and only about them"
+  },
+  {
+   "at": "3.5",
+   "type": "quote",
+   "src": "Kant · <i>Critique of Pure Reason</i>",
+   "text": "Although all our knowledge begins with experience, it does not follow that it all arises from experience."
+  },
+  {
+   "at": "4.1",
+   "type": "compare",
+   "kicker": "Is the predicate already in the subject?",
+   "a": {
+    "h": "Analytic",
+    "small": "“all bodies are extended”"
+   },
+   "b": {
+    "h": "Synthetic",
+    "small": "“all bodies are heavy”"
+   },
+   "arrow": "adds something new"
+  },
+  {
+   "at": "4.4",
+   "type": "list",
+   "kicker": "The second distinction",
+   "items": [
+    "<b>a priori</b> · independent of experience",
+    "hence <b>necessary</b> and strictly <b>universal</b>",
+    "<b>a posteriori</b> · dependent on it"
+   ]
+  },
+  {
+   "at": "4.5",
+   "type": "pills",
+   "kicker": "The problem",
+   "pills": [
+    "analytic: a priori, but they <b>do not extend</b> knowledge",
+    "synthetic a posteriori: they extend it, but <b>without necessity</b>"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "mega",
+   "kicker": "The central question",
+   "word": "synthetic a priori",
+   "h2": "how are these judgments possible?",
+   "small": "Kant believes they exist"
+  },
+  {
+   "at": "5.3",
+   "type": "thesis",
+   "left": "7 + 5",
+   "right": "12",
+   "small": "twelve is not thought in the sum: it has to be constructed, with fingers or dots"
+  },
+  {
+   "at": "5.4",
+   "type": "words",
+   "kicker": "Also synthetic a priori",
+   "items": [
+    "a straight line is the shortest line",
+    "in every change, matter remains the same"
+   ],
+   "small": "if metaphysics is possible as a science, it will have to consist of judgments like these"
+  },
+  {
+   "at": "6.1",
+   "type": "mega",
+   "kicker": "Transcendental aesthetic",
+   "word": "αἴσθησις",
+   "h2": "aísthesis · sensation",
+   "small": "it deals with sensibility, not with art"
+  },
+  {
+   "at": "6.3",
+   "type": "term",
+   "term": "Transcendental",
+   "def": "knowledge concerned not with objects, but with our way of knowing them a priori"
+  },
+  {
+   "at": "6.4",
+   "type": "vs",
+   "kicker": "Space and time",
+   "no": {
+    "h": "Things in themselves",
+    "d": "nor properties of things in themselves"
+   },
+   "yes": {
+    "h": "Pure forms of intuition",
+    "d": "space: outer sense<br>time: inner sense"
+   }
+  },
+  {
+   "at": "7.1",
+   "type": "checks",
+   "h2": "Why?",
+   "items": [
+    "we can think of empty space, not of no space",
+    "there is only one space: the others are its parts",
+    "so geometry is synthetic a priori"
+   ]
+  },
+  {
+   "at": "7.3",
+   "type": "compare",
+   "kicker": "Space and time have…",
+   "a": {
+    "h": "Empirical reality",
+    "small": "they hold for everything presented to us"
+   },
+   "b": {
+    "h": "Transcendental ideality",
+    "small": "nothing outside our sensibility"
+   }
+  },
+  {
+   "at": "8.1",
+   "type": "pills",
+   "kicker": "Think like a realist: Kant is right",
+   "h2": "the subject is not passive",
+   "pills": [
+    "the intellect works",
+    "what is known is received according to the mode of the knower"
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "big",
+   "kicker": "For Thomas, that principle explains…",
+   "h": "how we know things, not that we know only their appearance"
+  },
+  {
+   "at": "8.4",
+   "type": "vs",
+   "kicker": "Who is the measure?",
+   "no": {
+    "h": "The mind measures the real",
+    "d": "the Copernican turn"
+   },
+   "yes": {
+    "h": "The thing is the measure",
+    "d": "truth: adequation of the<br>intellect with the thing"
+   }
+  },
+  {
+   "at": "8.6",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Real bodies",
+     "small": "extension · motion"
+    },
+    {
+     "h": "Space and time"
+    }
+   ],
+   "arrows": [
+    "ground"
+   ],
+   "small": "not glasses that we put on: the senses grasp them"
+  },
+  {
+   "at": "8.7",
+   "type": "duo",
+   "a": "kant",
+   "b": "newton",
+   "small": "Gilson: Kant took as the model of all knowledge",
+   "big": "Newton’s physics"
+  },
+  {
+   "at": "8.8",
+   "type": "compare",
+   "a": {
+    "h": "Kant",
+    "small": "synthetic a priori judgments"
+   },
+   "b": {
+    "h": "Realism",
+    "small": "self-evident principles discovered in being"
+   },
+   "arrow": "versus"
+  },
+  {
+   "at": "9.1",
+   "type": "mega",
+   "kicker": "The price of the solution",
+   "word": "appearances",
+   "h2": "things as they appear to us, not as they are in themselves",
+   "small": "mathematics, grounded; traditional metaphysics begins to tremble"
+  },
+  {
+   "at": "9.4",
+   "type": "chips",
+   "kicker": "Next week",
+   "items": [
+    "the understanding",
+    "the categories",
+    "beyond experience"
+   ],
+   "hl": [
+    1
+   ]
+  }
+ ]
+}
