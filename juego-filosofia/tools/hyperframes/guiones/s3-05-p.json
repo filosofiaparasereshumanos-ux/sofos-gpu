@@ -47,7 +47,7 @@
     { "at": "4.9", "type": "compare", "sym": true, "a": { "h": "Los estoicos", "small": "sin asentimiento no se puede actuar" }, "b": { "h": "Arcesilao", "small": "basta lo razonable, to eúlogon" }, "small": "Cicerón: Zenón añadió la tercera cláusula para responder a estas objeciones" },
     { "at": "5.1", "type": "quote", "src": "Carneades de Cirene, 214 – 129 a. C., parodiando un verso", "text": "Si no hubiera existido Crisipo, yo no existiría.", "tag": "el mayor dialéctico de su siglo: se formó leyendo para refutarlo" },
     { "at": "5.3", "type": "sage", "id": "ciceron", "h2": "La embajada de Carneades a Roma, en el 155", "tag": "la conocemos por Lactancio, que sigue el libro III de <i>La república</i>" },
-    { "at": "5.4", "type": "list", "kicker": "El primer día, elogio; el segundo, contra la justicia", "items": [ "no es natural: si no, todos los pueblos tendrían las mismas leyes", "es incompatible con la prudencia" ] },
+    { "at": "5.4", "type": "list", "kicker": "El primer día, elogio; el segundo, contra la justicia", "items": [ "no es natural: si no, todos tendrían las mismas leyes", "es incompatible con la prudencia" ] },
     { "at": "5.5", "type": "compare", "sym": true, "kicker": "El naufragio y la única tabla", "a": { "h": "Si es prudente", "small": "se la quita al más débil para salvarse" }, "b": { "h": "Si es justo", "small": "morirá, pero será necio" } },
     { "at": "5.7", "type": "big", "kicker": "Si Roma quisiera ser justa", "h": "Devolvería sus conquistas<br>y viviría en chozas" },
     { "at": "6.1", "type": "big", "kicker": "Para no quedar paralizado", "h": "Lo persuasivo", "small": "to pithanón: Carneades, según lo expone Sexto Empírico" },
