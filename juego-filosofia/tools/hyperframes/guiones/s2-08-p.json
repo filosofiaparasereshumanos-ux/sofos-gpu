@@ -33,7 +33,7 @@
     { "at": "1.9", "type": "words", "kicker": "Los últimos libros", "items": [ "Iota<br><i>lo uno</i>", "Kappa<br><i>repite</i>", "Lambda<br><i>el primer motor</i>", "Mu y Nu<br><i>números e Ideas</i>" ] },
     { "at": "2.1", "type": "quote", "src": "Aristóteles · <i>Metafísica</i> I, 1", "text": "Todos los seres humanos desean por naturaleza saber.", "tag": "la prueba: amamos las sensaciones, sobre todo la vista" },
     { "at": "2.3", "type": "chain", "kicker": "Una escala", "nodes": [ { "h": "animales", "small": "sensación, algunos memoria" }, { "h": "experiencia", "small": "empeiría" }, { "h": "arte y ciencia" } ] },
-    { "at": "2.5", "type": "vs", "soft": true, "kicker": "Más sabio, el que conoce el porqué", "no": { "h": "El obrero", "d": "este remedio curó a Calias y a Sócrates" }, "yes": { "h": "El arquitecto", "d": "sabe por qué cura a todos" } },
+    { "at": "2.5", "type": "vs", "soft": true, "kicker": "Más sabio, el que conoce el porqué", "no": { "h": "Experiencia", "d": "este remedio curó a Calias y a Sócrates" }, "yes": { "h": "Arte", "d": "sabe por qué cura a todos, como el arquitecto" } },
     { "at": "3.1", "type": "pills", "kicker": "La sabiduría que se busca", "pills": [ "de todo, no de cada cosa", "difícil y exacta", "enseña las causas", "se busca por sí misma", "rectora" ] },
     { "at": "3.3", "type": "mega", "kicker": "El origen del filosofar", "word": "θαυμάζειν", "h2": "thaumázein · la admiración", "small": "primero lo cercano; luego la luna, el sol, los astros, el origen del todo" },
     { "at": "3.5", "type": "big", "kicker": "Dice con una sonrisa", "h": "El mito está hecho<br>de maravillas", "small": "quien se admira se sabe ignorante" },

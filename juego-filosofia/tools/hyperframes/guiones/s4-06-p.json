@@ -26,11 +26,6 @@
    "move": "in"
   },
   {
-   "at": "3.4",
-   "img": "e-34.jpg",
-   "move": "zoom"
-  },
-  {
    "at": "4.1",
    "img": "e-35.jpg",
    "move": "r"
@@ -66,11 +61,6 @@
    "move": "in"
   },
   {
-   "at": "7.8",
-   "img": "e-34.jpg",
-   "move": "out"
-  },
-  {
    "at": "8.1",
    "img": "e-39.jpg",
    "move": "up"
@@ -99,11 +89,6 @@
    "at": "11.1",
    "img": "e-29.jpg",
    "move": "up"
-  },
-  {
-   "at": "11.4",
-   "img": "e-37.jpg",
-   "move": "zoom"
   },
   {
    "at": "12.1",
