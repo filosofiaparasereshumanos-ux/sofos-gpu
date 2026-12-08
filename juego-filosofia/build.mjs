@@ -61,10 +61,11 @@ console.log(`cartas.html (duelo de cartas): ${(c.full.length / 1024).toFixed(0)}
   const v = createHash('sha1').update(src).digest('hex').slice(0, 8);
   let out = '// generado por build.mjs: no editar\nACADEMIA.ampAudio = ' + JSON.stringify(ok) + ';\nACADEMIA.ampV = ' + JSON.stringify(v) + ';\n';
   // versión de los videos HyperFrames (academia/video): cambia si cambia cualquier composición
-  { const VD = join(here, 'academia/video'); if (existsSync(VD)) { const h = createHash('sha1'); readdirSync(VD).filter((f) => /\.(html|json)$/.test(f)).sort().forEach((f) => h.update(f).update(readFileSync(join(VD, f)))); out += 'ACADEMIA.videoV = ' + JSON.stringify(h.digest('hex').slice(0, 8)) + ';\n'; } }
+  { const VD = join(here, 'academia/video'); if (existsSync(VD)) { const h = createHash('sha1'); for (const sub of ['', 'en/']) if (existsSync(join(VD, sub))) readdirSync(join(VD, sub)).filter((f) => /\.(html|json)$/.test(f)).sort().forEach((f) => h.update(sub + f).update(readFileSync(join(VD, sub, f)))); out += 'ACADEMIA.videoV = ' + JSON.stringify(h.digest('hex').slice(0, 8)) + ';\n'; } }
   if (EN) {
-    const A = {}; const base = ['09a-academia-datos.js', ...[2, 3, 4, 5, 6, 7, 8].map((n) => '09a-academia-s' + n + '.js')];
-    new Function('ACADEMIA', base.map((f) => read('src/' + f).replace(/^const ACADEMIA\s*=/m, 'ACADEMIA =')).join('\n'))(A);
+    const base = ['09a-academia-datos.js', ...[2, 3, 4, 5, 6, 7, 8].map((n) => '09a-academia-s' + n + '.js')];
+    // (antes se reasignaba el parámetro y A quedaba vacío: el curso inglés nunca usaba las voces grabadas)
+    const A = new Function(base.map((f) => read('src/' + f)).join('\n') + '\nreturn ACADEMIA;')();
     const lec = []; for (let n = 1; n <= 8; n++) (A['s' + n] || []).forEach((w, i) => { const k = String(i + 1).padStart(2, '0'); if (w.leccion && w.leccion.every((_, j) => existsSync(join(here, 'audio/academia/en/s' + n + '-' + k + '-' + (j + 1) + '.mp3')))) lec.push(w.id); });
     out += 'ACADEMIA.lecAudio = ' + JSON.stringify(lec) + ';\n';
     console.log(`curso en inglés: ${lec.length} lecciones con audio`);

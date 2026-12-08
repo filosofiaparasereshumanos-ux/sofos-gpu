@@ -97,3 +97,16 @@ Cada semana tiene, después de la lección, una **profundización narrada** (uno
 - La profundización suele cerrar con la **valoración desde el realismo** (Tomás de Aquino): darle
   varias escenas propias, con sus citas.
 - Ejemplo de referencia: `guiones/s1-01-p.json`.
+
+## Versión inglesa (`guiones/en/`)
+
+El curso en inglés usa las mismas composiciones con voz, subtítulos y textos ingleses
+(`academia/video/en/`). Cada guion se traduce a `guiones/en/<clave>.json` con **la misma
+estructura** (mismos `at`, tipos, ids, imágenes y número de elementos): solo cambian los textos.
+Los `at` siguen siendo los del guion español; el generador lleva cada escena a la frase inglesa
+que empieza en el mismo punto relativo del párrafo.
+
+- Ficha para traducir: `node tools/hyperframes/traducir.mjs <clave>` (cada escena con la frase
+  inglesa que suena en ese momento y el texto inglés completo de la voz).
+- Generar: `node tools/hyperframes/gen.mjs --lang en <clave>` (comprueba que la estructura sea igual).
+- Las citas deben coincidir con lo que dice la voz inglesa.

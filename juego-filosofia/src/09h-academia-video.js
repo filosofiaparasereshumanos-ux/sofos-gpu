@@ -147,14 +147,15 @@ const AcVideo = {
     tg.addEventListener('click', () => { this.set(!this.on()); paint(); }); paint();
     this.setBg(week);
     // la lección compuesta con HyperFrames (academia/video/sN-KK.html), si existe
-    if (document.documentElement.lang !== 'en') this.hfList().then((l) => {
+    const VD = 'academia/video/' + (this.isEN() ? 'en/' : '');
+    this.hfList().then((l) => {
       if (this.S !== st || !l.includes('s' + n + '-' + k)) return;
       const f = document.createElement('iframe'); f.className = 'acv-hf'; f.tabIndex = -1; f.title = w.t; f.setAttribute('aria-hidden', 'true');
-      f.src = 'academia/video/s' + n + '-' + k + '.html?v=' + (ACADEMIA.videoV || 1);
+      f.src = VD + 's' + n + '-' + k + '.html?v=' + (ACADEMIA.videoV || 1);
       box.insertBefore(f, box.querySelector('.acv-intro')); st.hf = f; box.classList.add('hfon');
       // la profundización, con su propia composición (academia/video/sN-KK-p.html)
       if (!l.includes('s' + n + '-' + k + '-p')) return;
-      const g = f.cloneNode(); g.classList.add('p'); g.src = 'academia/video/s' + n + '-' + k + '-p.html?v=' + (ACADEMIA.videoV || 1);
+      const g = f.cloneNode(); g.classList.add('p'); g.src = VD + 's' + n + '-' + k + '-p.html?v=' + (ACADEMIA.videoV || 1);
       box.insertBefore(g, box.querySelector('.acv-intro')); st.hfp = g;
     });
     box.querySelector('.acv-intro button').addEventListener('click', () => { const b = p.querySelector('.ac-play'); if (b) b.click(); });
@@ -165,7 +166,8 @@ const AcVideo = {
     const loop = () => { if (!box.isConnected) return this.stop(); this.tick(p); st.raf = requestAnimationFrame(loop); };
     st.raf = requestAnimationFrame(loop);
   },
-  hfList() { return this._hl || (this._hl = fetch('academia/video/lista.json?v=' + (ACADEMIA.videoV || 1)).then((r) => (r.ok ? r.json() : [])).catch(() => [])); },
+  isEN() { return document.documentElement.lang === 'en'; },
+  hfList() { return this._hl || (this._hl = fetch('academia/video/' + (this.isEN() ? 'en/' : '') + 'lista.json?v=' + (ACADEMIA.videoV || 1)).then((r) => (r.ok ? r.json() : [])).catch(() => [])); },
   hfW(p) { const f = this.S && (p ? this.S.hfp : this.S.hf); let W = null; try { W = f && f.contentWindow; } catch (e) { /* nada */ } return W && W.__acSeek ? W : null; },
   hfSeek(t, p) { const W = this.hfW(p); if (W) { const c = p ? 'hfpCC' : 'hfCC'; if (this.S[c] !== this.S.cc && W.__acCC) { this.S[c] = this.S.cc; W.__acCC(this.S.cc); } W.__acSeek(t < 0 ? W.__acInfo.end - 0.05 : t); } },
   stop() { const st = this.S; if (st && st.raf) cancelAnimationFrame(st.raf); if (st && st.box && st.box.classList.contains('full')) st.box.classList.remove('full'); this.S = null; },

@@ -19,19 +19,26 @@ const OUT = join(ROOT, 'academia/video');
 export const LEAD = 2.6, PEND = 9;
 
 // ---------------------------------------------------------------- datos
-export function cargar() {
+// lang 'en': textos traducidos (tools/i18n/build-en), voces y tiempos ingleses; las composiciones van a academia/video/en/
+export function cargar(lang = 'es') {
+  const EN = lang === 'en', SRC = EN ? join(ROOT, 'tools/i18n/build-en/src') : join(ROOT, 'src'), AC = join(ROOT, 'academia', EN ? 'en' : '');
   const ctx = {}; vm.createContext(ctx);
   const files = ['09a-academia-datos.js', ...[2, 3, 4, 5, 6, 7, 8].map((n) => `09a-academia-s${n}.js`), '09a-academia-did.js'];
-  vm.runInContext(files.filter((f) => existsSync(join(ROOT, 'src', f))).map((f) => readFileSync(join(ROOT, 'src', f), 'utf8')).join('\n') + '\nglobalThis.A = ACADEMIA;', ctx);
+  vm.runInContext(files.filter((f) => existsSync(join(SRC, f))).map((f) => readFileSync(join(SRC, f), 'utf8')).join('\n') + '\nglobalThis.A = ACADEMIA;', ctx);
   const A = ctx.A;
   // la profundización narrada de cada semana (academia/amp-sN.js)
   ctx.window = { __ACAD: A }; A.amp = A.amp || {};
-  for (let n = 1; n <= 8; n++) { const f = join(ROOT, 'academia', `amp-s${n}.js`); if (existsSync(f)) vm.runInContext(readFileSync(f, 'utf8'), ctx); }
-  const T = JSON.parse(readFileSync(join(ROOT, 'academia/tiempos.json'), 'utf8'));
+  for (let n = 1; n <= 8; n++) { const f = join(AC, `amp-s${n}.js`); if (existsSync(f)) vm.runInContext(readFileSync(f, 'utf8'), ctx); }
+  const T = JSON.parse(readFileSync(join(AC, 'tiempos.json'), 'utf8'));
   const S = {}; const re = /id:\s*'([\w-]+)',(?:\s*\w+:\s*(?:true|false|\d+),)*\s*name:\s*'([^']+)'(?:,\s*short:\s*'([^']*)')?(?:,\s*dates:\s*'([^']*)')?/g; let m;
   for (const f of readdirSync(join(ROOT, 'src')).filter((f) => f.endsWith('.js'))) { const t = readFileSync(join(ROOT, 'src', f), 'utf8'); while ((m = re.exec(t))) if (!S[m[1]]) S[m[1]] = { name: m[2], short: m[3] || m[2], dates: m[4] || '' }; }
-  return { A, T, S };
+  return { A, T, S, lang, EN };
 }
+// textos fijos de la composición
+const TXT = {
+  es: { sem: 'Semestre', week: 'Semana', prof: 'Profundización', PROF: 'PROFUNDIZACIÓN', pensar: 'Para pensar', next: 'Siguiente paso: la lectura', finDef: 'Ahora, a leer las fuentes con tus propios ojos.', brand: 'Academia · Odisea de la Razón', glos: 'Glosario', ACAD: 'ACADEMIA' },
+  en: { sem: 'Semester', week: 'Week', prof: 'Going deeper', PROF: 'GOING DEEPER', pensar: 'Something to think about', next: 'Next step: the reading', finDef: 'Now read the sources with your own eyes.', brand: 'Academy · Odyssey of Reason', glos: 'Glossary', ACAD: 'ACADEMY' },
+};
 export const frases = (t) => (t.match(/[^.!?…]+(?:[.!?…]+[»"”’)\]]*|$)\s*/g) || [t]).filter((s) => s.trim());
 // key: sN-KK (la lección narrada) o sN-KK-p (su profundización)
 export function leccion(D, key) {
@@ -41,7 +48,8 @@ export function leccion(D, key) {
   const tkey = (j) => (prof ? `amp/${w.id}-${j}` : `s${n}-${k}-${j}`);
   const par = (prof ? X.prof : w.leccion).map(frases), off = [], dur = []; let acc = 0;
   par.forEach((fr, j) => { const tk = D.T[tkey(j + 1)]; if (!tk) throw new Error('faltan tiempos ' + key + '-' + (j + 1)); off.push(acc); dur.push(tk.d); acc += tk.d; });
-  const audio = (j) => (prof ? `../../audio/academia/amp/${w.id}-${j}.mp3` : `../../audio/academia/s${n}-${k}-${j}.mp3`);
+  const up = D.EN ? '../../../' : '../../', L2 = D.EN ? 'en/' : '';
+  const audio = (j) => (prof ? `${up}audio/academia/amp/${L2}${w.id}-${j}.mp3` : `${up}audio/academia/${L2}s${n}-${k}-${j}.mp3`);
   return { key, n: +n, k: +k, w, prof, par, off, dur, VO: acc, tkey, audio, did: (D.A.did && D.A.did[w.id]) || {} };
 }
 
@@ -79,21 +87,36 @@ const TIPOS = {
   compare: (b) => ({ cls: 'center', html: `${b.kicker ? `<div class="in kicker">${tx(b.kicker)}</div>` : ''}<div class="ml"><div class="box in m">${tx(b.a.h)}${b.a.small ? `<small>${tx(b.a.small)}</small>` : ''}</div><div class="bridge in${b.sym ? ' sym' : ''}"><div class="grad"></div>${b.arrow ? `<span>${tx(b.arrow)}</span>` : ''}</div><div class="box in l">${tx(b.b.h)}${b.b.small ? `<small>${tx(b.b.small)}</small>` : ''}</div></div>${b.note ? `<div class="in warn">${tx(b.note)}</div>` : ''}${b.small ? `<div class="in small">${tx(b.small)}</div>` : ''}` }),
   chips: (b) => ({ cls: 'center', stag: '.reg', html: `${b.kicker ? `<div class="in kicker">${tx(b.kicker)}</div>` : ''}<div class="regs">${(b.items || []).map((x, i) => `<div class="reg${(b.hl || []).includes(i) ? ' gk' : ''}">${tx(x)}</div>`).join('')}</div>${b.small ? `<div class="in small">${tx(b.small)}</div>` : ''}` }),
   timeline: (b) => ({ cls: 'center', stag: '.tp', html: `${b.kicker ? `<div class="in kicker">${tx(b.kicker)}</div>` : ''}<div class="tline in"><div class="tbar"></div>${(b.points || []).map((x, i, a) => `<div class="tp" style="left:${a.length === 1 ? 50 : 4 + (92 * i) / (a.length - 1)}%"><i></i><b>${tx(x.y)}</b><span>${tx(x.t)}</span></div>`).join('')}</div>${b.small ? `<div class="in small" style="margin-top:40px">${tx(b.small)}</div>` : ''}` }),
-  term: (b) => ({ cls: 'center', html: `<div class="in kicker">${tx(b.kicker || 'Glosario')}</div><div class="in termw">${tx(b.term)}</div><div class="in rule"></div><div class="in h2 def">${tx(b.def)}</div>` }),
+  term: (b) => ({ cls: 'center', html: `<div class="in kicker">${tx(b.kicker || b.glos || 'Glosario')}</div><div class="in termw">${tx(b.term)}</div><div class="in rule"></div><div class="in h2 def">${tx(b.def)}</div>` }),
   thesis: (b, C) => ({ cls: 'left', html: `${b.id ? TIPOS.sage({ id: b.id }, C).html.replace(/class="card in"/, 'class="card in"') : ''}<div class="thesis in">${tx(b.left)}<span class="eqs">${tx(b.op || '=')}</span>${tx(b.right)}</div>${b.small ? `<div class="in small">${tx(b.small)}</div>` : ''}${b.tag ? `<div class="in tag" style="margin-top:20px">${tx(b.tag)}</div>` : ''}` }),
 };
 export const TIPOS_LISTA = Object.keys(TIPOS);
 
 // ---------------------------------------------------------------- composición
-export function componer(D, key, G) {
-  const L = leccion(D, key), { n, k, w, par, off, dur, VO, did, prof } = L;
+// D0: los datos en español, con los que se escribió el guion; en inglés, cada «párrafo.frase» del guion
+// se lleva a la frase inglesa que empieza en el mismo punto relativo del párrafo
+export function componer(D, key, G, D0) {
+  const L = leccion(D, key), { n, k, w, par, off, dur, VO, did, prof } = L, X = TXT[D.EN ? 'en' : 'es'];
   const END = +(LEAD + VO + PEND).toFixed(2);
+  if (D.EN) {
+    const L0 = leccion(D0, key), seen = [];
+    const map = (ref) => {
+      const [p, q] = String(ref).split('.').map(Number), a = D0.T[L0.tkey(p)], b = D.T[L.tkey(p)];
+      if (!a || !b) throw new Error(`${key}: no existe el párrafo ${ref}`);
+      const f = (a.t[(q || 1) - 1] ?? 0) / a.d; let best = 0;
+      b.t.forEach((t, i) => { if (Math.abs(t / b.d - f) < Math.abs(b.t[best] / b.d - f)) best = i; });
+      return [p, best];
+    };
+    // que dos escenas (o dos fondos) distintos no caigan en la misma frase inglesa
+    const remap = (list) => { let prev = null; for (const x of list) { let [p, i] = map(x.at); if (prev && prev[0] === p && i <= prev[1] && prev[1] + 1 < D.T[L.tkey(p)].t.length) i = prev[1] + 1; prev = [p, i]; x.at = `${p}.${i + 1}`; } };
+    G = JSON.parse(JSON.stringify(G)); remap(G.bg || []); remap(G.beats || []); void seen;
+  }
   const at = (ref) => { const [p, q] = String(ref).split('.').map(Number); const tk = D.T[L.tkey(p)]; if (!tk || !par[p - 1]) throw new Error(`${key}: no existe la frase ${ref}`); return +(LEAD + off[p - 1] + (tk.t[(q || 1) - 1] ?? 0)).toFixed(2); };
   const pEnd = (p) => +(LEAD + off[p - 1] + dur[p - 1]).toFixed(2);
   const C = {
     sage: (id) => D.S[id] || { name: id, short: id, dates: '' },
     img: (f) => existsSync(join(ROOT, 'img', f)),
-    ip: (f) => '../../img/' + f,
+    ip: (f) => (D.EN ? '../../../img/' : '../../img/') + f,
   };
   const clips = [], anim = []; let z = 0;
   const clip = (a, b, cls, html, zi) => { const id = 'c' + (++z); clips.push(`<div id="${id}" class="clip ${cls}" data-start="${fx(a)}" data-duration="${fx(b - a)}" data-track-index="${zi}" style="z-index:${zi}">${html}</div>`); return id; };
@@ -111,15 +134,15 @@ export function componer(D, key, G) {
 
   // escenas: título, guion, cierre
   const tt = w.t.length > 42 ? ' long' : '';
-  const beats = [{ a: 0, cls: 'center title', html: `<div class="in kicker">${prof ? 'Profundización · ' : ''}Semestre ${n} · Semana ${k}</div><h1 class="in${tt}">${tx(w.t)}</h1><div class="in rule"></div>${did.frase ? `<div class="in sub">${tx(did.frase)}</div>` : ''}` }];
+  const beats = [{ a: 0, cls: 'center title', html: `<div class="in kicker">${prof ? X.prof + ' · ' : ''}${X.sem} ${n} · ${X.week} ${k}</div><h1 class="in${tt}">${tx(w.t)}</h1><div class="in rule"></div>${did.frase ? `<div class="in sub">${tx(did.frase)}</div>` : ''}` }];
   for (const b of G.beats || []) {
     const fn = TIPOS[b.type]; if (!fn) throw new Error(`${key}: tipo de escena desconocido «${b.type}»`);
-    const r = fn(b, C); beats.push({ a: at(b.at), ...r, cls: r.cls + (b.align === 'left' ? ' left' : '') });
+    const r = fn(b.type === 'term' && !b.kicker ? { ...b, glos: X.glos } : b, C); beats.push({ a: at(b.at), ...r, cls: r.cls + (b.align === 'left' ? ' left' : '') });
   }
   const finA = pEnd(par.length) + 0.6;
   const lec = w.lectura || {};
-  const fin = prof ? `<div class="in kicker">Siguiente paso: la lectura</div><div class="in h2 q">${tx(G.fin || 'Ahora, a leer las fuentes con tus propios ojos.')}</div><div class="in rule"></div>${lec.fuente ? `<div class="in sub2">${tx(lec.fuente)}</div>` : '<div class="in sub2">Academia · Odisea de la Razón</div>'}`
-    : `<div class="in kicker">Para pensar</div><div class="in h2 q">${tx(did.pensar || '')}</div><div class="in rule"></div><div class="in sub2">Academia · Odisea de la Razón</div>`;
+  const fin = prof ? `<div class="in kicker">${X.next}</div><div class="in h2 q">${tx(G.fin || X.finDef)}</div><div class="in rule"></div>${lec.fuente ? `<div class="in sub2">${tx(lec.fuente)}</div>` : `<div class="in sub2">${X.brand}</div>`}`
+    : `<div class="in kicker">${X.pensar}</div><div class="in h2 q">${tx(did.pensar || '')}</div><div class="in rule"></div><div class="in sub2">${X.brand}</div>`;
   beats.push({ a: finA, cls: 'center end', html: fin });
   beats.sort((x, y) => x.a - y.a);
   // avisos de calidad (no detienen la generación)
@@ -152,19 +175,19 @@ export function componer(D, key, G) {
   const audios = par.map((_, j) => `<audio id="vo${j + 1}" src="${L.audio(j + 1)}" data-start="${fx(LEAD + off[j])}" data-duration="${fx(dur[j])}" data-track-index="2" preload="none"></audio>`).join('\n');
 
   return { END, warn, html: `<!doctype html>
-<html lang="es">
+<html lang="${D.EN ? 'en' : 'es'}">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=1920, height=1080" />
-<title>${prof ? 'Profundización: ' : ''}${esc(w.t)}</title>
-<script src="assets/gsap.min.js"></script>
-<link rel="stylesheet" href="assets/leccion.css" />
+<title>${prof ? X.prof + ': ' : ''}${esc(w.t)}</title>
+<script src="${D.EN ? '../' : ''}assets/gsap.min.js"></script>
+<link rel="stylesheet" href="${D.EN ? '../' : ''}assets/leccion.css" />
 </head>
 <body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="${END}" data-width="1920" data-height="1080" data-leccion="${key}" data-lead="${LEAD}" data-off="${off.map(fx).join(',')}">
 ${clips.join('\n')}
 <div class="shade"></div><div class="grain"></div><div class="frame"></div>
-<div class="brand">ACADEMIA${prof ? ' · PROFUNDIZACIÓN' : ''} · <b>Semestre ${n} · Semana ${k}</b></div>
+<div class="brand">${X.ACAD}${prof ? ' · ' + X.PROF : ''} · <b>${X.sem} ${n} · ${X.week} ${k}</b></div>
 <div class="prog" id="prog"></div>
 ${audios}
 </div>
@@ -176,28 +199,51 @@ ${anim.join('\n')}
 window.__timelines["main"] = tl;
 tl.seek(0);
 </script>
-<script src="assets/vivo.js"></script>
+<script src="${D.EN ? '../' : ''}assets/vivo.js"></script>
 </body>
 </html>
 ` };
 }
 
 // ---------------------------------------------------------------- principal
+// estructura que la traducción debe conservar igual: tiempos, tipos, pensadores, imágenes, número de elementos
+const FIJOS = new Set(['at', 'type', 'img', 'move', 'id', 'a', 'b', 'hl', 'soft', 'sym', 'align', 'no']);
+export function comparar(G0, G1, key) {
+  const out = [];
+  const walk = (x, y, path) => {
+    if (typeof x === 'string' || typeof x !== 'object' || x === null) {
+      const leaf = path.split('.').pop();
+      if (FIJOS.has(leaf) && typeof x !== 'object') { if (x !== y) out.push(`${path}: «${y}» debería ser «${x}»`); return; }
+      if (typeof x === 'string') { if (typeof y !== 'string' || !y.trim()) out.push(`${path}: falta el texto`); else if (/[¿¡ñ]|ción\b|ciones\b/.test(y) && y === x && !/^[A-ZÁÉÍÓÚ]/.test(leaf)) out.push(`${path}: parece sin traducir «${y.slice(0, 40)}»`); }
+      return;
+    }
+    if (Array.isArray(x)) { if (!Array.isArray(y) || y.length !== x.length) { out.push(`${path}: ${x.length} elementos y la traducción tiene ${Array.isArray(y) ? y.length : 0}`); return; } x.forEach((v, i) => walk(v, y[i], path + '.' + i)); return; }
+    if (!y || typeof y !== 'object') { out.push(`${path}: falta`); return; }
+    for (const kk of Object.keys(x)) walk(x[kk], y[kk], path + '.' + kk);
+    for (const kk of Object.keys(y)) if (!(kk in x)) out.push(`${path}.${kk}: sobra`);
+  };
+  walk(G0, G1, key);
+  return out;
+}
+
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
-  const D = cargar(); mkdirSync(OUT, { recursive: true });
-  const keys = process.argv.slice(2).length ? process.argv.slice(2) : readdirSync(GUI).filter((f) => /^s\d-\d\d(-p)?\.json$/.test(f)).map((f) => f.replace('.json', '')).sort();
+  const args = process.argv.slice(2), li = args.indexOf('--lang'), lang = li >= 0 ? args.splice(li, 2)[1] : 'es', EN = lang === 'en';
+  const D = cargar(lang), D0 = EN ? cargar('es') : D, GD = EN ? join(GUI, 'en') : GUI, OD = EN ? join(OUT, 'en') : OUT;
+  mkdirSync(OD, { recursive: true });
+  const keys = args.length ? args : readdirSync(GD).filter((f) => /^s\d-\d\d(-p)?\.json$/.test(f)).map((f) => f.replace('.json', '')).sort();
   const lista = []; let err = 0;
   for (const key of keys) {
     try {
-      const G = JSON.parse(readFileSync(join(GUI, key + '.json'), 'utf8'));
-      const { html, END, warn } = componer(D, key, G);
+      const G = JSON.parse(readFileSync(join(GD, key + '.json'), 'utf8'));
+      if (EN) { const dif = comparar(JSON.parse(readFileSync(join(GUI, key + '.json'), 'utf8')), G, key); if (dif.length) throw new Error('la traducción no conserva la estructura del guion:\n    ' + dif.slice(0, 12).join('\n    ')); }
+      const { html, END, warn } = componer(D, key, G, D0);
       warn.forEach((x) => console.warn('  ⚠', key, x));
-      writeFileSync(join(OUT, key + '.html'), html); lista.push(key);
+      writeFileSync(join(OD, key + '.html'), html); lista.push(key);
       console.log('✓', key, END.toFixed(0) + ' s', (G.beats || []).length, 'escenas');
     } catch (e) { err++; console.error('✗', key, e.message); }
   }
   // índice de lecciones con video (lo lee el curso)
-  const all = readdirSync(OUT).filter((f) => /^s\d-\d\d(-p)?\.html$/.test(f)).map((f) => f.replace('.html', '')).sort();
-  writeFileSync(join(OUT, 'lista.json'), JSON.stringify(all));
+  const all = readdirSync(OD).filter((f) => /^s\d-\d\d(-p)?\.html$/.test(f)).map((f) => f.replace('.html', '')).sort();
+  writeFileSync(join(OD, 'lista.json'), JSON.stringify(all));
   if (err) process.exitCode = 1;
 }
