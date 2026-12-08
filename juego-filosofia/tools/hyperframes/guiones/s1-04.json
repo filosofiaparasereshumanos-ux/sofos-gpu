@@ -1,0 +1,39 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s1-04.jpg", "move": "in" },
+    { "at": "2.1", "img": "e-13.jpg", "move": "up" },
+    { "at": "3.1", "img": "obras/nataraja.jpg", "move": "in" },
+    { "at": "4.1", "img": "e-13.jpg", "move": "l" },
+    { "at": "5.1", "img": "esc-buda.jpg", "move": "r" },
+    { "at": "6.1", "img": "e-34.jpg", "move": "in" },
+    { "at": "6.2", "img": "esc-parmenides.jpg", "move": "l" },
+    { "at": "7.1", "img": "e-39.jpg", "move": "up" },
+    { "at": "7.6", "img": "esc-tomas.jpg", "move": "r" },
+    { "at": "8.1", "img": "academia/sem-1.jpg", "move": "out" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "big", "kicker": "La India", "h": "La reflexión sobre el ser", "small": "muy temprano, con una profundidad asombrosa" },
+    { "at": "1.2", "type": "timeline", "kicker": "En sánscrito antiguo", "points": [ { "y": "II milenio a.C.", "t": "los Vedas: himnos rituales" }, { "y": "s. VIII–V a.C.", "t": "las Upanishads" }, { "y": "s. V a.C.", "t": "el Buda" } ] },
+    { "at": "1.3", "type": "big", "kicker": "Rigveda · libro décimo", "h": "Nasadiya Sukta", "small": "el himno de la creación: pura metafísica" },
+    { "at": "2.1", "type": "quote", "src": "<i>Nasadiya Sukta</i> · comienzo", "text": "No había entonces ni el no ser ni el ser; no había aire ni cielo más allá." },
+    { "at": "2.2", "type": "big", "kicker": "Una duda vertiginosa", "h": "¿Quién sabe de verdad de dónde surgió esta creación?", "small": "los dioses vinieron después" },
+    { "at": "2.4", "type": "quote", "src": "<i>Nasadiya Sukta</i> · final", "text": "Aquel que la vigila desde el cielo más alto quizás lo sabe, o quizás no lo sabe.", "tag": "un texto sagrado que confiesa los límites del saber" },
+    { "at": "3.1", "type": "mega", "kicker": "Siglos VIII–V a.C., aproximadamente", "word": "Upanishads", "h2": "«sentarse cerca del maestro»" },
+    { "at": "3.3", "type": "thesis", "left": "Brahman", "op": "=", "right": "Atman", "small": "el fundamento absoluto de todo · el sí mismo más íntimo de cada ser", "tag": "en el fondo, lo mismo" },
+    { "at": "4.1", "type": "chain", "kicker": "Chandogya Upanishad", "nodes": [ { "h": "Uddalaka", "small": "el sabio" }, { "h": "Shvetaketu", "small": "su hijo" } ], "arrows": [ "enseña a" ] },
+    { "at": "4.2", "type": "checks", "h2": "Sal disuelta en agua: está salada…", "items": [ "por arriba", "por el medio", "por abajo" ] },
+    { "at": "4.4", "type": "mega", "kicker": "Eso es lo real, eso es el Atman", "word": "tat tvam asi", "h2": "tú eres eso" },
+    { "at": "5.1", "type": "sage", "id": "buda", "h2": "«el despierto»", "tag": "hacia el siglo V a.C. (datación discutida) · un camino distinto" },
+    { "at": "5.2", "type": "list", "kicker": "Las Cuatro Nobles Verdades", "items": [ "la existencia está marcada por el sufrimiento: <b>dukkha</b>", "su causa: el deseo o sed", "el sufrimiento puede cesar", "el camino: el Noble Óctuple Sendero" ] },
+    { "at": "5.3", "type": "compare", "a": { "h": "ATMAN", "small": "Upanishads · el sí mismo" }, "b": { "h": "ANATMAN", "small": "el Buda · el no yo" }, "small": "no hay un yo permanente tras los procesos del cuerpo y la mente;<br>todo lo compuesto es impermanente" },
+    { "at": "6.1", "type": "big", "kicker": "Una discusión metafísica de primer orden", "h": "¿Un fundamento inmutable, o todo es proceso y cambio?" },
+    { "at": "6.2", "type": "duo", "a": "parmenides", "b": "heraclito", "small": "la misma tensión", "big": "en Grecia" },
+    { "at": "7.1", "type": "big", "kicker": "La lectura realista", "h": "¿Cómo mira todo esto un realista?", "small": "con el respeto que merecen estas tradiciones" },
+    { "at": "7.2", "type": "checks", "h2": "Reconoce…", "items": [ "en el himno, humildad ante el misterio del origen", "en las Upanishads, un fundamento último", "en el Buda, lucidez sobre el deseo y el sufrimiento" ] },
+    { "at": "7.4", "type": "thesis", "left": "el yo", "op": "≠", "right": "el fundamento", "small": "si fueran idénticos, se borraría la distinción entre el Creador y la criatura", "tag": "primera discrepancia" },
+    { "at": "7.6", "type": "sage", "id": "tomas", "h2": "las cosas participan del ser sin ser el ser mismo", "tag": "semejanza por analogía, no por identidad" },
+    { "at": "7.7", "type": "list", "kicker": "Segunda discrepancia", "h2": "Sin un yo permanente, ¿quién…", "items": [ "recuerda?", "promete?", "responde de sus actos?" ] },
+    { "at": "7.8", "type": "term", "kicker": "Para el realismo", "term": "la persona", "def": "una sustancia que cambia sin dejar de ser ella misma: puede crecer, amar y ser responsable" },
+    { "at": "8.1", "type": "chips", "kicker": "Grandes escuelas de la India", "items": [ "Nyaya · la lógica", "Vedanta · las Upanishads" ], "small": "en el juego, el mundo de la India te permite conversar con sus sabios" }
+  ]
+}
