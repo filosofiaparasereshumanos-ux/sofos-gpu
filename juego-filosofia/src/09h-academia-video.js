@@ -116,6 +116,11 @@ const AcVideo = {
 .acv-ideas li{margin:.5em 0;padding-left:1.4em;position:relative;opacity:0;transform:translateY(8px);transition:all .7s}.acv-ideas li.v{opacity:1;transform:none}
 .acv-ideas li:before{content:'✦';position:absolute;left:0;color:#e9bb5c}
 .acv-toggle{display:block;background:none;border:1px solid rgba(233,187,92,.45);color:#e9bb5c;border-radius:999px;padding:.25em .8em;font-size:.82rem;cursor:pointer;margin:0 0 10px}
+.acv-hf{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none;z-index:1;background:#0d0906}
+.acv-intro,.acv-btns{z-index:2}
+.acv.hfon .acv-intro{background:linear-gradient(to top,rgba(8,5,2,.55),transparent 45%);align-items:end;padding-bottom:11%}
+.acv.hfon .acv-intro .t,.acv.hfon .acv-intro .f,.acv.hfon:not(.hfoff) .acv-bar{display:none}
+.acv.hfoff .acv-hf{display:none}
 @container (max-width:560px){.acv-eye{display:none}.acv-chip{max-width:100%}.acv-card{top:20%;max-width:60%}.acv-card.q{max-width:84%}.acv-sub{bottom:9%}}
 `;
     document.head.appendChild(st);
@@ -141,14 +146,24 @@ const AcVideo = {
     const paint = () => { const v = this.on(); tg.textContent = v ? this.tr('🎬 Modo video: activado (tocar para ocultar)', '🎬 Video mode: on (tap to hide)') : this.tr('🎬 Ver la lección en modo video', '🎬 Watch the lesson in video mode'); box.style.display = v ? '' : 'none'; };
     tg.addEventListener('click', () => { this.set(!this.on()); paint(); }); paint();
     this.setBg(week);
+    // la lección compuesta con HyperFrames (academia/video/sN-KK.html), si existe
+    if (document.documentElement.lang !== 'en') this.hfList().then((l) => {
+      if (this.S !== st || !l.includes('s' + n + '-' + k)) return;
+      const f = document.createElement('iframe'); f.className = 'acv-hf'; f.tabIndex = -1; f.title = w.t; f.setAttribute('aria-hidden', 'true');
+      f.src = 'academia/video/s' + n + '-' + k + '.html?v=' + (ACADEMIA.videoV || 1);
+      box.insertBefore(f, box.querySelector('.acv-intro')); st.hf = f; box.classList.add('hfon');
+    });
     box.querySelector('.acv-intro button').addEventListener('click', () => { const b = p.querySelector('.ac-play'); if (b) b.click(); });
-    box.querySelector('.acv-cc').addEventListener('click', () => { st.cc = !st.cc; box.querySelector('.acv-sub').style.display = st.cc ? '' : 'none'; });
+    box.querySelector('.acv-cc').addEventListener('click', () => { st.cc = !st.cc; box.querySelector('.acv-sub').style.display = st.cc ? '' : 'none'; const W = this.hfW(); if (W && W.__acCC) W.__acCC(st.cc); });
     box.querySelector('.acv-fs').addEventListener('click', () => this.full());
     this.times();
     // el párrafo que suena lo marca la lección con la clase «now»
     const loop = () => { if (!box.isConnected) return this.stop(); this.tick(p); st.raf = requestAnimationFrame(loop); };
     st.raf = requestAnimationFrame(loop);
   },
+  hfList() { return this._hl || (this._hl = fetch('academia/video/lista.json?v=' + (ACADEMIA.videoV || 1)).then((r) => (r.ok ? r.json() : [])).catch(() => [])); },
+  hfW() { const f = this.S && this.S.hf; let W = null; try { W = f && f.contentWindow; } catch (e) { /* nada */ } return W && W.__acSeek ? W : null; },
+  hfSeek(t) { const W = this.hfW(); if (W) { if (!this.S.hfCC && W.__acCC) { this.S.hfCC = 1; W.__acCC(this.S.cc); } W.__acSeek(t < 0 ? W.__acInfo.end - 0.05 : t); } },
   stop() { const st = this.S; if (st && st.raf) cancelAnimationFrame(st.raf); if (st && st.box && st.box.classList.contains('full')) st.box.classList.remove('full'); this.S = null; },
   full() {
     const b = this.S && this.S.box; if (!b) return;
@@ -180,6 +195,8 @@ const AcVideo = {
       if (st.j >= 0 && st.j >= st.L - 1 && !st.ideasT && st.did && st.did.ideas) { st.ideasT = performance.now(); this.hideCard(); st.box.querySelector('.acv-sub').textContent = ''; st.box.querySelector('.acv-ideas').classList.add('on'); st.box.classList.add('ideason'); }
       if (st.ideasT) { const lis = st.box.querySelectorAll('.acv-ideas li'), el = (performance.now() - st.ideasT) / 1000; lis.forEach((li, x) => li.classList.toggle('v', el > 0.6 + x * 2.2)); }
       else intro.classList.toggle('off', false);
+      if (st.j >= 0 && st.j >= st.L - 1) st.hfEnd = 1;
+      if (st.hf) { st.box.classList.remove('hfoff'); this.hfSeek(st.hfEnd ? -1 : 1.8); }
       st.j = j; return;
     }
     intro.classList.add('off'); if (st.ideasT) { st.ideasT = 0; st.box.querySelector('.acv-ideas').classList.remove('on'); st.box.classList.remove('ideason'); }
@@ -193,6 +210,8 @@ const AcVideo = {
     const tt = mp3 && T[key] && T[key].t && T[key].t.length === st.beats.length ? T[key].t : st.est(D);
     let s = 0; for (let x = 0; x < tt.length; x++) if (t >= tt[x] - 0.15) s = x;
     if (s !== st.s) this.beat(s);
+    st.hfEnd = 0;
+    if (st.hf) { st.box.classList.toggle('hfoff', j >= st.L); const W = this.hfW(); if (W && j < st.L) this.hfSeek(W.__acInfo.lead + (W.__acInfo.off[j] || 0) + t); }
     const tot = st.all.length; st.box.querySelector('.acv-bar').style.width = (((j + (D ? Math.min(1, t / D) : 0)) / tot) * 100).toFixed(2) + '%';
     // el esquema se muestra al empezar cada parte de la lección, unos segundos
     const eq = !!(j < st.L && st.esqUntil && t < st.esqUntil && st.s === 0 && st.did && st.did.esquema);

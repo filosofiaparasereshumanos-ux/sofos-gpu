@@ -1,0 +1,193 @@
+// ============================================================================
+//  Lecciones de la Academia en video (HyperFrames)
+//  Lee el guion visual de cada lección (tools/hyperframes/guiones/sN-KK.json),
+//  el texto y los tiempos reales de la voz del Guía, y escribe una composición
+//  HyperFrames por lección en academia/video/sN-KK.html.
+//   · En el curso, la composición se reproduce en vivo, sincronizada con la voz
+//     (09h-academia-video.js llama a window.__acSeek(t)).
+//   · Para sacar un MP4: node tools/hyperframes/render.mjs s1-01
+//  Uso: node tools/hyperframes/gen.mjs [s1-01 ...]   (sin argumentos: todas)
+// ============================================================================
+import { readFileSync, writeFileSync, existsSync, readdirSync, mkdirSync } from 'node:fs';
+import vm from 'node:vm';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '../..');
+const GUI = join(ROOT, 'tools/hyperframes/guiones');
+const OUT = join(ROOT, 'academia/video');
+export const LEAD = 2.6, PEND = 9;
+
+// ---------------------------------------------------------------- datos
+export function cargar() {
+  const ctx = {}; vm.createContext(ctx);
+  const files = ['09a-academia-datos.js', ...[2, 3, 4, 5, 6, 7, 8].map((n) => `09a-academia-s${n}.js`), '09a-academia-did.js'];
+  vm.runInContext(files.filter((f) => existsSync(join(ROOT, 'src', f))).map((f) => readFileSync(join(ROOT, 'src', f), 'utf8')).join('\n') + '\nglobalThis.A = ACADEMIA;', ctx);
+  const A = ctx.A;
+  const T = JSON.parse(readFileSync(join(ROOT, 'academia/tiempos.json'), 'utf8'));
+  const S = {}; const re = /id:\s*'([\w-]+)',\s*name:\s*'([^']+)'(?:,\s*short:\s*'([^']*)')?(?:,\s*dates:\s*'([^']*)')?/g; let m;
+  for (const f of readdirSync(join(ROOT, 'src')).filter((f) => f.endsWith('.js'))) { const t = readFileSync(join(ROOT, 'src', f), 'utf8'); while ((m = re.exec(t))) if (!S[m[1]]) S[m[1]] = { name: m[2], short: m[3] || m[2], dates: m[4] || '' }; }
+  return { A, T, S };
+}
+export const frases = (t) => (t.match(/[^.!?…]+(?:[.!?…]+[»"”’)\]]*|$)\s*/g) || [t]).filter((s) => s.trim());
+export function leccion(D, key) {
+  const [, n, k] = key.match(/^s(\d)-(\d\d)$/); const w = D.A['s' + n][+k - 1];
+  const par = w.leccion.map(frases), off = [], dur = []; let acc = 0;
+  par.forEach((fr, j) => { const tk = D.T[`s${n}-${k}-${j + 1}`]; if (!tk) throw new Error('faltan tiempos ' + key + '-' + (j + 1)); off.push(acc); dur.push(tk.d); acc += tk.d; });
+  return { key, n: +n, k: +k, w, par, off, dur, VO: acc, did: (D.A.did && D.A.did[w.id]) || {} };
+}
+
+// ---------------------------------------------------------------- utilidades
+const esc = (x) => String(x ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+// texto con un poco de marcado permitido: <b>, <em>, <i>, <br>
+const tx = (x) => esc(x).replace(/&lt;(\/?)(b|em|i)&gt;/g, '<$1$2>').replace(/&lt;br\s*\/?&gt;/g, '<br>');
+const fx = (v) => (+v).toFixed(2);
+
+// ---------------------------------------------------------------- escenas
+// Cada tipo devuelve { cls, html, stag?: selector que entra escalonado a lo largo de la escena }
+const TIPOS = {
+  big: (b) => ({ cls: 'center', html: `${b.kicker ? `<div class="in kicker">${tx(b.kicker)}</div>` : ''}<h1 class="in big${(b.h || '').length > 34 ? ' long' : ''}">${tx(b.h)}</h1>${b.small ? `<div class="in small">${tx(b.small)}</div>` : ''}` }),
+  mega: (b) => ({ cls: 'center', html: `${b.kicker ? `<div class="in kicker">${tx(b.kicker)}</div>` : ''}<div class="in mega${[...(b.word || '')].length > 9 ? ' mid' : ''}">${tx(b.word)}</div>${b.h2 ? `<div class="in h2">${tx(b.h2)}</div>` : ''}${b.small ? `<div class="in small">${tx(b.small)}</div>` : ''}` }),
+  eq: (b) => {
+    const box = (x, res) => `<div class="w in${res ? ' res' : ''}"><div class="gr">${tx(x.gr)}</div>${x.tr ? `<div class="tr">${tx(x.tr)}</div>` : ''}${x.me ? `<div class="me">${tx(x.me)}</div>` : ''}</div>`;
+    return { cls: 'center', html: `${b.kicker ? `<div class="in kicker">${tx(b.kicker)}</div>` : ''}<div class="eq">${(b.terms || []).map((x) => box(x)).join('<div class="op in">+</div>')}${b.result ? `<div class="op in">=</div>${box(b.result, 1)}` : ''}</div>` };
+  },
+  vs: (b) => ({ cls: 'center', html: `${b.kicker ? `<div class="in kicker">${tx(b.kicker)}</div>` : ''}<div class="vs"><div class="col in no"><div class="ic">✕</div><div class="h">${tx(b.no.h)}</div>${b.no.d ? `<div class="d">${tx(b.no.d)}</div>` : ''}</div><div class="col in yes"><div class="ic">✓</div><div class="h">${tx(b.yes.h)}</div>${b.yes.d ? `<div class="d">${tx(b.yes.d)}</div>` : ''}</div></div>` }),
+  sage: (b, C) => {
+    const s = C.sage(b.id);
+    return { cls: 'left', html: `<div class="card in">${C.img('p-' + b.id + '.jpg') ? `<img src="${C.ip('p-' + b.id + '.jpg')}">` : ''}<div><div class="nm">${tx(b.name || s.name)}</div><div class="dt">${tx(b.dates ?? s.dates)}</div></div></div>${b.quote ? `<blockquote class="in${b.quote.length > 120 ? ' long' : ''}">«${tx(b.quote)}»</blockquote>` : ''}${b.h2 ? `<div class="in h2">${tx(b.h2)}</div>` : ''}${b.tag ? `<div class="in tag">${tx(b.tag)}</div>` : ''}` };
+  },
+  duo: (b, C) => {
+    const c = (id) => `<div class="card v in">${C.img('p-' + id + '.jpg') ? `<img src="${C.ip('p-' + id + '.jpg')}">` : ''}<div class="nm">${tx(C.sage(id).short)}</div></div>`;
+    return { cls: 'center', html: `<div class="duo">${c(b.a)}<div class="mid in">${b.small ? `<div class="small">${tx(b.small)}</div>` : ''}<div class="big2">${tx(b.big || '')}</div></div>${c(b.b)}</div>` };
+  },
+  quote: (b) => ({ cls: 'left', html: `${b.src ? `<div class="src in">${tx(b.src)}</div>` : ''}<blockquote class="in${b.text.length > 120 ? ' long' : ''}">«${tx(b.text)}»</blockquote>${b.tag ? `<div class="in tag">${tx(b.tag)}</div>` : ''}` }),
+  list: (b) => ({ cls: 'left', stag: '.list li', html: `${b.kicker ? `<div class="kicker in">${tx(b.kicker)}</div>` : ''}${b.h2 ? `<div class="in h2">${tx(b.h2)}</div>` : ''}<ul class="list">${(b.items || []).map((x) => `<li>${tx(x)}</li>`).join('')}</ul>` }),
+  pills: (b) => ({ cls: 'center', stag: '.pill', html: `${b.kicker ? `<div class="in kicker">${tx(b.kicker)}</div>` : ''}${b.strike ? `<div class="in strike">${b.strike.map((x) => `<span>${tx(x)}</span>`).join('')}</div>` : ''}${b.h2 ? `<div class="in h2">${tx(b.h2)}</div>` : ''}<div class="pills">${(b.pills || []).map((x) => `<div class="pill">${tx(x)}</div>`).join('')}</div>` }),
+  words: (b) => ({ cls: 'center', stag: '.four div', html: `${b.kicker ? `<div class="in kicker">${tx(b.kicker)}</div>` : ''}${b.big ? `<div class="mega sm in">${tx(b.big)}</div>` : ''}<div class="four">${(b.items || []).map((x) => `<div>${tx(x)}</div>`).join('')}</div>${b.small ? `<div class="in small" style="margin-top:34px">${tx(b.small)}</div>` : ''}` }),
+  checks: (b) => ({ cls: 'center', stag: '.checks div', html: `${b.h2 ? `<div class="in h2">${tx(b.h2)}</div>` : ''}<div class="checks">${(b.items || []).map((x) => `<div><i>${b.no ? '✕' : '✓'}</i>${tx(x)}</div>`).join('')}</div>` }),
+  chain: (b) => ({ cls: 'center', stag: '.chain > *', html: `${b.kicker ? `<div class="in kicker">${tx(b.kicker)}</div>` : ''}<div class="chain">${(b.nodes || []).map((x, i) => `${i ? `<div class="arr">${tx((b.arrows || [])[i - 1] || '→')}</div>` : ''}<div class="node">${tx(x.h)}${x.small ? `<small>${tx(x.small)}</small>` : ''}</div>`).join('')}</div>${b.small ? `<div class="in small">${tx(b.small)}</div>` : ''}` }),
+  steps: (b) => ({ cls: 'center', stag: '.rings > *', html: `${b.src ? `<div class="src in">${tx(b.src)}</div>` : ''}${b.small ? `<div class="in small">${tx(b.small)}</div>` : ''}<div class="rings">${(b.items || []).map((x, i, a) => `${i ? '<div class="sarr">→</div>' : ''}<div class="step" style="--d:${Math.round(110 + (180 * i) / Math.max(1, a.length - 1))}px"><div class="ring${i === a.length - 1 ? ' last' : ''}"></div><span>${tx(x)}</span></div>`).join('')}</div>` }),
+  compare: (b) => ({ cls: 'center', html: `${b.kicker ? `<div class="in kicker">${tx(b.kicker)}</div>` : ''}<div class="ml"><div class="box in m">${tx(b.a.h)}${b.a.small ? `<small>${tx(b.a.small)}</small>` : ''}</div><div class="bridge in"><div class="grad"></div>${b.arrow ? `<span>${tx(b.arrow)}</span>` : ''}</div><div class="box in l">${tx(b.b.h)}${b.b.small ? `<small>${tx(b.b.small)}</small>` : ''}</div></div>${b.note ? `<div class="in warn">${tx(b.note)}</div>` : ''}${b.small ? `<div class="in small">${tx(b.small)}</div>` : ''}` }),
+  chips: (b) => ({ cls: 'center', stag: '.reg', html: `${b.kicker ? `<div class="in kicker">${tx(b.kicker)}</div>` : ''}<div class="regs">${(b.items || []).map((x, i) => `<div class="reg${(b.hl || []).includes(i) ? ' gk' : ''}">${tx(x)}</div>`).join('')}</div>${b.small ? `<div class="in small">${tx(b.small)}</div>` : ''}` }),
+  timeline: (b) => ({ cls: 'center', stag: '.tp', html: `${b.kicker ? `<div class="in kicker">${tx(b.kicker)}</div>` : ''}<div class="tline in"><div class="tbar"></div>${(b.points || []).map((x, i, a) => `<div class="tp" style="left:${a.length === 1 ? 50 : 4 + (92 * i) / (a.length - 1)}%"><i></i><b>${tx(x.y)}</b><span>${tx(x.t)}</span></div>`).join('')}</div>${b.small ? `<div class="in small" style="margin-top:40px">${tx(b.small)}</div>` : ''}` }),
+  term: (b) => ({ cls: 'center', html: `<div class="in kicker">${tx(b.kicker || 'Glosario')}</div><div class="in termw">${tx(b.term)}</div><div class="in rule"></div><div class="in h2 def">${tx(b.def)}</div>` }),
+  thesis: (b, C) => ({ cls: 'left', html: `${b.id ? TIPOS.sage({ id: b.id }, C).html.replace(/class="card in"/, 'class="card in"') : ''}<div class="thesis in">${tx(b.left)}<span class="eqs">${tx(b.op || '=')}</span>${tx(b.right)}</div>${b.small ? `<div class="in small">${tx(b.small)}</div>` : ''}${b.tag ? `<div class="in tag" style="margin-top:20px">${tx(b.tag)}</div>` : ''}` }),
+};
+export const TIPOS_LISTA = Object.keys(TIPOS);
+
+// ---------------------------------------------------------------- composición
+export function componer(D, key, G) {
+  const L = leccion(D, key), { n, k, w, par, off, dur, VO, did } = L;
+  const END = +(LEAD + VO + PEND).toFixed(2);
+  const at = (ref) => { const [p, q] = String(ref).split('.').map(Number); const tk = D.T[`s${n}-${String(k).padStart(2, '0')}-${p}`]; if (!tk || !par[p - 1]) throw new Error(`${key}: no existe la frase ${ref}`); return +(LEAD + off[p - 1] + (tk.t[(q || 1) - 1] ?? 0)).toFixed(2); };
+  const pEnd = (p) => +(LEAD + off[p - 1] + dur[p - 1]).toFixed(2);
+  const C = {
+    sage: (id) => D.S[id] || { name: id, short: id, dates: '' },
+    img: (f) => existsSync(join(ROOT, 'img', f)),
+    ip: (f) => '../../img/' + f,
+  };
+  const clips = [], anim = []; let z = 0;
+  const clip = (a, b, cls, html, zi) => { const id = 'c' + (++z); clips.push(`<div id="${id}" class="clip ${cls}" data-start="${fx(a)}" data-duration="${fx(b - a)}" data-track-index="${zi}" style="z-index:${zi}">${html}</div>`); return id; };
+
+  // fondos
+  const MOV = { in: [[1.04, 0, 0], [1.15, -1.5, -1]], out: [[1.16, 1, -1], [1.04, -1, 1]], l: [[1.1, 2, 0], [1.1, -2.5, 0]], r: [[1.1, -2, 0], [1.1, 2.5, 0]], up: [[1.1, 0, 2], [1.1, 0, -2.5]], zoom: [[1.3, 0, 6], [1.8, 0, 10]] };
+  const bgs = [{ at: 0, img: `academia/sem-${n}.jpg`, move: 'in' }, ...(G.bg || []).map((x) => ({ ...x, at: at(x.at) }))].sort((a, b) => a.at - b.at);
+  bgs.forEach((x, i) => {
+    if (!C.img(x.img)) throw new Error(`${key}: no existe img/${x.img}`);
+    const a = x.at, b = Math.min(END, (bgs[i + 1] ? bgs[i + 1].at : END) + 1.2), [f, t] = MOV[x.move] || MOV[['in', 'l', 'out', 'r', 'up'][i % 5]];
+    const id = clip(a, b, 'bg', `<div class="kb" style="background-image:url(${C.ip(x.img)})"></div>`, 1 + i);
+    anim.push(`tl.fromTo("#${id}",{opacity:0},{opacity:1,duration:1.2,ease:"none"},${fx(a)});`);
+    anim.push(`tl.fromTo("#${id} .kb",{scale:${f[0]},xPercent:${f[1]},yPercent:${f[2]}},{scale:${t[0]},xPercent:${t[1]},yPercent:${t[2]},duration:${fx(b - a)},ease:"none"},${fx(a)});`);
+  });
+
+  // escenas: título, guion, cierre
+  const tt = w.t.length > 42 ? ' long' : '';
+  const beats = [{ a: 0, cls: 'center title', html: `<div class="in kicker">Semestre ${n} · Semana ${k}</div><h1 class="in${tt}">${tx(w.t)}</h1><div class="in rule"></div>${did.frase ? `<div class="in sub">${tx(did.frase)}</div>` : ''}` }];
+  for (const b of G.beats || []) {
+    const fn = TIPOS[b.type]; if (!fn) throw new Error(`${key}: tipo de escena desconocido «${b.type}»`);
+    const r = fn(b, C); beats.push({ a: at(b.at), ...r, cls: r.cls + (b.align === 'left' ? ' left' : '') });
+  }
+  const finA = pEnd(par.length) + 0.6;
+  beats.push({ a: finA, cls: 'center end', html: `<div class="in kicker">Para pensar</div><div class="in h2 q">${tx(did.pensar || '')}</div><div class="in rule"></div><div class="in sub2">Academia · Odisea de la Razón</div>` });
+  beats.sort((x, y) => x.a - y.a);
+  // avisos de calidad (no detienen la generación)
+  const warn = [];
+  beats.forEach((b, i) => { const e = i + 1 < beats.length ? beats[i + 1].a : END; if (e - b.a < 2.4) warn.push(`escena de ${(e - b.a).toFixed(1)} s en ${fx(b.a)} (muy breve)`); });
+  const larg = (o, path = '') => { if (typeof o === 'string') { const lim = /quote|text|def/.test(path) ? 190 : /small|h2|tag|note|me|t$/.test(path) ? 120 : 64; if (o.replace(/<[^>]+>/g, '').length > lim) warn.push(`texto largo (${path}): «${o.slice(0, 50)}…»`); } else if (o && typeof o === 'object') for (const [kk, v] of Object.entries(o)) if (!['at', 'type', 'img', 'move', 'id', 'a', 'b'].includes(kk) || typeof v === 'object') larg(v, kk); };
+  (G.beats || []).forEach((b) => { larg(b); ['items', 'points', 'pills', 'nodes', 'terms'].forEach((f) => { if (b[f] && b[f].length > (f === 'items' && b.type === 'chips' ? 8 : 6)) warn.push(`${b.type} en ${b.at}: demasiados elementos (${b[f].length})`); }); if (b.id && !D.S[b.id]) warn.push(`pensador desconocido «${b.id}»`); if (b.id && !C.img('p-' + b.id + '.jpg')) warn.push(`sin retrato p-${b.id}.jpg`); ['a', 'b'].forEach((f) => { if (b.type === 'duo' && !C.img('p-' + b[f] + '.jpg')) warn.push(`sin retrato p-${b[f]}.jpg`); }); });
+  beats.forEach((b, i) => {
+    const a = b.a, e = i + 1 < beats.length ? beats[i + 1].a : END;
+    if (e - a < 0.8) return;
+    const id = clip(a, e, 'beat ' + b.cls, b.html, 200);
+    anim.push(`tl.from("#${id} .in",{opacity:0,y:34,filter:"blur(6px)",duration:.8,stagger:.18,ease:"power3.out"},${fx(a + 0.05)});`);
+    if (b.stag) { const span = Math.min(6, (e - a) * 0.55); anim.push(`tl.from("#${id} ${b.stag}",{opacity:0,y:26,scale:.9,duration:.7,stagger:{amount:${fx(span)}},ease:"back.out(1.6)"},${fx(a + 0.4)});`); }
+    if (i + 1 < beats.length) anim.push(`tl.to("#${id}",{opacity:0,duration:.45,ease:"power1.in"},${fx(e - 0.5)});`);
+  });
+
+  // subtítulos: una frase (o media, si es muy larga) a la vez
+  const subs = [];
+  par.forEach((fr, j) => fr.forEach((f, q) => {
+    const a = at(`${j + 1}.${q + 1}`), b = q + 1 < fr.length ? at(`${j + 1}.${q + 2}`) : pEnd(j + 1);
+    const t = f.trim(); let parts = [t];
+    if (t.length > 125) {
+      const cut = (s) => { const mid = s.length / 2; let best = -1; for (let c = 20; c < s.length - 20; c++) if (/[,:;]/.test(s[c]) && (best < 0 || Math.abs(c - mid) < Math.abs(best - mid))) best = c; if (best < 0) { for (let c = Math.floor(mid); c < s.length; c++) if (s[c] === ' ') { best = c; break; } } return best > 0 ? [s.slice(0, best + 1).trim(), s.slice(best + 1).trim()] : [s]; };
+      parts = cut(t); if (parts.some((p) => p.length > 125)) parts = parts.flatMap((p) => (p.length > 125 ? cut(p) : [p]));
+    }
+    let t0 = a; const tot = parts.reduce((x, p) => x + p.length, 0);
+    parts.forEach((p) => { const t1 = t0 + ((b - a) * p.length) / tot; subs.push([t0, t1, p]); t0 = t1; });
+  }));
+  subs.forEach(([a, b, t]) => clips.push(`<div class="clip subt" data-start="${fx(a)}" data-duration="${fx(Math.max(0.3, b - a - 0.05))}" data-track-index="400"><span>${esc(t)}</span></div>`));
+  const k2 = String(k).padStart(2, '0');
+  const audios = par.map((_, j) => `<audio id="vo${j + 1}" src="../../audio/academia/s${n}-${k2}-${j + 1}.mp3" data-start="${fx(LEAD + off[j])}" data-duration="${fx(dur[j])}" data-track-index="2" preload="none"></audio>`).join('\n');
+
+  return { END, warn, html: `<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<title>${esc(w.t)}</title>
+<script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/leccion.css" />
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="${END}" data-width="1920" data-height="1080" data-leccion="${key}" data-lead="${LEAD}" data-off="${off.map(fx).join(',')}">
+${clips.join('\n')}
+<div class="shade"></div><div class="grain"></div><div class="frame"></div>
+<div class="brand">ACADEMIA · <b>Semestre ${n} · Semana ${k}</b></div>
+<div class="prog" id="prog"></div>
+${audios}
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#prog",{scaleX:0},{scaleX:1,duration:${END},ease:"none"},0);
+${anim.join('\n')}
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script>
+<script src="assets/vivo.js"></script>
+</body>
+</html>
+` };
+}
+
+// ---------------------------------------------------------------- principal
+if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
+  const D = cargar(); mkdirSync(OUT, { recursive: true });
+  const keys = process.argv.slice(2).length ? process.argv.slice(2) : readdirSync(GUI).filter((f) => /^s\d-\d\d\.json$/.test(f)).map((f) => f.slice(0, 5)).sort();
+  const lista = []; let err = 0;
+  for (const key of keys) {
+    try {
+      const G = JSON.parse(readFileSync(join(GUI, key + '.json'), 'utf8'));
+      const { html, END, warn } = componer(D, key, G);
+      warn.forEach((x) => console.warn('  ⚠', key, x));
+      writeFileSync(join(OUT, key + '.html'), html); lista.push(key);
+      console.log('✓', key, END.toFixed(0) + ' s', (G.beats || []).length, 'escenas');
+    } catch (e) { err++; console.error('✗', key, e.message); }
+  }
+  // índice de lecciones con video (lo lee el curso)
+  const all = readdirSync(OUT).filter((f) => /^s\d-\d\d\.html$/.test(f)).map((f) => f.slice(0, 5)).sort();
+  writeFileSync(join(OUT, 'lista.json'), JSON.stringify(all));
+  if (err) process.exitCode = 1;
+}
