@@ -1,811 +1,97 @@
 {
- "bg": [
-  {
-   "at": "1.1",
-   "img": "academia/s4-07.jpg",
-   "move": "in"
-  },
-  {
-   "at": "1.4",
-   "img": "e-3.jpg",
-   "move": "r"
-  },
-  {
-   "at": "1.5",
-   "img": "esc-anselmo.jpg",
-   "move": "l"
-  },
-  {
-   "at": "2.1",
-   "img": "e-23.jpg",
-   "move": "up"
-  },
-  {
-   "at": "2.3",
-   "img": "esc-agustin.jpg",
-   "move": "in"
-  },
-  {
-   "at": "3.1",
-   "img": "e-30.jpg",
-   "move": "r"
-  },
-  {
-   "at": "3.10",
-   "img": "esc-tomas.jpg",
-   "move": "l"
-  },
-  {
-   "at": "4.1",
-   "img": "e-37.jpg",
-   "move": "zoom"
-  },
-  {
-   "at": "5.1",
-   "img": "e-26.jpg",
-   "move": "in"
-  },
-  {
-   "at": "5.6",
-   "img": "e-35.jpg",
-   "move": "r"
-  },
-  {
-   "at": "6.1",
-   "img": "academia/sem-4.jpg",
-   "move": "in"
-  },
-  {
-   "at": "6.9",
-   "img": "obras/meninas.jpg",
-   "move": "zoom"
-  },
-  {
-   "at": "7.1",
-   "img": "e-29.jpg",
-   "move": "l"
-  },
-  {
-   "at": "8.1",
-   "img": "esc-anselmo.jpg",
-   "move": "r"
-  },
-  {
-   "at": "8.4",
-   "img": "e-7.jpg",
-   "move": "up"
-  },
-  {
-   "at": "9.1",
-   "img": "e-34.jpg",
-   "move": "in"
-  },
-  {
-   "at": "10.1",
-   "img": "e-3.jpg",
-   "move": "l"
-  },
-  {
-   "at": "10.5",
-   "img": "obras/gran-ola.jpg",
-   "move": "r"
-  },
-  {
-   "at": "11.1",
-   "img": "esc-anselmo.jpg",
-   "move": "in"
-  },
-  {
-   "at": "12.1",
-   "img": "e-22.jpg",
-   "move": "r"
-  },
-  {
-   "at": "12.3",
-   "img": "esc-descartes.jpg",
-   "move": "l"
-  },
-  {
-   "at": "12.5",
-   "img": "esc-kant.jpg",
-   "move": "r"
-  },
-  {
-   "at": "13.1",
-   "img": "esc-tomas.jpg",
-   "move": "in"
-  },
-  {
-   "at": "14.1",
-   "img": "esc-b-suma.jpg",
-   "move": "up"
-  },
-  {
-   "at": "15.1",
-   "img": "academia/sem-4.jpg",
-   "move": "in"
-  },
-  {
-   "at": "15.5",
-   "img": "e-34.jpg",
-   "move": "out"
-  }
- ],
- "beats": [
-  {
-   "at": "1.1",
-   "type": "big",
-   "kicker": "Primero, el lugar",
-   "h": "Bec, una abadía<br>de Normandía",
-   "small": "fundada hacia 1034 por Herluino, un caballero que se hizo monje"
-  },
-  {
-   "at": "1.3",
-   "type": "compare",
-   "sym": true,
-   "kicker": "Allí enseña Lanfranco de Pavía",
-   "a": {
-    "h": "Lanfranco",
-    "small": "maestro de dialéctica"
-   },
-   "b": {
-    "h": "Berengario de Tours",
-    "small": "su rival"
-   },
-   "small": "la polémica sobre la Eucaristía"
-  },
-  {
-   "at": "1.4",
-   "type": "vs",
-   "soft": true,
-   "kicker": "Siglo XI · la dialéctica ante los misterios de la fe",
-   "no": {
-    "h": "Unos la temen",
-    "d": "el arte de razonar parece un peligro"
-   },
-   "yes": {
-    "h": "Otros la usan",
-    "d": "sin medida"
-   }
-  },
-  {
-   "at": "1.5",
-   "type": "timeline",
-   "kicker": "Anselmo",
-   "points": [
-    {
-     "y": "1033",
-     "t": "nace en Aosta"
-    },
-    {
-     "y": "1059",
-     "t": "llega a Bec"
-    },
-    {
-     "y": "1063",
-     "t": "prior"
-    },
-    {
-     "y": "1078",
-     "t": "abad"
-    }
-   ],
-   "small": "un monasterio donde se piensa rezando, no una universidad"
-  },
-  {
-   "at": "2.1",
-   "type": "list",
-   "kicker": "Lo que le piden sus monjes · <i>Monologio</i>, 1076",
-   "h2": "Una meditación sobre Dios…",
-   "items": [
-    "nada probado por la autoridad de la Escritura",
-    "todo mostrado por la razón",
-    "con estilo llano y argumentos sencillos"
-   ]
-  },
-  {
-   "at": "2.3",
-   "type": "sage",
-   "id": "agustin",
-   "h2": "Nada que no concuerde con él, sobre todo con <i>La Trinidad</i>",
-   "tag": "y, sin embargo, Anselmo razona <i>sola ratione</i>"
-  },
-  {
-   "at": "2.5",
-   "type": "big",
-   "kicker": "Veinte años después",
-   "h": "<i>Por qué Dios<br>se hizo hombre</i>",
-   "small": "la necesidad de la encarnación, dejando a Cristo aparte, como si nada se supiera de él"
-  },
-  {
-   "at": "2.6",
-   "type": "mega",
-   "kicker": "Razones necesarias",
-   "word": "rationes necessariae",
-   "h2": "no sustituyen la fe: muestran que lo creído no es arbitrario",
-   "small": "tiene una coherencia interna que la razón puede recorrer"
-  },
-  {
-   "at": "3.1",
-   "type": "big",
-   "kicker": "<i>Monologio</i> · una experiencia común",
-   "h": "Todos buscamos<br>lo que juzgamos bueno",
-   "small": "y hay bienes innumerables, unos más y otros menos buenos"
-  },
-  {
-   "at": "3.3",
-   "type": "chain",
-   "kicker": "Lo que se dice más o menos, se dice por algo",
-   "nodes": [
-    {
-     "h": "más o menos justas",
-     "small": "por la justicia"
-    },
-    {
-     "h": "más o menos buenas",
-     "small": "por un solo bien"
-    },
-    {
-     "h": "el sumo bien",
-     "small": "bueno por sí mismo"
-    }
-   ]
-  },
-  {
-   "at": "3.7",
-   "type": "vs",
-   "soft": true,
-   "kicker": "Fuerte y veloz",
-   "no": {
-    "h": "El ladrón",
-    "d": "es malo"
-   },
-   "yes": {
-    "h": "El caballo",
-    "d": "es bueno"
-   },
-   "small": "no son buenas por sí, sino por un bien más alto"
-  },
-  {
-   "at": "3.10",
-   "type": "thesis",
-   "id": "tomas",
-   "left": "grados de perfección",
-   "op": "→",
-   "right": "cuarta vía",
-   "small": "el mismo razonamiento vale para la grandeza y para el ser",
-   "tag": "el germen de la cuarta vía de Tomás"
-  },
-  {
-   "at": "4.1",
-   "type": "compare",
-   "kicker": "No le bastó",
-   "a": {
-    "h": "<i>Monologio</i>",
-    "small": "una cadena de muchos argumentos"
-   },
-   "b": {
-    "h": "<i>Proslogio</i>",
-    "small": "algo más simple"
-   },
-   "arrow": "busca"
-  },
-  {
-   "at": "4.3",
-   "type": "mega",
-   "kicker": "El proemio del <i>Proslogio</i>",
-   "word": "unum argumentum",
-   "h2": "que no necesite de ningún otro para probarse",
-   "small": "que Dios existe de verdad, que es el sumo bien y todo lo que creemos de él"
-  },
-  {
-   "at": "4.4",
-   "type": "steps",
-   "src": "La lucha",
-   "items": [
-    "llega a desesperar",
-    "quiere apartar la idea",
-    "cuanto más la rechaza, más se impone"
-   ]
-  },
-  {
-   "at": "4.6",
-   "type": "big",
-   "kicker": "En el choque de sus pensamientos",
-   "h": "La idea se le ofreció",
-   "small": "Eadmero: la luz le llegó en el rezo nocturno de maitines"
-  },
-  {
-   "at": "4.8",
-   "type": "vs",
-   "kicker": "Ojo con la palabra <i>argumentum</i>",
-   "no": {
-    "h": "Un silogismo largo",
-    "d": "no es eso aquí"
-   },
-   "yes": {
-    "h": "Una razón única",
-    "d": "que, bien entendida, muestra lo que busca"
-   }
-  },
-  {
-   "at": "5.1",
-   "type": "quote",
-   "src": "Anselmo · <i>Proslogio</i> 1 · antes del argumento, reza",
-   "text": "Ea, ahora, hombrecillo, huye un poco de tus ocupaciones, escóndete un momento de tus pensamientos tumultuosos."
-  },
-  {
-   "at": "5.3",
-   "type": "list",
-   "kicker": "La oración del capítulo primero",
-   "items": [
-    "entrar en el cuarto interior de la mente",
-    "hechos para ver a Dios, aún no lo hemos hecho",
-    "la imagen de Dios, gastada por los vicios",
-    "oscurecida por el humo de los pecados"
-   ]
-  },
-  {
-   "at": "5.6",
-   "type": "quote",
-   "src": "Anselmo · <i>Proslogio</i> 1",
-   "text": "No busco entender para creer, sino que creo para entender.",
-   "tag": "Isaías, en la versión que citaba Agustín: «si no creéis, no entenderéis»"
-  },
-  {
-   "at": "5.8",
-   "type": "vs",
-   "kicker": "Decisivo para leer bien el <i>Proslogio</i>",
-   "no": {
-    "h": "Experimento frío",
-    "d": ""
-   },
-   "yes": {
-    "h": "Oración que piensa",
-    "d": "su primer título: la fe que busca entender"
-   }
-  },
-  {
-   "at": "6.1",
-   "type": "mega",
-   "kicker": "<i>Proslogio</i> 2 · lo que creemos",
-   "word": "aliquid quo nihil maius cogitari possit",
-   "h2": "algo mayor que lo cual nada puede pensarse"
-  },
-  {
-   "at": "6.4",
-   "type": "vs",
-   "kicker": "Casi todos la resumen mal",
-   "no": {
-    "h": "El ser más grande que existe",
-    "d": "como el primero de una lista"
-   },
-   "yes": {
-    "h": "Un límite al pensamiento",
-    "d": "no puedes pensar nada por encima"
-   }
-  },
-  {
-   "at": "6.7",
-   "type": "quote",
-   "src": "El necio del Salmo",
-   "text": "No hay Dios.",
-   "tag": "pero cuando oye la fórmula, la entiende: está en su entendimiento"
-  },
-  {
-   "at": "6.9",
-   "type": "compare",
-   "kicker": "El ejemplo del pintor",
-   "a": {
-    "h": "Antes de pintar",
-    "small": "lo tiene en la mente, no entiende que exista"
-   },
-   "b": {
-    "h": "Ya pintado",
-    "small": "en la mente, y entiende que existe"
-   },
-   "arrow": "pinta"
-  },
-  {
-   "at": "7.1",
-   "type": "steps",
-   "src": "Reducción al absurdo",
-   "items": [
-    "supón: solo en el entendimiento",
-    "puede pensarse también <i>in re</i>",
-    "y eso es mayor"
-   ]
-  },
-  {
-   "at": "7.4",
-   "type": "checks",
-   "h2": "Contradicción: luego existe, sin duda alguna…",
-   "items": [
-    "en el entendimiento",
-    "y en la realidad"
-   ]
-  },
-  {
-   "at": "7.6",
-   "type": "thesis",
-   "left": "existir in re",
-   "op": ">",
-   "right": "solo pensado",
-   "small": "Anselmo la considera evidente: un tesoro real vale más que uno soñado",
-   "tag": "la premisa escondida, centro de todas las discusiones"
-  },
-  {
-   "at": "7.8",
-   "type": "pills",
-   "kicker": "Lo que Anselmo no dice",
-   "strike": [
-    "existe cualquier cosa pensada como perfecta"
-   ],
-   "h2": "Solo vale para una noción muy peculiar",
-   "pills": [
-    "la que se define por el límite mismo del pensar"
-   ]
-  },
-  {
-   "at": "8.1",
-   "type": "big",
-   "kicker": "<i>Proslogio</i> 3 · más lejos",
-   "h": "No puede siquiera pensarse<br>que no exista",
-   "small": "lo que no puede pensarse como no existente es mayor"
-  },
-  {
-   "at": "8.4",
-   "type": "chips",
-   "kicker": "Siglo XX · ¿un segundo argumento?",
-   "items": [
-    "Norman Malcolm",
-    "Charles Hartshorne"
-   ],
-   "small": "más fuerte, basado en la existencia necesaria"
-  },
-  {
-   "at": "8.5",
-   "type": "compare",
-   "sym": true,
-   "kicker": "Una conclusión espléndida",
-   "a": {
-    "h": "Todo lo demás",
-    "small": "puede pensarse que no exista"
-   },
-   "b": {
-    "h": "Solo Dios",
-    "small": "tiene el ser de modo máximo y verdadero"
-   }
-  },
-  {
-   "at": "8.6",
-   "type": "vs",
-   "soft": true,
-   "kicker": "<i>Proslogio</i> 4 · ¿cómo pudo el necio decirlo?",
-   "no": {
-    "h": "Pensar la palabra",
-    "d": "así puede pensarse que Dios no existe"
-   },
-   "yes": {
-    "h": "Entender la cosa",
-    "d": "así, no"
-   }
-  },
-  {
-   "at": "9.1",
-   "type": "words",
-   "kicker": "Todo lo que es mejor ser que no ser",
-   "items": [
-    "justo",
-    "veraz",
-    "feliz",
-    "omnipotente",
-    "misericordioso"
-   ],
-   "small": "los atributos, deducidos de la fórmula"
-  },
-  {
-   "at": "9.3",
-   "type": "big",
-   "kicker": "<i>Proslogio</i> 15 · una vuelta sorprendente",
-   "h": "Mayor de lo que<br>puede pensarse",
-   "small": "si no lo fuera, podría pensarse algo mayor que él"
-  },
-  {
-   "at": "9.5",
-   "type": "vs",
-   "kicker": "Anselmo se encuentra con Dionisio",
-   "no": {
-    "h": "Una definición",
-    "d": "que encierre a Dios"
-   },
-   "yes": {
-    "h": "Una regla",
-    "d": "que impide rebajarlo"
-   }
-  },
-  {
-   "at": "9.7",
-   "type": "big",
-   "kicker": "Ante una luz que nos excede",
-   "h": "La alegría plena<br>de ver a Dios",
-   "small": "así termina el <i>Proslogio</i>"
-  },
-  {
-   "at": "10.1",
-   "type": "big",
-   "kicker": "La primera crítica",
-   "h": "Gaunilo de Marmoutier",
-   "small": "un breve texto <i>En favor del necio</i>, con objeciones varias y agudas"
-  },
-  {
-   "at": "10.3",
-   "type": "pills",
-   "kicker": "Primera objeción",
-   "h2": "Estar en el entendimiento no significa mucho",
-   "pills": [
-    "cosas falsas",
-    "cosas inexistentes",
-    "basta entender las palabras"
-   ]
-  },
-  {
-   "at": "10.4",
-   "type": "vs",
-   "soft": true,
-   "kicker": "Segunda objeción",
-   "no": {
-    "h": "Un hombre desconocido",
-    "d": "lo pienso por su género y especie"
-   },
-   "yes": {
-    "h": "Ese ser",
-    "d": "solo tengo palabras: apenas se piensa algo verdadero"
-   }
-  },
-  {
-   "at": "10.5",
-   "type": "big",
-   "kicker": "Tercera, la más famosa",
-   "h": "La isla perdida,<br>más rica que todas las tierras",
-   "small": "nadie aceptaría que existe por el solo hecho de ser la más excelente"
-  },
-  {
-   "at": "10.6",
-   "type": "list",
-   "kicker": "Cuarta, y un gesto noble",
-   "items": [
-    "mejor: no se puede <b>entender</b> que Dios no exista",
-    "el resto del libro merece veneración y alabanza"
-   ]
-  },
-  {
-   "at": "11.1",
-   "type": "sage",
-   "id": "anselmo",
-   "h2": "Una <i>Respuesta</i> más larga que la objeción",
-   "tag": "Eadmero: pidió copiar ambos textos junto al <i>Proslogio</i>"
-  },
-  {
-   "at": "11.2",
-   "type": "vs",
-   "soft": true,
-   "kicker": "A quién responde",
-   "no": {
-    "h": "Al necio",
-    "d": ""
-   },
-   "yes": {
-    "h": "A un católico",
-    "d": "que habla en su nombre: puede apelar a su fe"
-   }
-  },
-  {
-   "at": "11.3",
-   "type": "big",
-   "kicker": "Contra la isla",
-   "h": "Si otra cosa encaja,<br>le regalo la isla",
-   "small": "el razonamiento vale solo para aquello mayor que lo cual nada puede pensarse"
-  },
-  {
-   "at": "11.4",
-   "type": "compare",
-   "sym": true,
-   "kicker": "Un desliz de Gaunilo",
-   "a": {
-    "h": "«Mayor que todo»",
-    "small": "una isla puede serlo y seguir limitada"
-   },
-   "b": {
-    "h": "«Nada mayor pensable»",
-    "small": "la fórmula verdadera"
-   }
-  },
-  {
-   "at": "11.6",
-   "type": "steps",
-   "src": "Cómo formamos la noción · Pablo, <i>Romanos</i>",
-   "items": [
-    "bienes menores",
-    "bienes mayores",
-    "nada mayor puede pensarse"
-   ]
-  },
-  {
-   "at": "12.1",
-   "type": "chips",
-   "kicker": "Siglo XIII · una vida larga",
-   "items": [
-    "Buenaventura: lo acepta",
-    "Tomás: lo rechaza",
-    "Duns Escoto: lo retoca"
-   ],
-   "hl": [
-    1
-   ]
-  },
-  {
-   "at": "12.3",
-   "type": "sage",
-   "id": "descartes",
-   "h2": "Existencia y esencia de Dios, como el triángulo y sus dos rectos",
-   "tag": "quinta de las <i>Meditaciones</i>"
-  },
-  {
-   "at": "12.4",
-   "type": "sage",
-   "id": "leibniz",
-   "h2": "Antes hay que probar que la noción de Dios es posible"
-  },
-  {
-   "at": "12.5",
-   "type": "thesis",
-   "id": "kant",
-   "left": "100 táleros reales",
-   "op": "=",
-   "right": "100 posibles",
-   "small": "el ser no es un predicado real: no añade nada al concepto",
-   "tag": "<i>Crítica de la razón pura</i> · «argumento ontológico»"
-  },
-  {
-   "at": "12.6",
-   "type": "list",
-   "kicker": "Siglo XX",
-   "items": [
-    "Karl Barth: una meditación teológica",
-    "Malcolm y Hartshorne: la versión modal",
-    "Plantinga: los mundos posibles"
-   ]
-  },
-  {
-   "at": "13.1",
-   "type": "sage",
-   "id": "tomas",
-   "h2": "La valoración realista: lo que Anselmo ve bien",
-   "tag": "la fe busca entender: la teología razona desde los artículos de la fe"
-  },
-  {
-   "at": "13.3",
-   "type": "checks",
-   "h2": "Anselmo acierta",
-   "items": [
-    "Dios, lo máximo: no superado ni rebajado",
-    "Dios no puede no existir; lo demás, sí"
-   ]
-  },
-  {
-   "at": "13.5",
-   "type": "chain",
-   "kicker": "La tercera vía de Tomás",
-   "nodes": [
-    {
-     "h": "pueden ser y no ser"
-    },
-    {
-     "h": "ser necesario por sí"
-    }
-   ],
-   "arrows": [
-    "→"
-   ],
-   "small": "la misma conclusión que el capítulo tercero"
-  },
-  {
-   "at": "13.6",
-   "type": "thesis",
-   "left": "esencia",
-   "op": "=",
-   "right": "existencia",
-   "small": "«Dios existe» es evidente en sí: el predicado se identifica con el sujeto",
-   "tag": "<i>per se nota quoad se</i> · hasta aquí, juntos"
-  },
-  {
-   "at": "14.1",
-   "type": "vs",
-   "soft": true,
-   "kicker": "<i>Suma de teología</i> I, q. 2, a. 1",
-   "no": {
-    "h": "<i>Quoad nos</i>",
-    "d": "no es evidente para nosotros"
-   },
-   "yes": {
-    "h": "<i>Quoad se</i>",
-    "d": "evidente en sí"
-   },
-   "small": "porque no conocemos la esencia de Dios"
-  },
-  {
-   "at": "14.2",
-   "type": "quote",
-   "src": "Tomás · <i>Suma de teología</i> I, q. 2, a. 1, ad 2 (paráfrasis)",
-   "text": "Aunque alguien entienda por Dios aquello mayor que lo cual nada puede pensarse, no se sigue que entienda que existe en la realidad.",
-   "tag": "sino solo en la aprehensión del entendimiento"
-  },
-  {
-   "at": "14.3",
-   "type": "compare",
-   "sym": true,
-   "kicker": "La diferencia con Kant",
-   "a": {
-    "h": "Kant",
-    "small": "el ser no es un predicado real"
-   },
-   "b": {
-    "h": "Tomás",
-    "small": "el ser, acto de todos los actos"
-   }
-  },
-  {
-   "at": "14.5",
-   "type": "chain",
-   "kicker": "Lo que Tomás niega",
-   "nodes": [
-    {
-     "h": "concepto"
-    },
-    {
-     "h": "cosa"
-    }
-   ],
-   "arrows": [
-    "→ ?"
-   ],
-   "small": "para nosotros, la existencia se conoce por la experiencia: el camino empieza por los efectos"
-  },
-  {
-   "at": "15.1",
-   "type": "term",
-   "kicker": "Quédate con esta síntesis",
-   "term": "Dios",
-   "def": "Aquello mayor que lo cual nada puede pensarse, y aun mayor de lo que puede pensarse: una de las ideas más fecundas de la historia."
-  },
-  {
-   "at": "15.3",
-   "type": "vs",
-   "kicker": "Su límite",
-   "no": {
-    "h": "Un truco verbal",
-    "d": "es la meditación de quien quiere comprender lo que ama"
-   },
-   "yes": {
-    "h": "Las cosas miden",
-    "d": "el pensamiento humano no es la medida de lo real"
-   }
-  },
-  {
-   "at": "15.5",
-   "type": "quote",
-   "src": "Pablo · <i>Romanos</i>",
-   "text": "Lo invisible de Dios se deja ver por la inteligencia a través de sus obras.",
-   "tag": "Anselmo cita ese mismo texto contra Gaunilo"
-  },
-  {
-   "at": "15.7",
-   "type": "big",
-   "kicker": "En la lectura",
-   "h": "Hazte el necio por un momento,<br>y luego responde",
-   "small": "el proemio, la oración, los capítulos centrales y la polémica"
-  }
- ],
- "fin": "Ahora, a leer el Proslogio y la polémica con Gaunilo: hazte el necio un momento, y luego responde."
+  "bg": [
+    { "at": "1.1", "img": "academia/s4-07.jpg", "move": "in" },
+    { "at": "1.4", "img": "e-3.jpg", "move": "r" },
+    { "at": "1.5", "img": "esc-anselmo.jpg", "move": "l" },
+    { "at": "2.1", "img": "e-23.jpg", "move": "up" },
+    { "at": "2.3", "img": "esc-agustin.jpg", "move": "in" },
+    { "at": "3.1", "img": "e-30.jpg", "move": "r" },
+    { "at": "3.10", "img": "esc-tomas.jpg", "move": "l" },
+    { "at": "4.1", "img": "e-37.jpg", "move": "zoom" },
+    { "at": "5.1", "img": "e-26.jpg", "move": "in" },
+    { "at": "5.6", "img": "e-35.jpg", "move": "r" },
+    { "at": "6.1", "img": "academia/sem-4.jpg", "move": "in" },
+    { "at": "6.9", "img": "obras/meninas.jpg", "move": "zoom" },
+    { "at": "7.1", "img": "e-29.jpg", "move": "l" },
+    { "at": "8.1", "img": "esc-anselmo.jpg", "move": "r" },
+    { "at": "8.4", "img": "e-7.jpg", "move": "up" },
+    { "at": "9.1", "img": "e-34.jpg", "move": "in" },
+    { "at": "10.1", "img": "e-3.jpg", "move": "l" },
+    { "at": "10.5", "img": "obras/gran-ola.jpg", "move": "r" },
+    { "at": "11.1", "img": "esc-anselmo.jpg", "move": "in" },
+    { "at": "12.1", "img": "e-22.jpg", "move": "r" },
+    { "at": "12.3", "img": "esc-descartes.jpg", "move": "l" },
+    { "at": "12.5", "img": "esc-kant.jpg", "move": "r" },
+    { "at": "13.1", "img": "esc-tomas.jpg", "move": "in" },
+    { "at": "14.1", "img": "esc-b-suma.jpg", "move": "up" },
+    { "at": "15.1", "img": "academia/sem-4.jpg", "move": "in" },
+    { "at": "15.5", "img": "e-34.jpg", "move": "out" }
+  ],
+  "beats": [
+    {"at": "1.1", "type": "big", "kicker": "Primero, el lugar", "h": "Bec, una abadía<br>de Normandía", "small": "fundada hacia 1034 por Herluino, un caballero que se hizo monje"},
+    {"at": "1.3", "type": "compare", "sym": true, "kicker": "Allí enseña Lanfranco de Pavía", "a": {"h": "Lanfranco", "small": "maestro de dialéctica"}, "b": {"h": "Berengario de Tours", "small": "su rival"}, "small": "la polémica sobre la Eucaristía"},
+    {"at": "1.4", "type": "vs", "soft": true, "kicker": "Siglo XI · la dialéctica ante los misterios de la fe", "no": {"h": "Unos la temen", "d": "el arte de razonar parece un peligro"}, "yes": {"h": "Otros la usan", "d": "sin medida"}},
+    {"at": "1.5", "type": "timeline", "kicker": "Anselmo", "points": [{"y": "1033", "t": "nace en Aosta"}, {"y": "1059", "t": "llega a Bec"}, {"y": "1063", "t": "prior"}, {"y": "1078", "t": "abad"}], "small": "un monasterio donde se piensa rezando, no una universidad"},
+    {"at": "2.1", "type": "list", "kicker": "Lo que le piden sus monjes · <i>Monologio</i>, 1076", "h2": "Una meditación sobre Dios…", "items": ["nada probado por la autoridad de la Escritura", "todo mostrado por la razón", "con estilo llano y argumentos sencillos"]},
+    {"at": "2.3", "type": "sage", "id": "agustin", "h2": "Nada que no concuerde con él, sobre todo con <i>La Trinidad</i>", "tag": "y, sin embargo, Anselmo razona <i>sola ratione</i>"},
+    {"at": "2.5", "type": "big", "kicker": "Veinte años después", "h": "<i>Por qué Dios<br>se hizo hombre</i>", "small": "la necesidad de la encarnación, dejando a Cristo aparte, como si nada se supiera de él"},
+    {"at": "2.6", "type": "mega", "kicker": "Razones necesarias", "word": "rationes necessariae", "h2": "no sustituyen la fe: muestran que lo creído no es arbitrario", "small": "tiene una coherencia interna que la razón puede recorrer"},
+    {"at": "3.1", "type": "big", "kicker": "<i>Monologio</i> · una experiencia común", "h": "Todos buscamos<br>lo que juzgamos bueno", "small": "y hay bienes innumerables, unos más y otros menos buenos"},
+    {"at": "3.3", "type": "chain", "kicker": "Lo que se dice más o menos, se dice por algo", "nodes": [{"h": "más o menos justas", "small": "por la justicia"}, {"h": "más o menos buenas", "small": "por un solo bien"}, {"h": "el sumo bien", "small": "bueno por sí mismo"}]},
+    {"at": "3.7", "type": "vs", "soft": true, "kicker": "Fuerte y veloz", "no": {"h": "El ladrón", "d": "es malo"}, "yes": {"h": "El caballo", "d": "es bueno"}, "small": "no son buenas por sí, sino por un bien más alto"},
+    {"at": "3.10", "type": "thesis", "id": "tomas", "left": "grados de perfección", "op": "→", "right": "cuarta vía", "small": "el mismo razonamiento vale para la grandeza y para el ser", "tag": "el germen de la cuarta vía de Tomás"},
+    {"at": "4.1", "type": "compare", "kicker": "No le bastó", "a": {"h": "<i>Monologio</i>", "small": "una cadena de muchos argumentos"}, "b": {"h": "<i>Proslogio</i>", "small": "algo más simple"}, "arrow": "busca"},
+    {"at": "4.3", "type": "mega", "kicker": "El proemio del <i>Proslogio</i>", "word": "unum argumentum", "h2": "que no necesite de ningún otro para probarse", "small": "que Dios existe de verdad, que es el sumo bien y todo lo que creemos de él"},
+    {"at": "4.4", "type": "steps", "src": "La lucha", "items": ["llega a desesperar", "quiere apartar la idea", "cuanto más la rechaza, más se impone"]},
+    {"at": "4.6", "type": "big", "kicker": "En el choque de sus pensamientos", "h": "La idea se le ofreció", "small": "Eadmero: la luz le llegó en el rezo nocturno de maitines"},
+    {"at": "4.8", "type": "vs", "kicker": "Ojo con la palabra <i>argumentum</i>", "no": {"h": "Un silogismo largo", "d": "no es eso aquí"}, "yes": {"h": "Una razón única", "d": "que, bien entendida, muestra lo que busca"}},
+    {"at": "5.1", "type": "quote", "src": "Anselmo · <i>Proslogio</i> 1 · antes del argumento, reza", "text": "Ea, ahora, hombrecillo, huye un poco de tus ocupaciones, escóndete un momento de tus pensamientos tumultuosos."},
+    {"at": "5.3", "type": "list", "kicker": "La oración del capítulo primero", "items": ["entrar en el cuarto interior de la mente", "hechos para ver a Dios, aún no lo hemos hecho", "la imagen de Dios, gastada por los vicios", "oscurecida por el humo de los pecados"]},
+    {"at": "5.6", "type": "quote", "src": "Anselmo · <i>Proslogio</i> 1", "text": "No busco entender para creer, sino que creo para entender.", "tag": "Isaías, en la versión que citaba Agustín: «si no creéis, no entenderéis»"},
+    {"at": "5.8", "type": "vs", "kicker": "Decisivo para leer bien el <i>Proslogio</i>", "no": {"h": "Experimento frío", "d": ""}, "yes": {"h": "Oración que piensa", "d": "su primer título: la fe que busca entender"}},
+    {"at": "6.1", "type": "mega", "kicker": "<i>Proslogio</i> 2 · lo que creemos", "word": "aliquid quo nihil maius cogitari possit", "h2": "algo mayor que lo cual nada puede pensarse"},
+    {"at": "6.4", "type": "vs", "kicker": "Casi todos la resumen mal", "no": {"h": "El ser más grande que existe", "d": "como el primero de una lista"}, "yes": {"h": "Un límite al pensamiento", "d": "no puedes pensar nada por encima"}},
+    {"at": "6.7", "type": "quote", "src": "El necio del Salmo", "text": "No hay Dios.", "tag": "pero cuando oye la fórmula, la entiende: está en su entendimiento"},
+    {"at": "6.9", "type": "compare", "kicker": "El ejemplo del pintor", "a": {"h": "Antes de pintar", "small": "lo tiene en la mente, no entiende que exista"}, "b": {"h": "Ya pintado", "small": "en la mente, y entiende que existe"}, "arrow": "pinta"},
+    {"at": "7.1", "type": "steps", "src": "Reducción al absurdo", "items": ["supón: solo en el entendimiento", "puede pensarse también <i>in re</i>", "y eso es mayor"]},
+    {"at": "7.4", "type": "checks", "h2": "Contradicción: luego existe, sin duda alguna…", "items": ["en el entendimiento", "y en la realidad"]},
+    {"at": "7.6", "type": "thesis", "left": "existir in re", "op": ">", "right": "solo pensado", "small": "Anselmo la considera evidente: un tesoro real vale más que uno soñado", "tag": "la premisa escondida, centro de todas las discusiones"},
+    {"at": "7.8", "type": "pills", "kicker": "Lo que Anselmo no dice", "strike": ["existe cualquier cosa pensada como perfecta"], "h2": "Solo vale para una noción muy peculiar", "pills": ["la que se define por el límite mismo del pensar"]},
+    {"at": "8.1", "type": "big", "kicker": "<i>Proslogio</i> 3 · más lejos", "h": "No puede siquiera pensarse<br>que no exista", "small": "lo que no puede pensarse como no existente es mayor"},
+    {"at": "8.4", "type": "chips", "kicker": "Siglo XX · ¿un segundo argumento?", "items": ["Norman Malcolm", "Charles Hartshorne"], "small": "más fuerte, basado en la existencia necesaria"},
+    {"at": "8.5", "type": "compare", "sym": true, "kicker": "Una conclusión espléndida", "a": {"h": "Todo lo demás", "small": "puede pensarse que no exista"}, "b": {"h": "Solo Dios", "small": "tiene el ser de modo máximo y verdadero"}},
+    {"at": "8.6", "type": "vs", "soft": true, "kicker": "<i>Proslogio</i> 4 · ¿cómo pudo el necio decirlo?", "no": {"h": "Pensar la palabra", "d": "así puede pensarse que Dios no existe"}, "yes": {"h": "Entender la cosa", "d": "así, no"}},
+    {"at": "9.1", "type": "words", "kicker": "Todo lo que es mejor ser que no ser", "items": ["justo", "veraz", "feliz", "omnipotente", "misericordioso"], "small": "los atributos, deducidos de la fórmula"},
+    {"at": "9.3", "type": "big", "kicker": "<i>Proslogio</i> 15 · una vuelta sorprendente", "h": "Mayor de lo que<br>puede pensarse", "small": "si no lo fuera, podría pensarse algo mayor que él"},
+    {"at": "9.5", "type": "vs", "kicker": "Anselmo se encuentra con Dionisio", "no": {"h": "Una definición", "d": "que encierre a Dios"}, "yes": {"h": "Una regla", "d": "que impide rebajarlo"}},
+    {"at": "9.7", "type": "big", "kicker": "Ante una luz que nos excede", "h": "La alegría plena<br>de ver a Dios", "small": "así termina el <i>Proslogio</i>"},
+    {"at": "10.1", "type": "big", "kicker": "La primera crítica", "h": "Gaunilo de Marmoutier", "small": "un breve texto <i>En favor del necio</i>, con objeciones varias y agudas"},
+    {"at": "10.3", "type": "pills", "kicker": "Primera objeción", "h2": "Estar en el entendimiento no significa mucho", "pills": ["cosas falsas", "cosas inexistentes", "basta entender las palabras"]},
+    {"at": "10.4", "type": "vs", "soft": true, "kicker": "Segunda objeción", "no": {"h": "Un hombre desconocido", "d": "lo pienso por su género y especie"}, "yes": {"h": "Ese ser", "d": "solo tengo palabras: apenas se piensa algo verdadero"}},
+    {"at": "10.5", "type": "big", "kicker": "Tercera, la más famosa", "h": "La isla perdida,<br>más rica que todas las tierras", "small": "nadie aceptaría que existe por el solo hecho de ser la más excelente"},
+    {"at": "10.6", "type": "list", "kicker": "Cuarta, y un gesto noble", "items": ["mejor: no se puede <b>entender</b> que Dios no exista", "el resto del libro merece veneración y alabanza"]},
+    {"at": "11.1", "type": "sage", "id": "anselmo", "h2": "Una <i>Respuesta</i> más larga que la objeción", "tag": "Eadmero: pidió copiar ambos textos junto al <i>Proslogio</i>"},
+    {"at": "11.2", "type": "vs", "soft": true, "kicker": "A quién responde", "no": {"h": "Al necio", "d": ""}, "yes": {"h": "A un católico", "d": "que habla en su nombre: puede apelar a su fe"}},
+    {"at": "11.3", "type": "big", "kicker": "Contra la isla", "h": "Si otra cosa encaja,<br>le regalo la isla", "small": "el razonamiento vale solo para aquello mayor que lo cual nada puede pensarse"},
+    {"at": "11.4", "type": "compare", "sym": true, "kicker": "Un desliz de Gaunilo", "a": {"h": "«Mayor que todo»", "small": "una isla puede serlo y seguir limitada"}, "b": {"h": "«Nada mayor pensable»", "small": "la fórmula verdadera"}},
+    {"at": "11.6", "type": "steps", "src": "Cómo formamos la noción · Pablo, <i>Romanos</i>", "items": ["bienes menores", "bienes mayores", "nada mayor puede pensarse"]},
+    {"at": "12.1", "type": "chips", "kicker": "Siglo XIII · una vida larga", "items": ["Buenaventura: lo acepta", "Tomás: lo rechaza", "Duns Escoto: lo retoca"], "hl": [1]},
+    {"at": "12.3", "type": "sage", "id": "descartes", "h2": "Existencia y esencia de Dios, como el triángulo y sus dos rectos", "tag": "quinta de las <i>Meditaciones</i>"},
+    {"at": "12.4", "type": "sage", "id": "leibniz", "h2": "Antes hay que probar que la noción de Dios es posible"},
+    {"at": "12.5", "type": "thesis", "id": "kant", "left": "100 táleros reales", "op": "=", "right": "100 posibles", "small": "el ser no es un predicado real: no añade nada al concepto", "tag": "<i>Crítica de la razón pura</i> · «argumento ontológico»"},
+    {"at": "12.6", "type": "list", "kicker": "Siglo XX", "items": ["Karl Barth: una meditación teológica", "Malcolm y Hartshorne: la versión modal", "Plantinga: los mundos posibles"]},
+    {"at": "13.1", "type": "sage", "id": "tomas", "h2": "La valoración realista: lo que Anselmo ve bien", "tag": "la fe busca entender: la teología razona desde los artículos de la fe"},
+    {"at": "13.3", "type": "checks", "h2": "Anselmo acierta", "items": ["Dios, lo máximo: no superado ni rebajado", "Dios no puede no existir; lo demás, sí"]},
+    {"at": "13.5", "type": "chain", "kicker": "La tercera vía de Tomás", "nodes": [{"h": "pueden ser y no ser"}, {"h": "ser necesario por sí"}], "arrows": ["→"], "small": "la misma conclusión que el capítulo tercero"},
+    {"at": "13.6", "type": "thesis", "left": "esencia", "op": "=", "right": "existencia", "small": "«Dios existe» es evidente en sí: el predicado se identifica con el sujeto", "tag": "<i>per se nota quoad se</i> · hasta aquí, juntos"},
+    {"at": "14.1", "type": "vs", "soft": true, "kicker": "<i>Suma de teología</i> I, q. 2, a. 1", "no": {"h": "<i>Quoad nos</i>", "d": "no es evidente para nosotros"}, "yes": {"h": "<i>Quoad se</i>", "d": "evidente en sí"}, "small": "porque no conocemos la esencia de Dios"},
+    {"at": "14.2", "type": "quote", "src": "Tomás · <i>Suma de teología</i> I, q. 2, a. 1, ad 2 (paráfrasis)", "text": "Aunque alguien entienda por Dios aquello mayor que lo cual nada puede pensarse, no se sigue que entienda que existe en la realidad.", "tag": "sino solo en la aprehensión del entendimiento"},
+    {"at": "14.3", "type": "compare", "sym": true, "kicker": "La diferencia con Kant", "a": {"h": "Kant", "small": "el ser no es un predicado real"}, "b": {"h": "Tomás", "small": "el ser, acto de todos los actos"}},
+    {"at": "14.5", "type": "chain", "kicker": "Lo que Tomás niega", "nodes": [{"h": "concepto"}, {"h": "cosa"}], "arrows": ["→ ?"], "small": "para nosotros, la existencia se conoce por la experiencia: el camino empieza por los efectos"},
+    {"at": "15.1", "type": "term", "kicker": "Quédate con esta síntesis", "term": "Dios", "def": "Aquello mayor que lo cual nada puede pensarse, y aun mayor de lo que puede pensarse: una de las ideas más fecundas de la historia."},
+    {"at": "15.3", "type": "vs", "kicker": "Su límite", "no": {"h": "Un truco verbal", "d": "es la meditación de quien quiere comprender lo que ama"}, "yes": {"h": "Las cosas miden", "d": "el pensamiento humano no es la medida de lo real"}},
+    {"at": "15.5", "type": "quote", "src": "Pablo · <i>Romanos</i>", "text": "Lo invisible de Dios se deja ver por la inteligencia a través de sus obras.", "tag": "Anselmo cita ese mismo texto contra Gaunilo"},
+    {"at": "15.7", "type": "big", "kicker": "En la lectura", "h": "Hazte el necio por un momento,<br>y luego responde", "small": "el proemio, la oración, los capítulos centrales y la polémica"}
+  ],
+  "fin": "Ahora, a leer el Proslogio y la polémica con Gaunilo: hazte el necio un momento, y luego responde."
 }
