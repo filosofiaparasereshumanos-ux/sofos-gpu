@@ -102,8 +102,47 @@ const AcVideo = {
 .acv-esq li.v{opacity:.8;transform:none}.acv-esq li.c{opacity:1;color:#ffe6a8;transform:none}.acv-esq li.c:before{background:#e9bb5c;color:#1a1206}
 .acv-esq h4{font-family:var(--display,Georgia);color:#e9bb5c;letter-spacing:.14em;text-transform:uppercase;font-size:clamp(10px,2cqi,16px);margin:0 0 .6em;text-align:center}
 .acv-bar{position:absolute;left:0;bottom:0;height:3px;background:#e9bb5c;width:0;transition:width .3s linear}
-.acv-btns{position:absolute;right:2.2%;bottom:3.2%;display:flex;gap:6px;opacity:.55;transition:opacity .3s}.acv:hover .acv-btns{opacity:1}
-.acv-btns button{background:rgba(12,8,3,.7);border:1px solid rgba(233,187,92,.5);color:#ffe6a8;border-radius:8px;font-size:clamp(11px,2cqi,15px);padding:.3em .55em;cursor:pointer}
+.acv{cursor:pointer}
+.acv-ctl{position:absolute;left:0;right:0;bottom:0;z-index:4;padding:6% 2.2% 1.6%;background:linear-gradient(to top,rgba(6,4,2,.88),rgba(6,4,2,.55) 55%,transparent);opacity:0;transform:translateY(6px);transition:opacity .25s,transform .25s;pointer-events:none;cursor:default}
+.acv.ui .acv-ctl,.acv.held .acv-ctl,.acv.done .acv-ctl{opacity:1;transform:none}.acv.ui .acv-ctl>*,.acv.held .acv-ctl>*,.acv.done .acv-ctl>*{pointer-events:auto}
+.acv.idle .acv-ctl,.acv.idle .acv-pz{display:none}
+.acv-prog{position:relative;height:16px;cursor:pointer;touch-action:none;margin:0 .4% .35em}
+.acv-prog:before{content:'';position:absolute;left:0;right:0;top:6px;height:4px;border-radius:2px;background:rgba(255,236,190,.25)}
+.acv-prog-f{position:absolute;left:0;top:6px;height:4px;border-radius:2px;background:#e9bb5c;width:0}
+.acv-prog-f:after{content:'';position:absolute;right:-7px;top:-5px;width:14px;height:14px;border-radius:50%;background:#ffe6a8;box-shadow:0 0 0 3px rgba(233,187,92,.35)}
+.acv-prog i{position:absolute;top:5px;width:2px;height:6px;background:rgba(10,7,3,.9)}
+.acv-row{display:flex;align-items:center;gap:clamp(4px,1cqi,10px);font-size:clamp(11px,1.9cqi,15px)}
+.acv-row button{background:rgba(12,8,3,.55);border:1px solid rgba(233,187,92,.45);color:#ffe6a8;border-radius:9px;font:inherit;line-height:1;min-width:2.5em;height:2.4em;padding:0 .6em;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}
+.acv-row button:hover{background:rgba(233,187,92,.22)}
+.acv-row .acv-pp{min-width:3em;font-size:1.15em;background:rgba(233,187,92,.25)}
+.acv-row .acv-pt{color:#e9d3a0;margin-left:.3em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.acv-row .sp{flex:1}
+.acv-row .acv-cine b{font-weight:normal;margin-left:.35em}
+.acv-pz{position:absolute;inset:0;z-index:3;display:grid;place-items:center;pointer-events:none;opacity:0;transition:opacity .25s;background:rgba(6,4,2,.35)}
+.acv.held .acv-pz{opacity:1}
+.acv-pz div{display:grid;place-items:center;gap:.5em;text-align:center;color:#ffe6a8;text-shadow:0 2px 8px #000;font-size:clamp(11px,2.1cqi,17px)}
+.acv-pz span,.acv-flash{width:clamp(54px,12cqi,96px);height:clamp(54px,12cqi,96px);border-radius:50%;display:grid;place-items:center;background:rgba(12,8,3,.62);border:2px solid rgba(233,187,92,.8);font-size:clamp(20px,4.6cqi,38px);color:#ffe6a8;padding-left:.12em}
+.acv-flash{position:absolute;left:50%;top:50%;z-index:3;transform:translate(-50%,-50%) scale(.8);opacity:0;pointer-events:none;padding-left:0}
+.acv-flash.go{animation:acvFl .6s ease-out}
+@keyframes acvFl{0%{opacity:.95;transform:translate(-50%,-50%) scale(.8)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.35)}}
+.acv-end{position:absolute;left:0;right:0;bottom:27%;z-index:3;display:none;justify-content:center;flex-wrap:wrap;gap:10px;padding:0 4%;cursor:default}
+.acv.done .acv-end{display:flex}
+.acv-end button{font:inherit;font-size:clamp(12px,2.3cqi,18px);border-radius:999px;padding:.55em 1.2em;cursor:pointer;border:1px solid rgba(233,187,92,.6);background:rgba(12,8,3,.75);color:#ffe6a8}
+.acv-end button.pri{background:linear-gradient(#f1cf7a,#d9a644);color:#2a1a05;border:0;box-shadow:0 4px 18px rgba(233,187,92,.35)}
+.acv-intro .alt{display:block;margin:.7em auto 0;background:none!important;box-shadow:none!important;color:#ffe6a8!important;text-decoration:underline;font-size:clamp(11px,2cqi,15px)!important;padding:.2em!important}
+.acv.ui .acv-sub,.acv.held .acv-sub{bottom:20%}
+.acv.cine{position:fixed;z-index:100001;left:50%;top:calc(50% + 20px);transform:translate(-50%,-50%);width:min(calc(100vw - 24px),calc((100dvh - 64px) * 1.7778));height:auto;aspect-ratio:16/9;margin:0;border-radius:10px;box-shadow:0 20px 80px rgba(0,0,0,.8)}
+.acv.cine:fullscreen,.acv:fullscreen{transform:none;left:0;top:0;width:100vw;height:100vh;aspect-ratio:auto;border-radius:0;border:0}
+.acv-cbg{position:fixed;inset:0;z-index:100000;background:#050302;color:#e9d3a0;font-family:var(--body,Georgia,serif)}
+.acv-cbg .hd{position:absolute;left:0;right:0;top:0;height:52px;display:flex;align-items:center;gap:12px;padding:0 14px}
+.acv-cbg .hd .tt{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.95rem}.acv-cbg .hd .tt b{color:#e9bb5c;font-weight:normal;letter-spacing:.1em;text-transform:uppercase;font-size:.75rem;margin-right:.6em}
+.acv-cbg .hd button{background:rgba(233,187,92,.12);border:1px solid rgba(233,187,92,.5);color:#ffe6a8;border-radius:999px;padding:.45em 1em;font:inherit;font-size:.9rem;cursor:pointer;white-space:nowrap}
+.acv-cbg .kb{position:absolute;left:0;right:0;bottom:6px;text-align:center;font-size:.78rem;color:rgba(233,211,160,.6)}
+@media (max-height:520px),(hover:none){.acv-cbg .kb{display:none}}
+.acv-cbg .rot{display:none;position:absolute;left:0;right:0;bottom:max(18px,env(safe-area-inset-bottom));text-align:center;font-size:.95rem;color:#e9d3a0;padding:0 20px}
+@media (orientation:portrait) and (hover:none){.acv-cbg .rot{display:block}}
+@media (max-height:520px){.acv.cine{top:50%;width:min(100vw,calc(100dvh * 1.7778));border-radius:0;border-left:0;border-right:0}.acv-cbg .hd{height:auto;padding:8px;justify-content:flex-end}.acv-cbg .hd .tt{display:none}.acv-cbg .hd button{position:relative;z-index:100002;font-size:0;padding:0;width:40px;height:40px;border-radius:50%}.acv-cbg .hd button:before{content:'✕';font-size:18px}}
+@container (max-width:520px){.acv-row .acv-cine b,.acv-row .acv-pt{display:none}.acv-row button{min-width:2.2em;height:2.2em}}
 .acv-intro{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:6%;background:radial-gradient(ellipse at center,rgba(8,5,2,.35),rgba(8,5,2,.8));transition:opacity .8s}
 .acv-intro .t{font-family:var(--display,Georgia);font-size:clamp(16px,4.6cqi,40px);color:#ffe6a8;line-height:1.15;text-shadow:0 2px 10px #000}
 .acv-intro .f{font-style:italic;font-size:clamp(11px,2.5cqi,20px);margin-top:.8em;max-width:46em;text-shadow:0 1px 6px #000}
@@ -117,7 +156,7 @@ const AcVideo = {
 .acv-ideas li:before{content:'✦';position:absolute;left:0;color:#e9bb5c}
 .acv-toggle{display:block;background:none;border:1px solid rgba(233,187,92,.45);color:#e9bb5c;border-radius:999px;padding:.25em .8em;font-size:.82rem;cursor:pointer;margin:0 0 10px}
 .acv-hf{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none;z-index:1;background:#0d0906}
-.acv-intro,.acv-btns{z-index:2}
+.acv-intro{z-index:2}
 .acv.hfon .acv-intro{background:linear-gradient(to top,rgba(8,5,2,.55),transparent 45%);align-items:end;padding-bottom:11%}
 .acv.hfon .acv-intro .t,.acv.hfon .acv-intro .f,.acv.hfon:not(.hfoff) .acv-bar{display:none}
 .acv.hfoff .acv-hf,.acv-hf.p,.acv.pon .acv-hf{display:none}.acv.pon .acv-hf.p{display:block}
@@ -139,8 +178,11 @@ const AcVideo = {
       '<div class="acv-card"></div><div class="acv-sub"></div>' +
       '<div class="acv-esq"><div><h4>' + this.tr('Esquema de la lección', 'Lesson outline') + '</h4><ol>' + ((did && did.esquema) || []).map((x) => '<li>' + this.esc(x) + '</li>').join('') + '</ol></div></div>' +
       '<div class="acv-ideas"><div><h4 style="font-family:var(--display,Georgia);color:#e9bb5c;letter-spacing:.14em;text-transform:uppercase;text-align:center;margin:0 0 .5em">' + this.tr('Ideas clave', 'Key ideas') + '</h4><ul>' + ((did && did.ideas) || []).map((x) => '<li>' + this.esc(x) + '</li>').join('') + '</ul></div></div>' +
-      '<div class="acv-intro"><div><div class="t">' + this.esc(w.t) + '</div>' + (did && did.frase ? '<div class="f">' + this.esc(did.frase) + '</div>' : '') + '<button type="button">' + this.tr('▶ Ver la lección', '▶ Watch the lesson') + '</button></div></div>' +
-      '<div class="acv-bar"></div><div class="acv-btns"><button type="button" class="acv-cc" title="' + this.tr('Subtítulos', 'Subtitles') + '">CC</button><button type="button" class="acv-fs" title="' + this.tr('Pantalla completa', 'Full screen') + '">⛶</button></div>';
+      '<div class="acv-intro"><div><div class="t">' + this.esc(w.t) + '</div>' + (did && did.frase ? '<div class="f">' + this.esc(did.frase) + '</div>' : '') + '<button type="button" class="go-cine">' + this.tr('▶ Ver en modo cine', '▶ Watch in cinema mode') + '</button><button type="button" class="alt go-here">' + this.tr('o verla aquí', 'or watch it here') + '</button></div></div>' +
+      '<div class="acv-bar"></div><div class="acv-pz"><div><span>▶</span>' + this.tr('En pausa · toca para seguir', 'Paused · tap to continue') + '</div></div><div class="acv-flash"></div><div class="acv-end"></div>' +
+      '<div class="acv-ctl"><div class="acv-prog" title="' + this.tr('Ir a otro momento', 'Jump to another moment') + '"><div class="acv-prog-f"></div></div><div class="acv-row">' +
+      '<button type="button" class="acv-prev" title="' + this.tr('Atrás 10 s (←)', 'Back 10 s (←)') + '">↺10</button><button type="button" class="acv-pp" title="' + this.tr('Pausa / seguir (espacio)', 'Pause / play (space)') + '">▶</button><button type="button" class="acv-next" title="' + this.tr('Adelante 10 s (→)', 'Forward 10 s (→)') + '">10↻</button><span class="acv-pt"></span><span class="sp"></span>' +
+      '<button type="button" class="acv-mu" title="' + this.tr('Sonido', 'Sound') + '">🔊</button><button type="button" class="acv-cc" title="' + this.tr('Subtítulos (C)', 'Subtitles (C)') + '">CC</button><button type="button" class="acv-cine" title="' + this.tr('Modo cine (T)', 'Cinema mode (T)') + '">🎬<b>' + this.tr('Cine', 'Cinema') + '</b></button><button type="button" class="acv-fs" title="' + this.tr('Pantalla completa (F)', 'Full screen (F)') + '">⛶</button></div></div>';
     p.insertBefore(box, p.firstChild); p.insertBefore(tg, box);
     const st = this.S = { box, w, n, k, did, L, all, used: new Set(), dates: [], j: -1, s: -1, beats: [], tm: null, t0: 0, bgI: 0, bgUrl: '', sagesSeen: new Set(), cc: true, ideasT: 0 };
     const paint = () => { const v = this.on(); tg.textContent = v ? this.tr('🎬 Modo video: activado (tocar para ocultar)', '🎬 Video mode: on (tap to hide)') : this.tr('🎬 Ver la lección en modo video', '🎬 Watch the lesson in video mode'); box.style.display = v ? '' : 'none'; };
@@ -158,8 +200,31 @@ const AcVideo = {
       const g = f.cloneNode(); g.classList.add('p'); g.src = VD + 's' + n + '-' + k + '-p.html?v=' + (ACADEMIA.videoV || 1);
       box.insertBefore(g, box.querySelector('.acv-intro')); st.hfp = g;
     });
-    box.querySelector('.acv-intro button').addEventListener('click', () => { const b = p.querySelector('.ac-play'); if (b) b.click(); });
-    box.querySelector('.acv-cc').addEventListener('click', () => { st.cc = !st.cc; box.querySelector('.acv-sub').style.display = st.cc ? '' : 'none'; [0, 1].forEach((x) => { const W = this.hfW(x); if (W && W.__acCC) W.__acCC(st.cc); }); });
+    const start = () => { const c = this.ctl(); if (c) c.toggle(); else { const b = p.querySelector('.ac-play'); if (b) b.click(); } };
+    box.querySelector('.go-cine').addEventListener('click', (ev) => { ev.stopPropagation(); this.cine(true); start(); });
+    box.querySelector('.go-here').addEventListener('click', (ev) => { ev.stopPropagation(); start(); });
+    // tocar la imagen: pausa o sigue ahí mismo (como en cualquier reproductor)
+    box.addEventListener('click', (ev) => {
+      if (ev.target.closest('button,.acv-prog,.acv-row,.acv-end')) return;
+      const c = this.ctl(); if (!c) return;
+      if (st.box.classList.contains('done')) return this.ui();
+      const was = Academia.playing; c.toggle(); this.flash(was ? '❚❚' : '▶'); this.ui();
+    });
+    box.addEventListener('pointermove', (ev) => { if (ev.pointerType === 'mouse') this.ui(); });
+    box.addEventListener('mouseenter', () => { st.hover = true; }); box.addEventListener('mouseleave', () => { st.hover = false; box.classList.remove('ui'); });
+    box.querySelector('.acv-pp').addEventListener('click', () => { const c = this.ctl(); if (c) { c.toggle(); this.ui(); } });
+    box.querySelector('.acv-prev').addEventListener('click', () => { const c = this.ctl(); if (c) { c.skip(-10); this.ui(); } });
+    box.querySelector('.acv-next').addEventListener('click', () => { const c = this.ctl(); if (c) { c.skip(10); this.ui(); } });
+    box.querySelector('.acv-mu').addEventListener('click', () => { const b = p.querySelector('.ac-mute'); if (b) b.click(); this.ui(); });
+    box.querySelector('.acv-cine').addEventListener('click', () => this.cine(!box.classList.contains('cine')));
+    const prog = box.querySelector('.acv-prog');
+    const seekAt = (ev) => {
+      const c = this.ctl(); if (!c) return; const r = prog.getBoundingClientRect(), x = Math.max(0, Math.min(0.999, (ev.clientX - r.left) / r.width));
+      const prof = c.cur >= 0 ? c.end > c.L : st.done === 'prof', from = prof ? c.L : 0, cnt = prof ? c.n - c.L : c.L, f = x * cnt, jj = from + Math.floor(f);
+      c.jump(jj, f - Math.floor(f)); this.ui();
+    };
+    prog.addEventListener('click', (ev) => { ev.stopPropagation(); seekAt(ev); });
+    box.querySelector('.acv-cc').addEventListener('click', () => { this.ui(); st.cc = !st.cc; box.querySelector('.acv-cc').style.opacity = st.cc ? 1 : 0.5; box.querySelector('.acv-sub').style.display = st.cc ? '' : 'none'; [0, 1].forEach((x) => { const W = this.hfW(x); if (W && W.__acCC) W.__acCC(st.cc); }); });
     box.querySelector('.acv-fs').addEventListener('click', () => this.full());
     this.times();
     // el párrafo que suena lo marca la lección con la clase «now»
@@ -167,10 +232,77 @@ const AcVideo = {
     st.raf = requestAnimationFrame(loop);
   },
   isEN() { return document.documentElement.lang === 'en'; },
+  ctl() { const c = typeof Academia !== 'undefined' && Academia.ctl; return c && this.S && c.id === this.S.w.id ? c : null; },
+  // los mandos aparecen al mover el ratón o tocar, y se esconden solos mientras suena
+  ui() { const st = this.S; if (!st) return; st.box.classList.add('ui'); clearTimeout(st.uiT); st.uiT = setTimeout(() => { if (this.S === st) st.box.classList.remove('ui'); }, 2800); },
+  flash(t) { const f = this.S && this.S.box.querySelector('.acv-flash'); if (!f) return; f.textContent = t; f.classList.remove('go'); void f.offsetWidth; f.classList.add('go'); },
+  // modo cine: la pantalla de la lección ocupa la vista, con fondo oscuro; Esc o ✕ para salir
+  cine(on) {
+    const st = this.S; if (!st) return; const box = st.box;
+    if (!on) {
+      if (document.fullscreenElement === box) { try { document.exitFullscreen(); } catch (e) { /* nada */ } }
+      box.classList.remove('cine'); if (st.cbg) st.cbg.remove(); if (st.ph) st.ph.remove(); st.cbg = st.ph = null; return;
+    }
+    if (box.classList.contains('cine')) return;
+    const ph = document.createElement('div'); ph.style.height = box.offsetHeight + 'px'; ph.style.marginBottom = '12px'; box.before(ph); st.ph = ph;
+    const bg = document.createElement('div'); bg.className = 'acv-cbg';
+    bg.innerHTML = '<div class="hd"><div class="tt"><b>' + this.tr('Semestre ', 'Semester ') + st.n + ' · ' + this.tr('Semana ', 'Week ') + (+st.k) + '</b>' + this.esc(st.w.t) + '</div><button type="button">✕ ' + this.tr('Salir del modo cine', 'Exit cinema mode') + '</button></div>' +
+      '<div class="rot">🔄 ' + this.tr('Gira el teléfono para ver la lección en grande', 'Turn your phone sideways to watch it bigger') + '</div>' +
+      '<div class="kb">' + this.tr('Espacio: pausa · ← →: 10 segundos · C: subtítulos · F: pantalla completa · Esc: salir', 'Space: pause · ← →: 10 seconds · C: subtitles · F: full screen · Esc: exit') + '</div>';
+    bg.querySelector('button').addEventListener('click', () => this.cine(false));
+    bg.addEventListener('click', (ev) => { if (ev.target === bg) this.cine(false); });
+    (box.closest('#ac') || document.body).appendChild(bg); st.cbg = bg; box.classList.add('cine'); this.ui();
+    // en el teléfono en vertical: pantalla completa y, si se puede, apaisado
+    if (matchMedia('(hover:none)').matches && innerHeight > innerWidth && box.requestFullscreen) {
+      // si el teléfono no deja girar la pantalla, mejor el modo cine normal con el aviso de girar
+      const back = () => { if (document.fullscreenElement === box) document.exitFullscreen().catch(() => {}); };
+      box.requestFullscreen().then(() => { try { screen.orientation.lock('landscape').catch(back); } catch (e) { back(); } }).catch(() => {});
+    }
+  },
+  keys(ev) {
+    const st = this.S; if (!st || !st.box.isConnected || st.box.style.display === 'none') return;
+    const cine = st.box.classList.contains('cine') || document.fullscreenElement === st.box;
+    if (!cine && !st.hover) return;
+    const t = ev.target; if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+    const c = this.ctl(), k = ev.key; let ok = true;
+    if (k === ' ' || k === 'k' || k === 'K') { if (c) { const was = Academia.playing; c.toggle(); this.flash(was ? '❚❚' : '▶'); } }
+    else if (k === 'ArrowLeft' || k === 'j' || k === 'J') { if (c) c.skip(-10); }
+    else if (k === 'ArrowRight' || k === 'l' || k === 'L') { if (c) c.skip(10); }
+    else if (k === 'f' || k === 'F') this.full();
+    else if (k === 'c' || k === 'C') st.box.querySelector('.acv-cc').click();
+    else if (k === 't' || k === 'T') this.cine(!st.box.classList.contains('cine'));
+    else if (k === 'Escape' && st.box.classList.contains('cine') && !document.fullscreenElement) this.cine(false);
+    else ok = false;
+    if (ok) { ev.preventDefault(); ev.stopPropagation(); this.ui(); }
+  },
+  // al terminar: volver a ver, seguir con la profundización o pasar a la lectura
+  endBtns(kind) {
+    const st = this.S, e = st.box.querySelector('.acv-end'); if (st.endK === kind) return; st.endK = kind; const c = this.ctl();
+    const B = [];
+    if (kind === 'lec') { if (c && c.hasProf) B.push(['pri', this.tr('📚 Seguir con la profundización ›', '📚 Continue: going deeper ›'), () => c.prof()]); B.push(['', this.tr('↺ Ver de nuevo', '↺ Watch again'), () => c.jump(0)]); }
+    else { B.push(['pri', this.tr('Siguiente paso: la lectura ›', 'Next step: the reading ›'), () => { this.cine(false); const b = st.box.parentNode && st.box.parentNode.querySelector('.ac-tolect'); if (b) b.click(); }]); B.push(['', this.tr('↺ Ver de nuevo la profundización', '↺ Watch going deeper again'), () => c && c.jump(c.L)]); }
+    e.innerHTML = ''; B.forEach(([cl, t, f]) => { const b = document.createElement('button'); b.type = 'button'; b.className = cl; b.textContent = t; b.addEventListener('click', (ev) => { ev.stopPropagation(); f(); }); e.appendChild(b); });
+  },
+  // estado de los mandos, en cada cuadro
+  chrome(j) {
+    const st = this.S, A = Academia, c = this.ctl(), box = st.box;
+    const io = box.querySelector('.acv-intro'); box.classList.toggle('idle', !!io && !io.classList.contains('off'));
+    const held = j >= 0 && !!A.held && !A.playing; box.classList.toggle('held', held);
+    const done = j < 0 && !!st.done; box.classList.toggle('done', done); if (done) this.endBtns(st.done); else st.endK = null;
+    // con los mandos a la vista, el subtítulo del video sube para no quedar tapado
+    const up = box.classList.contains('ui') || held || done; if (st.lift !== up) { st.lift = up; [st.hf, st.hfp].forEach((f) => { try { const d = f && f.contentDocument; if (!d || !d.head) return; if (!d.getElementById('acui')) { const y = d.createElement('style'); y.id = 'acui'; y.textContent = '.subt{transition:padding .25s}html.acui .subt{padding-bottom:250px}'; d.head.appendChild(y); } d.documentElement.classList.toggle('acui', up); } catch (e) { st.lift = null; } }); }
+    const pp = box.querySelector('.acv-pp'), ic = A.playing ? '❚❚' : '▶'; if (pp.textContent !== ic) pp.textContent = ic;
+    const mu = box.querySelector('.acv-mu'), mi = A.muted ? '🔇' : '🔊'; if (mu.textContent !== mi) mu.textContent = mi;
+    const pt = box.querySelector('.acv-pt'); let lbl = '';
+    if (c && j >= 0) lbl = j < st.L ? this.tr('Parte ', 'Part ') + (j + 1) + this.tr(' de ', ' of ') + st.L : this.tr('Profundización · ', 'Going deeper · ') + (j - st.L + 1) + '/' + (st.all.length - st.L);
+    if (pt.textContent !== lbl) pt.textContent = lbl;
+    const prog = box.querySelector('.acv-prog'), prof = c && c.cur >= 0 ? c.end > c.L : st.done === 'prof', cnt = prof ? st.all.length - st.L : st.L;
+    if (prog.dataset.k !== String(cnt)) { prog.dataset.k = cnt; prog.querySelectorAll('i').forEach((x) => x.remove()); for (let x = 1; x < cnt; x++) { const t = document.createElement('i'); t.style.left = ((x / cnt) * 100).toFixed(2) + '%'; prog.appendChild(t); } }
+  },
   hfList() { return this._hl || (this._hl = fetch('academia/video/' + (this.isEN() ? 'en/' : '') + 'lista.json?v=' + (ACADEMIA.videoV || 1)).then((r) => (r.ok ? r.json() : [])).catch(() => [])); },
   hfW(p) { const f = this.S && (p ? this.S.hfp : this.S.hf); let W = null; try { W = f && f.contentWindow; } catch (e) { /* nada */ } return W && W.__acSeek ? W : null; },
   hfSeek(t, p) { const W = this.hfW(p); if (W) { const c = p ? 'hfpCC' : 'hfCC'; if (this.S[c] !== this.S.cc && W.__acCC) { this.S[c] = this.S.cc; W.__acCC(this.S.cc); } W.__acSeek(t < 0 ? W.__acInfo.end - 0.05 : t); } },
-  stop() { const st = this.S; if (st && st.raf) cancelAnimationFrame(st.raf); if (st && st.box && st.box.classList.contains('full')) st.box.classList.remove('full'); this.S = null; },
+  stop() { const st = this.S; if (st) { try { this.cine(false); } catch (e) { /* nada */ } } if (st && st.raf) cancelAnimationFrame(st.raf); if (st && st.box && st.box.classList.contains('full')) st.box.classList.remove('full'); this.S = null; },
   full() {
     const b = this.S && this.S.box; if (!b) return;
     if (document.fullscreenElement) return document.exitFullscreen();
@@ -197,16 +329,19 @@ const AcVideo = {
     const now = p.querySelector('.ac-text p.now'), j = now ? +now.dataset.j : -1, playing = !!A.playing;
     const intro = st.box.querySelector('.acv-intro');
     if (j < 0) {
+      if (st.j >= 0) st.done = st.j >= st.all.length - 1 ? 'prof' : st.j >= st.L - 1 && st.j < st.L ? 'lec' : null;
+      this.chrome(j);
       // al terminar la lección: las ideas clave, una por una
       const pend = st.hfp && st.j >= st.L; // terminó (o se detuvo) la profundización con video: su composición cierra sola
       if (pend) { st.box.classList.add('pon'); st.box.classList.remove('hfoff'); this.hfSeek(st.j >= st.all.length - 1 ? -1 : 1.8, 1); return; }
       if (st.j >= 0 && st.j >= st.L - 1 && !st.ideasT && st.did && st.did.ideas) { st.ideasT = performance.now(); this.hideCard(); st.box.querySelector('.acv-sub').textContent = ''; st.box.querySelector('.acv-ideas').classList.add('on'); st.box.classList.add('ideason'); }
       if (st.ideasT) { const lis = st.box.querySelectorAll('.acv-ideas li'), el = (performance.now() - st.ideasT) / 1000; lis.forEach((li, x) => li.classList.toggle('v', el > 0.6 + x * 2.2)); }
-      else intro.classList.toggle('off', false);
+      else intro.classList.toggle('off', !!st.done);
       if (st.j >= 0 && st.j >= st.L - 1) st.hfEnd = 1;
       if (st.hf) { st.box.classList.remove('hfoff', 'pon'); this.hfSeek(st.hfEnd ? -1 : 1.8); }
       st.j = j; return;
     }
+    st.done = null; this.chrome(j);
     intro.classList.add('off'); if (st.ideasT) { st.ideasT = 0; st.box.querySelector('.acv-ideas').classList.remove('on'); st.box.classList.remove('ideason'); }
     if (j !== st.j) this.part(j);
     // en qué frase va la voz
@@ -223,7 +358,8 @@ const AcVideo = {
       const P = j >= st.L && !!st.hfp; st.box.classList.toggle('pon', P); st.box.classList.toggle('hfoff', j >= st.L && !P);
       const W = this.hfW(P); if (W && (P || j < st.L)) { const x = P ? j - st.L : j; this.hfSeek(W.__acInfo.lead + (W.__acInfo.off[x] || 0) + t, P); }
     }
-    const tot = st.all.length; st.box.querySelector('.acv-bar').style.width = (((j + (D ? Math.min(1, t / D) : 0)) / tot) * 100).toFixed(2) + '%';
+    const from = j < st.L ? 0 : st.L, cnt = j < st.L ? st.L : st.all.length - st.L, pc = (((j - from + (D ? Math.min(1, t / D) : 0)) / cnt) * 100).toFixed(2) + '%';
+    st.box.querySelector('.acv-bar').style.width = pc; st.box.querySelector('.acv-prog-f').style.width = pc;
     // el esquema se muestra al empezar cada parte de la lección, unos segundos
     const eq = !!(j < st.L && st.esqUntil && t < st.esqUntil && st.s === 0 && st.did && st.did.esquema);
     st.box.querySelector('.acv-esq').classList.toggle('on', eq); st.box.classList.toggle('esqon', eq);
@@ -282,5 +418,7 @@ if (typeof Academia !== 'undefined') {
   const tl0 = Academia.t_lec;
   Academia.t_lec = function (p, w, n, i) { const r = tl0.call(this, p, w, n, i); try { AcVideo.mount(p, w, n, i); } catch (e) { /* el texto sigue disponible */ } return r; };
   document.addEventListener('fullscreenchange', () => { /* el botón ⛶ alterna */ });
+  addEventListener('keydown', (ev) => AcVideo.keys(ev), true);
+  const cl0 = Academia.close; if (cl0) Academia.close = function (...a) { try { AcVideo.cine(false); } catch (e) { /* nada */ } return cl0.apply(this, a); };
 }
 if (location.hash === '#debug') { window.__acvideo = AcVideo; window.__acad = typeof Academia !== 'undefined' ? Academia : null; }

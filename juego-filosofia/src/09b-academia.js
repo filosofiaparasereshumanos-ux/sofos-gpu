@@ -123,7 +123,7 @@ const Academia = {
     };
     const play = (j) => {
       cur = j; ps.forEach((x) => x.classList.toggle('now', +x.dataset.j === j));
-      if (j >= end) { this.hush(); cur = -1; if (end === L) mark(); labels(); if (end === L && pbtn) { btn.textContent = '↺ Escuchar de nuevo'; pbtn.classList.add('pri'); } return; }
+      if (j >= end) { ps.forEach((x) => x.classList.remove('now')); this.hush(); cur = -1; if (end === L) mark(); labels(); if (end === L && pbtn) { btn.textContent = '↺ Escuchar de nuevo'; pbtn.classList.add('pri'); } return; }
       try { ps[j].scrollIntoView({ block: 'center', behavior: 'smooth' }); } catch (er) { /* nada */ }
       if (j >= L ? !X.audio : !this.lecRec(w.id)) { this.speak(all[j], () => play(j + 1)); return labels(); }
       const L2 = this.EN ? 'en/' : '';
@@ -138,6 +138,20 @@ const Academia = {
       this.hush(); end = to; play(from);
     };
     btn.addEventListener('click', () => toggle(0, L));
+    // mandos para la pantalla de video (modo cine): pausar ahí mismo, saltar de parte, adelantar
+    const seekIn = (frac) => { const a = this.a; if (!a || !a.src || !(frac > 0)) return; const f = () => { try { if (a.duration) a.currentTime = Math.min(a.duration - 0.2, frac * a.duration); } catch (er) { /* nada */ } }; if (a.readyState >= 1) f(); else a.addEventListener('loadedmetadata', f, { once: true }); };
+    this.ctl = {
+      id: w.id, L, n: all.length, hasProf: PR.length > 0,
+      get cur() { return cur; }, get end() { return end; },
+      toggle: () => (cur >= 0 ? toggle(end === L ? 0 : L, end) : toggle(0, L)),
+      prof: () => { if (PR.length) toggle(L, all.length); },
+      jump: (j, frac) => { j = Math.max(0, Math.min(all.length - 1, j)); this.click(); this.hush(); end = j < L ? L : all.length; play(j); seekIn(frac); },
+      skip: (sec) => {
+        const a = this.a, mp3 = a && a.src && /\.mp3/.test(a.src) && cur >= 0;
+        if (mp3 && a.duration) { const t = a.currentTime + sec; if (t >= 0 && t < a.duration - 0.3) { a.currentTime = t; return; } }
+        if (cur < 0) return; const j = cur + (sec > 0 ? 1 : (mp3 && a.currentTime > 3 ? 0 : -1)); if (j >= end) return; this.ctl.jump(Math.max(end === L ? 0 : L, j));
+      },
+    };
     if (pbtn) pbtn.addEventListener('click', () => toggle(L, all.length));
     mbtn.addEventListener('click', () => {
       this.click(); this.muted = !this.muted; try { localStorage.setItem('odisea-razon.acmute', this.muted ? '1' : ''); } catch (er) { /* nada */ }
