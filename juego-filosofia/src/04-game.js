@@ -859,6 +859,7 @@ function nearestThing() {
   const dist = (o) => o.sage ? Math.hypot(o.sage.pos.x - player.pos.x, o.sage.pos.z - player.pos.z) - o.sage.radius : o.npc ? Math.hypot(o.npc.pos.x - player.pos.x, o.npc.pos.z - player.pos.z) - 0.3 : o.book ? Math.hypot(o.book.at[0] - player.pos.x, o.book.at[1] - player.pos.z) - 0.4 : Math.hypot(o.poi.at[0] - player.pos.x, o.poi.at[1] - player.pos.z);
   const sp = nearestSpot(); if (sp) return { spot: sp };
   const s = nearestSage(), p = nearestPoi(), c = nearestCitizen(), b = nearestBook();
+  if (s && G.focusSage && G.focusSage.s === s && performance.now() < G.focusSage.until) return { sage: s }; // recién llegado desde el buscador: el filósofo buscado tiene prioridad
   const all = [s && { sage: s }, c && { npc: c }, p && { poi: p }, b && { book: b }].filter(Boolean);
   if (!all.length) return null;
   return all.reduce((a, b) => (dist(b) < dist(a) ? b : a));
