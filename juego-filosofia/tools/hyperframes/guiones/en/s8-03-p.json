@@ -1,0 +1,800 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-29.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "e-6.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-27.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "academia/s8-03.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.6",
+   "img": "esc-heidegger.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.6",
+   "img": "esc-locke.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "academia/sem-8.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.1",
+   "img": "e-37.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.4",
+   "img": "esc-descartes.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.1",
+   "img": "e-39.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.5",
+   "img": "esc-leibniz.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.8",
+   "img": "esc-agustin.jpg",
+   "move": "up"
+  },
+  {
+   "at": "10.1",
+   "img": "e-25.jpg",
+   "move": "out"
+  },
+  {
+   "at": "10.4",
+   "img": "esc-galileo.jpg",
+   "move": "r"
+  },
+  {
+   "at": "11.1",
+   "img": "esc-stein.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.6",
+   "img": "e-32.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.1",
+   "img": "e-24.jpg",
+   "move": "up"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-teresa.jpg",
+   "move": "r"
+  },
+  {
+   "at": "13.6",
+   "img": "e-26.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.1",
+   "img": "e-3.jpg",
+   "move": "r"
+  },
+  {
+   "at": "15.8",
+   "img": "esc-stein.jpg",
+   "move": "out"
+  },
+  {
+   "at": "15.9",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "chain",
+   "kicker": "Edmund Husserl · before philosophy",
+   "nodes": [
+    {
+     "h": "Prossnitz, 1859",
+     "small": "Moravia, a Jewish family"
+    },
+    {
+     "h": "Mathematics",
+     "small": "Leipzig, Berlin: Weierstrass"
+    },
+    {
+     "h": "Vienna, 1883",
+     "small": "calculus of variations"
+    }
+   ]
+  },
+  {
+   "at": "1.3",
+   "type": "big",
+   "kicker": "Vienna · Franz Brentano’s lectures",
+   "h": "Philosophy,<br>a rigorous science",
+   "small": "a former priest, an expert on Aristotle: he gave him the courage to devote his life to it"
+  },
+  {
+   "at": "1.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "This week, step by step",
+   "a": {
+    "h": "Husserl",
+    "small": "from the critique of psychologism to the lifeworld"
+   },
+   "b": {
+    "h": "Edith Stein",
+    "small": "the same road, in another direction: to Thomas"
+   }
+  },
+  {
+   "at": "2.1",
+   "type": "compare",
+   "a": {
+    "h": "<i>Philosophy of Arithmetic</i>",
+    "small": "1891: number from the acts of counting and collecting"
+   },
+   "b": {
+    "h": "Frege, 1894",
+    "small": "confusing number with the act of counting it: psychologism"
+   },
+   "arrow": "harsh review"
+  },
+  {
+   "at": "2.3",
+   "type": "big",
+   "kicker": "1900 · <i>Logical Investigations</i> I",
+   "h": "A relentless refutation<br>of psychologism",
+   "small": "the <i>Prolegomena to Pure Logic</i>: Husserl took the criticism seriously"
+  },
+  {
+   "at": "2.4",
+   "type": "chain",
+   "kicker": "If logical laws were empirical…",
+   "nodes": [
+    {
+     "h": "how we think",
+     "small": "in fact"
+    },
+    {
+     "h": "merely probable",
+     "small": "changing with the species"
+    },
+    {
+     "h": "relativism",
+     "small": "which destroys itself"
+    }
+   ]
+  },
+  {
+   "at": "2.6",
+   "type": "quote",
+   "src": "Husserl · <i>Prolegomena to Pure Logic</i>",
+   "text": "Truth is one and the same, whether men, angels, or gods are the ones judging.",
+   "tag": "as in the tradition: we do not manufacture truth, we recognize it"
+  },
+  {
+   "at": "3.1",
+   "type": "mega",
+   "kicker": "1901 · <i>Investigations</i> II",
+   "word": "Sachen selbst",
+   "h2": "“we want to go back to the things themselves”",
+   "small": "words are not enough: every concept, brought back to the intuition that fills it"
+  },
+  {
+   "at": "3.3",
+   "type": "compare",
+   "kicker": "A very fine distinction",
+   "a": {
+    "h": "Empty meaning",
+    "small": "“the theater in my town”, without seeing it"
+   },
+   "b": {
+    "h": "In person",
+    "small": "when I am standing in front of it"
+   },
+   "arrow": "fulfillment"
+  },
+  {
+   "at": "3.5",
+   "type": "term",
+   "term": "Evidence",
+   "def": "fulfillment: the coincidence between what is meant and what is given"
+  },
+  {
+   "at": "3.6",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Sixth investigation · categorial intuition",
+   "no": {
+    "h": "Only colors and shapes",
+    "d": ""
+   },
+   "yes": {
+    "h": "States of affairs",
+    "d": "we grasp that the paper is white"
+   }
+  },
+  {
+   "at": "3.7",
+   "type": "sage",
+   "id": "heidegger",
+   "h2": "The “is” is given to our gaze, though it is not a sensible object",
+   "tag": "this doctrine opened his way to the question of being"
+  },
+  {
+   "at": "4.1",
+   "type": "chain",
+   "kicker": "The central concept: intentionality",
+   "nodes": [
+    {
+     "h": "scholasticism"
+    },
+    {
+     "h": "Brentano"
+    },
+    {
+     "h": "Husserl"
+    }
+   ]
+  },
+  {
+   "at": "4.2",
+   "type": "list",
+   "kicker": "Brentano, 1874 · intentional inexistence",
+   "h2": "Every mental phenomenon has an object:",
+   "items": [
+    "in presentation, something is presented",
+    "in judgment, something is affirmed or denied",
+    "in love, something is loved"
+   ]
+  },
+  {
+   "at": "4.3",
+   "type": "vs",
+   "kicker": "Husserl corrects his teacher",
+   "no": {
+    "h": "A picture in a box",
+    "d": "the object, inside consciousness"
+   },
+   "yes": {
+    "h": "The tree itself",
+    "d": "given from one side, in a perspective"
+   }
+  },
+  {
+   "at": "4.6",
+   "type": "sage",
+   "id": "locke",
+   "h2": "The image theory, dominant since him: Husserl rejects it",
+   "tag": "consciousness does not contain copies: it is directed toward things"
+  },
+  {
+   "at": "5.1",
+   "type": "chips",
+   "kicker": "Göttingen, from 1901",
+   "items": [
+    "Adolf Reinach",
+    "Hedwig Conrad-Martius",
+    "Dietrich von Hildebrand",
+    "Alexandre Koyré",
+    "Roman Ingarden",
+    "Edith Stein"
+   ],
+   "hl": [
+    5
+   ],
+   "small": "Stein arrives in 1913"
+  },
+  {
+   "at": "5.2",
+   "type": "mega",
+   "kicker": "For them, an ontology",
+   "word": "Wesensschau",
+   "h2": "grasping essences, without reducing them to psychological facts",
+   "small": "a return to realism, close to ancient and medieval philosophy"
+  },
+  {
+   "at": "5.4",
+   "type": "big",
+   "kicker": "Adolf Reinach, the soul of the group",
+   "h": "Dies at the front<br>in Flanders, 1917",
+   "small": "Stein took charge of putting his papers in order"
+  },
+  {
+   "at": "5.6",
+   "type": "pills",
+   "kicker": "Several became Christians",
+   "h2": "The attentive gaze at essences removed their prejudices",
+   "pills": [
+    "taking religion seriously"
+   ]
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "1913 · <i>Ideas for a Pure Phenomenology</i>",
+   "h": "The circle,<br>bewildered"
+  },
+  {
+   "at": "6.2",
+   "type": "term",
+   "kicker": "The natural attitude",
+   "term": "General thesis",
+   "def": "the constant belief that the world, with things, animals, and people, is there for me, whether I pay attention to it or not"
+  },
+  {
+   "at": "6.4",
+   "type": "vs",
+   "kicker": "Epoché: putting in brackets",
+   "no": {
+    "h": "Doubt or denial",
+    "d": "neither Descartes nor the sophist"
+   },
+   "yes": {
+    "h": "Suspending",
+    "d": "not using the world’s existence as a premise"
+   }
+  },
+  {
+   "at": "6.6",
+   "type": "big",
+   "kicker": "An innocent methodological device?",
+   "h": "What is left?",
+   "small": "pure consciousness, with its experiences and their objects as they are meant… but the book goes further"
+  },
+  {
+   "at": "7.1",
+   "type": "compare",
+   "kicker": "§ 49 · a thought experiment",
+   "a": {
+    "h": "The world annihilated",
+    "small": "imagine it"
+   },
+   "b": {
+    "h": "Consciousness",
+    "small": "affected in its content, not in its existence"
+   }
+  },
+  {
+   "at": "7.4",
+   "type": "quote",
+   "src": "<i>Ideas</i> § 49 · the scholastic definition of substance",
+   "text": "Nulla re indiget ad existendum.",
+   "tag": "consciousness, absolute being; the world, relative to it: transcendental idealism"
+  },
+  {
+   "at": "7.7",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Noesis",
+    "small": "the act"
+   },
+   "b": {
+    "h": "Noema",
+    "small": "the object as it is meant"
+   }
+  },
+  {
+   "at": "7.8",
+   "type": "vs",
+   "kicker": "An apple tree in bloom",
+   "no": {
+    "h": "The tree",
+    "d": "can burn, break down"
+   },
+   "yes": {
+    "h": "The noema",
+    "d": "“apple tree in bloom” cannot burn"
+   }
+  },
+  {
+   "at": "8.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "§ 24 · the principle of all principles",
+   "a": {
+    "h": "Generous",
+    "small": "every originary intuition is a legitimate source of knowledge"
+   },
+   "b": {
+    "h": "Cautious",
+    "small": "but only within the limits in which it is given"
+   }
+  },
+  {
+   "at": "8.5",
+   "type": "big",
+   "h": "No theory can contradict<br>what is evidently seen"
+  },
+  {
+   "at": "8.6",
+   "type": "steps",
+   "src": "Imaginative variation · a sound",
+   "items": [
+    "its pitch",
+    "its loudness",
+    "its duration"
+   ],
+   "small": "what can I not take away without its ceasing to be a sound?"
+  },
+  {
+   "at": "8.7",
+   "type": "mega",
+   "kicker": "The invariant",
+   "word": "eidos",
+   "h2": "the essence",
+   "small": "something familiar: Aristotle’s <i>ti esti</i>, though sought within consciousness"
+  },
+  {
+   "at": "9.1",
+   "type": "timeline",
+   "kicker": "Freiburg and Paris",
+   "points": [
+    {
+     "y": "1916",
+     "t": "Freiburg"
+    },
+    {
+     "y": "1928",
+     "t": "retirement"
+    },
+    {
+     "y": "1929",
+     "t": "the Sorbonne"
+    }
+   ],
+   "small": "his successor in Freiburg: Heidegger"
+  },
+  {
+   "at": "9.3",
+   "type": "big",
+   "kicker": "<i>Cartesian Meditations</i>",
+   "h": "How do others exist?",
+   "small": "if the world is constituted in my consciousness, am I not condemned to solipsism?"
+  },
+  {
+   "at": "9.5",
+   "type": "sage",
+   "id": "leibniz",
+   "h2": "Fifth meditation: the other is given to me by appresentation",
+   "tag": "in his body, a life like mine · a common world, a community of monads"
+  },
+  {
+   "at": "9.8",
+   "type": "sage",
+   "id": "agustin",
+   "quote": "Do not go outside, return into yourself, truth dwells in the inner man.",
+   "tag": "lose the world through the epoché, regain it through universal self-reflection"
+  },
+  {
+   "at": "10.1",
+   "type": "big",
+   "kicker": "From 1933",
+   "h": "Excluded<br>for his Jewish origin",
+   "small": "though baptized a Lutheran in his youth · no congresses or publishing in Germany"
+  },
+  {
+   "at": "10.4",
+   "type": "sage",
+   "id": "galileo",
+   "h2": "Vienna and Prague, 1935: <i>The Crisis of European Sciences</i>",
+   "tag": "a genius who both discovers and conceals"
+  },
+  {
+   "at": "10.5",
+   "type": "mega",
+   "kicker": "A garment of ideas",
+   "word": "Ideenkleid",
+   "h2": "mathematical nature, taken for reality",
+   "small": "the lifeworld, the <i>Lebenswelt</i>, is forgotten beneath the formulas"
+  },
+  {
+   "at": "10.7",
+   "type": "big",
+   "kicker": "Husserl dies in 1938",
+   "h": "Forty thousand pages,<br>secretly saved",
+   "small": "Herman Van Breda, a Belgian Franciscan, founds the Husserl Archives in Louvain"
+  },
+  {
+   "at": "11.1",
+   "type": "sage",
+   "id": "stein",
+   "h2": "Breslau, October 12, 1891: Yom Kippur",
+   "tag": "the youngest of eleven children in a Jewish family"
+  },
+  {
+   "at": "11.3",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "her father",
+     "small": "dies when she is two"
+    },
+    {
+     "h": "her mother",
+     "small": "firm faith, a lumber business"
+    },
+    {
+     "h": "adolescence",
+     "small": "stops praying: an atheist"
+    }
+   ]
+  },
+  {
+   "at": "11.5",
+   "type": "timeline",
+   "kicker": "With Husserl",
+   "points": [
+    {
+     "y": "1913",
+     "t": "Göttingen"
+    },
+    {
+     "y": "War",
+     "t": "nurse"
+    },
+    {
+     "y": "1916",
+     "t": "thesis, Freiburg"
+    }
+   ],
+   "small": "Red Cross, a hospital for infectious diseases in Moravia"
+  },
+  {
+   "at": "11.7",
+   "type": "big",
+   "kicker": "Thesis on empathy, with the highest grade",
+   "h": "Husserl’s assistant",
+   "small": "a year and a half putting the manuscripts of <i>Ideas II</i> in order"
+  },
+  {
+   "at": "11.8",
+   "type": "vs",
+   "no": {
+    "h": "University teaching closed",
+    "d": "to women"
+   },
+   "yes": {
+    "h": "1920",
+    "d": "she wrote to the minister: the right was recognized"
+   }
+  },
+  {
+   "at": "12.1",
+   "type": "big",
+   "kicker": "<i>On the Problem of Empathy</i> · 1917",
+   "h": "How is another’s<br>experience given to me?"
+  },
+  {
+   "at": "12.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two explanations rejected",
+   "a": {
+    "h": "Imitation",
+    "small": "Lipps: inwardly imitating the other’s gesture"
+   },
+   "b": {
+    "h": "Analogy",
+    "small": "I remember my gesture when I suffer, and conclude"
+   }
+  },
+  {
+   "at": "12.5",
+   "type": "vs",
+   "soft": true,
+   "kicker": "The friend who lost his brother",
+   "no": {
+    "h": "Deducing",
+    "d": ""
+   },
+   "yes": {
+    "h": "Perceiving",
+    "d": "his grief, in his face and his voice… without living it as mine"
+   }
+  },
+  {
+   "at": "12.8",
+   "type": "term",
+   "term": "Empathy",
+   "def": "an experience primordial as a present experience; non-primordial in its content"
+  },
+  {
+   "at": "12.9",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Körper",
+    "small": "the body as a thing"
+   },
+   "b": {
+    "h": "Leib",
+    "small": "the lived body"
+   },
+   "small": "through the other I come to see myself from outside"
+  },
+  {
+   "at": "13.1",
+   "type": "sage",
+   "id": "teresa",
+   "h2": "Summer 1921, at Hedwig Conrad-Martius’s home: her <i>Life</i>",
+   "tag": "read in one night: “this is the truth”"
+  },
+  {
+   "at": "13.3",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "January 1, 1922",
+     "small": "baptism"
+    },
+    {
+     "h": "Speyer, Münster",
+     "small": "teaching"
+    },
+    {
+     "h": "Thomas",
+     "small": "translates his <i>Disputed Questions on Truth</i>"
+    }
+   ],
+   "small": "1929: an essay comparing Husserl with Thomas"
+  },
+  {
+   "at": "13.6",
+   "type": "pills",
+   "kicker": "Cologne, 1933",
+   "h2": "Teresa Benedicta of the Cross",
+   "pills": [
+    "barred from teaching",
+    "the Carmel",
+    "<i>Finite and Eternal Being</i>"
+   ]
+  },
+  {
+   "at": "13.8",
+   "type": "timeline",
+   "kicker": "Echt, Holland",
+   "points": [
+    {
+     "y": "August 1942",
+     "t": "arrested"
+    },
+    {
+     "y": "Auschwitz",
+     "t": "with her sister"
+    }
+   ],
+   "small": "after the Dutch bishops’ letter against the deportations · murdered with Rosa"
+  },
+  {
+   "at": "14.1",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "truth",
+   "op": "=",
+   "right": "conformity to the thing",
+   "small": "the thing does not depend on our thinking: this agrees with the refutation of psychologism",
+   "tag": "realist assessment: first, gratitude"
+  },
+  {
+   "at": "14.3",
+   "type": "quote",
+   "src": "Thomas · <i>Summa</i> I, q. 14, a. 1",
+   "text": "Knowing beings differ from non-knowing ones in that they can also have the form of another thing.",
+   "tag": "intentionality recovers a classical teaching"
+  },
+  {
+   "at": "14.6",
+   "type": "vs",
+   "kicker": "Against the image theory · I, q. 85, a. 2",
+   "no": {
+    "h": "What we know",
+    "d": "the species is not the object"
+   },
+   "yes": {
+    "h": "“Id quo intelligitur”",
+    "d": "that by which we know the thing"
+   }
+  },
+  {
+   "at": "14.9",
+   "type": "list",
+   "kicker": "If we knew only representations…",
+   "h2": "the danger Husserl fought in 1900",
+   "items": [
+    "the sciences would be about what is in the soul",
+    "whatever seems true to each would be true"
+   ]
+  },
+  {
+   "at": "15.1",
+   "type": "quote",
+   "src": "Thomas · <i>De veritate</i>, q. 1, a. 1",
+   "text": "The first thing the intellect conceives, that into which it resolves all its conceptions, is being.",
+   "tag": "realism stops at the epoché"
+  },
+  {
+   "at": "15.5",
+   "type": "vs",
+   "no": {
+    "h": "An added thesis",
+    "d": "that could be suspended without loss"
+   },
+   "yes": {
+    "h": "Judgment",
+    "d": "“looks to the very being of the thing”"
+   }
+  },
+  {
+   "at": "15.6",
+   "type": "big",
+   "h": "Whoever puts being in brackets<br>will hardly get it back",
+   "small": "Edith Stein saw this clearly"
+  },
+  {
+   "at": "15.8",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Edith Stein, 1929",
+   "a": {
+    "h": "Husserl",
+    "small": "egocentric: starts from the subject"
+   },
+   "b": {
+    "h": "Thomas",
+    "small": "theocentric: starts from God, the first Truth"
+   }
+  },
+  {
+   "at": "15.9",
+   "type": "duo",
+   "a": "stein",
+   "b": "aristoteles",
+   "small": "<i>Nicomachean Ethics</i> IX, 4: the friend is",
+   "big": "“another self”"
+  }
+ ],
+ "fin": "Now, let’s read Husserl in Ideas and Edith Stein in her thesis on empathy."
+}

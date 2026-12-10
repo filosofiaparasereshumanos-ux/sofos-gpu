@@ -1,0 +1,41 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "esc-parmenides.jpg", "move": "r" },
+    { "at": "1.3", "img": "academia/s2-07.jpg", "move": "in" },
+    { "at": "2.1", "img": "e-28.jpg", "move": "l" },
+    { "at": "3.1", "img": "esc-aristoteles.jpg", "move": "up" },
+    { "at": "4.1", "img": "academia/sem-2.jpg", "move": "in" },
+    { "at": "5.1", "img": "obras/discobolo.jpg", "move": "out" },
+    { "at": "6.1", "img": "e-18.jpg", "move": "r" },
+    { "at": "7.1", "img": "e-34.jpg", "move": "in" },
+    { "at": "7.3", "img": "esc-galileo.jpg", "move": "l" },
+    { "at": "7.4", "img": "esc-newton.jpg", "move": "r" },
+    { "at": "8.1", "img": "esc-aristoteles.jpg", "move": "in" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "big", "kicker": "El desafío de Parménides", "h": "¿Cómo es posible el cambio?", "small": "el ser tendría que nacer del no ser" },
+    { "at": "1.2", "type": "pills", "kicker": "La respuesta de Platón", "pills": [ "la verdad, en las <b>Ideas</b> inmutables", "lo sensible, en el plano de la <b>opinión</b>" ] },
+    { "at": "1.3", "type": "mega", "kicker": "Aristóteles: una ciencia de lo que cambia", "word": "φύσις", "h2": "physis · la naturaleza", "small": "los astros, los elementos, los seres vivos<br>no la física matemática moderna" },
+    { "at": "2.1", "type": "term", "kicker": "<i>Física</i>, libro II", "term": "naturaleza", "def": "principio y causa del movimiento y del reposo en aquello en que se da primariamente y por sí" },
+    { "at": "2.2", "type": "vs", "soft": true, "no": { "h": "Una cama", "d": "no se hace a sí misma" }, "yes": { "h": "Un árbol", "d": "crece por sí mismo" } },
+    { "at": "2.3", "type": "chain", "kicker": "Un ejemplo de Antifonte", "nodes": [ { "h": "Una cama enterrada", "small": "de madera" }, { "h": "Brota un árbol", "small": "no una cama" } ] },
+    { "at": "2.4", "type": "compare", "sym": true, "a": { "h": "Seres naturales", "small": "el principio del cambio, en sí" }, "b": { "h": "Artefactos", "small": "el principio, fuera: el artesano" }, "arrow": "frente a" },
+    { "at": "3.1", "type": "words", "kicker": "<i>Física</i> I · todo cambio supone…", "items": [ "sujeto<br><i>el hombre</i>", "forma<br><i>lo músico</i>", "privación<br><i>lo no músico</i>" ], "small": "el sujeto permanece; la forma se adquiere; de la privación se parte" },
+    { "at": "3.3", "type": "vs", "kicker": "Respuesta a Parménides", "no": { "h": "Del no ser absoluto", "d": "de ahí no viene nada" }, "yes": { "h": "De la privación", "d": "lo que no es en cierto sentido, en un sujeto que permanece" } },
+    { "at": "4.1", "type": "thesis", "left": "la bellota", "op": "=", "right": "encina en potencia", "small": "no es todavía una encina, pero tampoco es nada<br>el mármol es estatua en potencia", "tag": "acto y potencia · la herramienta decisiva" },
+    { "at": "4.4", "type": "quote", "src": "Aristóteles · el movimiento", "text": "El acto de lo que está en potencia, en cuanto está en potencia.", "tag": "una realidad intermedia: el camino de la potencia al acto" },
+    { "at": "4.5", "type": "mega", "kicker": "Acto", "word": "ἐνέργεια", "h2": "enérgeia · entelékheia", "small": "la plenitud de algo ya realizado" },
+    { "at": "5.1", "type": "big", "kicker": "Saber es conocer el porqué", "h": "αἰτία · la causa", "small": "se dice de cuatro maneras" },
+    { "at": "5.3", "type": "list", "kicker": "Una estatua de bronce", "items": [ "<b>material</b> · el bronce", "<b>formal</b> · su forma o esencia", "<b>eficiente</b> · el arte del escultor", "<b>final</b> · aquello para lo cual se hizo" ] },
+    { "at": "6.1", "type": "pills", "kicker": "La causa final, la más discutida", "h2": "la naturaleza actúa por un fin", "pills": [ "dientes delanteros afilados: <b>cortar</b>", "molares anchos: <b>masticar</b>", "siempre o casi siempre: <b>no por casualidad</b>" ] },
+    { "at": "6.3", "type": "vs", "no": { "h": "Una naturaleza que delibera" }, "yes": { "h": "Como el arte del maestro", "d": "que no delibera cuando domina su oficio" } },
+    { "at": "6.4", "type": "thesis", "left": "forma", "op": "=", "right": "fin", "small": "y principio del movimiento: suelen coincidir en los seres naturales", "tag": "la bellota tiende a la forma de encina" },
+    { "at": "7.1", "type": "list", "kicker": "Una cosmología", "items": [ "un mundo finito y eterno", "la tierra inmóvil en el centro", "cuatro elementos, hacia abajo o hacia arriba", "el éter, que gira eternamente en los cielos" ] },
+    { "at": "7.2", "type": "term", "kicker": "El tiempo", "term": "número del movimiento", "def": "según el antes y el después" },
+    { "at": "7.3", "type": "duo", "a": "galileo", "b": "newton", "small": "desmontaron esta física; la ciencia moderna renunció a las", "big": "causas finales" },
+    { "at": "7.4", "type": "big", "kicker": "Los filósofos de la biología siguen discutiendo", "h": "¿Puede eliminarse del todo la finalidad?" },
+    { "at": "8.1", "type": "chips", "kicker": "Las herramientas de esta semana", "items": [ "sujeto, forma, privación", "acto y potencia", "materia y forma", "las cuatro causas" ], "small": "responder a Parménides sin renunciar a la razón ni a los sentidos" },
+    { "at": "8.3", "type": "big", "kicker": "La pregunta más alta", "h": "¿Quién estudia el ser en cuanto ser?" },
+    { "at": "8.4", "type": "compare", "a": { "h": "Filosofía primera", "small": "así la llamaba Aristóteles" }, "b": { "h": "Metafísica", "small": "así la llamó la tradición" } }
+  ]
+}

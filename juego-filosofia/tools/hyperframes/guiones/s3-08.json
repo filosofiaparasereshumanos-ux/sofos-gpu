@@ -1,0 +1,45 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s3-08.jpg", "move": "in" },
+    { "at": "1.5", "img": "e-21.jpg", "move": "r" },
+    { "at": "2.1", "img": "e-2.jpg", "move": "l" },
+    { "at": "3.1", "img": "e-29.jpg", "move": "up" },
+    { "at": "4.1", "img": "esc-platon.jpg", "move": "in" },
+    { "at": "5.1", "img": "e-34.jpg", "move": "out" },
+    { "at": "6.1", "img": "e-23.jpg", "move": "r" },
+    { "at": "7.1", "img": "e-26.jpg", "move": "l" },
+    { "at": "8.1", "img": "esc-agustin.jpg", "move": "in" },
+    { "at": "8.3", "img": "esc-tomas.jpg", "move": "r" },
+    { "at": "9.1", "img": "e-26.jpg", "move": "out" },
+    { "at": "9.5", "img": "academia/sem-3.jpg", "move": "in" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "quote", "src": "Porfirio · <i>Vida de Plotino</i>", "text": "Parecía avergonzarse de estar en un cuerpo.", "tag": "Plotino nace en Egipto hacia el 205 d.C." },
+    { "at": "1.3", "type": "chain", "kicker": "A los 28 años, insatisfecho con los maestros de Alejandría", "nodes": [ { "h": "Plotino" }, { "h": "Ammonio Saccas", "small": "«este es el que buscaba»" } ], "small": "once años de estudio con él" },
+    { "at": "1.5", "type": "timeline", "points": [
+      { "y": "Persia", "t": "una expedición fracasada, para conocer a persas e indios" }, { "y": "c. 244", "t": "se establece en Roma" } ] },
+    { "at": "2.1", "type": "chips", "kicker": "Su escuela en Roma", "items": [ "senadores", "médicos", "Gémina", "su hija Gémina", "Anficlea" ], "hl": [2, 3, 4], "small": "también mujeres, que Porfirio menciona" },
+    { "at": "2.2", "type": "mega", "kicker": "Escribe tarde · muere en el 270", "word": "Enéadas", "h2": "54 tratados = 6 grupos de 9", "small": "ordenados por Porfirio · se cita así: <i>Enéada</i> V, 2, 1" },
+    { "at": "2.5", "type": "compare", "a": { "h": "PLATÓN" }, "b": { "h": "PLOTINO", "small": "profundamente original" }, "arrow": "intérprete de" },
+    { "at": "3.1", "type": "pills", "kicker": "¿Cómo se relaciona lo múltiple con la unidad?", "h2": "todo es algo por ser <em>uno</em>", "pills": [ "un ejército", "un coro", "un rebaño", "una casa" ] },
+    { "at": "3.3", "type": "thesis", "left": "unidad", "op": ">", "right": "ser", "small": "en el origen, un principio absolutamente simple, sin partes", "tag": "lo Uno, también llamado el Bien" },
+    { "at": "4.1", "type": "quote", "src": "Platón · <i>República</i>", "text": "El Bien está más allá de la esencia en dignidad y en poder.", "tag": "lo Uno está más allá del ser" },
+    { "at": "4.3", "type": "checks", "no": true, "h2": "Lo Uno no es…", "items": [ "un ser determinado: tendría forma y dualidad", "pensamiento: distinguiría al que piensa de lo pensado" ] },
+    { "at": "4.5", "type": "big", "kicker": "Teología negativa en su forma más rigurosa", "h": "Hablamos de él,<br>pero no lo decimos", "small": "de lo Uno decimos qué no es" },
+    { "at": "5.1", "type": "chain", "kicker": "¿Cómo surge lo múltiple?", "nodes": [ { "h": "lo Uno", "small": "perfecto, permanece inmutable" }, { "h": "sobreabundancia" }, { "h": "lo inferior" } ], "small": "como el sol produce su luz o el fuego su calor, sin perder nada" },
+    { "at": "5.4", "type": "words", "kicker": "«Emanación»: palabra latina y posterior", "items": [ "la fuente que no se agota", "la luz que irradia del centro" ], "small": "Plotino prefiere imágenes" },
+    { "at": "6.1", "type": "vs", "kicker": "Entender bien la procesión", "no": { "h": "Creación libre", "d": "ni un suceso en el tiempo" }, "yes": { "h": "Dependencia eterna", "d": "lo Uno no necesita lo que produce" } },
+    { "at": "6.4", "type": "big", "kicker": "Tampoco es necesidad ciega", "h": "Lo Uno es como quiere ser", "small": "¿procesión o creación? Uno de los grandes debates medievales" },
+    { "at": "7.1", "type": "chain", "kicker": "Las tres hipóstasis", "nodes": [ { "h": "lo Uno" }, { "h": "el Intelecto" }, { "h": "el Alma" } ] },
+    { "at": "7.3", "type": "mega", "kicker": "No solo bajada", "word": "ἐπιστροφή", "h2": "epistrophé · la conversión hacia el origen", "small": "permanencia · procesión · retorno: el corazón del neoplatonismo" },
+    { "at": "7.6", "type": "steps", "small": "el alma humana se vuelve hacia dentro y asciende…", "items": [ "el alma", "el Intelecto", "lo Uno" ] },
+    { "at": "8.1", "type": "sage", "id": "agustin", "h2": "para un realista, Plotino es una cumbre", "tag": "lo simple, la primacía del bien, el deseo de unión: marcarán a Agustín y a la mística" },
+    { "at": "8.3", "type": "big", "kicker": "Tomás discrepa en lo central", "h": "¿Más allá del ser?", "small": "Plotino entiende el ser como forma determinada, esencia limitada" },
+    { "at": "8.5", "type": "sage", "id": "tomas", "h2": "Dios no está más allá del ser: es el ser mismo subsistente", "tag": "el ser, acto de todos los actos · en Dios, entender y ser son lo mismo" },
+    { "at": "8.7", "type": "vs", "soft": true, "kicker": "Procesión y creación", "no": { "h": "Sobreabundancia", "d": "no puede dejar de darse · por grados" }, "yes": { "h": "Acto libre", "d": "da el ser entero, inmediatamente, desde la nada" } },
+    { "at": "8.9", "type": "big", "h": "Cornelio Fabro", "small": "estudió a fondo esta diferencia en su obra sobre la participación" },
+    { "at": "9.1", "type": "pills", "kicker": "Cuatro veces en seis años, según Porfirio", "h2": "la unión con lo Uno", "pills": [ "más allá del pensamiento", "el alma ya no se distingue de lo que ve" ] },
+    { "at": "9.3", "type": "quote", "src": "Final de las <i>Enéadas</i>", "text": "La huida del solo hacia el Solo.", "tag": "«quítalo todo»: despojarse de toda imagen y concepto" },
+    { "at": "9.5", "type": "chips", "kicker": "La próxima semana", "items": [ "el Intelecto", "el Alma", "la materia", "la belleza" ] }
+  ]
+}

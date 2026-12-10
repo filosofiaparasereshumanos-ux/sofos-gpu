@@ -1,0 +1,861 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "esc-kant.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.9",
+   "img": "e-27.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.6",
+   "img": "e-37.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.1",
+   "img": "academia/s7-07.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.1",
+   "img": "e-25.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.7",
+   "img": "esc-hume.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "e-27.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "6.1",
+   "img": "e-5.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "obras/gran-ola.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.5",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "8.1",
+   "img": "obras/caminante.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.6",
+   "img": "obras/noche-estrellada.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-b-fedon.jpg",
+   "move": "l"
+  },
+  {
+   "at": "10.1",
+   "img": "e-38.jpg",
+   "move": "up"
+  },
+  {
+   "at": "10.6",
+   "img": "obras/libertad.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.1",
+   "img": "e-23.jpg",
+   "move": "r"
+  },
+  {
+   "at": "11.8",
+   "img": "e-29.jpg",
+   "move": "out"
+  },
+  {
+   "at": "12.1",
+   "img": "academia/sem-7.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.5",
+   "img": "esc-hegel.jpg",
+   "move": "l"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.1",
+   "img": "e-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "14.6",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-anselmo.jpg",
+   "move": "r"
+  },
+  {
+   "at": "15.4",
+   "img": "esc-b-suma.jpg",
+   "move": "zoom"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "compare",
+   "kicker": "The other half of knowledge",
+   "a": {
+    "h": "Sensibility",
+    "small": "receives"
+   },
+   "b": {
+    "h": "Understanding",
+    "small": "thinks"
+   },
+   "sym": true
+  },
+  {
+   "at": "1.3",
+   "type": "chain",
+   "kicker": "Two stems of knowledge",
+   "nodes": [
+    {
+     "h": "common root",
+     "small": "perhaps · unknown"
+    },
+    {
+     "h": "sensibility",
+     "small": "objects are given"
+    },
+    {
+     "h": "understanding",
+     "small": "they are thought"
+    }
+   ],
+   "arrows": [
+    "→",
+    "and"
+   ]
+  },
+  {
+   "at": "1.5",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Receptivity",
+    "d": "being affected"
+   },
+   "yes": {
+    "h": "Spontaneity",
+    "d": "producing representations by itself"
+   }
+  },
+  {
+   "at": "1.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The predecessors",
+   "a": {
+    "h": "Leibniz",
+    "small": "sensibility: confused understanding"
+   },
+   "b": {
+    "h": "Locke",
+    "small": "understanding: elaborated sensibility"
+   }
+  },
+  {
+   "at": "1.9",
+   "type": "big",
+   "kicker": "Two distinct sources",
+   "h": "The understanding cannot intuit.<br>The senses cannot think.",
+   "small": "only from their union does knowledge arise"
+  },
+  {
+   "at": "2.1",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Transcendental logic",
+   "no": {
+    "h": "General logic",
+    "d": "Aristotle: forms without content"
+   },
+   "yes": {
+    "h": "Transcendental logic",
+    "d": "concepts with which we think objects a priori"
+   }
+  },
+  {
+   "at": "2.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two parts",
+   "a": {
+    "h": "Analytic",
+    "small": "logic of truth"
+   },
+   "b": {
+    "h": "Dialectic",
+    "small": "logic of illusion"
+   },
+   "small": "the elements of every object · their use beyond experience"
+  },
+  {
+   "at": "2.7",
+   "type": "compare",
+   "kicker": "Names from the tradition",
+   "a": {
+    "h": "Aristotle",
+    "small": "<i>Analytics</i>: demonstrating · <i>Topics</i>: the probable"
+   },
+   "b": {
+    "h": "Kant",
+    "small": "an illusion that arises from reason itself"
+   },
+   "arrow": "changes their meaning"
+  },
+  {
+   "at": "3.1",
+   "type": "term",
+   "kicker": "Where do the categories come from?",
+   "term": "Leitfaden",
+   "def": "guiding thread: the table of judgments of formal logic"
+  },
+  {
+   "at": "3.4",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "to think"
+    },
+    {
+     "h": "to judge"
+    },
+    {
+     "h": "to unify",
+     "small": "representations"
+    }
+   ],
+   "arrows": [
+    "is",
+    "is"
+   ],
+   "small": "the same function unifies the judgment and the synthesis of an intuition"
+  },
+  {
+   "at": "3.6",
+   "type": "words",
+   "kicker": "From the form of judgment to the category",
+   "items": [
+    "if A, then B → cause and effect",
+    "subject and predicate → substance and accident"
+   ],
+   "small": "twelve categories from twelve forms of judgment"
+  },
+  {
+   "at": "3.9",
+   "type": "pills",
+   "kicker": "The charge against Aristotle",
+   "h2": "gathered rhapsodically",
+   "pills": [
+    "ten categories",
+    "five postpredicaments",
+    "when and where"
+   ],
+   "strike": [
+    "without a principle"
+   ]
+  },
+  {
+   "at": "4.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Transcendental deduction · legal language",
+   "a": {
+    "h": "quid facti",
+    "small": "the question of fact"
+   },
+   "b": {
+    "h": "quid iuris",
+    "small": "the question of right"
+   }
+  },
+  {
+   "at": "4.4",
+   "type": "vs",
+   "kicker": "Deduction",
+   "no": {
+    "h": "From general to particular",
+    "d": ""
+   },
+   "yes": {
+    "h": "The proof of a title",
+    "d": "that I have a right to something"
+   }
+  },
+  {
+   "at": "4.5",
+   "type": "big",
+   "kicker": "Cause",
+   "h": "By what right<br>do we apply it to objects?",
+   "small": "that we in fact use it is not in dispute"
+  },
+  {
+   "at": "4.7",
+   "type": "compare",
+   "a": {
+    "h": "Hume",
+    "small": "by no right at all: custom"
+   },
+   "b": {
+    "h": "Kant",
+    "small": "conditions without which there would be no object"
+   },
+   "arrow": "if that succeeds, Hume has been answered"
+  },
+  {
+   "at": "5.1",
+   "type": "chain",
+   "kicker": "The key · second edition",
+   "nodes": [
+    {
+     "h": "senses",
+     "small": "give data"
+    },
+    {
+     "h": "combination",
+     "small": "<i>Verbindung</i>: an act of the subject"
+    },
+    {
+     "h": "prior unity"
+    }
+   ],
+   "arrows": [
+    "do not give the",
+    "presupposes"
+   ]
+  },
+  {
+   "at": "5.5",
+   "type": "mega",
+   "kicker": "Which one?",
+   "word": "I think",
+   "h2": "must be able to accompany all my representations",
+   "small": "otherwise there would be representations in me that would be nothing to me"
+  },
+  {
+   "at": "5.8",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Apperception",
+   "a": {
+    "h": "Pure or original",
+    "small": "the unity of the I think"
+   },
+   "b": {
+    "h": "Empirical",
+    "small": "changing consciousness of my states"
+   }
+  },
+  {
+   "at": "5.10",
+   "type": "duo",
+   "a": "hume",
+   "b": "kant",
+   "small": "Hume looked for the self among perceptions and found a bundle:",
+   "big": "it is not one more perception"
+  },
+  {
+   "at": "6.1",
+   "type": "term",
+   "kicker": "The Kantian definition",
+   "term": "Object",
+   "def": "that in whose concept the manifold of a given intuition is united, according to necessary rules"
+  },
+  {
+   "at": "6.3",
+   "type": "quote",
+   "src": "Kant · first edition",
+   "text": "The order and regularity in appearances, which we call nature, we bring into them ourselves.",
+   "tag": "a sentence that scandalized readers"
+  },
+  {
+   "at": "6.5",
+   "type": "thesis",
+   "left": "understanding",
+   "op": "→",
+   "right": "laws",
+   "small": "of nature as the sum of appearances: do not forget the restriction"
+  },
+  {
+   "at": "6.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Second analogy of experience",
+   "a": {
+    "h": "The house",
+    "small": "top to bottom or bottom to top: arbitrary"
+   },
+   "b": {
+    "h": "The ship",
+    "small": "downstream: I cannot reverse it"
+   }
+  },
+  {
+   "at": "6.10",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "A parade of images",
+    "d": ""
+   },
+   "yes": {
+    "h": "Objective succession",
+    "d": "irreversible, governed by cause"
+   }
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "A seafaring image",
+   "h": "The land of truth:<br>an island",
+   "small": "measured, enclosed within unalterable limits"
+  },
+  {
+   "at": "7.4",
+   "type": "pills",
+   "kicker": "Around it, a stormy ocean",
+   "h2": "the true home of illusion",
+   "pills": [
+    "fog banks",
+    "ice that will soon melt",
+    "pretended new lands"
+   ]
+  },
+  {
+   "at": "7.5",
+   "type": "eq",
+   "kicker": "Noumenon",
+   "terms": [
+    {
+     "gr": "νοῦς",
+     "tr": "nous",
+     "me": "the intellect"
+    }
+   ],
+   "result": {
+    "gr": "νοούμενον",
+    "tr": "nooúmenon",
+    "me": "what is thought by the intellect"
+   }
+  },
+  {
+   "at": "7.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Negative sense",
+    "small": "not an object of sensible intuition"
+   },
+   "b": {
+    "h": "Positive sense",
+    "small": "object of an intellectual intuition we do not have"
+   }
+  },
+  {
+   "at": "7.9",
+   "type": "term",
+   "kicker": "The noumenon",
+   "term": "Grenzbegriff",
+   "def": "limiting concept: it does not extend knowledge, it curbs the claim of sensibility"
+  },
+  {
+   "at": "8.1",
+   "type": "chain",
+   "kicker": "Reason does not stay on the island",
+   "nodes": [
+    {
+     "h": "A"
+    },
+    {
+     "h": "B"
+    },
+    {
+     "h": "C"
+    }
+   ],
+   "arrows": [
+    "depends on",
+    "depends on"
+   ],
+   "small": "for the conditioned, it seeks the unconditioned: the whole series"
+  },
+  {
+   "at": "8.4",
+   "type": "list",
+   "kicker": "Three ideas of reason",
+   "items": [
+    "<b>soul</b>: unity of the thinking subject",
+    "<b>world</b>: totality of conditions",
+    "<b>God</b>: supreme condition of the thinkable"
+   ]
+  },
+  {
+   "at": "8.5",
+   "type": "big",
+   "kicker": "A natural and unavoidable illusion",
+   "h": "The sea, higher in the middle.<br>The moon, larger as it rises.",
+   "small": "uncovered, it does not deceive us; but it does not disappear"
+  },
+  {
+   "at": "8.8",
+   "type": "term",
+   "kicker": "Regulative use",
+   "term": "focus imaginarius",
+   "def": "an imaginary focal point toward which the lines of knowledge converge"
+  },
+  {
+   "at": "9.1",
+   "type": "list",
+   "kicker": "Rational psychology",
+   "items": [
+    "what can be thought only as subject is substance",
+    "the self can be thought only as subject",
+    "therefore it is substance"
+   ]
+  },
+  {
+   "at": "9.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Paralogism: the middle term shifts",
+   "a": {
+    "h": "Major",
+    "small": "subject: a real thing that subsists"
+   },
+   "b": {
+    "h": "Minor",
+    "small": "logical subject of thought"
+   },
+   "small": "an identical proposition does not prove a substance"
+  },
+  {
+   "at": "9.6",
+   "type": "compare",
+   "kicker": "Against Mendelssohn · <i>Phaedon</i>, 1767",
+   "a": {
+    "h": "Simple",
+    "small": "therefore immortal"
+   },
+   "b": {
+    "h": "Kant",
+    "small": "it could fade out like a light"
+   },
+   "arrow": "gradual weakening"
+  },
+  {
+   "at": "10.1",
+   "type": "term",
+   "kicker": "Second illusion",
+   "term": "Antinomy",
+   "def": "conflict of laws · according to Kant, what first awoke him from his dogmatic slumber (letter to Garve, 1798)"
+  },
+  {
+   "at": "10.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Four antinomies",
+   "a": {
+    "h": "Mathematical",
+    "small": "beginning · simple parts: both false"
+   },
+   "b": {
+    "h": "Dynamical",
+    "small": "freedom · necessary being: both true"
+   },
+   "small": "the world is not a totality given in itself"
+  },
+  {
+   "at": "10.6",
+   "type": "vs",
+   "soft": true,
+   "kicker": "The third, decisive for ethics",
+   "no": {
+    "h": "Appearances",
+    "d": "everything according to natural laws"
+   },
+   "yes": {
+    "h": "Thing in itself",
+    "d": "intelligible and free character"
+   }
+  },
+  {
+   "at": "10.9",
+   "type": "checks",
+   "h2": "Freedom…",
+   "items": [
+    "is not proved",
+    "nor refuted",
+    "it remains thinkable: enough for practical reason"
+   ]
+  },
+  {
+   "at": "11.1",
+   "type": "term",
+   "kicker": "Rational theology",
+   "term": "ens realissimum",
+   "def": "the most real being, containing all reality"
+  },
+  {
+   "at": "11.3",
+   "type": "thesis",
+   "left": "being",
+   "op": "≠",
+   "right": "real predicate",
+   "small": "all the proofs rest on the ontological one"
+  },
+  {
+   "at": "11.5",
+   "type": "words",
+   "kicker": "Being: mere positing · <i>Position</i>",
+   "items": [
+    "“God is omnipotent”: joins",
+    "“God is”: posits the object"
+   ],
+   "small": "adds no new mark to the concept"
+  },
+  {
+   "at": "11.8",
+   "type": "big",
+   "kicker": "The hundred thalers",
+   "h": "Real or possible:<br>not a cent more",
+   "small": "although my wealth does change"
+  },
+  {
+   "at": "11.9",
+   "type": "chain",
+   "kicker": "The cosmological proof",
+   "nodes": [
+    {
+     "h": "something contingent"
+    },
+    {
+     "h": "necessary being"
+    },
+    {
+     "h": "most real being"
+    }
+   ],
+   "arrows": [
+    "→",
+    "= ?"
+   ],
+   "small": "according to Kant, it secretly leans on the ontological"
+  },
+  {
+   "at": "12.1",
+   "type": "mega",
+   "kicker": "Mendelssohn, 1785",
+   "word": "Alleszermalmer",
+   "h2": "the all-crushing one"
+  },
+  {
+   "at": "12.3",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Destroying religion",
+    "d": "what many readers feared"
+   },
+   "yes": {
+    "h": "Destroying dogmatism",
+    "d": "denying knowledge to make room for faith"
+   }
+  },
+  {
+   "at": "12.4",
+   "type": "sage",
+   "id": "hegel",
+   "quote": "Whoever draws a limit has already gone beyond it.",
+   "tag": "the idealists attacked the noumenon"
+  },
+  {
+   "at": "12.6",
+   "type": "chips",
+   "kicker": "Afterward",
+   "items": [
+    "Schopenhauer: the thing in itself is will",
+    "Strawson: <i>The Bounds of Sense</i>, 1966"
+   ],
+   "small": "rescuing the theory of experience without transcendental idealism"
+  },
+  {
+   "at": "13.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "The assessment: what a Thomist recognizes"
+  },
+  {
+   "at": "13.3",
+   "type": "term",
+   "kicker": "<i>Summa Theologiae</i> I, q. 84, a. 7",
+   "term": "convertendo se ad phantasmata",
+   "def": "in this life we understand nothing actually without turning to sensible images"
+  },
+  {
+   "at": "13.6",
+   "type": "checks",
+   "h2": "Kant gets it right",
+   "items": [
+    "concepts without intuition: a scholastic echo",
+    "the soul knows itself through its acts (I, q. 87)",
+    "the world’s beginning cannot be demonstrated (I, q. 46)"
+   ]
+  },
+  {
+   "at": "13.13",
+   "type": "compare",
+   "kicker": "The first antinomy, a medieval antecedent",
+   "a": {
+    "h": "Kant",
+    "small": "so the world is appearance"
+   },
+   "b": {
+    "h": "Aquinas",
+    "small": "its beginning depends on the free will of God"
+   },
+   "sym": true
+  },
+  {
+   "at": "14.1",
+   "type": "big",
+   "kicker": "The underlying disagreement",
+   "h": "The proper object:<br>the quiddity",
+   "small": "the essence of the material thing (I, q. 84, a. 7)"
+  },
+  {
+   "at": "14.5",
+   "type": "vs",
+   "kicker": "Abstraction",
+   "no": {
+    "h": "Projects an order",
+    "d": ""
+   },
+   "yes": {
+    "h": "Draws out the intelligible",
+    "d": "already in the sensible"
+   }
+  },
+  {
+   "at": "14.6",
+   "type": "compare",
+   "kicker": "<i>Metaphysics</i> V, 7",
+   "a": {
+    "h": "Kant",
+    "small": "functions of judgment"
+   },
+   "b": {
+    "h": "Aristotle",
+    "small": "modes of being"
+   },
+   "sym": true,
+   "small": "being is said in as many ways as the categories signify"
+  },
+  {
+   "at": "14.7",
+   "type": "big",
+   "kicker": "Against the charge of rhapsody",
+   "h": "Ways a predicate<br>relates to a substance",
+   "small": "Aquinas, <i>Commentary on the Physics</i> III, lecture 5"
+  },
+  {
+   "at": "14.8",
+   "type": "chain",
+   "kicker": "The immaterial soul (I, q. 75, a. 2)",
+   "nodes": [
+    {
+     "h": "understanding the universal"
+    },
+    {
+     "h": "no body can perform"
+    },
+    {
+     "h": "immaterial soul"
+    }
+   ],
+   "arrows": [
+    "an act that",
+    "therefore"
+   ],
+   "small": "it does not start from the logical I: the paralogism does not touch it"
+  },
+  {
+   "at": "15.1",
+   "type": "duo",
+   "a": "kant",
+   "b": "anselmo",
+   "small": "Aquinas agrees with Kant: understanding the name does not prove",
+   "big": "that the thing exists outside the mind"
+  },
+  {
+   "at": "15.4",
+   "type": "steps",
+   "src": "The ways",
+   "items": [
+    "facts: motion, contingency",
+    "a first cause",
+    "subsistent being itself"
+   ],
+   "small": "the most real is shown afterward, not presupposed"
+  },
+  {
+   "at": "15.11",
+   "type": "compare",
+   "kicker": "The root",
+   "a": {
+    "h": "Kant",
+    "small": "being: mere positing, something empty"
+   },
+   "b": {
+    "h": "Aquinas",
+    "small": "esse: the actuality of all acts"
+   },
+   "sym": true,
+   "small": "the perfection of all perfections · <i>On the Power of God</i> q. 7, a. 2"
+  },
+  {
+   "at": "15.16",
+   "type": "quote",
+   "src": "Gilson · <i>Being and Some Philosophers</i>, 1949",
+   "text": "Kant criticized a metaphysics of essences that had already forgotten the act of being."
+  }
+ ],
+ "fin": "Now read Kant in the Critique: apperception, the noumenon and the hundred thalers."
+}

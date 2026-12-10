@@ -1,0 +1,342 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s5-08.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.4",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-agustin.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "e-26.jpg",
+   "move": "up"
+  },
+  {
+   "at": "4.3",
+   "img": "esc-agustin.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.5",
+   "img": "esc-anselmo.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.2",
+   "img": "academia/sem-5.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.3",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "e-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.3",
+   "img": "e-25.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "academia/s5-08.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.4",
+   "img": "esc-ockham.jpg",
+   "move": "r"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "mega",
+   "kicker": "John of Fidanza · Bagnoregio, near Viterbo",
+   "word": "Bonaventure",
+   "h2": "around 1217 · some propose 1221"
+  },
+  {
+   "at": "1.2",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Paris",
+     "small": "under Alexander of Hales"
+    },
+    {
+     "h": "Franciscan",
+     "small": "enters the order"
+    },
+    {
+     "h": "Master",
+     "small": "1257, like Thomas"
+    }
+   ],
+   "small": "recognized by the university after the conflict with the secular masters"
+  },
+  {
+   "at": "1.4",
+   "type": "timeline",
+   "kicker": "Government and end",
+   "points": [
+    {
+     "y": "1257",
+     "t": "minister general of the Franciscans, seventeen years"
+    },
+    {
+     "y": "1273",
+     "t": "cardinal"
+    },
+    {
+     "y": "July 1274",
+     "t": "dies during the Council of Lyon"
+    }
+   ],
+   "small": "a few months after Thomas"
+  },
+  {
+   "at": "2.1",
+   "type": "sage",
+   "id": "agustin",
+   "h2": "a deeply Augustinian tradition",
+   "tag": "it uses Aristotle, but subordinates philosophy to Christian wisdom"
+  },
+  {
+   "at": "2.3",
+   "type": "big",
+   "h": "Philosophy is a path",
+   "small": "the danger is stopping along it"
+  },
+  {
+   "at": "2.4",
+   "type": "mega",
+   "word": "Christ",
+   "h2": "the center of all the sciences",
+   "small": "all knowledge must be led back to theology"
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "1259 · Mount La Verna",
+   "h": "<i>The Journey of the Mind into God</i>",
+   "small": "Francis’s vision: a six-winged seraph · six stages of ascent"
+  },
+  {
+   "at": "3.3",
+   "type": "list",
+   "kicker": "Prologue · only for a “man of desires”",
+   "items": [
+    "not reading without unction",
+    "nor speculation without devotion",
+    "nor investigation without wonder"
+   ]
+  },
+  {
+   "at": "4.1",
+   "type": "chain",
+   "kicker": "The ascent",
+   "nodes": [
+    {
+     "h": "Outside",
+     "small": "God’s traces"
+    },
+    {
+     "h": "Inside"
+    },
+    {
+     "h": "Above"
+    }
+   ],
+   "small": "first, God through his traces in the sensible world"
+  },
+  {
+   "at": "4.3",
+   "type": "eq",
+   "kicker": "Inside: the mind, image of God",
+   "terms": [
+    {
+     "gr": "memory"
+    },
+    {
+     "gr": "understanding"
+    },
+    {
+     "gr": "will"
+    }
+   ],
+   "result": {
+    "gr": "Trinity",
+    "me": "reflected"
+   }
+  },
+  {
+   "at": "4.4",
+   "type": "compare",
+   "kicker": "Above: beyond ourselves",
+   "a": {
+    "h": "God as being"
+   },
+   "b": {
+    "h": "God as good"
+   },
+   "sym": true
+  },
+  {
+   "at": "4.5",
+   "type": "mega",
+   "kicker": "At the end, inspired by Dionysius",
+   "word": "ecstasy",
+   "h2": "mystical",
+   "small": "the intellect comes to rest; the affections pass wholly into God"
+  },
+  {
+   "at": "5.1",
+   "type": "thesis",
+   "left": "pure being",
+   "right": "God",
+   "small": "being is the first thing that enters the intellect",
+   "tag": "chapter five · unmixed with non-being"
+  },
+  {
+   "at": "5.3",
+   "type": "quote",
+   "src": "Bonaventure · <i>Journey</i>, chapter 5",
+   "text": "Strange indeed is the blindness of the intellect, which does not consider what it sees first and without which it can know nothing.",
+   "tag": "like the eye intent on colors, which does not see the light"
+  },
+  {
+   "at": "5.5",
+   "type": "duo",
+   "a": "anselmo",
+   "b": "agustin",
+   "small": "notice the",
+   "big": "echo"
+  },
+  {
+   "at": "6.2",
+   "type": "term",
+   "kicker": "Hence his doctrine of",
+   "term": "illumination",
+   "def": "God’s eternal reasons take part as a rule: not seen directly, but perceived together with things"
+  },
+  {
+   "at": "6.3",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "the agent intellect is enough",
+   "tag": "a created light that participates in the divine one"
+  },
+  {
+   "at": "6.4",
+   "type": "checks",
+   "h2": "The advantage, for Thomistic realism",
+   "items": [
+    "the natural light has its own consistency",
+    "without lessening our dependence on God"
+   ]
+  },
+  {
+   "at": "6.5",
+   "type": "term",
+   "term": "exemplarism",
+   "def": "things are copies of the divine ideas"
+  },
+  {
+   "at": "6.6",
+   "type": "list",
+   "kicker": "An eternal world?",
+   "items": [
+    "<b>Bonaventure</b>: demonstrable that it cannot be eternal",
+    "<b>Thomas</b>: neither side can be demonstrated"
+   ]
+  },
+  {
+   "at": "7.1",
+   "type": "chips",
+   "kicker": "1273 · <i>Collations on the Hexaemeron</i>",
+   "items": [
+    "eternity of the world",
+    "unity of the intellect",
+    "necessity of all things"
+   ],
+   "small": "the errors of certain philosophers · the tension grows"
+  },
+  {
+   "at": "7.3",
+   "type": "timeline",
+   "kicker": "The condemnations of 1277",
+   "points": [
+    {
+     "y": "January",
+     "t": "John XXI asks Tempier to investigate"
+    },
+    {
+     "y": "March 7",
+     "t": "Tempier condemns 219 propositions"
+    },
+    {
+     "y": "Oxford",
+     "t": "eleven days later, Kilwardby condemns thirty"
+    }
+   ],
+   "small": "gathered in haste and in no particular order"
+  },
+  {
+   "at": "8.1",
+   "type": "list",
+   "kicker": "What the list condemns",
+   "items": [
+    "the eternity of the world",
+    "the unity of the intellect",
+    "astral determinism",
+    "“there is no more excellent state than philosophy”",
+    "limits on divine power: “he could not make several worlds”"
+   ]
+  },
+  {
+   "at": "8.2",
+   "type": "big",
+   "kicker": "Was Thomas a target?",
+   "h": "Some theses seem to target him",
+   "small": "how many is debated · in 1325 annulled insofar as it touched him"
+  },
+  {
+   "at": "8.3",
+   "type": "pills",
+   "kicker": "Pierre Duhem",
+   "strike": [
+    "1277: the birth of modern science"
+   ],
+   "h2": "a thesis now heavily qualified"
+  },
+  {
+   "at": "8.4",
+   "type": "chips",
+   "kicker": "What is certain: more stress on divine omnipotence and freedom",
+   "items": [
+    "Duns Scotus",
+    "Ockham"
+   ],
+   "small": "we will see them in the coming weeks"
+  }
+ ]
+}

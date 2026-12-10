@@ -1,0 +1,362 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "esc-hegel.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "academia/s7-10.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "academia/sem-7.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "e-37.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-hegel.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-29.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "e-39.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.4",
+   "img": "e-30.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "e-25.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.2",
+   "img": "esc-marx.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.3",
+   "img": "e-6.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.4",
+   "img": "e-23.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.1",
+   "img": "academia/s7-10.jpg",
+   "move": "zoom"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.3",
+   "type": "quote",
+   "src": "Hegel · letter from Jena, October 1806",
+   "text": "I have seen the world soul on horseback.",
+   "tag": "Napoleon, on the eve of the battle · the <i>Phenomenology of Spirit</i> appears in 1807"
+  },
+  {
+   "at": "1.5",
+   "type": "timeline",
+   "kicker": "Slow to find his voice",
+   "points": [
+    {
+     "y": "Nuremberg",
+     "t": "headmaster of a secondary school"
+    },
+    {
+     "y": "Heidelberg",
+     "t": "professor"
+    },
+    {
+     "y": "1818 · Berlin",
+     "t": "the most influential philosopher in Germany"
+    }
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "big",
+   "kicker": "Preface to the <i>Phenomenology</i> · first thesis",
+   "h": "The true is the whole",
+   "small": "no isolated statement: the complete system and the process by which it is reached"
+  },
+  {
+   "at": "2.4",
+   "type": "compare",
+   "kicker": "Second thesis",
+   "a": {
+    "h": "Substance",
+    "small": "a motionless thing, like Spinoza’s"
+   },
+   "b": {
+    "h": "Subject",
+    "small": "a movement that divides itself and returns to itself enriched"
+   },
+   "arrow": "not only…, but also"
+  },
+  {
+   "at": "3.1",
+   "type": "steps",
+   "src": "The <i>Phenomenology</i>: the journey of consciousness",
+   "small": "“this, here, now”: the richest… which turns out the most abstract",
+   "items": [
+    "sense-certainty",
+    "perception · understanding",
+    "self-consciousness",
+    "absolute knowing"
+   ]
+  },
+  {
+   "at": "3.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Master and slave: a fight to the death for recognition",
+   "a": {
+    "h": "Master",
+    "small": "ends up dependent"
+   },
+   "b": {
+    "h": "Slave",
+    "small": "fears, works, transforms the world and forms himself"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "mega",
+   "kicker": "Each figure fails and gives way to a richer one",
+   "word": "dialectic",
+   "small": "it preserves whatever was true in the previous one"
+  },
+  {
+   "at": "4.3",
+   "type": "words",
+   "big": "aufheben",
+   "items": [
+    "to cancel",
+    "to preserve",
+    "to lift up"
+   ],
+   "small": "at once"
+  },
+  {
+   "at": "4.4",
+   "type": "pills",
+   "strike": [
+    "thesis · antithesis · synthesis"
+   ],
+   "h2": "a formula Hegel hardly uses",
+   "pills": [
+    "it comes from <b>Fichte</b>",
+    "<b>Chalybäus</b> spread it"
+   ]
+  },
+  {
+   "at": "4.5",
+   "type": "big",
+   "kicker": "What matters",
+   "h": "Discovering the negative in what seemed firm"
+  },
+  {
+   "at": "5.1",
+   "type": "thesis",
+   "left": "thought",
+   "right": "being",
+   "small": "<i>Science of Logic</i> (1812–1816): logic takes the place of the old metaphysics"
+  },
+  {
+   "at": "5.3",
+   "type": "eq",
+   "kicker": "The beginning of the <i>Logic</i>",
+   "terms": [
+    {
+     "gr": "pure being",
+     "me": "without any determination"
+    },
+    {
+     "gr": "pure nothing",
+     "me": "the same… and not the same"
+    }
+   ],
+   "result": {
+    "gr": "becoming",
+    "me": "their truth: that movement"
+   }
+  },
+  {
+   "at": "6.1",
+   "type": "list",
+   "kicker": "<i>Encyclopedia of the Philosophical Sciences</i> · 1817",
+   "items": [
+    "<b>logic</b> · the idea in itself",
+    "<b>philosophy of nature</b> · the idea outside itself",
+    "<b>philosophy of spirit</b> · the idea returning to itself"
+   ]
+  },
+  {
+   "at": "6.2",
+   "type": "compare",
+   "a": {
+    "h": "Subjective spirit",
+    "small": "the soul and individual consciousness"
+   },
+   "b": {
+    "h": "Objective spirit",
+    "small": "right, morality, family, civil society, State"
+   }
+  },
+  {
+   "at": "6.4",
+   "type": "words",
+   "kicker": "Absolute spirit knows itself in…",
+   "items": [
+    "art",
+    "religion",
+    "philosophy"
+   ]
+  },
+  {
+   "at": "7.1",
+   "type": "quote",
+   "src": "Hegel · <i>Philosophy of Right</i> · 1820",
+   "text": "What is rational is real and what is real is rational.",
+   "tag": "real: actual, effective, not everything that exists"
+  },
+  {
+   "at": "7.2",
+   "type": "duo",
+   "a": "feuerbach",
+   "b": "marx",
+   "small": "a conservative right and a critical left:",
+   "big": "divided disciples"
+  },
+  {
+   "at": "7.3",
+   "type": "big",
+   "kicker": "Philosophy always arrives too late",
+   "h": "The owl of Minerva takes flight as dusk falls"
+  },
+  {
+   "at": "7.4",
+   "type": "pills",
+   "kicker": "Philosophy in full consciousness of itself?",
+   "pills": [
+    "so Hegel believed",
+    "the 19th century will dispute it"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "checks",
+   "h2": "What would a realist say? He would recognize:",
+   "items": [
+    "truth has something of totality",
+    "history matters",
+    "reality is movement and life: Aristotle’s act"
+   ]
+  },
+  {
+   "at": "8.4",
+   "type": "vs",
+   "kicker": "The disagreement begins with the <i>Logic</i>",
+   "no": {
+    "h": "Being, the emptiest",
+    "d": "identical with nothing (Hegel)"
+   },
+   "yes": {
+    "h": "Being, the fullest",
+    "d": "the act of all acts (Thomas)"
+   }
+  },
+  {
+   "at": "8.7",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Hegel",
+    "small": "the real, absorbed into reason"
+   },
+   "b": {
+    "h": "Realism",
+    "small": "the intellect conforms to the real; it does not produce it"
+   }
+  },
+  {
+   "at": "8.9",
+   "type": "term",
+   "kicker": "Contradiction does not move reality",
+   "term": "non-contradiction",
+   "def": "it holds for being before logic · Fabro: Hegel, the culmination of the modern principle of immanence"
+  },
+  {
+   "at": "9.1",
+   "type": "timeline",
+   "kicker": "So ends the seventh semester",
+   "points": [
+    {
+     "y": "Bacon",
+     "t": "the idols"
+    },
+    {
+     "y": "Locke",
+     "t": "the blank page"
+    },
+    {
+     "y": "Berkeley",
+     "t": "no matter"
+    },
+    {
+     "y": "Hume",
+     "t": "cause and self dissolved"
+    },
+    {
+     "y": "Kant",
+     "t": "the tribunal of reason"
+    },
+    {
+     "y": "Idealists",
+     "t": "the absolute"
+    }
+   ]
+  },
+  {
+   "at": "9.3",
+   "type": "chips",
+   "kicker": "In the eighth semester",
+   "items": [
+    "Nietzsche",
+    "Husserl",
+    "Heidegger",
+    "analytic philosophy",
+    "neo-scholasticism",
+    "Zubiri",
+    "Latin American thought"
+   ],
+   "small": "Now the exam awaits you. Good luck!"
+  }
+ ]
+}

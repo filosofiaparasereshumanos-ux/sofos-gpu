@@ -1,0 +1,302 @@
+{
+ "bg": [
+  {
+   "at": "1.2",
+   "img": "academia/s8-09.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "academia/sem-8.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "e-38.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.4",
+   "img": "esc-heidegger.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "e-24.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "academia/s8-09.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "e-27.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "e-28.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.6",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.7",
+   "img": "e-23.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.2",
+   "img": "e-39.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "big",
+   "kicker": "Philosophy speaks Spanish",
+   "h": "José Ortega y Gasset",
+   "small": "born in Madrid in 1883"
+  },
+  {
+   "at": "1.3",
+   "type": "chain",
+   "kicker": "A mission",
+   "nodes": [
+    {
+     "h": "Germany",
+     "small": "studies with Neo-Kantians"
+    },
+    {
+     "h": "Spain",
+     "small": "up to the level of European philosophy"
+    }
+   ],
+   "arrows": [
+    "→ comes back →"
+   ]
+  },
+  {
+   "at": "1.4",
+   "type": "chips",
+   "kicker": "Teacher of an entire generation",
+   "items": [
+    "chair of metaphysics in Madrid",
+    "<i>Revista de Occidente</i>"
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "quote",
+   "src": "Ortega · <i>Meditations on Quixote</i> · 1914",
+   "text": "I am I and my circumstance, and if I do not save it, I do not save myself."
+  },
+  {
+   "at": "2.2",
+   "type": "pills",
+   "strike": [
+    "an isolated consciousness",
+    "one more thing in the world"
+   ],
+   "h2": "the radical reality: <em>my life</em>",
+   "pills": [
+    "me doing something with things"
+   ]
+  },
+  {
+   "at": "2.4",
+   "type": "term",
+   "term": "Ratio-vitalism",
+   "def": "reason is not opposed to life: it is a function of it"
+  },
+  {
+   "at": "3.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Historical reason · <i>History as a System</i>",
+   "a": {
+    "h": "NATURE",
+    "small": "a being with a fixed essence"
+   },
+   "b": {
+    "h": "HISTORY",
+    "small": "a task, a project"
+   },
+   "small": "“the human being has no nature; what he has is history”"
+  },
+  {
+   "at": "3.4",
+   "type": "duo",
+   "a": "heidegger",
+   "b": "sartre",
+   "small": "Ortega claimed he got to some ideas first;",
+   "big": "his interpreters still debate how far"
+  },
+  {
+   "at": "4.1",
+   "type": "mega",
+   "kicker": "María Zambrano, from Málaga, Ortega’s student",
+   "word": "poetic reason",
+   "small": "welcomes what conceptual reason leaves out: the sacred, the dream, piety"
+  },
+  {
+   "at": "4.2",
+   "type": "chips",
+   "kicker": "More than forty years in exile",
+   "items": [
+    "Mexico",
+    "Cuba",
+    "Puerto Rico",
+    "Italy",
+    "France",
+    "Switzerland"
+   ],
+   "small": "Cervantes Prize, 1988 · one of the great women thinkers of the Spanish language"
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "The deepest metaphysician in Spanish",
+   "h": "Xavier Zubiri",
+   "small": "born in San Sebastián in 1898"
+  },
+  {
+   "at": "5.2",
+   "type": "list",
+   "kicker": "His training",
+   "items": [
+    "Ortega’s student",
+    "Husserl and Heidegger in Freiburg",
+    "the physics of his time",
+    "Aristotle and Thomas in their own languages"
+   ]
+  },
+  {
+   "at": "5.4",
+   "type": "chips",
+   "kicker": "His major works",
+   "items": [
+    "<i>On Essence</i> · 1962",
+    "<i>Sentient Intelligence</i> · 1980–1983"
+   ]
+  },
+  {
+   "at": "6.1",
+   "type": "thesis",
+   "left": "sensing + understanding",
+   "right": "a single act",
+   "small": "the tradition’s first error: conceiving intelligence, which separates them"
+  },
+  {
+   "at": "6.4",
+   "type": "term",
+   "term": "Sentient intelligence",
+   "def": "we sense in understanding and understand in sensing"
+  },
+  {
+   "at": "6.5",
+   "type": "pills",
+   "kicker": "Second error",
+   "h2": "placing being and judgment <em>before</em> reality",
+   "pills": [
+    "logification of intelligence",
+    "entification of reality"
+   ]
+  },
+  {
+   "at": "7.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The difference lies in formality",
+   "a": {
+    "h": "ANIMAL",
+    "small": "heat as a stimulus"
+   },
+   "b": {
+    "h": "HUMAN BEING",
+    "small": "heat that heats “de suyo,” of its own"
+   }
+  },
+  {
+   "at": "7.4",
+   "type": "thesis",
+   "left": "reality",
+   "op": "→",
+   "right": "being",
+   "small": "the formality of reality comes first; being comes afterward",
+   "tag": "reality: what presents itself as “de suyo,” as its own"
+  },
+  {
+   "at": "8.1",
+   "type": "checks",
+   "h2": "A realist? He would thank Ortega for…",
+   "items": [
+    "rejecting idealism",
+    "the self, always before things"
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "duo",
+   "a": "aristoteles",
+   "b": "tomas",
+   "small": "Zubiri, a first-rate interlocutor:",
+   "big": "no intellectual knowledge without the senses"
+  },
+  {
+   "at": "8.4",
+   "type": "big",
+   "kicker": "But there are disagreements",
+   "h": "History is possible because of a rational, free nature"
+  },
+  {
+   "at": "8.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "ZUBIRI",
+    "small": "reality before being"
+   },
+   "b": {
+    "h": "THOMAS",
+    "small": "being, the most intimate act of the real"
+   },
+   "small": "several Thomists have disputed that thesis"
+  },
+  {
+   "at": "8.7",
+   "type": "term",
+   "kicker": "Zubiri and the opening to God",
+   "term": "Religation",
+   "def": "we are bound to the power of the real, which makes us be: close to the creature’s dependence on the Creator"
+  },
+  {
+   "at": "9.2",
+   "type": "words",
+   "kicker": "Zubiri ties the whole semester together",
+   "items": [
+    "comes out of phenomenology",
+    "responds to Heidegger",
+    "engages with scholasticism"
+   ],
+   "small": "an honest warning: a difficult vocabulary"
+  },
+  {
+   "at": "9.4",
+   "type": "big",
+   "kicker": "Next week, the last one",
+   "h": "We cross the ocean: Latin America"
+  }
+ ]
+}

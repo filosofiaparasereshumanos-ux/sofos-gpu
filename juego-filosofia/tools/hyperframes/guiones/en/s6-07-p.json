@@ -1,0 +1,827 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-5.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "e-35.jpg",
+   "move": "r"
+  },
+  {
+   "at": "1.5",
+   "img": "esc-spinoza.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "e-26.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.6",
+   "img": "e-18.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-b-etica.jpg",
+   "move": "out"
+  },
+  {
+   "at": "3.6",
+   "img": "esc-euclides.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "e-29.jpg",
+   "move": "up"
+  },
+  {
+   "at": "5.1",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "5.8",
+   "img": "esc-descartes.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "academia/s6-07.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "e-38.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.1",
+   "img": "e-27.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.1",
+   "img": "e-37.jpg",
+   "move": "out"
+  },
+  {
+   "at": "10.1",
+   "img": "e-28.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.1",
+   "img": "esc-spinoza.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.1",
+   "img": "e-22.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.6",
+   "img": "esc-hegel.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.7",
+   "img": "esc-einstein.jpg",
+   "move": "up"
+  },
+  {
+   "at": "13.1",
+   "img": "e-39.jpg",
+   "move": "out"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "14.6",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.3",
+   "img": "e-3.jpg",
+   "move": "r"
+  },
+  {
+   "at": "16.1",
+   "img": "e-23.jpg",
+   "move": "up"
+  },
+  {
+   "at": "16.5",
+   "img": "academia/sem-6.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "chain",
+   "kicker": "Amsterdam, 17th century · the freest and richest city",
+   "nodes": [
+    {
+     "h": "Peninsula",
+     "small": "families forced to be baptized"
+    },
+    {
+     "h": "Holland",
+     "small": "they return to their grandparents’ religion"
+    }
+   ],
+   "arrows": [
+    "they emigrate"
+   ],
+   "small": "Jews of Portuguese and Spanish origin"
+  },
+  {
+   "at": "1.3",
+   "type": "list",
+   "kicker": "Baruch, in Latin Benedictus",
+   "h2": "A double education",
+   "items": [
+    "Hebrew and biblical commentary",
+    "the family business",
+    "Latin with Van den Enden",
+    "reading Descartes"
+   ]
+  },
+  {
+   "at": "1.5",
+   "type": "big",
+   "kicker": "July 27, 1656",
+   "h": "Expelled from the synagogue<br>with a solemn curse",
+   "small": "he joined no church: he lived among the Collegiants"
+  },
+  {
+   "at": "2.1",
+   "type": "pills",
+   "kicker": "<i>Treatise on the Emendation of the Intellect</i>",
+   "strike": [
+    "wealth",
+    "honors",
+    "pleasure"
+   ],
+   "h2": "What ordinary life offers is vain"
+  },
+  {
+   "at": "2.3",
+   "type": "big",
+   "kicker": "Before a system, a salvation",
+   "h": "A true good,<br>capable of being shared",
+   "small": "a continuous and supreme joy forever, sought through reason"
+  },
+  {
+   "at": "2.6",
+   "type": "chips",
+   "kicker": "Grinding lenses",
+   "items": [
+    "Rijnsburg",
+    "Voorburg",
+    "The Hague"
+   ],
+   "hl": [
+    2
+   ],
+   "small": "for microscopes and telescopes"
+  },
+  {
+   "at": "2.7",
+   "type": "vs",
+   "kicker": "1673 · a chair at Heidelberg",
+   "no": {
+    "h": "The offer",
+    "d": "freedom to philosophize, without disturbing religion"
+   },
+   "yes": {
+    "h": "The refusal",
+    "d": "he did not know within what limits to keep that freedom"
+   }
+  },
+  {
+   "at": "3.1",
+   "type": "timeline",
+   "kicker": "The <i>Ethics</i>",
+   "points": [
+    {
+     "y": "1661",
+     "t": "begun"
+    },
+    {
+     "y": "1675",
+     "t": "finished"
+    },
+    {
+     "y": "1677",
+     "t": "Posthumous Works"
+    }
+   ],
+   "small": "no name on the title page, only his initials"
+  },
+  {
+   "at": "3.2",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Why the geometric order? It is not an ornament",
+   "a": {
+    "h": "The circle",
+    "small": "from its definition, its properties"
+   },
+   "b": {
+    "h": "God",
+    "small": "from his nature, everything that exists"
+   },
+   "small": "the method expresses the thesis"
+  },
+  {
+   "at": "3.6",
+   "type": "sage",
+   "id": "euclides",
+   "h2": "Read the <i>Ethics</i> as a geometer reads Euclid",
+   "tag": "once the definitions are granted, the rest follows"
+  },
+  {
+   "at": "4.1",
+   "type": "term",
+   "kicker": "Definition 1",
+   "term": "cause of itself",
+   "def": "that whose essence involves existence, or whose nature cannot be conceived except as existing"
+  },
+  {
+   "at": "4.3",
+   "type": "eq",
+   "kicker": "Definition 3 · substance",
+   "terms": [
+    {
+     "gr": "in se esse",
+     "me": "being in itself: order of being"
+    },
+    {
+     "gr": "per se concipi",
+     "me": "conceived through itself: order of knowing"
+    }
+   ],
+   "result": {
+    "gr": "substance",
+    "me": "treated as equivalent"
+   }
+  },
+  {
+   "at": "4.5",
+   "type": "words",
+   "kicker": "Definition 6 · God",
+   "big": "absolutely infinite",
+   "items": [
+    "a substance",
+    "infinite attributes",
+    "each one: an eternal and infinite essence"
+   ]
+  },
+  {
+   "at": "4.6",
+   "type": "vs",
+   "soft": true,
+   "kicker": "The decisive detail",
+   "no": {
+    "h": "Infinite in its kind",
+    "d": "extension is infinite, but it is not thought"
+   },
+   "yes": {
+    "h": "Absolutely infinite",
+    "d": "includes everything that expresses essence, with no negation"
+   }
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "Proposition 5",
+   "h": "No two substances<br>of the same attribute",
+   "small": "nothing would distinguish them"
+  },
+  {
+   "at": "5.3",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Prop. 6",
+     "small": "not produced by another"
+    },
+    {
+     "h": "Prop. 7",
+     "small": "existence belongs to it"
+    }
+   ],
+   "arrows": [
+    "therefore"
+   ],
+   "small": "if another produced it, it would be conceived through its cause, not through itself"
+  },
+  {
+   "at": "5.5",
+   "type": "thesis",
+   "left": "God",
+   "op": "=",
+   "right": "necessarily exists",
+   "small": "deny it, and his essence would not involve existence: absurd",
+   "tag": "proposition 11"
+  },
+  {
+   "at": "5.6",
+   "type": "quote",
+   "src": "<i>Ethics</i> I · proposition 14",
+   "text": "Apart from God no substance can be or be conceived."
+  },
+  {
+   "at": "5.8",
+   "type": "compare",
+   "kicker": "Where it comes from · the <i>Principles</i>",
+   "a": {
+    "h": "Descartes",
+    "small": "in the strict sense, only God needs no other thing"
+   },
+   "b": {
+    "h": "Spinoza",
+    "small": "takes him at his word"
+   },
+   "arrow": "from dualism, a monism"
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "If everything is in God, how does God act?",
+   "h": "Infinite things<br>in infinite ways",
+   "small": "proposition 16: from the necessity of the divine nature"
+  },
+  {
+   "at": "6.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Scholium to 17 · intellect and will in God",
+   "a": {
+    "h": "the Dog",
+    "small": "the constellation in the sky"
+   },
+   "b": {
+    "h": "the dog",
+    "small": "the animal that barks"
+   },
+   "small": "they would resemble ours no more than this"
+  },
+  {
+   "at": "6.5",
+   "type": "checks",
+   "no": true,
+   "h2": "A God who…",
+   "items": [
+    "deliberates",
+    "chooses among possibilities",
+    "could have done otherwise",
+    "leaves anything contingent (props. 29 and 33)"
+   ]
+  },
+  {
+   "at": "6.7",
+   "type": "words",
+   "kicker": "Scholium to 29 · scholastic terms",
+   "items": [
+    "natura naturans: God, free cause",
+    "natura naturata: what follows from him"
+   ]
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "Appendix to the first part",
+   "h": "He leaves geometry behind<br>and speaks as a moralist"
+  },
+  {
+   "at": "7.2",
+   "type": "list",
+   "kicker": "The prejudice on which all depend",
+   "items": [
+    "natural things act for an end",
+    "God directed everything to man",
+    "and man, so that he would worship him"
+   ]
+  },
+  {
+   "at": "7.3",
+   "type": "chain",
+   "kicker": "Where does it come from?",
+   "nodes": [
+    {
+     "h": "ignorant",
+     "small": "of causes"
+    },
+    {
+     "h": "appetite for the useful",
+     "small": "of which they are conscious"
+    },
+    {
+     "h": "nature upside down",
+     "small": "the cause made into an effect"
+    }
+   ]
+  },
+  {
+   "at": "7.6",
+   "type": "quote",
+   "src": "Spinoza · the stone that falls from the roof",
+   "text": "The will of God, the sanctuary of ignorance.",
+   "tag": "why was he passing just then? why was the wind blowing?"
+  },
+  {
+   "at": "8.1",
+   "type": "thesis",
+   "left": "mind",
+   "op": "=",
+   "right": "idea of the body",
+   "small": "its object is the body, and nothing else",
+   "tag": "second part · proposition 13"
+  },
+  {
+   "at": "8.4",
+   "type": "quote",
+   "src": "<i>Ethics</i> II · proposition 7",
+   "text": "The order and connection of ideas is the same as the order and connection of things.",
+   "tag": "what Leibniz will call parallelism"
+  },
+  {
+   "at": "8.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "One and the same thing",
+   "a": {
+    "h": "The circle",
+    "small": "existing in nature"
+   },
+   "b": {
+    "h": "Its idea",
+    "small": "which is in God"
+   },
+   "small": "explained through different attributes"
+  },
+  {
+   "at": "8.6",
+   "type": "steps",
+   "src": "Three kinds of knowledge",
+   "items": [
+    "imagination: confused, hearsay",
+    "reason: common notions",
+    "intuitive knowledge: from the essence of God"
+   ]
+  },
+  {
+   "at": "9.1",
+   "type": "big",
+   "kicker": "Third part · war on the moralists",
+   "h": "A kingdom<br>within a kingdom?",
+   "small": "as if man followed his own laws in nature"
+  },
+  {
+   "at": "9.3",
+   "type": "pills",
+   "kicker": "Human actions and appetites",
+   "h2": "treated as if they were…",
+   "pills": [
+    "lines",
+    "planes",
+    "bodies"
+   ]
+  },
+  {
+   "at": "9.4",
+   "type": "term",
+   "kicker": "Effort or striving",
+   "term": "conatus",
+   "def": "each thing, insofar as it is in itself, strives to persevere in its being: its actual essence"
+  },
+  {
+   "at": "9.6",
+   "type": "words",
+   "kicker": "The three primary affects",
+   "items": [
+    "desire: conscious conatus",
+    "joy: to greater perfection",
+    "sadness: to lesser"
+   ]
+  },
+  {
+   "at": "10.1",
+   "type": "mega",
+   "kicker": "Fourth part · bondage",
+   "word": "Deum seu Naturam",
+   "h2": "acts with the same necessity with which it exists"
+  },
+  {
+   "at": "10.3",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Good and evil",
+    "d": "nothing positive in things: modes of thinking"
+   },
+   "yes": {
+    "h": "Virtue = power",
+    "d": "so Spinoza defines it"
+   }
+  },
+  {
+   "at": "10.5",
+   "type": "big",
+   "kicker": "Maxims of great humanity",
+   "h": "Nothing is more useful to man<br>than man"
+  },
+  {
+   "at": "10.7",
+   "type": "compare",
+   "kicker": "Proposition 67 · the free man",
+   "a": {
+    "h": "Preparation for dying",
+    "small": "Platonists and Stoics"
+   },
+   "b": {
+    "h": "Meditation on life",
+    "small": "he thinks of nothing less than of death"
+   },
+   "arrow": "answers"
+  },
+  {
+   "at": "11.1",
+   "type": "chain",
+   "kicker": "Fifth part · the way to freedom",
+   "nodes": [
+    {
+     "h": "passion",
+     "small": "an affect"
+    },
+    {
+     "h": "clear and distinct idea",
+     "small": "of it"
+    },
+    {
+     "h": "ceases to be a passion"
+    }
+   ]
+  },
+  {
+   "at": "11.3",
+   "type": "big",
+   "kicker": "From the third kind of knowledge",
+   "h": "The intellectual love of God",
+   "small": "part of the infinite love with which God loves himself"
+  },
+  {
+   "at": "11.4",
+   "type": "mega",
+   "kicker": "We feel and experience that we are eternal",
+   "word": "sub specie aeternitatis",
+   "h2": "not a personal life after death",
+   "small": "a part of the mind that knows under an aspect of eternity"
+  },
+  {
+   "at": "11.6",
+   "type": "vs",
+   "kicker": "The last proposition",
+   "no": {
+    "h": "Reward of virtue",
+    "d": "enjoyed because we restrain the passions"
+   },
+   "yes": {
+    "h": "Virtue itself",
+    "d": "we restrain them because we enjoy it"
+   }
+  },
+  {
+   "at": "12.1",
+   "type": "quote",
+   "src": "Pierre Bayle · <i>Historical and Critical Dictionary</i>, 1697",
+   "text": "The most monstrous hypothesis imaginable.",
+   "tag": "the first to reduce atheism to a system"
+  },
+  {
+   "at": "12.4",
+   "type": "timeline",
+   "kicker": "A slow earthquake",
+   "points": [
+    {
+     "y": "1697",
+     "t": "Bayle"
+    },
+    {
+     "y": "1785",
+     "t": "pantheism controversy"
+    }
+   ],
+   "small": "Jacobi reveals Lessing’s Spinozism; Goethe, Herder, Schelling, Hegel"
+  },
+  {
+   "at": "12.6",
+   "type": "sage",
+   "id": "hegel",
+   "quote": "Either one is a Spinozist or one is not a philosopher at all.",
+   "tag": "and he accused him of acosmism: dissolving the world in God"
+  },
+  {
+   "at": "12.7",
+   "type": "sage",
+   "id": "einstein",
+   "h2": "He believed in Spinoza’s God",
+   "tag": "who reveals himself in the harmony of what exists"
+  },
+  {
+   "at": "13.1",
+   "type": "chips",
+   "kicker": "Three readings, each sees one part",
+   "items": [
+    "atheist",
+    "pantheist",
+    "mystic"
+   ]
+  },
+  {
+   "at": "13.3",
+   "type": "big",
+   "kicker": "Without intellect, ends or personal providence",
+   "h": "Does he keep the word God<br>and eliminate its meaning?"
+  },
+  {
+   "at": "13.4",
+   "type": "list",
+   "kicker": "A more precise reading",
+   "h2": "God is not the sum of things",
+   "items": [
+    "naturing ≠ natured",
+    "substance ≠ modes",
+    "but no real creator–creature difference"
+   ]
+  },
+  {
+   "at": "13.5",
+   "type": "term",
+   "kicker": "An intermediate label",
+   "term": "panentheism",
+   "def": "everything is in God, although God is not exhausted in things"
+  },
+  {
+   "at": "14.1",
+   "type": "big",
+   "kicker": "The assessment",
+   "h": "Truths the realist<br>recognizes as his own"
+  },
+  {
+   "at": "14.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>Summa Theologiae</i> I-II, q. 94, a. 2",
+   "a": {
+    "h": "Conatus",
+    "small": "Spinoza"
+   },
+   "b": {
+    "h": "Natural appetite",
+    "small": "Aristotle and Thomas"
+   },
+   "small": "every being tends to preserve its being: first inclination of natural law"
+  },
+  {
+   "at": "14.4",
+   "type": "checks",
+   "h2": "He is also right in…",
+   "items": [
+    "seeking a true and shareable good",
+    "repeating the question of the <i>Nicomachean Ethics</i>",
+    "criticizing a self-interested religion"
+   ]
+  },
+  {
+   "at": "14.6",
+   "type": "compare",
+   "kicker": "The flaw lies in the definitions · I, q. 3, a. 5",
+   "a": {
+    "h": "Spinoza",
+    "small": "what exists without a cause"
+   },
+   "b": {
+    "h": "Thomas",
+    "small": "that to whose essence it belongs to exist in itself and not in another"
+   },
+   "arrow": "corrects"
+  },
+  {
+   "at": "15.1",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "There can be many created substances",
+   "tag": "<i>Metaphysics</i>, book five · each with its own being, though received"
+  },
+  {
+   "at": "15.2",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "essence",
+   "op": "≠",
+   "right": "act of being",
+   "small": "in God they are the same; in creatures, being is participated"
+  },
+  {
+   "at": "15.3",
+   "type": "quote",
+   "src": "Thomas Aquinas · I, q. 3, a. 8",
+   "text": "David of Dinant “most foolishly” made God prime matter.",
+   "tag": "God does not enter into composition with things, as soul or as form"
+  },
+  {
+   "at": "15.5",
+   "type": "chain",
+   "kicker": "God is in all things · I, q. 8, a. 1",
+   "nodes": [
+    {
+     "h": "not as part",
+     "small": "of their essence"
+    },
+    {
+     "h": "as an agent",
+     "small": "present in what it does"
+    },
+    {
+     "h": "giving them being",
+     "small": "at every instant"
+    }
+   ],
+   "small": "God’s closeness and the world’s consistency"
+  },
+  {
+   "at": "16.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Absolute necessity · I, q. 19, a. 3; q. 25, a. 5",
+   "a": {
+    "h": "His goodness",
+    "small": "God wills it necessarily"
+   },
+   "b": {
+    "h": "Other things",
+    "small": "not: he could make others"
+   }
+  },
+  {
+   "at": "16.3",
+   "type": "vs",
+   "no": {
+    "h": "Geometric consequence",
+    "d": "the world, necessary"
+   },
+   "yes": {
+    "h": "A gift",
+    "d": "creation is free"
+   }
+  },
+  {
+   "at": "16.4",
+   "type": "quote",
+   "src": "Ends · Aristotle and the fifth way",
+   "text": "Nature does nothing in vain.",
+   "tag": "what lacks knowledge acts for an end, as directed by an intelligence"
+  },
+  {
+   "at": "16.6",
+   "type": "big",
+   "kicker": "Denying ends does not add rigor",
+   "h": "Why is the eye<br>for seeing?",
+   "small": "Spinoza wanted to free us from the passions and left no freedom to choose the good"
+  },
+  {
+   "at": "16.8",
+   "type": "chain",
+   "kicker": "A humbler and more complete path",
+   "nodes": [
+    {
+     "h": "causes",
+     "small": "yes"
+    },
+    {
+     "h": "ends",
+     "small": "too"
+    },
+    {
+     "h": "loving God",
+     "small": "not as Nature, but as someone"
+    }
+   ]
+  }
+ ],
+ "fin": "Now read the first and fifth parts of the Ethics, and the letter to Schuller, with your own eyes."
+}

@@ -1,0 +1,873 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s4-09.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "e-16.jpg",
+   "move": "r"
+  },
+  {
+   "at": "1.5",
+   "img": "esc-galeno.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "e-36.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.5",
+   "img": "e-29.jpg",
+   "move": "out"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-alkindi.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.2",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-alfarabi.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.4",
+   "img": "e-27.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-b-ciudadvirtuosa.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.5",
+   "img": "e-16.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-avicena.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "e-37.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "9.1",
+   "img": "academia/sem-4.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.5",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "10.1",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "11.1",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.1",
+   "img": "esc-algazali.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.5",
+   "img": "e-26.jpg",
+   "move": "up"
+  },
+  {
+   "at": "13.1",
+   "img": "e-16.jpg",
+   "move": "l"
+  },
+  {
+   "at": "13.8",
+   "img": "e-35.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.5",
+   "img": "esc-b-suma.jpg",
+   "move": "r"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-hume.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.5",
+   "img": "e-28.jpg",
+   "move": "up"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "timeline",
+   "kicker": "The setting",
+   "points": [
+    {
+     "y": "762",
+     "t": "al-Mansur"
+    },
+    {
+     "y": "Baghdad",
+     "t": "a round city"
+    }
+   ],
+   "small": "capital of an immense Abbasid empire"
+  },
+  {
+   "at": "1.3",
+   "type": "big",
+   "kicker": "Two centuries of patronage",
+   "h": "Translating Greek science<br>into Arabic",
+   "small": "al-Mamun’s House of Wisdom: what exactly it was is debated"
+  },
+  {
+   "at": "1.5",
+   "type": "chain",
+   "kicker": "Syriac-speaking translators",
+   "nodes": [
+    {
+     "h": "Hunayn ibn Ishaq",
+     "small": "and his son Ishaq"
+    },
+    {
+     "h": "Galen · Aristotle · Euclid",
+     "small": "with philological rigor"
+    }
+   ],
+   "arrows": [
+    "→ render →"
+   ]
+  },
+  {
+   "at": "1.6",
+   "type": "vs",
+   "kicker": "Two misleading works",
+   "no": {
+    "h": "<i>Theology of Aristotle</i>",
+    "d": "really a paraphrase of Plotinus"
+   },
+   "yes": {
+    "h": "<i>On the Pure Good</i>",
+    "d": "comes from Proclus"
+   },
+   "soft": true
+  },
+  {
+   "at": "2.1",
+   "type": "eq",
+   "kicker": "Two ways of thinking about faith",
+   "terms": [
+    {
+     "gr": "philosophía",
+     "me": "Greek"
+    }
+   ],
+   "result": {
+    "gr": "falsafa",
+    "me": "logic, physics and metaphysics in the Greek tradition"
+   }
+  },
+  {
+   "at": "2.3",
+   "type": "term",
+   "kicker": "On the other hand",
+   "term": "Kalam",
+   "def": "Dialectical theology, which defends religious beliefs with arguments. It had rival schools."
+  },
+  {
+   "at": "2.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The schools of kalam",
+   "a": {
+    "h": "Mutazilites",
+    "small": "divine justice, human freedom"
+   },
+   "b": {
+    "h": "Asharites",
+    "small": "omnipotence: atoms and instants created anew"
+   },
+   "note": "remember this: al-Ghazali’s critique of causality comes from here"
+  },
+  {
+   "at": "2.7",
+   "type": "big",
+   "kicker": "The falasifa",
+   "h": "Heirs of Aristotle",
+   "small": "they saw the theologians as dialecticians without demonstration: one of the richest debates of the Middle Ages"
+  },
+  {
+   "at": "3.1",
+   "type": "sage",
+   "id": "alkindi",
+   "h2": "Baghdad, 9th century: a circle of translators",
+   "tag": "optics, music, medicine, cryptography"
+  },
+  {
+   "at": "3.3",
+   "type": "steps",
+   "src": "<i>On First Philosophy</i> · to the caliph al-Mutasim",
+   "items": [
+    "philosophy: things in their reality",
+    "to the extent a human being can attain it",
+    "first philosophy: the First Truth"
+   ]
+  },
+  {
+   "at": "3.5",
+   "type": "quote",
+   "src": "Al-Kindi · first reason (paraphrase)",
+   "text": "We must be grateful to those who came before us, even if they belong to other peoples, and not be ashamed to take the truth wherever it comes from."
+  },
+  {
+   "at": "3.7",
+   "type": "chain",
+   "kicker": "Second reason · from Aristotle’s <i>Protrepticus</i>",
+   "nodes": [
+    {
+     "h": "“we should not philosophize”"
+    },
+    {
+     "h": "giving reasons"
+    },
+    {
+     "h": "is already philosophizing"
+    }
+   ]
+  },
+  {
+   "at": "4.1",
+   "type": "chain",
+   "kicker": "Against those who trade in religion",
+   "nodes": [
+    {
+     "h": "trades in it"
+    },
+    {
+     "h": "sells it"
+    },
+    {
+     "h": "no longer has it"
+    }
+   ]
+  },
+  {
+   "at": "4.2",
+   "type": "pills",
+   "kicker": "His great thesis separates him from Aristotle",
+   "strike": [
+    "eternal world",
+    "eternal time"
+   ],
+   "h2": "An infinite time already elapsed is impossible",
+   "pills": [
+    "the present could never have been reached",
+    "nor a body infinite in act"
+   ]
+  },
+  {
+   "at": "4.5",
+   "type": "mega",
+   "kicker": "A beginning, created from nothing by",
+   "word": "al-wahid al-haqq",
+   "h2": "the True One",
+   "small": "not many in any sense, beyond all predicates"
+  },
+  {
+   "at": "4.6",
+   "type": "timeline",
+   "kicker": "The argument against an infinite past",
+   "points": [
+    {
+     "y": "al-Kindi",
+     "t": "9th century"
+    },
+    {
+     "y": "theologians",
+     "t": "Bonaventure"
+    },
+    {
+     "y": "today",
+     "t": "kalam argument"
+    }
+   ],
+   "small": "and the prophets know effortlessly, by illumination, what philosophers reach through labor"
+  },
+  {
+   "at": "5.1",
+   "type": "sage",
+   "id": "alfarabi",
+   "h2": "Logic in Baghdad, with Christian masters",
+   "tag": "probably of Turkic origin"
+  },
+  {
+   "at": "5.2",
+   "type": "compare",
+   "kicker": "A famous dispute in Baghdad",
+   "a": {
+    "h": "Abu Bishr Matta",
+    "small": "Christian logician"
+   },
+   "b": {
+    "h": "al-Sirafi",
+    "small": "grammarian"
+   },
+   "sym": true,
+   "small": "al-Farabi: logic is to thought what grammar is to language, but valid for all peoples"
+  },
+  {
+   "at": "5.4",
+   "type": "steps",
+   "src": "Emanation · ten intelligences",
+   "items": [
+    "the First, which thinks itself",
+    "a first intelligence",
+    "another intelligence and a sphere",
+    "… up to the tenth"
+   ]
+  },
+  {
+   "at": "5.6",
+   "type": "mega",
+   "kicker": "The tenth intelligence",
+   "word": "al-aql al-faal",
+   "h2": "the agent intellect",
+   "small": "governs the sublunary world and illuminates our minds: knowing is sharing in that light"
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "<i>The Virtuous City</i>",
+   "h": "Like the organs<br>of a healthy body",
+   "small": "a community ordered to happiness"
+  },
+  {
+   "at": "6.2",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The perfect ruler",
+   "a": {
+    "h": "Intellect",
+    "small": "receives the truth from the agent intellect"
+   },
+   "b": {
+    "h": "Imagination",
+    "small": "translates it into symbols for most people"
+   }
+  },
+  {
+   "at": "6.3",
+   "type": "thesis",
+   "id": "averroes",
+   "left": "religion",
+   "op": "≈",
+   "right": "philosophy in symbols",
+   "small": "useful for those who cannot follow demonstrations",
+   "tag": "a delicate thesis, echoed in Averroes"
+  },
+  {
+   "at": "6.5",
+   "type": "list",
+   "kicker": "Avicenna’s autobiography",
+   "items": [
+    "reads the <i>Metaphysics</i> forty times",
+    "knows it by heart, without understanding its purpose",
+    "in the market: a treatise by al-Farabi for three dirhams",
+    "everything becomes clear"
+   ]
+  },
+  {
+   "at": "7.1",
+   "type": "timeline",
+   "kicker": "Ibn Sina, Avicenna to the Latins",
+   "points": [
+    {
+     "y": "980",
+     "t": "near Bukhara"
+    },
+    {
+     "y": "age 18",
+     "t": "all the sciences"
+    },
+    {
+     "y": "Hamadan",
+     "t": "physician and vizier"
+    },
+    {
+     "y": "1037",
+     "t": "dies"
+    }
+   ],
+   "small": "he cured the Samanid emir, who opened his library to him"
+  },
+  {
+   "at": "7.4",
+   "type": "pills",
+   "kicker": "A wandering life among Persian courts",
+   "pills": [
+    "physician",
+    "vizier",
+    "prison",
+    "flight"
+   ]
+  },
+  {
+   "at": "7.5",
+   "type": "chips",
+   "kicker": "His works",
+   "items": [
+    "<i>The Healing</i> · al-Shifa",
+    "<i>The Salvation</i>",
+    "<i>Pointers and Reminders</i>",
+    "<i>Canon of Medicine</i>"
+   ],
+   "hl": [
+    0
+   ],
+   "small": "<i>The Healing</i>: logic, physics, mathematics and metaphysics"
+  },
+  {
+   "at": "7.7",
+   "type": "chain",
+   "kicker": "His mark on Europe",
+   "nodes": [
+    {
+     "h": "<i>Canon</i>",
+     "small": "universities until the 17th century"
+    },
+    {
+     "h": "Toledo",
+     "small": "12th century: <i>Metaphysics</i> and <i>On the Soul</i>"
+    }
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "vs",
+   "kicker": "What is the subject of metaphysics?",
+   "no": {
+    "h": "God",
+    "d": "a science does not demonstrate its own subject"
+   },
+   "yes": {
+    "h": "Being as being",
+    "d": "God is what that science seeks"
+   }
+  },
+  {
+   "at": "8.4",
+   "type": "words",
+   "kicker": "First notions, impressed on the soul",
+   "items": [
+    "being",
+    "thing",
+    "necessary"
+   ],
+   "small": "not known from clearer ones, like the first principles"
+  },
+  {
+   "at": "8.6",
+   "type": "eq",
+   "kicker": "The decisive distinction",
+   "terms": [
+    {
+     "gr": "mahiyya",
+     "me": "quiddity: what it is"
+    },
+    {
+     "gr": "wujud",
+     "me": "existence: that it is"
+    }
+   ],
+   "result": {
+    "gr": "two things",
+    "me": "the triangle is a triangle; whiteness, whiteness"
+   }
+  },
+  {
+   "at": "8.9",
+   "type": "big",
+   "kicker": "An example",
+   "h": "I know what a triangle is,<br>but is there one here?"
+  },
+  {
+   "at": "9.1",
+   "type": "quote",
+   "src": "Avicenna · <i>Metaphysics</i> V",
+   "text": "Horseness is nothing other than horseness.",
+   "tag": "a sentence the Latins will repeat for centuries"
+  },
+  {
+   "at": "9.3",
+   "type": "pills",
+   "kicker": "The nature in itself: all that befalls it",
+   "strike": [
+    "one",
+    "many",
+    "in things",
+    "in the mind"
+   ],
+   "h2": "If it were one, there could not be many horses; if universal, no concrete one",
+   "pills": [
+    "only horseness"
+   ]
+  },
+  {
+   "at": "9.5",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "The key to resolving the dispute over universals",
+   "tag": "remember last week"
+  },
+  {
+   "at": "9.6",
+   "type": "chain",
+   "kicker": "Existence belongs to no created quiddity",
+   "nodes": [
+    {
+     "h": "it “befalls” it",
+     "small": "an accident in a broad sense"
+    },
+    {
+     "h": "it comes from another"
+    },
+    {
+     "h": "radical dependence"
+    }
+   ]
+  },
+  {
+   "at": "10.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The proof of God · <i>The Healing</i> and <i>Pointers</i>",
+   "a": {
+    "h": "wajib al-wujud",
+    "small": "necessary through itself"
+   },
+   "b": {
+    "h": "mumkin al-wujud",
+    "small": "possible through itself"
+   }
+  },
+  {
+   "at": "10.3",
+   "type": "big",
+   "kicker": "What can be and not be",
+   "h": "Necessary through another",
+   "small": "exists only if a cause makes it necessary"
+  },
+  {
+   "at": "10.4",
+   "type": "steps",
+   "src": "The whole series, finite or infinite",
+   "items": [
+    "is still possible",
+    "needs a cause outside it",
+    "which cannot be possible",
+    "a Necessary through itself"
+   ]
+  },
+  {
+   "at": "10.8",
+   "type": "vs",
+   "soft": true,
+   "kicker": "The novelty of the proof",
+   "no": {
+    "h": "Finite past, motion",
+    "d": "al-Kindi and Aristotle"
+   },
+   "yes": {
+    "h": "The being of things",
+    "d": "one and simple: no quiddity apart from existence"
+   }
+  },
+  {
+   "at": "11.1",
+   "type": "sage",
+   "id": "avicena",
+   "h2": "A great thinker about the soul",
+   "tag": "<i>On the Soul</i>, at the beginning and the end, and in <i>Pointers</i>"
+  },
+  {
+   "at": "11.3",
+   "type": "list",
+   "kicker": "Imagine you are created all at once",
+   "items": [
+    "as an adult",
+    "with your sight veiled",
+    "suspended in the air, limbs apart",
+    "perceiving nothing, not even your body"
+   ]
+  },
+  {
+   "at": "11.6",
+   "type": "chain",
+   "kicker": "Would you affirm that you exist? Yes",
+   "nodes": [
+    {
+     "h": "what is affirmed",
+     "small": "I exist"
+    },
+    {
+     "h": "what is not affirmed",
+     "small": "hands, brain"
+    },
+    {
+     "h": "soul ≠ body"
+    }
+   ]
+  },
+  {
+   "at": "11.8",
+   "type": "compare",
+   "sym": true,
+   "kicker": "It reached the Latins through Toledo · compared with",
+   "a": {
+    "h": "Augustine",
+    "small": "“if I am mistaken, I exist”"
+   },
+   "b": {
+    "h": "Descartes",
+    "small": "I think, therefore I am"
+   }
+  },
+  {
+   "at": "11.9",
+   "type": "vs",
+   "soft": true,
+   "kicker": "The classic objection",
+   "no": {
+    "h": "Thinking myself without a body",
+    "d": "does not imply I can exist without one"
+   },
+   "yes": {
+    "h": "A reminder",
+    "d": "to awaken the reader, more than a demonstration"
+   }
+  },
+  {
+   "at": "12.1",
+   "type": "sage",
+   "id": "algazali",
+   "h2": "Algazel: from Tus, in Persia, to the Nizamiyya in Baghdad",
+   "tag": "the most prestigious institution in the Sunni world"
+  },
+  {
+   "at": "12.3",
+   "type": "compare",
+   "kicker": "Two books on the philosophers",
+   "a": {
+    "h": "<i>The Aims</i>",
+    "small": "a faithful exposition: the Latins took him for a philosopher"
+   },
+   "b": {
+    "h": "<i>The Incoherence</i>",
+    "small": "tahafut al-falasifa"
+   },
+   "arrow": "afterward"
+  },
+  {
+   "at": "12.5",
+   "type": "timeline",
+   "kicker": "The crisis",
+   "points": [
+    {
+     "y": "1095",
+     "t": "loses his voice"
+    },
+    {
+     "y": "Sufi path",
+     "t": "leaves Baghdad"
+    },
+    {
+     "y": "1111",
+     "t": "dies"
+    }
+   ]
+  },
+  {
+   "at": "12.7",
+   "type": "steps",
+   "src": "<i>Deliverance from Error</i>",
+   "items": [
+    "the thirst for truth",
+    "doubt",
+    "the light in his breast",
+    "the Sufi experience"
+   ],
+   "small": "<i>The Revival of the Religious Sciences</i>, still a spiritual classic today"
+  },
+  {
+   "at": "13.1",
+   "type": "big",
+   "kicker": "<i>The Incoherence</i> · discussion 17",
+   "h": "Cause and effect:<br>not a necessary connection"
+  },
+  {
+   "at": "13.3",
+   "type": "words",
+   "kicker": "One does not logically imply the other",
+   "items": [
+    "drinking · quenching thirst",
+    "eating · being satisfied",
+    "fire · burning"
+   ],
+   "small": "God creates the one alongside the other, according to a custom he has decreed"
+  },
+  {
+   "at": "13.5",
+   "type": "vs",
+   "soft": true,
+   "kicker": "What observation shows",
+   "no": {
+    "h": "By the fire",
+    "d": "it does not show this"
+   },
+   "yes": {
+    "h": "With the fire",
+    "d": "only this"
+   }
+  },
+  {
+   "at": "13.6",
+   "type": "compare",
+   "kicker": "The objection and the answer",
+   "a": {
+    "h": "Anything possible?",
+    "small": "a book could turn into a boy"
+   },
+   "b": {
+    "h": "He will not do it",
+    "small": "God gave us that knowledge"
+   },
+   "arrow": "al-Ghazali"
+  },
+  {
+   "at": "13.8",
+   "type": "big",
+   "kicker": "A second approach",
+   "h": "Abraham in the fire<br>was not burned",
+   "small": "even if fire has a nature that burns, God could prevent its effect"
+  },
+  {
+   "at": "14.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "The assessment from realism",
+   "tag": "he took a great deal from Avicenna"
+  },
+  {
+   "at": "14.3",
+   "type": "checks",
+   "h2": "What Thomas takes from Avicenna",
+   "items": [
+    "what something is and the fact that it is",
+    "the nature in itself, for universals",
+    "contingency, in his third way"
+   ]
+  },
+  {
+   "at": "14.5",
+   "type": "quote",
+   "src": "Thomas · <i>Commentary on the Metaphysics</i> IV, lect. 2 (paraphrase)",
+   "text": "The being of a thing, although distinct from its essence, is not something added on in the manner of an accident, but constituted by the principles of the essence.",
+   "tag": "first correction · being, the most intimate act of all"
+  },
+  {
+   "at": "14.7",
+   "type": "vs",
+   "kicker": "Second correction",
+   "no": {
+    "h": "Necessity of nature",
+    "d": "a chain of intelligences"
+   },
+   "yes": {
+    "h": "Freely",
+    "d": "and immediately"
+   }
+  },
+  {
+   "at": "15.1",
+   "type": "duo",
+   "a": "algazali",
+   "b": "hume",
+   "small": "experience alone shows succession, not necessity",
+   "big": "al-Ghazali anticipates Hume"
+  },
+  {
+   "at": "15.3",
+   "type": "big",
+   "kicker": "<i>Summa contra Gentiles</i> III, 69",
+   "h": "“Certain theologians<br>of the law of the Moors”",
+   "small": "his answer is twofold"
+  },
+  {
+   "at": "15.5",
+   "type": "checks",
+   "no": true,
+   "h2": "If things did not act…",
+   "items": [
+    "their forms and powers would be useless",
+    "we could not know their natures",
+    "science would be impossible"
+   ]
+  },
+  {
+   "at": "15.6",
+   "type": "compare",
+   "kicker": "Above all",
+   "a": {
+    "h": "Being",
+    "small": "what God communicates"
+   },
+   "b": {
+    "h": "Being causes",
+    "small": "a dignity also communicated"
+   },
+   "arrow": "and also",
+   "small": "to take from them their action is to belittle the divine goodness"
+  },
+  {
+   "at": "15.7",
+   "type": "steps",
+   "src": "Realist synthesis",
+   "items": [
+    "fire really burns",
+    "God acts in it as first cause",
+    "a miracle surpasses the order of natures"
+   ]
+  }
+ ],
+ "fin": "Now read al-Kindi, Avicenna and al-Ghazali: the flying man and the fire that burns."
+}

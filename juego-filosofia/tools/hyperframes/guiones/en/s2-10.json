@@ -1,0 +1,338 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s2-10.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "e-1.jpg",
+   "move": "up"
+  },
+  {
+   "at": "4.1",
+   "img": "e-38.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.3",
+   "img": "esc-socrates.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-25.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.1",
+   "img": "e-27.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.3",
+   "img": "e-34.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "e-1.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.6",
+   "img": "academia/sem-2.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.2",
+   "img": "obras/escuela-atenas.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "8.3",
+   "img": "e-2.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "The practical question",
+   "h": "How should we live?",
+   "small": "ethics and politics: a single inquiry into the human good"
+  },
+  {
+   "at": "1.3",
+   "type": "vs",
+   "soft": true,
+   "kicker": "<i>Nicomachean Ethics</i> · to each subject, its precision",
+   "no": {
+    "h": "The precision of mathematics"
+   },
+   "yes": {
+    "h": "The truth in broad outline",
+    "d": "is enough in human affairs"
+   }
+  },
+  {
+   "at": "1.4",
+   "type": "pills",
+   "strike": [
+    "to know what virtue is"
+   ],
+   "h2": "we study ethics in order…",
+   "pills": [
+    "to become <b>good</b>"
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "mega",
+   "kicker": "The supreme good, wanted for its own sake",
+   "word": "εὐδαιμονία",
+   "h2": "eudaimonía · happiness",
+   "small": "or rather: a life well achieved, flourishing"
+  },
+  {
+   "at": "2.3",
+   "type": "chips",
+   "kicker": "But what is it? Some place it in…",
+   "items": [
+    "pleasure",
+    "honors",
+    "wealth"
+   ]
+  },
+  {
+   "at": "2.4",
+   "type": "chain",
+   "kicker": "ἔργον · ergon · the proper function",
+   "nodes": [
+    {
+     "h": "The flute player",
+     "small": "fulfills himself by playing the flute well"
+    },
+    {
+     "h": "The human being",
+     "small": "by exercising reason well"
+    }
+   ],
+   "arrows": [
+    "likewise"
+   ]
+  },
+  {
+   "at": "3.1",
+   "type": "quote",
+   "src": "Aristotle · the definition of happiness",
+   "text": "An activity of the soul in accordance with virtue, and if there are several virtues, in accordance with the best and most complete, in a complete life.",
+   "tag": "one swallow does not make a summer, nor does one day"
+  },
+  {
+   "at": "3.3",
+   "type": "checks",
+   "h2": "Three features of happiness",
+   "items": [
+    "it is an activity, not a mood",
+    "it is excellence · ἀρετή, areté",
+    "it spans an entire life"
+   ]
+  },
+  {
+   "at": "3.4",
+   "type": "pills",
+   "kicker": "It also requires external goods",
+   "pills": [
+    "<b>friends</b>",
+    "some good <b>fortune</b>"
+   ],
+   "h2": "it is hard to be happy in extreme misfortune"
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "Virtue is neither innate nor contrary to nature",
+   "h": "It is perfected through habit",
+   "small": "we are fitted to receive it"
+  },
+  {
+   "at": "4.2",
+   "type": "list",
+   "kicker": "We become…",
+   "items": [
+    "just, by doing just things",
+    "brave, by doing brave things",
+    "lyre players, by playing the lyre"
+   ]
+  },
+  {
+   "at": "4.3",
+   "type": "mega",
+   "kicker": "Against Socrates: knowing the good is not enough",
+   "word": "ἀκρασία",
+   "h2": "akrasía · weakness of will",
+   "small": "knowing the better and doing the worse: character must be formed"
+  },
+  {
+   "at": "5.1",
+   "type": "term",
+   "kicker": "Moral virtue · a habit concerned with choice",
+   "term": "the mean",
+   "def": "relative to us, determined by reason, as the prudent man would determine it"
+  },
+  {
+   "at": "5.2",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Cowardice"
+    },
+    {
+     "h": "Courage",
+     "small": "the mean"
+    },
+    {
+     "h": "Rashness"
+    }
+   ],
+   "arrows": [
+    "·",
+    "·"
+   ],
+   "small": "generosity, between stinginess and extravagance"
+  },
+  {
+   "at": "5.3",
+   "type": "vs",
+   "kicker": "But be careful",
+   "no": {
+    "h": "Mediocrity",
+    "d": "nor an arithmetic average"
+   },
+   "yes": {
+    "h": "A point of excellence",
+    "d": "by person and situation; murder admits no mean"
+   }
+  },
+  {
+   "at": "6.1",
+   "type": "mega",
+   "kicker": "The key",
+   "word": "φρόνησις",
+   "h2": "phrónesis · prudence",
+   "small": "deliberating well about living well as a whole<br>no moral virtue without it, nor it without moral virtue"
+  },
+  {
+   "at": "6.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Book X · the happiest life",
+   "a": {
+    "h": "Contemplative life",
+    "small": "the intellect, the most divine thing in us: like the unmoved mover"
+   },
+   "b": {
+    "h": "Practical life",
+    "small": "the virtues"
+   },
+   "small": "how do they fit together? One of the great debates of interpretation"
+  },
+  {
+   "at": "7.1",
+   "type": "eq",
+   "kicker": "<i>Politics</i> · the human being is by nature…",
+   "terms": [
+    {
+     "gr": "ζῷον",
+     "tr": "zóon",
+     "me": "animal"
+    },
+    {
+     "gr": "πολιτικόν",
+     "tr": "politikón",
+     "me": "political, of the city"
+    }
+   ]
+  },
+  {
+   "at": "7.2",
+   "type": "big",
+   "kicker": "The only animal with logos: it expresses the just and the unjust",
+   "h": "Without the city, a beast or a god"
+  },
+  {
+   "at": "7.4",
+   "type": "thesis",
+   "left": "life",
+   "op": "→",
+   "right": "the good life",
+   "small": "the city comes into being for life, but exists for the good life"
+  },
+  {
+   "at": "7.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Regimes",
+   "a": {
+    "h": "Correct",
+    "small": "seek the common good"
+   },
+   "b": {
+    "h": "Deviant",
+    "small": "seek the good of the rulers"
+   }
+  },
+  {
+   "at": "7.6",
+   "type": "checks",
+   "no": true,
+   "h2": "He defended theses we reject today",
+   "items": [
+    "natural slavery",
+    "the subordination of women"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "list",
+   "kicker": "We close the second semester",
+   "items": [
+    "the Sophists and Socrates in the agora",
+    "Plato, from the cave to the khôra",
+    "Aristotle: the forms in things",
+    "act and potency · substance",
+    "the thinking that thinks itself"
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "chips",
+   "kicker": "In semester three",
+   "items": [
+    "Stoics",
+    "Epicureans",
+    "Skeptics",
+    "Plotinus"
+   ],
+   "hl": [
+    3
+   ],
+   "small": "will fuse Plato and Aristotle into a new synthesis"
+  },
+  {
+   "at": "8.4",
+   "type": "big",
+   "kicker": "Now awaiting you",
+   "h": "the semester exam",
+   "small": "good luck"
+  }
+ ]
+}

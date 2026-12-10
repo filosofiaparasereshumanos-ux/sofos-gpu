@@ -1,0 +1,320 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-2.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "academia/s3-06.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-ciceron.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "academia/sem-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.5",
+   "img": "esc-agustin.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "e-25.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.3",
+   "img": "e-2.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.4",
+   "img": "esc-tomas.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-ciceron.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "e-1.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "e-3.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.3",
+   "img": "academia/s3-07.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "Rome conquers the Mediterranean",
+   "h": "146 BC: Corinth falls",
+   "small": "Greece comes under Roman rule"
+  },
+  {
+   "at": "1.3",
+   "type": "quote",
+   "src": "Horace",
+   "text": "Captive Greece took her savage conqueror captive.",
+   "tag": "Romans studying in Athens and Rhodes · Greek philosophers teaching in Rome"
+  },
+  {
+   "at": "1.5",
+   "type": "chain",
+   "kicker": "Middle Stoicism: less rigor, more practice",
+   "nodes": [
+    {
+     "h": "Panaetius of Rhodes",
+     "small": "friend of Scipio Aemilianus"
+    },
+    {
+     "h": "Posidonius",
+     "small": "his disciple"
+    }
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "sage",
+   "id": "ciceron",
+   "h2": "Rome’s greatest orator · consul in 63",
+   "tag": "born at Arpinum · murdered on Mark Antony’s orders in 43"
+  },
+  {
+   "at": "2.2",
+   "type": "chips",
+   "kicker": "He heard every school",
+   "items": [
+    "Phaedrus · Epicurean",
+    "Diodotus · Stoic",
+    "Philo of Larissa · Academic",
+    "Antiochus of Ascalon"
+   ],
+   "small": "he called himself an Academic: follow what is most probable in each question"
+  },
+  {
+   "at": "2.4",
+   "type": "big",
+   "kicker": "His philosophical works, in his final years",
+   "h": "Withdrawn from politics,<br>after the death of his daughter Tullia"
+  },
+  {
+   "at": "3.1",
+   "type": "eq",
+   "kicker": "He creates the Latin philosophical vocabulary",
+   "terms": [
+    {
+     "gr": "ποιότης",
+     "tr": "poiótes"
+    }
+   ],
+   "result": {
+    "gr": "qualitas",
+    "me": "quality"
+   }
+  },
+  {
+   "at": "3.3",
+   "type": "mega",
+   "word": "essentia",
+   "small": "Seneca credits it to Cicero; Quintilian, to other authors"
+  },
+  {
+   "at": "3.4",
+   "type": "chips",
+   "kicker": "Dialogues that set out rival schools",
+   "items": [
+    "<i>Tusculan Disputations</i>",
+    "<i>On the Nature of the Gods</i>",
+    "<i>Academics</i>"
+   ],
+   "small": "through them we know much of Hellenistic philosophy"
+  },
+  {
+   "at": "3.5",
+   "type": "sage",
+   "id": "agustin",
+   "h2": "his philosophical vocation was awakened by the <i>Hortensius</i>",
+   "tag": "a work of Cicero now lost"
+  },
+  {
+   "at": "4.1",
+   "type": "chain",
+   "kicker": "His most lasting contribution: natural law",
+   "nodes": [
+    {
+     "h": "the Stoics"
+    },
+    {
+     "h": "Cicero"
+    },
+    {
+     "h": "the West"
+    }
+   ],
+   "arrows": [
+    "→",
+    "hands down →"
+   ]
+  },
+  {
+   "at": "4.2",
+   "type": "quote",
+   "src": "Cicero · <i>On the Republic</i>",
+   "text": "True law is right reason in agreement with nature, spread among all, constant and eternal."
+  },
+  {
+   "at": "4.3",
+   "type": "list",
+   "kicker": "One single law, eternal and unchangeable",
+   "items": [
+    "not one in Rome and another in Athens",
+    "not one now and another later",
+    "for all peoples at all times",
+    "whoever disobeys it flees from himself"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "thesis",
+   "left": "unjust law",
+   "op": "≠",
+   "right": "law",
+   "small": "above the laws of each city, a universal norm that reason can know"
+  },
+  {
+   "at": "5.3",
+   "type": "vs",
+   "kicker": "<i>On the Laws</i>: what is justice founded on?",
+   "no": {
+    "h": "Opinion and decrees",
+    "d": "if votes were enough, theft could be voted just"
+   },
+   "yes": {
+    "h": "Nature"
+   }
+  },
+  {
+   "at": "5.4",
+   "type": "chips",
+   "kicker": "The idea will pass to",
+   "items": [
+    "Augustine",
+    "Thomas Aquinas",
+    "the School of Salamanca",
+    "modern law"
+   ]
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "44 BC · for his son Marcus",
+   "h": "<i>On Duties</i>",
+   "small": "his last philosophical work, close to Panaetius"
+  },
+  {
+   "at": "6.2",
+   "type": "words",
+   "kicker": "The four cardinal virtues",
+   "items": [
+    "wisdom",
+    "justice",
+    "fortitude",
+    "temperance"
+   ],
+   "small": "what if the honorable seems to clash with the useful?"
+  },
+  {
+   "at": "6.3",
+   "type": "compare",
+   "kicker": "The conflict is only apparent",
+   "a": {
+    "h": "THE HONORABLE"
+   },
+   "b": {
+    "h": "THE USEFUL"
+   },
+   "arrow": "not opposed",
+   "sym": true,
+   "small": "nothing dishonorable is truly useful · taking from another is more contrary to nature than death"
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "“Eclecticism”",
+   "h": "An unfair label",
+   "small": "taking from each school what is most reasonable · a term often used disparagingly"
+  },
+  {
+   "at": "7.3",
+   "type": "checks",
+   "h2": "Cicero does not mix indiscriminately",
+   "items": [
+    "examines the positions",
+    "sets them against each other",
+    "adopts the most probable"
+   ]
+  },
+  {
+   "at": "7.4",
+   "type": "pills",
+   "kicker": "Antiochus of Ascalon, on the other hand",
+   "h2": "they said the same in different words",
+   "pills": [
+    "Academics",
+    "Peripatetics",
+    "Stoics"
+   ]
+  },
+  {
+   "at": "7.5",
+   "type": "vs",
+   "kicker": "A realist’s objection",
+   "no": {
+    "h": "The merely probable",
+    "d": "is not enough"
+   },
+   "yes": {
+    "h": "A firm foundation",
+    "d": "for the natural law he defends"
+   }
+  },
+  {
+   "at": "8.1",
+   "type": "compare",
+   "kicker": "Philosophy becomes Roman: practical, legal, public",
+   "a": {
+    "h": "GREEK"
+   },
+   "b": {
+    "h": "LATIN"
+   },
+   "arrow": "his books",
+   "small": "for centuries the West read far more Latin: that is how it reached the Middle Ages"
+  },
+  {
+   "at": "8.3",
+   "type": "big",
+   "kicker": "Next week: Alexandria",
+   "h": "Reading the Bible through the eyes of Plato"
+  }
+ ]
+}

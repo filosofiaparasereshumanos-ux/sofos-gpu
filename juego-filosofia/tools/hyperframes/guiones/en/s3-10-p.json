@@ -1,0 +1,856 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s3-10.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "e-2.jpg",
+   "move": "r"
+  },
+  {
+   "at": "1.7",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.3",
+   "img": "esc-socrates.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "e-39.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.6",
+   "img": "esc-platon.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "e-3.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.5",
+   "img": "e-29.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "5.4",
+   "img": "obras/tutankamon.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.1",
+   "img": "academia/sem-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.5",
+   "img": "e-23.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "e-1.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.6",
+   "img": "esc-euclides.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.6",
+   "img": "e-34.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.3",
+   "img": "e-27.jpg",
+   "move": "up"
+  },
+  {
+   "at": "10.8",
+   "img": "e-16.jpg",
+   "move": "out"
+  },
+  {
+   "at": "11.1",
+   "img": "esc-hipatia.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.5",
+   "img": "e-24.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.4",
+   "img": "e-21.jpg",
+   "move": "up"
+  },
+  {
+   "at": "13.1",
+   "img": "e-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.6",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.9",
+   "img": "esc-hipatia.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.9",
+   "img": "esc-agustin.jpg",
+   "move": "up"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "eq",
+   "kicker": "A king’s name",
+   "terms": [
+    {
+     "gr": "Malchus",
+     "me": "“king,” in his Semitic language"
+    }
+   ],
+   "result": {
+    "gr": "Porphyry",
+    "me": "“the purple one”: given by Longinus"
+   }
+  },
+  {
+   "at": "1.3",
+   "type": "chain",
+   "kicker": "263 · six years with Plotinus in Rome",
+   "nodes": [
+    {
+     "h": "melancholy",
+     "small": "he thinks of taking his life"
+    },
+    {
+     "h": "Plotinus",
+     "small": "not reason: a sickly humor"
+    },
+    {
+     "h": "Sicily",
+     "small": "there when the master dies"
+    }
+   ]
+  },
+  {
+   "at": "1.6",
+   "type": "big",
+   "kicker": "Later in life",
+   "h": "A letter to Marcella",
+   "small": "widow of a friend and mother of seven: spiritual advice that survives"
+  },
+  {
+   "at": "1.7",
+   "type": "words",
+   "kicker": "An encyclopedic scholar",
+   "items": [
+    "grammar",
+    "music",
+    "astronomy",
+    "history",
+    "religion",
+    "logic"
+   ],
+   "small": "the first Platonist to integrate Aristotle’s logic systematically"
+  },
+  {
+   "at": "2.1",
+   "type": "big",
+   "kicker": "The <i>Isagoge</i>",
+   "h": "Some fifteen pages,<br>with more readers than almost any",
+   "small": "the five predicables, with scholastic precision"
+  },
+  {
+   "at": "2.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Genus · génos",
+    "small": "differ in species: animal, of man and horse"
+   },
+   "b": {
+    "h": "Species · eídos",
+    "small": "differ in number: man, of Socrates and Plato"
+   },
+   "small": "they answer the question “what is it?”"
+  },
+  {
+   "at": "2.6",
+   "type": "eq",
+   "kicker": "The difference, diaphorá",
+   "terms": [
+    {
+     "gr": "animal",
+     "me": "the genus"
+    },
+    {
+     "gr": "rational",
+     "me": "the difference"
+    }
+   ],
+   "result": {
+    "gr": "man",
+    "me": "the species exceeds the genus"
+   }
+  },
+  {
+   "at": "2.7",
+   "type": "term",
+   "kicker": "The property",
+   "term": "ídion",
+   "def": "of one species only, all of it and always: the capacity to laugh in man"
+  },
+  {
+   "at": "2.8",
+   "type": "vs",
+   "soft": true,
+   "kicker": "The accident, symbebekós: it comes and goes",
+   "no": {
+    "h": "Black raven",
+    "d": "an inseparable accident"
+   },
+   "yes": {
+    "h": "White raven",
+    "d": "thinkable, and still a raven"
+   }
+  },
+  {
+   "at": "3.1",
+   "type": "steps",
+   "src": "The tree, in each category",
+   "items": [
+    "highest genera",
+    "intermediate terms",
+    "lowest species"
+   ],
+   "small": "species in relation to what is above, genus in relation to what is below"
+  },
+  {
+   "at": "3.3",
+   "type": "thesis",
+   "left": "being",
+   "op": "≠",
+   "right": "genus",
+   "small": "the first genera are ten: the name “being” is not univocal",
+   "tag": "an Aristotelian thesis · Thomas will develop it into analogy"
+  },
+  {
+   "at": "3.6",
+   "type": "sage",
+   "id": "platon",
+   "h2": "Stop at the lowest species: of the infinite there is no science",
+   "tag": "advice Porphyry recalls coming down the tree"
+  },
+  {
+   "at": "3.7",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Science",
+    "small": "deals with the universal"
+   },
+   "b": {
+    "h": "The real",
+    "small": "is always individual"
+   },
+   "small": "that tension is the problem of universals"
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "Boethius, 6th c. · two commentaries on the <i>Isagoge</i>",
+   "h": "Three unresolved<br>questions",
+   "small": "in the second commentary he proposes a solution"
+  },
+  {
+   "at": "4.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The dilemma",
+   "a": {
+    "h": "Things?",
+    "small": "one and common to many at once: impossible"
+   },
+   "b": {
+    "h": "Only thought?",
+    "small": "it would be false: thinking things otherwise than they are"
+   }
+  },
+  {
+   "at": "4.5",
+   "type": "term",
+   "kicker": "The way out · in things, understood apart",
+   "term": "abstraction",
+   "def": "the geometer thinks of the line apart from the body and is not mistaken: he does not claim it exists that way"
+  },
+  {
+   "at": "4.8",
+   "type": "pills",
+   "kicker": "Boethius notes",
+   "h2": "It is Aristotle’s position, not necessarily his own",
+   "pills": [
+    "the <i>Isagoge</i> introduces the <i>Categories</i>",
+    "centuries of medieval debate"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "Religious and controversial",
+   "h": "<i>On Abstinence</i>",
+   "small": "animals have some reason · the higher gods want not blood, but a pure soul"
+  },
+  {
+   "at": "5.4",
+   "type": "quote",
+   "src": "Porphyry · <i>Letter to Anebo</i>, an Egyptian priest",
+   "text": "How can the gods, who are impassible, be moved by offerings and prayers?",
+   "tag": "doubts about divination and rites"
+  },
+  {
+   "at": "5.5",
+   "type": "chain",
+   "kicker": "<i>Against the Christians</i> · fifteen books",
+   "nodes": [
+    {
+     "h": "Daniel",
+     "small": "not from Persian times"
+    },
+    {
+     "h": "2nd c. BC",
+     "small": "persecution of Antiochus IV"
+    },
+    {
+     "h": "Jerome",
+     "small": "refutes him: that is how we know"
+    }
+   ],
+   "small": "a philologist’s learning"
+  },
+  {
+   "at": "5.7",
+   "type": "timeline",
+   "kicker": "A condemned work",
+   "points": [
+    {
+     "y": "Constantine",
+     "t": "condemns it"
+    },
+    {
+     "y": "448",
+     "t": "burned"
+    }
+   ],
+   "small": "Augustine respected him: “the most learned of the philosophers”"
+  },
+  {
+   "at": "6.1",
+   "type": "chips",
+   "kicker": "Iamblichus, disciple of Porphyry · Apamea, Syria",
+   "items": [
+    "<i>On the Pythagorean Life</i>",
+    "<i>Protrepticus</i>"
+   ],
+   "small": "remains of a great Pythagorean compendium · he took another path"
+  },
+  {
+   "at": "6.3",
+   "type": "chain",
+   "kicker": "Reply to the <i>Letter to Anebo</i>",
+   "nodes": [
+    {
+     "h": "Abamon",
+     "small": "pseudonym: an Egyptian priest"
+    },
+    {
+     "h": "Ficino",
+     "small": "gives it a title"
+    },
+    {
+     "h": "On the Mysteries",
+     "small": "<i>of the Egyptians</i>"
+    }
+   ]
+  },
+  {
+   "at": "6.4",
+   "type": "vs",
+   "kicker": "What unites theurgists with the gods?",
+   "no": {
+    "h": "Thought",
+    "d": "it cooperates, but is not enough"
+   },
+   "yes": {
+    "h": "Ineffable acts",
+    "d": "the rite and symbols only the gods understand"
+   }
+  },
+  {
+   "at": "6.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Theurgy is not magic",
+   "a": {
+    "h": "The magician",
+    "small": "claims to compel the gods"
+   },
+   "b": {
+    "h": "The theurgist",
+    "small": "disposes himself to receive what they give"
+   }
+  },
+  {
+   "at": "7.1",
+   "type": "chain",
+   "kicker": "Why that turn? Against the undescended soul",
+   "nodes": [
+    {
+     "h": "descended soul",
+     "small": "entirely into the body"
+    },
+    {
+     "h": "no contemplation",
+     "small": "of the intelligible"
+    },
+    {
+     "h": "rites",
+     "small": "a bridge built by the gods"
+    }
+   ],
+   "small": "it needs help that comes from above"
+  },
+  {
+   "at": "7.5",
+   "type": "steps",
+   "src": "Iamblichus multiplies the levels",
+   "items": [
+    "a principle still more ineffable",
+    "the One",
+    "archangels and angels",
+    "daimones and heroes"
+   ]
+  },
+  {
+   "at": "7.6",
+   "type": "list",
+   "kicker": "The reading order of Plato",
+   "h2": "twelve dialogues in two cycles",
+   "items": [
+    "begins with the <i>First Alcibiades</i>",
+    "ends with the <i>Timaeus</i> and the <i>Parmenides</i>"
+   ]
+  },
+  {
+   "at": "7.8",
+   "type": "big",
+   "kicker": "Julian the Apostate · 361–363",
+   "h": "He revered him as<br>a divine master",
+   "small": "he tried to restore paganism"
+  },
+  {
+   "at": "8.1",
+   "type": "chain",
+   "kicker": "Proclus, summit of the school of Athens",
+   "nodes": [
+    {
+     "h": "Constantinople",
+     "small": "born"
+    },
+    {
+     "h": "Lycia and Alexandria",
+     "small": "educated"
+    },
+    {
+     "h": "Athens",
+     "small": "at nineteen"
+    }
+   ],
+   "small": "welcomed by Plutarch of Athens and Syrianus · heads the school for almost fifty years"
+  },
+  {
+   "at": "8.4",
+   "type": "quote",
+   "src": "Proclus, according to his disciple Marinus",
+   "text": "The philosopher should not be the priest of a single city, but the hierophant of the whole world.",
+   "tag": "he prayed to the sun three times a day and kept the festivals of all peoples"
+  },
+  {
+   "at": "8.5",
+   "type": "chips",
+   "kicker": "An immense body of work",
+   "items": [
+    "<i>Timaeus</i>",
+    "<i>Republic</i>",
+    "<i>Parmenides</i>",
+    "<i>Alcibiades</i>",
+    "<i>Platonic Theology</i>",
+    "hymns",
+    "<i>Elements of Theology</i>"
+   ],
+   "hl": [
+    6
+   ]
+  },
+  {
+   "at": "8.6",
+   "type": "sage",
+   "id": "euclides",
+   "h2": "Proclus wants to deduce everything, proposition by proposition, as in geometry",
+   "tag": "the model for the <i>Elements of Theology</i>"
+  },
+  {
+   "at": "9.1",
+   "type": "list",
+   "kicker": "The architecture of the <i>Elements</i>",
+   "items": [
+    "1 · every multiplicity participates in unity",
+    "7 · what produces is superior to what it produces",
+    "11 · all proceeds from a single first cause",
+    "13 · the Good and the One are the same"
+   ]
+  },
+  {
+   "at": "9.6",
+   "type": "words",
+   "kicker": "The rhythm of all reality",
+   "items": [
+    "moné · remains",
+    "próodos · proceeds",
+    "epistrophé · returns"
+   ],
+   "small": "what is caused, in relation to its cause"
+  },
+  {
+   "at": "9.7",
+   "type": "compare",
+   "kicker": "Above each order of realities",
+   "a": {
+    "h": "Unparticipated",
+    "small": "given to no one in particular"
+   },
+   "b": {
+    "h": "Participated",
+    "small": "what is shared"
+   },
+   "arrow": "depend on"
+  },
+  {
+   "at": "9.8",
+   "type": "big",
+   "kicker": "A strikingly modern principle",
+   "h": "All things are in all things,<br>in each in its own mode",
+   "small": "an almost mathematical coherence"
+  },
+  {
+   "at": "10.1",
+   "type": "thesis",
+   "left": "primary cause",
+   "op": ">",
+   "right": "secondary cause",
+   "small": "what secondary causes produce, primary causes produce even more",
+   "tag": "higher causality reaches further"
+  },
+  {
+   "at": "10.3",
+   "type": "steps",
+   "src": "Think of a human being",
+   "items": [
+    "rational · nearer cause",
+    "living · higher cause",
+    "a being · the highest of all"
+   ]
+  },
+  {
+   "at": "10.6",
+   "type": "checks",
+   "h2": "The highest cause penetrates most deeply",
+   "items": [
+    "without reason, he is still alive",
+    "without life, he is still a body",
+    "without being, nothing is left"
+   ]
+  },
+  {
+   "at": "10.8",
+   "type": "timeline",
+   "kicker": "The <i>Book of Causes</i>",
+   "points": [
+    {
+     "y": "9th century",
+     "t": "Baghdad, in Arabic"
+    },
+    {
+     "y": "12th century",
+     "t": "in Latin"
+    },
+    {
+     "y": "a hundred years",
+     "t": "“by Aristotle”"
+    }
+   ],
+   "small": "the same example opens the book, in almost the same words"
+  },
+  {
+   "at": "11.1",
+   "type": "sage",
+   "id": "hipatia",
+   "h2": "She revised her father Theon’s edition of Ptolemy’s <i>Almagest</i>",
+   "tag": "“the philosopher Hypatia,” says the heading of the third book"
+  },
+  {
+   "at": "11.3",
+   "type": "chips",
+   "kicker": "The Suda attributes commentaries to her",
+   "items": [
+    "Diophantus’s <i>Arithmetic</i>",
+    "Apollonius’s <i>Conics</i>",
+    "astronomical tables"
+   ]
+  },
+  {
+   "at": "11.4",
+   "type": "pills",
+   "kicker": "Synesius of Cyrene, her student",
+   "h2": "writes her letters",
+   "pills": [
+    "a hydroscope",
+    "an astrolabe made after her teaching"
+   ]
+  },
+  {
+   "at": "11.5",
+   "type": "list",
+   "kicker": "The sources on her death",
+   "items": [
+    "Socrates Scholasticus: political envy; condemns the crime",
+    "Damascius, a century later: blames Cyril",
+    "John of Nikiu, 7th century: accuses her of witchcraft"
+   ]
+  },
+  {
+   "at": "11.9",
+   "type": "big",
+   "h": "Each source has<br>its own interest",
+   "small": "that is why history requires comparing them carefully"
+  },
+  {
+   "at": "12.1",
+   "type": "chain",
+   "kicker": "A slow end · Alexandria",
+   "nodes": [
+    {
+     "h": "Ammonius",
+     "small": "disciple of Proclus"
+    },
+    {
+     "h": "an agreement",
+     "small": "with the bishop"
+    },
+    {
+     "h": "Aristotle",
+     "small": "commented in the school"
+    }
+   ]
+  },
+  {
+   "at": "12.3",
+   "type": "big",
+   "kicker": "John Philoponus, a Christian",
+   "h": "He refutes the eternity<br>of the world",
+   "small": "with arguments that will reappear in the Middle Ages"
+  },
+  {
+   "at": "12.4",
+   "type": "timeline",
+   "kicker": "Athens · Damascius, last head",
+   "points": [
+    {
+     "y": "529",
+     "t": "edict"
+    },
+    {
+     "y": "c. 531",
+     "t": "seven, to Persia"
+    }
+   ],
+   "small": "Justinian forbids pagans to teach · to the court of Khosrow I, reputed a philosopher"
+  },
+  {
+   "at": "12.6",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Simplicius will later write his commentaries on Aristotle",
+   "no": {
+    "h": "Disappointment",
+    "d": "soon, at the Persian court"
+   },
+   "yes": {
+    "h": "Return",
+    "d": "Khosrow secures it without a change of religion"
+   }
+  },
+  {
+   "at": "13.1",
+   "type": "compare",
+   "kicker": "<i>Divine Names</i> · <i>Celestial Hierarchies</i>",
+   "a": {
+    "h": "Dionysius",
+    "small": "the Areopagite, Paul’s disciple: so he signed"
+   },
+   "b": {
+    "h": "Around 500",
+    "small": "an author who follows Proclus very closely"
+   },
+   "arrow": "Koch and Stiglmayr",
+   "small": "at the end of the 19th century, each independently"
+  },
+  {
+   "at": "13.3",
+   "type": "chain",
+   "kicker": "Other routes to the Middle Ages",
+   "nodes": [
+    {
+     "h": "Boethius",
+     "small": "Porphyry and the <i>Consolation</i>"
+    },
+    {
+     "h": "Toledo",
+     "small": "the <i>Book of Causes</i>"
+    },
+    {
+     "h": "Moerbeke, 1268",
+     "small": "the <i>Elements</i> in Latin"
+    }
+   ]
+  },
+  {
+   "at": "13.6",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "The first to see that the <i>Book of Causes</i> was an Arabic extract from Proclus",
+   "tag": "without knowing it, the Middle Ages were partly Neoplatonic"
+  },
+  {
+   "at": "14.1",
+   "type": "checks",
+   "h2": "Assessment from realism: valuable legacies",
+   "items": [
+    "Porphyry’s logical clarity, a permanent instrument",
+    "being is not a genus: it prepares analogy"
+   ]
+  },
+  {
+   "at": "14.4",
+   "type": "quote",
+   "src": "Thomas Aquinas · I, q. 8, a. 1; q. 105, a. 5",
+   "text": "God works in every cause that works, and he is the cause of being, which is “what is most intimate in each thing.”",
+   "tag": "the deep truth of Proclus’s causality"
+  },
+  {
+   "at": "14.9",
+   "type": "sage",
+   "id": "hipatia",
+   "h2": "Intellectual dignity has no sex",
+   "tag": "violence against a scholar is a crime, as the Christian historian said"
+  },
+  {
+   "at": "14.10",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Universals: moderate realism",
+   "a": {
+    "h": "In things",
+    "small": "the nature, individuated"
+   },
+   "b": {
+    "h": "In the intellect",
+    "small": "the universal, which it abstracts"
+   },
+   "small": "“to abstract is not to lie” · I, q. 85, a. 1, ad 1"
+  },
+  {
+   "at": "15.1",
+   "type": "big",
+   "kicker": "Realism corrects the core",
+   "h": "Intelligences that produce<br>what is lower?",
+   "small": "so Proclus and the <i>Book of Causes</i> claim"
+  },
+  {
+   "at": "15.3",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "to create",
+   "op": "=",
+   "right": "God alone",
+   "small": "to give being out of nothing: no creature, not even as an instrument",
+   "tag": "I, q. 45, a. 5 · secondary causes act, but presuppose being"
+  },
+  {
+   "at": "15.7",
+   "type": "checks",
+   "no": true,
+   "h2": "There is only one God: no room for…",
+   "items": [
+    "the henads",
+    "a multitude of gods",
+    "theurgy: it does not stand up to examination"
+   ]
+  },
+  {
+   "at": "15.9",
+   "type": "sage",
+   "id": "agustin",
+   "h2": "He reproached Porphyry for seeking purification in rites that could not give it",
+   "tag": "<i>City of God</i>, book X"
+  },
+  {
+   "at": "15.10",
+   "type": "vs",
+   "kicker": "Thomas · II-II, q. 81",
+   "no": {
+    "h": "A technique",
+    "d": "for moving the divine"
+   },
+   "yes": {
+    "h": "A virtue",
+    "d": "part of justice: gives God the worship due to him"
+   }
+  },
+  {
+   "at": "15.12",
+   "type": "big",
+   "kicker": "So the semester ends",
+   "h": "Next, the great synthesis<br>of faith and reason"
+  }
+ ],
+ "fin": "Now to the sources: Porphyry, Proclus and Socrates Scholasticus’s account of Hypatia."
+}

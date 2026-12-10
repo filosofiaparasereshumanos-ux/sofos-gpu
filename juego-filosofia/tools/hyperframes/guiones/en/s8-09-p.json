@@ -1,0 +1,808 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-6.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "academia/s8-09.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.6",
+   "img": "academia/sem-8.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.7",
+   "img": "esc-descartes.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "e-7.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "e-38.jpg",
+   "move": "up"
+  },
+  {
+   "at": "5.4",
+   "img": "esc-heidegger.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.2",
+   "img": "e-25.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.7",
+   "img": "e-8.jpg",
+   "move": "out"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-zambrano.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.4",
+   "img": "esc-platon.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.6",
+   "img": "e-17.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "e-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.3",
+   "img": "esc-einstein.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.1",
+   "img": "e-29.jpg",
+   "move": "up"
+  },
+  {
+   "at": "10.1",
+   "img": "e-37.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.1",
+   "img": "esc-parmenides.jpg",
+   "move": "r"
+  },
+  {
+   "at": "11.7",
+   "img": "e-26.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.2",
+   "img": "e-31.jpg",
+   "move": "l"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.8",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.6",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.1",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "15.7",
+   "img": "e-39.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "1898",
+   "h": "Spain loses Cuba,<br>Puerto Rico and the Philippines",
+   "small": "the last remnants of its empire: a generation asks what is wrong with the country"
+  },
+  {
+   "at": "1.3",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Generation of ’98",
+    "d": "Unamuno, Azorín, Baroja, Machado: the soul of Spain"
+   },
+   "yes": {
+    "h": "Generation of 1914",
+    "d": "not to lament: to rise to the level of Europe"
+   }
+  },
+  {
+   "at": "1.5",
+   "type": "timeline",
+   "kicker": "José Ortega y Gasset",
+   "points": [
+    {
+     "y": "1883",
+     "t": "Madrid"
+    },
+    {
+     "y": "Deusto",
+     "t": "the Jesuits"
+    },
+    {
+     "y": "1905–1907",
+     "t": "Germany"
+    }
+   ],
+   "small": "a family of journalists: his maternal grandfather founded <i>El Imparcial</i>"
+  },
+  {
+   "at": "1.7",
+   "type": "chips",
+   "kicker": "Marburg: Cohen and Natorp · 1910: the School of Madrid",
+   "items": [
+    "Manuel García Morente",
+    "José Gaos",
+    "Xavier Zubiri",
+    "María Zambrano",
+    "Julián Marías"
+   ],
+   "small": "around his chair of metaphysics"
+  },
+  {
+   "at": "2.1",
+   "type": "big",
+   "kicker": "1914 · his first book",
+   "h": "<i>Meditations on Quixote</i>",
+   "small": "the sentence you already know, and an image that explains it: the forest"
+  },
+  {
+   "at": "2.3",
+   "type": "big",
+   "kicker": "All reality is given from a point of view",
+   "h": "The forest is always<br>a little further on",
+   "small": "we see a few trees; the rest form a background we sense"
+  },
+  {
+   "at": "2.6",
+   "type": "eq",
+   "kicker": "To save it: find its meaning, bring it to its fullness",
+   "terms": [
+    {
+     "gr": "circum",
+     "me": "around"
+    },
+    {
+     "gr": "stantia",
+     "me": "what stands"
+    }
+   ],
+   "result": {
+    "gr": "circumstance",
+    "me": "the things, people and situations with which I make my life"
+   }
+  },
+  {
+   "at": "2.8",
+   "type": "term",
+   "kicker": "<i>The Modern Theme</i> · 1923",
+   "term": "Perspectivism",
+   "def": "each life is an irreplaceable point of view on the universe"
+  },
+  {
+   "at": "2.9",
+   "type": "vs",
+   "no": {
+    "h": "Relativism",
+    "d": "perspective would distort reality"
+   },
+   "yes": {
+    "h": "Perspectivism",
+    "d": "the very way in which reality lets itself be seen"
+   }
+  },
+  {
+   "at": "3.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>What Is Philosophy?</i> · 1929",
+   "a": {
+    "h": "Ancient realism",
+    "small": "started from things"
+   },
+   "b": {
+    "h": "Modern idealism",
+    "small": "started from the self"
+   },
+   "small": "neither saw the radical reality, in which all the others appear: <b>my life</b>"
+  },
+  {
+   "at": "3.4",
+   "type": "thesis",
+   "left": "my life",
+   "op": "=",
+   "right": "the self with things",
+   "small": "neither thing nor consciousness: a having to do something with them"
+  },
+  {
+   "at": "3.5",
+   "type": "big",
+   "kicker": "Life is a task",
+   "h": "Not given to us ready-made:<br>we have to make it",
+   "small": "choosing at every step among possibilities"
+  },
+  {
+   "at": "3.7",
+   "type": "vs",
+   "kicker": "Ratio-vitalism",
+   "no": {
+    "h": "Pure faculty",
+    "d": "separated from life, as in Descartes"
+   },
+   "yes": {
+    "h": "Function of life",
+    "d": "we think in order to know where we stand"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "<i>The Revolt of the Masses</i> · 1930",
+   "h": "The “mass man”",
+   "small": "a new human type: not a social class, but an attitude"
+  },
+  {
+   "at": "4.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Mass man",
+    "small": "demands nothing of himself and believes he has a right to everything without owing anything"
+   },
+   "b": {
+    "h": "Noble life",
+    "small": "demands of itself more than it can"
+   }
+  },
+  {
+   "at": "4.5",
+   "type": "big",
+   "kicker": "The barbarism of specialization",
+   "h": "Learned in his corner,<br>ignorant of everything else",
+   "small": "the specialist who pronounces on everything with the petulance of the ignorant"
+  },
+  {
+   "at": "4.7",
+   "type": "pills",
+   "kicker": "Translated into many languages",
+   "h2": "still read as…",
+   "pills": [
+    "a diagnosis of consumer culture",
+    "a proposal: the unity of Europe, bold in 1930"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "<i>History as a System</i> · 1935 in English, 1941",
+   "h": "The human being has no<br>nature, but history"
+  },
+  {
+   "at": "5.3",
+   "type": "vs",
+   "no": {
+    "h": "A fixed essence",
+    "d": "like the stone or the tiger"
+   },
+   "yes": {
+    "h": "Makes himself",
+    "d": "understood by telling what he has been and what he has done"
+   }
+  },
+  {
+   "at": "5.4",
+   "type": "sage",
+   "id": "heidegger",
+   "h2": "A historical reason, which understands by narrating, versus physico-mathematical reason",
+   "tag": "Ortega in dialogue with Dilthey and with <i>Being and Time</i> (1927)"
+  },
+  {
+   "at": "5.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>Ideas and Beliefs</i> · 1940",
+   "a": {
+    "h": "Ideas",
+    "small": "we have them, we think them and argue about them"
+   },
+   "b": {
+    "h": "Beliefs",
+    "small": "we are in them, as on the ground we walk on"
+   }
+  },
+  {
+   "at": "5.7",
+   "type": "big",
+   "kicker": "A historical crisis",
+   "h": "Beliefs crack<br>and there are no others",
+   "small": "and Ortega’s life, shaped by the history of Spain"
+  },
+  {
+   "at": "6.2",
+   "type": "quote",
+   "src": "Ortega, member of parliament, on the Republic of 1931",
+   "text": "This is not it, this is not it.",
+   "tag": "he was soon disillusioned"
+  },
+  {
+   "at": "6.3",
+   "type": "timeline",
+   "kicker": "Exile and return",
+   "points": [
+    {
+     "y": "1936",
+     "t": "Civil War"
+    },
+    {
+     "y": "1945",
+     "t": "returns"
+    },
+    {
+     "y": "1955",
+     "t": "dies in Madrid"
+    }
+   ],
+   "small": "Paris, Buenos Aires, Lisbon · without his chair, an Institute of Humanities with Marías"
+  },
+  {
+   "at": "6.6",
+   "type": "chips",
+   "kicker": "Systematic work, published later",
+   "items": [
+    "<i>Man and People</i>",
+    "<i>The Idea of Principle in Leibniz</i>",
+    "<i>What Is Philosophy?</i>"
+   ]
+  },
+  {
+   "at": "6.7",
+   "type": "chain",
+   "kicker": "Thinking in Spanish with rigor and with style",
+   "nodes": [
+    {
+     "h": "Ortega"
+    },
+    {
+     "h": "José Gaos",
+     "small": "exile in Mexico"
+    },
+    {
+     "h": "Leopoldo Zea"
+    }
+   ],
+   "arrows": [
+    "his inheritance",
+    "trained"
+   ]
+  },
+  {
+   "at": "7.1",
+   "type": "sage",
+   "id": "zambrano",
+   "h2": "Vélez-Málaga, 1904: student of Ortega and of Zubiri",
+   "tag": "she soon felt that her teacher’s vital reason was not enough"
+  },
+  {
+   "at": "7.3",
+   "type": "pills",
+   "kicker": "A domineering and exclusionary reason",
+   "h2": "it left out what cannot be defined",
+   "pills": [
+    "the soul",
+    "the sacred",
+    "dreams",
+    "piety",
+    "poetry"
+   ]
+  },
+  {
+   "at": "7.4",
+   "type": "big",
+   "kicker": "<i>Philosophy and Poetry</i> · 1939",
+   "h": "Since Plato, the philosopher<br>has expelled the poet",
+   "small": "and with him, a humbler and more receptive form of knowing"
+  },
+  {
+   "at": "7.5",
+   "type": "term",
+   "term": "Poetic reason",
+   "def": "does not renounce reason: it widens it to welcome what is born in the half-light"
+  },
+  {
+   "at": "7.6",
+   "type": "big",
+   "kicker": "Forty-five years of exile",
+   "h": "<i>Clearings in the Forest</i>",
+   "small": "<i>Man and the Divine</i> (1955), <i>Clearings in the Forest</i> (1977) · returns in 1984; dies in 1991"
+  },
+  {
+   "at": "8.1",
+   "type": "chain",
+   "kicker": "Xavier Zubiri · San Sebastián, 1898",
+   "nodes": [
+    {
+     "h": "Madrid",
+     "small": "the seminary"
+    },
+    {
+     "h": "Louvain",
+     "small": "Mercier’s Institute"
+    },
+    {
+     "h": "Rome",
+     "small": "doctorate in theology"
+    }
+   ],
+   "small": "and in philosophy in Madrid, with Ortega: a thesis on Husserl"
+  },
+  {
+   "at": "8.3",
+   "type": "duo",
+   "a": "heidegger",
+   "b": "einstein",
+   "small": "Freiburg, 1928–1930 · then Berlin: physics and biology",
+   "big": "Husserl, Heidegger, Einstein, Planck, Schrödinger"
+  },
+  {
+   "at": "8.4",
+   "type": "timeline",
+   "kicker": "Outside the university",
+   "points": [
+    {
+     "y": "1936",
+     "t": "Carmen Castro"
+    },
+    {
+     "y": "1942",
+     "t": "leaves his chair"
+    },
+    {
+     "y": "1945",
+     "t": "private courses"
+    }
+   ],
+   "small": "before a cultivated and faithful audience, in Madrid"
+  },
+  {
+   "at": "8.6",
+   "type": "list",
+   "kicker": "He published little and late",
+   "items": [
+    "<i>Nature, History, God</i> · 1944",
+    "<i>On Essence</i> · 1962",
+    "<i>Sentient Intelligence</i> · 1980–1983"
+   ]
+  },
+  {
+   "at": "9.1",
+   "type": "checks",
+   "no": true,
+   "h2": "<i>On Essence</i> rejects essence as…",
+   "items": [
+    "what the definition says",
+    "the correlate of a concept"
+   ]
+  },
+  {
+   "at": "9.3",
+   "type": "term",
+   "kicker": "Essence is physical, not logical",
+   "term": "“De suyo”",
+   "def": "the structural moment of a real thing: the set of notes that constitute it “of its own”"
+  },
+  {
+   "at": "9.4",
+   "type": "compare",
+   "kicker": "A new term",
+   "a": {
+    "h": "Substance",
+    "small": "a subject beneath its accidents"
+   },
+   "b": {
+    "h": "Substantivity",
+    "small": "a system of notes, each a “note of” the others: sufficient to be"
+   },
+   "arrow": "in its place"
+  },
+  {
+   "at": "9.7",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Water",
+    "small": "a unitary system of hydrogen and oxygen"
+   },
+   "b": {
+    "h": "The human being",
+    "small": "a single psycho-organic substantivity, not a soul plus a body"
+   },
+   "small": "the reader of physics and biology that Zubiri was"
+  },
+  {
+   "at": "10.1",
+   "type": "big",
+   "kicker": "<i>Sentient Intelligence</i>",
+   "h": "Prior to any judgment:<br>primordial apprehension",
+   "small": "the first act of knowing"
+  },
+  {
+   "at": "10.3",
+   "type": "steps",
+   "src": "Three moments",
+   "items": [
+    "affection: it affects me",
+    "otherness: it presents itself as other",
+    "force of imposition: it imposes itself on me"
+   ]
+  },
+  {
+   "at": "10.5",
+   "type": "vs",
+   "soft": true,
+   "kicker": "The formality of what is apprehended",
+   "no": {
+    "h": "Animal",
+    "d": "heat, a sign for a response: moving away or closer"
+   },
+   "yes": {
+    "h": "Human being",
+    "d": "heat heats of its own: it remains as real"
+   }
+  },
+  {
+   "at": "10.7",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Logos",
+    "small": "what a thing is in reality, among others"
+   },
+   "b": {
+    "h": "Reason",
+    "small": "what it is in reality as a whole, in the world: science"
+   },
+   "small": "judgment and reasoning: modulations of apprehension, not its foundation"
+  },
+  {
+   "at": "11.1",
+   "type": "sage",
+   "id": "parmenides",
+   "h2": "Since him, according to Zubiri, two connected errors",
+   "tag": "throughout Western philosophy"
+  },
+  {
+   "at": "11.2",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Logification",
+    "small": "to understand would be to judge; sensing, mere materials"
+   },
+   "b": {
+    "h": "Entification",
+    "small": "being would come first; reality, a mode of being"
+   }
+  },
+  {
+   "at": "11.4",
+   "type": "chain",
+   "kicker": "For Zubiri, the other way around",
+   "nodes": [
+    {
+     "h": "reality",
+     "small": "formality of the “of its own”"
+    },
+    {
+     "h": "being",
+     "small": "actuality of the real in the world"
+    }
+   ],
+   "arrows": [
+    "before"
+   ]
+  },
+  {
+   "at": "11.6",
+   "type": "duo",
+   "a": "heidegger",
+   "b": "tomas",
+   "small": "he parts ways with both at once:",
+   "big": "being before beings · esse, the innermost act"
+  },
+  {
+   "at": "11.7",
+   "type": "term",
+   "kicker": "An essay of 1935",
+   "term": "Religation",
+   "def": "the human being is bound back to the power of the real, which makes him be and allows him to make himself"
+  },
+  {
+   "at": "11.9",
+   "type": "big",
+   "kicker": "<i>Man and God</i> · posthumous work",
+   "h": "The absolutely<br>absolute reality",
+   "small": "God grounds the power of the real · a slow but deep reception"
+  },
+  {
+   "at": "12.2",
+   "type": "big",
+   "kicker": "Ignacio Ellacuría, Jesuit",
+   "h": "<i>Philosophy of<br>Historical Reality</i>",
+   "small": "carried Zubiri to El Salvador; murdered in 1989 at the Central American University"
+  },
+  {
+   "at": "12.4",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Thomists, divided",
+   "no": {
+    "h": "Reproach",
+    "d": "subordinated being to reality and dissolved substance"
+   },
+   "yes": {
+    "h": "Praise",
+    "d": "an original continuer of realism"
+   }
+  },
+  {
+   "at": "12.5",
+   "type": "big",
+   "kicker": "Ortega in Latin America",
+   "h": "Circumstance,<br>a tool",
+   "small": "for asking about a philosophy proper to the continent: next week"
+  },
+  {
+   "at": "13.1",
+   "type": "checks",
+   "h2": "The assessment: what Ortega got right",
+   "items": [
+    "the self always lives before things and with them",
+    "the realist never thought the world had to be proved",
+    "ideas and beliefs: an illuminating distinction"
+   ]
+  },
+  {
+   "at": "13.5",
+   "type": "sage",
+   "id": "aristoteles",
+   "quote": "Nature is a principle of motion and rest in that in which it is by itself, not by accident.",
+   "h2": "Correcting “no nature, only history”",
+   "tag": "<i>Physics</i> II 1"
+  },
+  {
+   "at": "13.7",
+   "type": "vs",
+   "no": {
+    "h": "A fixed thing",
+    "d": "like a stone"
+   },
+   "yes": {
+    "h": "A principle of action",
+    "d": "and what is proper to it: to be rational and free"
+   }
+  },
+  {
+   "at": "13.8",
+   "type": "quote",
+   "src": "Thomas · <i>Summa</i> I, q. 83, a. 1",
+   "text": "Man must have free choice by the very fact that he is rational.",
+   "tag": "history does not replace nature: it is what a free nature makes"
+  },
+  {
+   "at": "14.1",
+   "type": "big",
+   "kicker": "With Zubiri, a richer assessment",
+   "h": "He engaged directly<br>with Aristotle and Thomas"
+  },
+  {
+   "at": "14.2",
+   "type": "quote",
+   "src": "<i>Disputed Questions on Truth</i>, q. 2, a. 6, ad 3",
+   "text": "Properly speaking, it is not the sense or the intellect that knows, but the man through both.",
+   "tag": "support for sentient intelligence: the unity of the knower is a realist thesis"
+  },
+  {
+   "at": "14.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "But the powers are distinct",
+   "a": {
+    "h": "Sense"
+   },
+   "b": {
+    "h": "Intellect",
+    "small": "grasps the universal and the immaterial"
+   },
+   "small": "Aristotle: the intellect “is not mixed” with the body (<i>On the Soul</i> III 4)"
+  },
+  {
+   "at": "14.7",
+   "type": "vs",
+   "kicker": "The “of its own” resembles Thomas’s <i>res</i>",
+   "no": {
+    "h": "Actuality in the world",
+    "d": "Zubiri: being, after reality"
+   },
+   "yes": {
+    "h": "Act of being",
+    "d": "Thomas: where reality culminates and has its root"
+   }
+  },
+  {
+   "at": "15.1",
+   "type": "thesis",
+   "left": "religation",
+   "op": "≈",
+   "right": "conservation",
+   "small": "as illuminated air depends on the sun: if God withdrew his action, all would fall into nothing",
+   "tag": "<i>Summa</i> I, q. 104, a. 1"
+  },
+  {
+   "at": "15.5",
+   "type": "big",
+   "kicker": "Zubiri, in a new language",
+   "h": "The experience<br>of the power of the real",
+   "small": "it can speak to someone who does not understand scholastic vocabulary"
+  },
+  {
+   "at": "15.6",
+   "type": "sage",
+   "id": "zambrano",
+   "h2": "Reason is not only mastery, but also listening"
+  },
+  {
+   "at": "15.7",
+   "type": "big",
+   "kicker": "Ortega: thinking from one’s own circumstance",
+   "h": "…without shutting oneself up in it",
+   "small": "truth, though seen from a place, belongs to no place"
+  }
+ ],
+ "fin": "Now, read Ortega and Zubiri, and the texts they conversed with all their lives."
+}

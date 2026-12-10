@@ -1,0 +1,42 @@
+{
+  "bg": [
+    { "at": "1.2", "img": "academia/s8-05.jpg", "move": "in" },
+    { "at": "2.1", "img": "esc-heidegger.jpg", "move": "r" },
+    { "at": "3.1", "img": "e-7.jpg", "move": "up" },
+    { "at": "4.1", "img": "e-28.jpg", "move": "l" },
+    { "at": "5.1", "img": "esc-sartre.jpg", "move": "in" },
+    { "at": "6.1", "img": "e-38.jpg", "move": "out" },
+    { "at": "7.1", "img": "esc-beauvoir.jpg", "move": "r" },
+    { "at": "8.1", "img": "academia/sem-8.jpg", "move": "up" },
+    { "at": "8.7", "img": "esc-tomas.jpg", "move": "in" },
+    { "at": "9.1", "img": "e-24.jpg", "move": "l" }
+  ],
+  "beats": [
+    { "at": "1.2", "type": "timeline", "kicker": "Algo que hay que decir con honestidad", "points": [ { "y": "1933", "t": "rector · partido nazi" }, { "y": "1934", "t": "renuncia" } ], "small": "discursos de apoyo al régimen; nunca una autocrítica clara" },
+    { "at": "1.4", "type": "big", "kicker": "<i>Cuadernos negros</i> · desde 2014", "h": "Pasajes antisemitas", "small": "leerlo con seriedad exige no olvidarlo" },
+    { "at": "2.1", "type": "mega", "kicker": "Después de <i>Ser y tiempo</i>", "word": "Kehre", "h2": "el giro", "small": "ya no desde el Dasein, sino desde el ser mismo, que se da y se oculta" },
+    { "at": "2.3", "type": "quote", "src": "Heidegger · <i>Carta sobre el humanismo</i> · 1946", "text": "El lenguaje es la casa del ser, y el ser humano es su pastor." },
+    { "at": "2.4", "type": "compare", "kicker": "El pensamiento se acerca a la poesía: Hölderlin", "a": { "h": "fundamento", "small": "que dominamos" }, "b": { "h": "acontecer", "small": "que hay que escuchar" }, "small": "el ser ya no se domina: se escucha" },
+    { "at": "3.1", "type": "big", "kicker": "<i>La pregunta por la técnica</i> · 1953", "h": "No solo máquinas: una manera de desocultar el mundo" },
+    { "at": "3.2", "type": "chain", "kicker": "Todo aparece como reserva disponible", "nodes": [ { "h": "el Rin" }, { "h": "central", "small": "presión hidráulica" }, { "h": "existencias", "small": "pedir y almacenar" } ] },
+    { "at": "3.4", "type": "term", "term": "Gestell", "def": "estructura de emplazamiento: la esencia de la técnica moderna" },
+    { "at": "4.1", "type": "vs", "kicker": "El peligro", "no": { "h": "Que las máquinas fallen" }, "yes": { "h": "Que el ser humano se vuelva recurso", "d": "y olvide otras maneras de dejar ser a las cosas" } },
+    { "at": "4.2", "type": "quote", "src": "Hölderlin, citado por Heidegger", "text": "Donde está el peligro, crece también lo que salva." },
+    { "at": "4.3", "type": "pills", "strike": [ "destruir la técnica" ], "h2": "pensarla · <em>serenidad</em>", "pills": [ "usar los aparatos", "sin que nos absorban por completo" ] },
+    { "at": "5.1", "type": "sage", "id": "sartre", "h2": "<i>El ser y la nada</i> · 1943", "tag": "en París, lector de Husserl y de Heidegger" },
+    { "at": "5.2", "type": "words", "kicker": "Dos modos de ser", "items": [ "<b>en sí</b> · macizo, como una piedra", "<b>para sí</b> · falta, distancia, posibilidad" ] },
+    { "at": "5.3", "type": "thesis", "left": "existencia", "op": "→", "right": "esencia", "small": "en el ser humano, la existencia precede a la esencia", "tag": "El existencialismo es un humanismo · 1945" },
+    { "at": "6.1", "type": "compare", "kicker": "Si no hay Dios que conciba la naturaleza humana…", "a": { "h": "cortapapeles", "small": "su esencia precede a su existencia" }, "b": { "h": "ser humano", "small": "existe primero y se define por lo que hace" } },
+    { "at": "6.3", "type": "big", "h": "Condenado a ser libre." },
+    { "at": "6.4", "type": "term", "term": "Mala fe", "def": "fingir que no elegimos, escudándonos en el carácter o en las circunstancias" },
+    { "at": "7.1", "type": "sage", "id": "beauvoir", "h2": "mi libertad solo se realiza queriendo también la de los otros", "tag": "<i>Para una moral de la ambigüedad</i> · 1947" },
+    { "at": "7.3", "type": "quote", "src": "Beauvoir · <i>El segundo sexo</i> · 1949", "text": "No se nace mujer, se llega a serlo.", "tag": "la fenomenología, aplicada a la condición de las mujeres" },
+    { "at": "8.1", "type": "chain", "kicker": "¿Un realista? Hay mucho que agradecer", "nodes": [ { "h": "cada cosa" }, { "h": "una naturaleza" }, { "h": "su propio fin" } ], "small": "por eso comparte la alarma: la técnica puede volverlo todo reserva" },
+    { "at": "8.4", "type": "checks", "h2": "Sartre y Beauvoir defienden…", "items": [ "la libertad y la responsabilidad", "la mujer no es «lo otro»: igual dignidad de persona" ] },
+    { "at": "8.5", "type": "pills", "kicker": "Pero el realismo discrepa", "strike": [ "la existencia precede a la esencia" ], "h2": "¿por qué <em>todos</em> los seres humanos…", "pills": [ "piensan", "aman", "eligen" ] },
+    { "at": "8.7", "type": "sage", "id": "tomas", "h2": "esencia y acto de ser: distintos, pero ninguno precede al otro", "tag": "la libertad no crea la naturaleza: la realiza" },
+    { "at": "8.8", "type": "vs", "kicker": "La libertad", "no": { "h": "Una condena" }, "yes": { "h": "Elegir el bien", "d": "y el cuerpo sexuado, parte de la persona misma" } },
+    { "at": "9.1", "type": "term", "kicker": "Beauvoir abre el feminismo filosófico", "term": "lo otro", "def": "la mujer, definida siempre en relación con el varón, que se piensa como lo esencial" },
+    { "at": "9.3", "type": "chain", "kicker": "La línea de este semestre", "nodes": [ { "h": "Kierkegaard", "small": "la existencia" }, { "h": "Beauvoir", "small": "la libertad situada" } ], "small": "la semana próxima: la filosofía analítica" }
+  ]
+}

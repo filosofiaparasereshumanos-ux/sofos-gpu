@@ -1,0 +1,783 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s1-03.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "e-14.jpg",
+   "move": "r"
+  },
+  {
+   "at": "1.6",
+   "img": "obras/tutankamon.jpg",
+   "move": "out"
+  },
+  {
+   "at": "2.1",
+   "img": "e-25.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.8",
+   "img": "obras/nefertiti.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.1",
+   "img": "e-31.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "e-25.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-ptahhotep.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.7",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-ptahhotep.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.10",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "e-23.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "e-34.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.1",
+   "img": "obras/tutankamon.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.7",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.1",
+   "img": "e-37.jpg",
+   "move": "out"
+  },
+  {
+   "at": "11.1",
+   "img": "e-30.jpg",
+   "move": "r"
+  },
+  {
+   "at": "11.4",
+   "img": "esc-solon.jpg",
+   "move": "l"
+  },
+  {
+   "at": "11.6",
+   "img": "esc-platon.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.1",
+   "img": "e-1.jpg",
+   "move": "up"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.8",
+   "img": "e-35.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-b-suma.jpg",
+   "move": "out"
+  },
+  {
+   "at": "14.4",
+   "img": "e-38.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.8",
+   "img": "academia/sem-1.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "timeline",
+   "kicker": "Getting our bearings in time",
+   "points": [
+    {
+     "y": "2700-2150 BC",
+     "t": "Old Kingdom"
+    },
+    {
+     "y": "then",
+     "t": "crisis"
+    },
+    {
+     "y": "2050-1650 BC",
+     "t": "Middle Kingdom"
+    }
+   ],
+   "small": "the great pyramids · famine, wars and disorder · the classical age"
+  },
+  {
+   "at": "1.4",
+   "type": "big",
+   "kicker": "The Middle Kingdom, from 2050 to 1650",
+   "h": "Its classical age<br>in literature",
+   "small": "as the Egyptians themselves regarded it"
+  },
+  {
+   "at": "1.5",
+   "type": "chain",
+   "kicker": "Centuries unable to read hieroglyphs",
+   "nodes": [
+    {
+     "h": "Rosetta Stone",
+     "small": "one decree in Greek and in Egyptian"
+    },
+    {
+     "h": "Champollion",
+     "small": "1822"
+    },
+    {
+     "h": "hieroglyphs",
+     "small": "deciphered"
+    }
+   ]
+  },
+  {
+   "at": "1.6",
+   "type": "compare",
+   "kicker": "After the First Intermediate Period",
+   "a": {
+    "h": "Order broken",
+    "small": "the crisis"
+   },
+   "b": {
+    "h": "Thinking about order",
+    "small": "what it is and why sustain it"
+   },
+   "arrow": "forces",
+   "small": "many deep wisdom texts were written or copied then"
+  },
+  {
+   "at": "2.1",
+   "type": "big",
+   "kicker": "Jan Assmann · Maat",
+   "h": "“Connective justice”",
+   "small": "the web joining people, the living with the dead, and humans with the gods"
+  },
+  {
+   "at": "2.5",
+   "type": "quote",
+   "src": "<i>The Eloquent Peasant</i> · the basic law of Maat",
+   "text": "The reward of one who acts is that someone acts for him.",
+   "tag": "the good comes back to you through a network of solidarity, memory and gratitude"
+  },
+  {
+   "at": "2.7",
+   "type": "pills",
+   "kicker": "Isfet, the opposite of Maat",
+   "h2": "not only cosmic disorder",
+   "pills": [
+    "forgetfulness",
+    "greed",
+    "indifference toward others"
+   ]
+  },
+  {
+   "at": "2.8",
+   "type": "big",
+   "kicker": "The pharaoh “presents Maat” to the gods",
+   "h": "The king lives by Maat,<br>not above it",
+   "small": "the task of power: to give the world back its order"
+  },
+  {
+   "at": "3.1",
+   "type": "chain",
+   "kicker": "<i>Tale of the Eloquent Peasant</i> · Middle Kingdom",
+   "nodes": [
+    {
+     "h": "Khunanup",
+     "small": "goes down to the valley to sell"
+    },
+    {
+     "h": "Nemtynakht",
+     "small": "beats him and steals his donkeys"
+    },
+    {
+     "h": "Rensi",
+     "small": "the high steward"
+    }
+   ],
+   "arrows": [
+    "→",
+    "complains to"
+   ]
+  },
+  {
+   "at": "3.5",
+   "type": "big",
+   "kicker": "The king’s surprising order",
+   "h": "Let no one answer him,<br>so he keeps speaking",
+   "small": "and let his words be put in writing: nine speeches, each bolder than the last"
+  },
+  {
+   "at": "3.7",
+   "type": "list",
+   "kicker": "The peasant calls Rensi",
+   "items": [
+    "father of the orphan",
+    "husband of the widow",
+    "brother of the divorced woman",
+    "a balance: if it tilts, there is no more justice"
+   ]
+  },
+  {
+   "at": "3.9",
+   "type": "vs",
+   "no": {
+    "h": "Abuse",
+    "d": "Rensi hands over the thief’s goods"
+   },
+   "yes": {
+    "h": "The just word",
+    "d": "persevering, ends up winning"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "quote",
+   "src": "The peasant to Rensi",
+   "text": "Do Maat for the lord of Maat.",
+   "tag": "justice is not a favor, but a debt owed to order itself"
+  },
+  {
+   "at": "4.3",
+   "type": "thesis",
+   "left": "more weight",
+   "op": "→",
+   "right": "heavier injustice",
+   "small": "“Do not tell lies, for you are great; do not be light, for you have weight”"
+  },
+  {
+   "at": "4.5",
+   "type": "quote",
+   "src": "<i>The Eloquent Peasant</i>",
+   "text": "Maat is for eternity; it goes down into the tomb with the one who practices it… his name is not erased, because he is remembered for the good.",
+   "tag": "a sentence worth remembering"
+  },
+  {
+   "at": "4.6",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Maat unites ethics and destiny",
+   "no": {
+    "h": "The thief",
+    "d": "piles up goods that are lost"
+   },
+   "yes": {
+    "h": "The just",
+    "d": "to be remembered for the good is to go on existing"
+   }
+  },
+  {
+   "at": "5.1",
+   "type": "sage",
+   "id": "ptahhotep",
+   "h2": "Vizier of King Isesi, of the Fifth Dynasty",
+   "tag": "main manuscript: the Prisse Papyrus, from the Middle Kingdom"
+  },
+  {
+   "at": "5.3",
+   "type": "list",
+   "kicker": "Old age, described bluntly",
+   "items": [
+    "the eyes grow weak",
+    "the ears go deaf",
+    "the heart forgets yesterday",
+    "getting up and sitting down are hard",
+    "all taste is gone"
+   ]
+  },
+  {
+   "at": "5.4",
+   "type": "big",
+   "kicker": "A son, “staff of old age”",
+   "h": "No one is born wise",
+   "small": "37 maxims follow: how to argue with a superior, an equal and an inferior"
+  },
+  {
+   "at": "5.7",
+   "type": "quote",
+   "src": "Ptahhotep · maxim on Maat",
+   "text": "Great is Maat and lasting its effectiveness; fraud may gain riches, but wrongdoing has never brought its cargo safely to port."
+  },
+  {
+   "at": "5.8",
+   "type": "term",
+   "kicker": "Ptahhotep, on greed",
+   "term": "greed",
+   "def": "a painful disease without cure: it separates fathers, brothers and spouses"
+  },
+  {
+   "at": "6.1",
+   "type": "mega",
+   "kicker": "The epilogue: a praise of listening",
+   "word": "sedjem",
+   "h2": "to hear · to understand · to obey"
+  },
+  {
+   "at": "6.3",
+   "type": "quote",
+   "src": "Ptahhotep · epilogue",
+   "text": "The one who listens is loved by the god; the one the god hates does not listen.",
+   "tag": "the heart, ib, seat of the affections, of intelligence and of will"
+  },
+  {
+   "at": "6.6",
+   "type": "vs",
+   "no": {
+    "h": "Servile passivity",
+    "d": "not what listening is"
+   },
+   "yes": {
+    "h": "Letting oneself be taught",
+    "d": "aware he does not know all, he learns from others"
+   }
+  },
+  {
+   "at": "6.8",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Humility",
+    "small": "consult the ignorant as well as the wise"
+   },
+   "b": {
+    "h": "Listening",
+    "small": "no one reaches the limits of art"
+   },
+   "small": "two faces of one and the same wisdom"
+  },
+  {
+   "at": "6.10",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "Docility, a part of prudence",
+   "tag": "the capacity to be taught"
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "<i>Instruction for Merikare</i>",
+   "h": "A king who confesses<br>his fault",
+   "small": "he allowed destruction in a sacred place, and was punished"
+  },
+  {
+   "at": "7.3",
+   "type": "list",
+   "kicker": "A hymn to the creator",
+   "h2": "Human beings, the god’s well-tended cattle",
+   "items": [
+    "he made heaven and earth for their benefit",
+    "drove back the monster of the waters",
+    "gave them air to breathe",
+    "they are his images, come forth from his body"
+   ]
+  },
+  {
+   "at": "7.5",
+   "type": "chips",
+   "kicker": "He made for them",
+   "items": [
+    "plants",
+    "animals",
+    "fish"
+   ],
+   "small": "and when they weep, he hears them"
+  },
+  {
+   "at": "7.6",
+   "type": "vs",
+   "no": {
+    "h": "The ox of the wicked",
+    "d": "worship without justice is worthless"
+   },
+   "yes": {
+    "h": "The character of the just",
+    "d": "more pleasing to the god"
+   }
+  },
+  {
+   "at": "8.1",
+   "type": "big",
+   "kicker": "The Memphite Theology · Shabaka Stone",
+   "h": "An ancient text<br>eaten by worms",
+   "small": "carved around 710 BC by order of a pharaoh of Kushite origin"
+  },
+  {
+   "at": "8.3",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Old Kingdom",
+    "d": "long believed"
+   },
+   "yes": {
+    "h": "Much later",
+    "d": "the date most specialists give"
+   }
+  },
+  {
+   "at": "8.4",
+   "type": "list",
+   "kicker": "Ptah thinks in his heart, commands with his tongue",
+   "h2": "and so come into being…",
+   "items": [
+    "the gods",
+    "the life forces",
+    "foods",
+    "the arts",
+    "the movement of every limb"
+   ]
+  },
+  {
+   "at": "8.5",
+   "type": "steps",
+   "src": "How knowledge arises",
+   "items": [
+    "eyes, ears and nose report",
+    "the heart brings forth knowledge",
+    "the tongue repeats what was thought"
+   ],
+   "small": "life to the one who does what is loved · in the end, Ptah rests content"
+  },
+  {
+   "at": "9.1",
+   "type": "big",
+   "kicker": "<i>Book of the Dead</i>, chapter 125",
+   "h": "The Hall<br>of the Two Maats",
+   "small": "before Osiris and forty-two judges"
+  },
+  {
+   "at": "9.3",
+   "type": "checks",
+   "no": true,
+   "h2": "Before each judge, by name",
+   "items": [
+    "I have not stolen",
+    "I have not lied",
+    "I have not falsified the balance",
+    "I have not cut off another’s canal water"
+   ]
+  },
+  {
+   "at": "9.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The heart against the feather",
+   "a": {
+    "h": "Heavier",
+    "small": "devoured by Ammit, crocodile-headed"
+   },
+   "b": {
+    "h": "Balance",
+    "small": "maa kheru, “true of voice”"
+   }
+  },
+  {
+   "at": "9.7",
+   "type": "big",
+   "kicker": "Chapter 30 · an unsettling detail",
+   "h": "That the heart not testify<br>against its owner",
+   "small": "conscience, an inner witness… and the temptation to silence it with a formula"
+  },
+  {
+   "at": "10.1",
+   "type": "term",
+   "kicker": "<i>Dialogue of a Man with His Ba</i> · Middle Kingdom",
+   "term": "ba",
+   "def": "the aspect of the person able to move beyond death"
+  },
+  {
+   "at": "10.3",
+   "type": "quote",
+   "src": "<i>Dialogue of a Man with His Ba</i>",
+   "text": "Death stands before me like the healing of a sick man, like the scent of myrrh.",
+   "tag": "brothers are wicked; no just person is left"
+  },
+  {
+   "at": "10.4",
+   "type": "compare",
+   "a": {
+    "h": "The man",
+    "small": "wants to die"
+   },
+   "b": {
+    "h": "His ba",
+    "small": "forget, and live the happy day"
+   },
+   "arrow": "reconciled",
+   "small": "suicide, or trust in funerary rites?"
+  },
+  {
+   "at": "10.7",
+   "type": "big",
+   "kicker": "The Harpers’ Songs",
+   "h": "Make a happy day",
+   "small": "no one has come back to tell us how they are; no one takes his goods with him"
+  },
+  {
+   "at": "11.1",
+   "type": "mega",
+   "kicker": "Akhenaten · New Kingdom, around the 14th c. BC",
+   "word": "Aten",
+   "h2": "“with no other besides you”",
+   "small": "creates all lands, distinguishes languages and skin colors, gives breath to the chick in the egg"
+  },
+  {
+   "at": "11.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "First monotheism",
+    "small": "according to some"
+   },
+   "b": {
+    "h": "Solar religion",
+    "small": "imposed from above; erased when the king died"
+   },
+   "small": "the Great Hymn to the Aten, read two ways"
+  },
+  {
+   "at": "11.4",
+   "type": "big",
+   "kicker": "The Greeks admired Egypt",
+   "h": "“Egypt is<br>a gift of the Nile”",
+   "small": "Herodotus visited it"
+  },
+  {
+   "at": "11.6",
+   "type": "duo",
+   "a": "solon",
+   "b": "platon",
+   "small": "<i>Timaeus</i> · an Egyptian priest to Solon:",
+   "big": "“you Greeks are always children”"
+  },
+  {
+   "at": "11.7",
+   "type": "sage",
+   "id": "platon",
+   "h2": "In the <i>Phaedrus</i>, an Egyptian king criticizes writing",
+   "tag": "a critique that still makes us think"
+  },
+  {
+   "at": "12.1",
+   "type": "big",
+   "kicker": "Martin Bernal, 1987",
+   "h": "<i>Black Athena</i>",
+   "small": "did Greece owe Egypt and Phoenicia much more than acknowledged?"
+  },
+  {
+   "at": "12.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "An enormous controversy",
+   "a": {
+    "h": "Serious errors",
+    "small": "many faulted it"
+   },
+   "b": {
+    "h": "A real prejudice",
+    "small": "others recognized"
+   }
+  },
+  {
+   "at": "12.5",
+   "type": "chips",
+   "kicker": "The Greeks learned from Egypt",
+   "items": [
+    "geometry",
+    "medicine",
+    "the calendar"
+   ],
+   "small": "and admired it sincerely"
+  },
+  {
+   "at": "12.7",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Philosophy",
+    "d": "a theory giving reasons in public discussion: a Greek creation"
+   },
+   "yes": {
+    "h": "Instruction and hymn",
+    "d": "the Egyptian genre, of admirable moral depth"
+   }
+  },
+  {
+   "at": "12.9",
+   "type": "big",
+   "h": "Neither take what is others’,<br>nor despise the different"
+  },
+  {
+   "at": "13.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "The realist assessment",
+   "tag": "the great intuition of Maat: cosmic and moral order are not separate worlds"
+  },
+  {
+   "at": "13.3",
+   "type": "term",
+   "kicker": "Thomas Aquinas",
+   "term": "eternal law",
+   "def": "“the very reason of the government of things” in God"
+  },
+  {
+   "at": "13.5",
+   "type": "quote",
+   "src": "Thomas Aquinas · natural law",
+   "text": "The participation of the eternal law in the rational creature.",
+   "tag": "the order that moves the stars, in us as the light of reason"
+  },
+  {
+   "at": "13.7",
+   "type": "checks",
+   "no": true,
+   "h2": "Contrary to the order of the world, without knowing Thomas",
+   "items": [
+    "stealing",
+    "lying",
+    "leaving the orphan to weep"
+   ]
+  },
+  {
+   "at": "13.8",
+   "type": "sage",
+   "id": "pablo",
+   "h2": "The natural law, written on our hearts",
+   "tag": "the negative confession matches the second tablet of the Decalogue almost point by point"
+  },
+  {
+   "at": "14.1",
+   "type": "vs",
+   "kicker": "But realism also corrects",
+   "no": {
+    "h": "A goddess",
+    "d": "Maat, daughter of the sun"
+   },
+   "yes": {
+    "h": "The wisdom of God",
+    "d": "a God who is a person"
+   }
+  },
+  {
+   "at": "14.3",
+   "type": "quote",
+   "src": "Justice as a virtue",
+   "text": "The constant and perpetual will to give each one his right.",
+   "tag": "not only balance"
+  },
+  {
+   "at": "14.4",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "conscience",
+   "op": "=",
+   "right": "knowledge applied to what we have done",
+   "small": "no spell silences that judgment: it arises from reason itself",
+   "tag": "a justice obtained by formulas is no longer justice"
+  },
+  {
+   "at": "14.7",
+   "type": "compare",
+   "a": {
+    "h": "Evils avoided",
+    "small": "the negative confession"
+   },
+   "b": {
+    "h": "Good done",
+    "small": "bread to the hungry, water to the thirsty, clothing to the naked"
+   },
+   "arrow": "the good life requires",
+   "small": "the <i>Book of the Dead</i> itself seems to sense it"
+  },
+  {
+   "at": "15.1",
+   "type": "quote",
+   "src": "Thomas Aquinas · second: the creative word",
+   "text": "The knowledge of God is the cause of things.",
+   "tag": "joined to his will: he creates through intelligence and love, not necessity or combat"
+  },
+  {
+   "at": "15.4",
+   "type": "chain",
+   "kicker": "The theology of the Word",
+   "nodes": [
+    {
+     "h": "God knows himself"
+    },
+    {
+     "h": "knows all creatures"
+    },
+    {
+     "h": "his Word",
+     "small": "expresses them"
+    }
+   ],
+   "small": "a remarkable convergence with Memphis"
+  },
+  {
+   "at": "15.6",
+   "type": "vs",
+   "kicker": "Marking the differences fairly",
+   "no": {
+    "h": "The first in a series",
+    "d": "Ptah in a pantheon, the gods spring from him"
+   },
+   "yes": {
+    "h": "Being itself",
+    "d": "who creates from nothing"
+   }
+  },
+  {
+   "at": "15.8",
+   "type": "big",
+   "kicker": "<i>Instruction for Merikare</i>",
+   "h": "Images of the god,<br>and the world made for them",
+   "small": "movingly close to the truth about human dignity"
+  }
+ ],
+ "fin": "Now, read Ptahhotep and chapter 125 of the Book of the Dead."
+}

@@ -1,0 +1,275 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s8-08.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.2",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "academia/sem-8.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "e-1.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-heidegger.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-kant.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.3",
+   "img": "e-27.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-stein.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.3",
+   "img": "academia/s8-08.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "While some declared it dead…",
+   "h": "Scholasticism never abandoned metaphysics",
+   "small": "you studied it in semesters four, five, and six"
+  },
+  {
+   "at": "1.2",
+   "type": "chips",
+   "kicker": "19th century: a return to Thomas Aquinas",
+   "items": [
+    "Italy",
+    "Spain",
+    "Germany"
+   ],
+   "small": "decisive support in 1879"
+  },
+  {
+   "at": "2.1",
+   "type": "mega",
+   "kicker": "Leo XIII · 1879",
+   "word": "<i>Aeterni Patris</i>",
+   "h2": "restoring the wisdom of Saint Thomas and spreading it"
+  },
+  {
+   "at": "2.2",
+   "type": "vs",
+   "soft": true,
+   "kicker": "A nuance that is often forgotten",
+   "no": {
+    "h": "Excessive subtlety",
+    "d": "or what does not agree with established findings"
+   },
+   "yes": {
+    "h": "The wisdom of Thomas",
+    "d": "restored and spread"
+   }
+  },
+  {
+   "at": "2.3",
+   "type": "chain",
+   "kicker": "Louvain · Désiré Mercier",
+   "nodes": [
+    {
+     "h": "institute of philosophy"
+    },
+    {
+     "h": "science",
+     "small": "and experimental psychology"
+    }
+   ],
+   "arrows": [
+    "→ in dialogue with →"
+   ]
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "Jacques Maritain · converted with Raïssa",
+   "h": "The great popularizer of Thomism"
+  },
+  {
+   "at": "3.2",
+   "type": "steps",
+   "src": "<i>Distinguish to Unite, or The Degrees of Knowledge</i> · 1932",
+   "small": "levels of knowledge that do not contradict one another",
+   "items": [
+    "science",
+    "metaphysics",
+    "mysticism"
+   ]
+  },
+  {
+   "at": "3.4",
+   "type": "chips",
+   "kicker": "<i>Integral Humanism</i> · 1936",
+   "items": [
+    "Christian democracy",
+    "human rights"
+   ]
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "Étienne Gilson, historian of medieval philosophy",
+   "h": "A discovery that changed how Thomas is read"
+  },
+  {
+   "at": "4.2",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>Being and Essence</i> · 1948",
+   "a": {
+    "h": "ESSENCE",
+    "small": "being thought of in terms of what things are"
+   },
+   "b": {
+    "h": "ACT OF BEING",
+    "small": "forgotten"
+   },
+   "small": "a great part of metaphysics, including much later scholasticism"
+  },
+  {
+   "at": "4.3",
+   "type": "mega",
+   "kicker": "What is distinctive in Thomas",
+   "word": "esse",
+   "h2": "the act by which things exist"
+  },
+  {
+   "at": "5.1",
+   "type": "eq",
+   "kicker": "Cornelio Fabro · 1939 · by another route",
+   "terms": [
+    {
+     "gr": "participation",
+     "me": "Plato"
+    },
+    {
+     "gr": "act and potency",
+     "me": "Aristotle"
+    }
+   ],
+   "result": {
+    "gr": "Thomas",
+    "me": "the synthesis"
+   }
+  },
+  {
+   "at": "5.3",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "God",
+   "right": "subsistent being itself",
+   "small": "creatures participate in being",
+   "tag": "esse: the perfection of all perfections"
+  },
+  {
+   "at": "6.1",
+   "type": "list",
+   "kicker": "Did metaphysics forget being?",
+   "h2": "Gilson and Fabro: Thomas distinguished…",
+   "items": [
+    "the being",
+    "the essence",
+    "the act of being"
+   ]
+  },
+  {
+   "at": "6.3",
+   "type": "duo",
+   "a": "tomas",
+   "b": "heidegger",
+   "small": "Fabro engaged with him at length; an open debate:",
+   "big": "the same question, or two different ones?"
+  },
+  {
+   "at": "7.1",
+   "type": "chain",
+   "kicker": "Transcendental Thomism · in dialogue with Kant",
+   "nodes": [
+    {
+     "h": "Joseph Maréchal",
+     "small": "Belgian Jesuit"
+    },
+    {
+     "h": "Karl Rahner"
+    }
+   ]
+  },
+  {
+   "at": "7.2",
+   "type": "big",
+   "kicker": "Bernard Lonergan · <i>Insight</i> · 1957",
+   "h": "A disputed label",
+   "small": "which he himself qualified"
+  },
+  {
+   "at": "7.3",
+   "type": "steps",
+   "src": "appropriating our own act of knowing",
+   "items": [
+    "experiencing",
+    "understanding",
+    "judging",
+    "deciding"
+   ]
+  },
+  {
+   "at": "7.4",
+   "type": "checks",
+   "h2": "Transcendental precepts",
+   "items": [
+    "be attentive",
+    "be intelligent",
+    "be reasonable",
+    "be responsible"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "sage",
+   "id": "stein",
+   "h2": "belongs in part to this story",
+   "tag": "a diverse Thomism, full of conflict, not a monolithic bloc"
+  },
+  {
+   "at": "8.3",
+   "type": "big",
+   "kicker": "A shared conviction",
+   "h": "The question of being is not exhausted",
+   "small": "the tradition can speak with modernity"
+  }
+ ]
+}

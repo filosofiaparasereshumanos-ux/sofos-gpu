@@ -1,0 +1,811 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s4-07.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.4",
+   "img": "e-3.jpg",
+   "move": "r"
+  },
+  {
+   "at": "1.5",
+   "img": "esc-anselmo.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "e-23.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.3",
+   "img": "esc-agustin.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.1",
+   "img": "e-30.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.10",
+   "img": "esc-tomas.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "e-37.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "5.1",
+   "img": "e-26.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.6",
+   "img": "e-35.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.1",
+   "img": "academia/sem-4.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.9",
+   "img": "obras/meninas.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "7.1",
+   "img": "e-29.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-anselmo.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.4",
+   "img": "e-7.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.1",
+   "img": "e-34.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.1",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "10.5",
+   "img": "obras/gran-ola.jpg",
+   "move": "r"
+  },
+  {
+   "at": "11.1",
+   "img": "esc-anselmo.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.1",
+   "img": "e-22.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.3",
+   "img": "esc-descartes.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.5",
+   "img": "esc-kant.jpg",
+   "move": "r"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-b-suma.jpg",
+   "move": "up"
+  },
+  {
+   "at": "15.1",
+   "img": "academia/sem-4.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.5",
+   "img": "e-34.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "First, the place",
+   "h": "Bec, an abbey<br>in Normandy",
+   "small": "founded around 1034 by Herluin, a knight who became a monk"
+  },
+  {
+   "at": "1.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "There Lanfranc of Pavia teaches",
+   "a": {
+    "h": "Lanfranc",
+    "small": "master of dialectic"
+   },
+   "b": {
+    "h": "Berengar of Tours",
+    "small": "his rival"
+   },
+   "small": "the dispute over the Eucharist"
+  },
+  {
+   "at": "1.4",
+   "type": "vs",
+   "soft": true,
+   "kicker": "11th century · dialectic and the mysteries of faith",
+   "no": {
+    "h": "Some fear it",
+    "d": "the art of reasoning seems a danger"
+   },
+   "yes": {
+    "h": "Others use it",
+    "d": "without restraint"
+   }
+  },
+  {
+   "at": "1.5",
+   "type": "timeline",
+   "kicker": "Anselm",
+   "points": [
+    {
+     "y": "1033",
+     "t": "born in Aosta"
+    },
+    {
+     "y": "1059",
+     "t": "arrives at Bec"
+    },
+    {
+     "y": "1063",
+     "t": "prior"
+    },
+    {
+     "y": "1078",
+     "t": "abbot"
+    }
+   ],
+   "small": "a monastery where people think while they pray, not a university"
+  },
+  {
+   "at": "2.1",
+   "type": "list",
+   "kicker": "What his monks ask of him · <i>Monologion</i>, 1076",
+   "h2": "A meditation on God…",
+   "items": [
+    "nothing proved by the authority of Scripture",
+    "everything shown by reason",
+    "in a plain style, with simple arguments"
+   ]
+  },
+  {
+   "at": "2.3",
+   "type": "sage",
+   "id": "agustin",
+   "h2": "Nothing that does not agree with him, above all <i>On the Trinity</i>",
+   "tag": "and yet Anselm reasons <i>sola ratione</i>"
+  },
+  {
+   "at": "2.5",
+   "type": "big",
+   "kicker": "Twenty years later",
+   "h": "<i>Why God<br>Became Man</i>",
+   "small": "the necessity of the incarnation, leaving Christ aside, as if nothing were known of him"
+  },
+  {
+   "at": "2.6",
+   "type": "mega",
+   "kicker": "Necessary reasons",
+   "word": "rationes necessariae",
+   "h2": "they do not replace faith: what is believed is not arbitrary",
+   "small": "it has an inner coherence that reason can trace"
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "<i>Monologion</i> · a common experience",
+   "h": "We all seek<br>what we judge to be good",
+   "small": "and there are countless goods, some more and others less good"
+  },
+  {
+   "at": "3.3",
+   "type": "chain",
+   "kicker": "What is said to be more or less, is so through something",
+   "nodes": [
+    {
+     "h": "more or less just",
+     "small": "through justice"
+    },
+    {
+     "h": "more or less good",
+     "small": "through one single good"
+    },
+    {
+     "h": "the supreme good",
+     "small": "good through itself"
+    }
+   ]
+  },
+  {
+   "at": "3.7",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Strong and swift",
+   "no": {
+    "h": "The thief",
+    "d": "is bad"
+   },
+   "yes": {
+    "h": "The horse",
+    "d": "is good"
+   },
+   "small": "not good in themselves, but through a higher good"
+  },
+  {
+   "at": "3.10",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "degrees of perfection",
+   "op": "→",
+   "right": "fourth way",
+   "small": "the same reasoning holds for greatness and for being",
+   "tag": "the seed of Thomas’s fourth way"
+  },
+  {
+   "at": "4.1",
+   "type": "compare",
+   "kicker": "It was not enough",
+   "a": {
+    "h": "<i>Monologion</i>",
+    "small": "a chain of many arguments"
+   },
+   "b": {
+    "h": "<i>Proslogion</i>",
+    "small": "something simpler"
+   },
+   "arrow": "seeks"
+  },
+  {
+   "at": "4.3",
+   "type": "mega",
+   "kicker": "The preface to the <i>Proslogion</i>",
+   "word": "unum argumentum",
+   "h2": "needing no other to prove itself",
+   "small": "that God truly exists, that he is the supreme good, and all we believe of him"
+  },
+  {
+   "at": "4.4",
+   "type": "steps",
+   "src": "The struggle",
+   "items": [
+    "he comes to despair",
+    "he wants to push the idea away",
+    "the more he rejects it, the more it presses"
+   ]
+  },
+  {
+   "at": "4.6",
+   "type": "big",
+   "kicker": "In the very clash of his thoughts",
+   "h": "The idea offered itself",
+   "small": "Eadmer: the light came to him during the night office of matins"
+  },
+  {
+   "at": "4.8",
+   "type": "vs",
+   "kicker": "Careful with the word <i>argumentum</i>",
+   "no": {
+    "h": "A long syllogism",
+    "d": "not that, here"
+   },
+   "yes": {
+    "h": "A single reason",
+    "d": "that, rightly understood, shows what it seeks"
+   }
+  },
+  {
+   "at": "5.1",
+   "type": "quote",
+   "src": "Anselm · <i>Proslogion</i> 1 · before the argument, he prays",
+   "text": "Come now, little man, flee for a while from your occupations, hide for a moment from your tumultuous thoughts."
+  },
+  {
+   "at": "5.3",
+   "type": "list",
+   "kicker": "The prayer of chapter one",
+   "items": [
+    "enter the inner room of the mind",
+    "made to see God, we have not yet done so",
+    "the image of God, worn down by vices",
+    "darkened by the smoke of sins"
+   ]
+  },
+  {
+   "at": "5.6",
+   "type": "quote",
+   "src": "Anselm · <i>Proslogion</i> 1",
+   "text": "I do not seek to understand in order to believe, but I believe in order to understand.",
+   "tag": "Isaiah, in the version Augustine cited: “unless you believe, you will not understand”"
+  },
+  {
+   "at": "5.8",
+   "type": "vs",
+   "kicker": "Decisive for reading the <i>Proslogion</i> well",
+   "no": {
+    "h": "A cold experiment",
+    "d": ""
+   },
+   "yes": {
+    "h": "A prayer that thinks",
+    "d": "its first title: faith seeking understanding"
+   }
+  },
+  {
+   "at": "6.1",
+   "type": "mega",
+   "kicker": "<i>Proslogion</i> 2 · what we believe",
+   "word": "aliquid quo nihil maius cogitari possit",
+   "h2": "something than which nothing greater can be thought"
+  },
+  {
+   "at": "6.4",
+   "type": "vs",
+   "kicker": "Almost everyone summarizes it badly",
+   "no": {
+    "h": "The greatest being that exists",
+    "d": "like the first on a list"
+   },
+   "yes": {
+    "h": "A limit to thought",
+    "d": "you cannot think anything above it"
+   }
+  },
+  {
+   "at": "6.7",
+   "type": "quote",
+   "src": "The fool of the Psalm",
+   "text": "There is no God.",
+   "tag": "but when he hears the formula, he understands it: it is in his understanding"
+  },
+  {
+   "at": "6.9",
+   "type": "compare",
+   "kicker": "The example of the painter",
+   "a": {
+    "h": "Before painting",
+    "small": "has it in mind, does not understand that it exists"
+   },
+   "b": {
+    "h": "Once painted",
+    "small": "in mind, and understands that it exists"
+   },
+   "arrow": "paints"
+  },
+  {
+   "at": "7.1",
+   "type": "steps",
+   "src": "Reductio ad absurdum",
+   "items": [
+    "suppose: in the understanding alone",
+    "it can be thought <i>in re</i> as well",
+    "and that is greater"
+   ]
+  },
+  {
+   "at": "7.4",
+   "type": "checks",
+   "h2": "A contradiction: so it exists, beyond any doubt…",
+   "items": [
+    "in the understanding",
+    "and in reality"
+   ]
+  },
+  {
+   "at": "7.6",
+   "type": "thesis",
+   "left": "existing in re",
+   "op": ">",
+   "right": "only thought",
+   "small": "Anselm considers it evident: a real treasure is worth more than a dreamed one",
+   "tag": "the hidden premise, at the center of every discussion"
+  },
+  {
+   "at": "7.8",
+   "type": "pills",
+   "kicker": "What Anselm does not say",
+   "strike": [
+    "anything thought of as perfect exists"
+   ],
+   "h2": "It works only with a very peculiar notion",
+   "pills": [
+    "the one defined by the very limit of thinking"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "big",
+   "kicker": "<i>Proslogion</i> 3 · further",
+   "h": "It cannot even be thought<br>not to exist",
+   "small": "what cannot be thought not to exist is greater"
+  },
+  {
+   "at": "8.4",
+   "type": "chips",
+   "kicker": "20th century · a second argument?",
+   "items": [
+    "Norman Malcolm",
+    "Charles Hartshorne"
+   ],
+   "small": "stronger, based on necessary existence"
+  },
+  {
+   "at": "8.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A splendid conclusion",
+   "a": {
+    "h": "Everything else",
+    "small": "can be thought not to exist"
+   },
+   "b": {
+    "h": "Only God",
+    "small": "has being in the highest and truest way"
+   }
+  },
+  {
+   "at": "8.6",
+   "type": "vs",
+   "soft": true,
+   "kicker": "<i>Proslogion</i> 4 · how could the fool say it?",
+   "no": {
+    "h": "Thinking the word",
+    "d": "so God can be thought not to exist"
+   },
+   "yes": {
+    "h": "Understanding the thing",
+    "d": "so, no"
+   }
+  },
+  {
+   "at": "9.1",
+   "type": "words",
+   "kicker": "Everything it is better to be than not to be",
+   "items": [
+    "just",
+    "truthful",
+    "happy",
+    "omnipotent",
+    "merciful"
+   ],
+   "small": "the attributes, deduced from the formula"
+  },
+  {
+   "at": "9.3",
+   "type": "big",
+   "kicker": "<i>Proslogion</i> 15 · a surprising turn",
+   "h": "Greater than<br>can be thought",
+   "small": "otherwise something greater than him could be thought"
+  },
+  {
+   "at": "9.5",
+   "type": "vs",
+   "kicker": "Anselm meets Dionysius",
+   "no": {
+    "h": "A definition",
+    "d": "that encloses God"
+   },
+   "yes": {
+    "h": "A rule",
+    "d": "that prevents us from lowering him"
+   }
+  },
+  {
+   "at": "9.7",
+   "type": "big",
+   "kicker": "Before a light that exceeds us",
+   "h": "The full joy<br>of seeing God",
+   "small": "so the <i>Proslogion</i> ends"
+  },
+  {
+   "at": "10.1",
+   "type": "big",
+   "kicker": "The first criticism",
+   "h": "Gaunilo of Marmoutier",
+   "small": "a short text, <i>On Behalf of the Fool</i>, with several sharp objections"
+  },
+  {
+   "at": "10.3",
+   "type": "pills",
+   "kicker": "First objection",
+   "h2": "Being in the understanding does not mean much",
+   "pills": [
+    "false things",
+    "nonexistent things",
+    "understanding the words is enough"
+   ]
+  },
+  {
+   "at": "10.4",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Second objection",
+   "no": {
+    "h": "An unknown man",
+    "d": "I think him through genus and species"
+   },
+   "yes": {
+    "h": "That being",
+    "d": "I have only words: hardly anything true is thought"
+   }
+  },
+  {
+   "at": "10.5",
+   "type": "big",
+   "kicker": "Third, the most famous",
+   "h": "The lost island,<br>richer than all lands",
+   "small": "no one would accept it exists just because it is the most excellent"
+  },
+  {
+   "at": "10.6",
+   "type": "list",
+   "kicker": "Fourth, and a noble gesture",
+   "items": [
+    "better: one cannot <b>understand</b> that God does not exist",
+    "the rest of the book deserves veneration and praise"
+   ]
+  },
+  {
+   "at": "11.1",
+   "type": "sage",
+   "id": "anselmo",
+   "h2": "A <i>Reply</i> longer than the objection",
+   "tag": "Eadmer: he asked that both texts be copied along with the <i>Proslogion</i>"
+  },
+  {
+   "at": "11.2",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Whom he answers",
+   "no": {
+    "h": "The fool",
+    "d": ""
+   },
+   "yes": {
+    "h": "A Catholic",
+    "d": "speaking on his behalf: he can appeal to his faith"
+   }
+  },
+  {
+   "at": "11.3",
+   "type": "big",
+   "kicker": "Against the island",
+   "h": "If anything else fits,<br>I’ll give him the island",
+   "small": "the reasoning holds only for that than which nothing greater can be thought"
+  },
+  {
+   "at": "11.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Gaunilo’s slip",
+   "a": {
+    "h": "“Greater than all”",
+    "small": "an island can be so and still be limited"
+   },
+   "b": {
+    "h": "“Nothing greater thinkable”",
+    "small": "the true formula"
+   }
+  },
+  {
+   "at": "11.6",
+   "type": "steps",
+   "src": "How we form the notion · Paul, <i>Romans</i>",
+   "items": [
+    "lesser goods",
+    "greater goods",
+    "nothing greater can be thought"
+   ]
+  },
+  {
+   "at": "12.1",
+   "type": "chips",
+   "kicker": "13th century · a long life",
+   "items": [
+    "Bonaventure: accepts it",
+    "Thomas: rejects it",
+    "Duns Scotus: revises it"
+   ],
+   "hl": [
+    1
+   ]
+  },
+  {
+   "at": "12.3",
+   "type": "sage",
+   "id": "descartes",
+   "h2": "God’s existence and essence, like the triangle and its two right angles",
+   "tag": "fifth of the <i>Meditations</i>"
+  },
+  {
+   "at": "12.4",
+   "type": "sage",
+   "id": "leibniz",
+   "h2": "First one must prove that the notion of God is possible"
+  },
+  {
+   "at": "12.5",
+   "type": "thesis",
+   "id": "kant",
+   "left": "100 real thalers",
+   "op": "=",
+   "right": "100 possible",
+   "small": "being is not a real predicate: it adds nothing to the concept",
+   "tag": "<i>Critique of Pure Reason</i> · “ontological argument”"
+  },
+  {
+   "at": "12.6",
+   "type": "list",
+   "kicker": "20th century",
+   "items": [
+    "Karl Barth: a theological meditation",
+    "Malcolm and Hartshorne: the modal version",
+    "Plantinga: possible worlds"
+   ]
+  },
+  {
+   "at": "13.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "The realist assessment: what Anselm sees well",
+   "tag": "faith seeks understanding: theology reasons from the articles of faith"
+  },
+  {
+   "at": "13.3",
+   "type": "checks",
+   "h2": "Anselm is right",
+   "items": [
+    "God, the maximum: not surpassed or lowered",
+    "God cannot not exist; all else can"
+   ]
+  },
+  {
+   "at": "13.5",
+   "type": "chain",
+   "kicker": "Thomas’s third way",
+   "nodes": [
+    {
+     "h": "can be and not be"
+    },
+    {
+     "h": "being necessary through itself"
+    }
+   ],
+   "arrows": [
+    "→"
+   ],
+   "small": "the same conclusion as chapter three"
+  },
+  {
+   "at": "13.6",
+   "type": "thesis",
+   "left": "essence",
+   "op": "=",
+   "right": "existence",
+   "small": "“God exists” is self-evident in itself: the predicate is identical with the subject",
+   "tag": "<i>per se nota quoad se</i> · up to here, together"
+  },
+  {
+   "at": "14.1",
+   "type": "vs",
+   "soft": true,
+   "kicker": "<i>Summa Theologiae</i> I, q. 2, a. 1",
+   "no": {
+    "h": "<i>Quoad nos</i>",
+    "d": "not self-evident to us"
+   },
+   "yes": {
+    "h": "<i>Quoad se</i>",
+    "d": "self-evident in itself"
+   },
+   "small": "because we do not know the essence of God"
+  },
+  {
+   "at": "14.2",
+   "type": "quote",
+   "src": "Thomas · <i>Summa Theologiae</i> I, q. 2, a. 1, ad 2 (paraphrase)",
+   "text": "Even if someone understands by God that than which nothing greater can be thought, it does not follow that he understands that it exists in reality.",
+   "tag": "but only in the apprehension of the intellect"
+  },
+  {
+   "at": "14.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The difference from Kant",
+   "a": {
+    "h": "Kant",
+    "small": "being is not a real predicate"
+   },
+   "b": {
+    "h": "Thomas",
+    "small": "being, the act of all acts"
+   }
+  },
+  {
+   "at": "14.5",
+   "type": "chain",
+   "kicker": "What Thomas denies",
+   "nodes": [
+    {
+     "h": "concept"
+    },
+    {
+     "h": "thing"
+    }
+   ],
+   "arrows": [
+    "→ ?"
+   ],
+   "small": "for us, existence is known from experience: the road begins with the effects"
+  },
+  {
+   "at": "15.1",
+   "type": "term",
+   "kicker": "Keep this synthesis",
+   "term": "God",
+   "def": "That than which nothing greater can be thought, and even greater than can be thought: one of the most fruitful ideas in history."
+  },
+  {
+   "at": "15.3",
+   "type": "vs",
+   "kicker": "Its limit",
+   "no": {
+    "h": "A verbal trick",
+    "d": "it is a believer’s meditation on what he loves"
+   },
+   "yes": {
+    "h": "Things measure",
+    "d": "human thought is not the measure of reality"
+   }
+  },
+  {
+   "at": "15.5",
+   "type": "quote",
+   "src": "Paul · <i>Romans</i>",
+   "text": "The invisible things of God are made visible to the intellect through his works.",
+   "tag": "Anselm cites that very text against Gaunilo"
+  },
+  {
+   "at": "15.7",
+   "type": "big",
+   "kicker": "In the reading",
+   "h": "Play the fool for a moment,<br>and then answer",
+   "small": "the preface, the prayer, the central chapters and the dispute"
+  }
+ ],
+ "fin": "Now read the Proslogion and the dispute with Gaunilo: play the fool for a moment, and then answer."
+}

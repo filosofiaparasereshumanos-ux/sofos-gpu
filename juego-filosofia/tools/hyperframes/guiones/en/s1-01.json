@@ -1,0 +1,296 @@
+{
+ "bg": [
+  {
+   "at": "1.2",
+   "img": "academia/s1-01.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "e-1.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.3",
+   "img": "esc-pitagoras.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "obras/escuela-atenas.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-gilgamesh.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-0.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.4",
+   "img": "esc-tales.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "e-0.jpg",
+   "move": "out"
+  },
+  {
+   "at": "7.1",
+   "img": "academia/s1-02.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "timeline",
+   "kicker": "A journey of eight semesters",
+   "points": [
+    {
+     "y": "Sumer",
+     "t": "the first tablets"
+    },
+    {
+     "y": "Greece",
+     "t": "the logos"
+    },
+    {
+     "y": "Middle Ages",
+     "t": "faith and reason"
+    },
+    {
+     "y": "Modernity",
+     "t": "the subject"
+    },
+    {
+     "y": "Today",
+     "t": "current debates"
+    }
+   ]
+  },
+  {
+   "at": "1.3",
+   "type": "big",
+   "kicker": "The simplest and hardest question",
+   "h": "What does it mean to philosophize?"
+  },
+  {
+   "at": "2.1",
+   "type": "eq",
+   "terms": [
+    {
+     "gr": "φιλία",
+     "tr": "philía",
+     "me": "love, friendship"
+    },
+    {
+     "gr": "σοφία",
+     "tr": "sophía",
+     "me": "wisdom"
+    }
+   ],
+   "result": {
+    "gr": "φιλοσοφία",
+    "tr": "philosophía",
+    "me": "love of wisdom"
+   }
+  },
+  {
+   "at": "2.2",
+   "type": "vs",
+   "no": {
+    "h": "Possesses wisdom",
+    "d": "the one who already has it"
+   },
+   "yes": {
+    "h": "Loves it and seeks it",
+    "d": "the philosopher"
+   }
+  },
+  {
+   "at": "2.3",
+   "type": "sage",
+   "id": "pitagoras",
+   "quote": "Only the gods are wise; what is left to us human beings is the desire to know.",
+   "tag": "a philosopher, not a wise man"
+  },
+  {
+   "at": "3.1",
+   "type": "duo",
+   "a": "platon",
+   "b": "aristoteles",
+   "small": "they agree on the",
+   "big": "starting point"
+  },
+  {
+   "at": "3.2",
+   "type": "quote",
+   "src": "Plato · <i>Theaetetus</i> 155d",
+   "text": "Wonder is the experience proper to the philosopher: philosophy has no other beginning.",
+   "tag": "θαυμάζειν · thaumázein · to wonder"
+  },
+  {
+   "at": "3.3",
+   "type": "steps",
+   "src": "Aristotle · <i>Metaphysics</i> I, 2",
+   "small": "moved by wonder, human beings ask about…",
+   "items": [
+    "the strange things close at hand",
+    "the moon, the sun and the stars",
+    "the origin of the whole"
+   ]
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "h": "But wonder alone is not enough."
+  },
+  {
+   "at": "4.2",
+   "type": "list",
+   "kicker": "Myth · μῦθος",
+   "h2": "Sacred stories that explain the origin…",
+   "items": [
+    "of the world",
+    "of the gods",
+    "of human beings"
+   ]
+  },
+  {
+   "at": "4.3",
+   "type": "pills",
+   "strike": [
+    "a lie",
+    "naivety"
+   ],
+   "h2": "a profound way of <em>making sense</em>",
+   "pills": [
+    "handed down by <b>tradition</b>",
+    "accepted on <b>authority</b>"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "mega",
+   "kicker": "Logos is something else",
+   "word": "λόγος"
+  },
+  {
+   "at": "5.2",
+   "type": "words",
+   "big": "λόγος",
+   "items": [
+    "word",
+    "reason",
+    "account",
+    "proportion"
+   ]
+  },
+  {
+   "at": "5.3",
+   "type": "checks",
+   "h2": "giving reasons that <em>anyone</em> can…",
+   "items": [
+    "examine",
+    "discuss",
+    "correct"
+   ]
+  },
+  {
+   "at": "5.4",
+   "type": "thesis",
+   "id": "tales",
+   "left": "ἀρχή",
+   "right": "ὕδωρ",
+   "small": "the principle of all things is water",
+   "tag": "he appeals to no god: he puts forward a thesis that can be criticized"
+  },
+  {
+   "at": "5.5",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Thales",
+     "small": "water"
+    },
+    {
+     "h": "Anaximander",
+     "small": "ἄπειρον · the boundless"
+    }
+   ],
+   "arrows": [
+    "→ criticism →"
+   ],
+   "small": "his own disciple disputes it"
+  },
+  {
+   "at": "6.1",
+   "type": "compare",
+   "a": {
+    "h": "MYTH",
+    "small": "tradition · authority"
+   },
+   "b": {
+    "h": "LOGOS",
+    "small": "reasons · debate"
+   },
+   "small": "the passage from myth to logos"
+  },
+  {
+   "at": "6.2",
+   "type": "compare",
+   "a": {
+    "h": "MYTH",
+    "small": "tradition · authority"
+   },
+   "b": {
+    "h": "LOGOS",
+    "small": "reasons · debate"
+   },
+   "note": "⚠ not a clean break",
+   "small": "philosophers went on using mythical images;<br>myths already contained philosophical questions"
+  },
+  {
+   "at": "6.4",
+   "type": "mega",
+   "kicker": "What was new was the attitude",
+   "word": "ἀρχή",
+   "h2": "arché · the principle",
+   "small": "seeking reasons · accepting debate"
+  },
+  {
+   "at": "7.1",
+   "type": "chips",
+   "kicker": "This semester",
+   "items": [
+    "Sumer",
+    "Egypt",
+    "India",
+    "China",
+    "Persia",
+    "Greece"
+   ],
+   "hl": [
+    5
+   ],
+   "small": "the order of the world · death · the good"
+  },
+  {
+   "at": "7.3",
+   "type": "big",
+   "kicker": "The question of metaphysics",
+   "h": "What is being?"
+  },
+  {
+   "at": "7.4",
+   "type": "big",
+   "h": "Why is there something<br>rather than nothing?"
+  }
+ ]
+}

@@ -1,0 +1,317 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s7-05.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.2",
+   "img": "esc-diderot.jpg",
+   "move": "r"
+  },
+  {
+   "at": "1.4",
+   "img": "e-5.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-kant.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-leibniz.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-confucio.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "e-39.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-kant.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-hume.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.4",
+   "img": "academia/s7-05.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.1",
+   "img": "e-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.6",
+   "img": "academia/sem-7.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.1",
+   "img": "e-38.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.4",
+   "img": "esc-kant.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "sage",
+   "id": "diderot",
+   "h2": "the age of lights: with D’Alembert, the <i>Encyclopedia</i> (1751)",
+   "tag": "gathering all knowledge and subjecting it to examination"
+  },
+  {
+   "at": "1.3",
+   "type": "chips",
+   "kicker": "In Scotland",
+   "items": [
+    "Hume",
+    "Adam Smith",
+    "Thomas Reid"
+   ],
+   "small": "in France, Voltaire popularized Newton and Locke"
+  },
+  {
+   "at": "1.4",
+   "type": "mega",
+   "kicker": "In Germany",
+   "word": "Aufklärung",
+   "h2": "clarification · enlightenment",
+   "small": "not an enemy of metaphysics: it wanted to make it rigorous"
+  },
+  {
+   "at": "2.1",
+   "type": "quote",
+   "src": "Kant · “What Is Enlightenment?” · 1784",
+   "text": "The human being’s emergence from his self-incurred immaturity."
+  },
+  {
+   "at": "2.3",
+   "type": "vs",
+   "kicker": "Not using one’s own understanding without another’s guidance",
+   "no": {
+    "h": "Lack of intelligence",
+    "d": "that is not it"
+   },
+   "yes": {
+    "h": "Lack of resolve and courage",
+    "d": "that is why one is to blame"
+   }
+  },
+  {
+   "at": "2.4",
+   "type": "mega",
+   "kicker": "The motto, taken from Horace",
+   "word": "sapere aude",
+   "h2": "dare to know",
+   "small": "have the courage to use your own understanding"
+  },
+  {
+   "at": "3.1",
+   "type": "chain",
+   "kicker": "Christian Wolff · 1679–1754",
+   "nodes": [
+    {
+     "h": "Leibniz"
+    },
+    {
+     "h": "Wolff",
+     "small": "mathematician"
+    }
+   ],
+   "arrows": [
+    "independent disciple"
+   ],
+   "small": "a complete system: first in German, then in Latin;<br>he created German philosophical vocabulary"
+  },
+  {
+   "at": "3.3",
+   "type": "thesis",
+   "left": "philosophy",
+   "right": "science of the possible",
+   "small": "mathematical method: precise definitions, chains of demonstrations",
+   "tag": "non-contradiction + sufficient reason"
+  },
+  {
+   "at": "4.1",
+   "type": "sage",
+   "id": "confucio",
+   "h2": "Halle, 1721: Wolff praises the practical philosophy of the Chinese",
+   "tag": "a rational morality, possible without revelation"
+  },
+  {
+   "at": "4.3",
+   "type": "timeline",
+   "kicker": "A scene typical of the age",
+   "points": [
+    {
+     "y": "1721",
+     "t": "address at Halle"
+    },
+    {
+     "y": "1723",
+     "t": "expelled from Prussia within 48 hours"
+    },
+    {
+     "y": "1740",
+     "t": "Frederick II calls him back"
+    }
+   ],
+   "small": "accused of fatalism and atheism; then his system dominated the universities"
+  },
+  {
+   "at": "5.1",
+   "type": "list",
+   "kicker": "The architecture of metaphysics",
+   "items": [
+    "<b>general · ontology</b> · being as being",
+    "<b>rational cosmology</b> · the world",
+    "<b>rational psychology</b> · the soul",
+    "<b>natural theology</b> · God"
+   ]
+  },
+  {
+   "at": "5.3",
+   "type": "mega",
+   "kicker": "In circulation since the 17th century; Wolff established it",
+   "word": "ontology",
+   "small": "world, soul and God: Kant will try the division piece by piece"
+  },
+  {
+   "at": "6.1",
+   "type": "sage",
+   "id": "kant",
+   "h2": "Königsberg: he never traveled far from his city",
+   "tag": "taught metaphysics from the textbook of Baumgarten, a disciple of Wolff"
+  },
+  {
+   "at": "6.3",
+   "type": "pills",
+   "kicker": "The precritical Kant: a restless Wolffian",
+   "pills": [
+    "1755 · the solar system, out of a nebula",
+    "1763 · <i>The Only Possible Argument</i>",
+    "“existence is not a predicate”"
+   ]
+  },
+  {
+   "at": "7.1",
+   "type": "quote",
+   "src": "Kant · <i>Prolegomena</i> · 1783",
+   "text": "The warning of David Hume first interrupted my dogmatic slumber.",
+   "tag": "something shook him"
+  },
+  {
+   "at": "7.3",
+   "type": "sage",
+   "id": "rousseau",
+   "h2": "taught him to honor human beings",
+   "tag": "as Kant noted"
+  },
+  {
+   "at": "7.4",
+   "type": "big",
+   "kicker": "1770 · dissertation on the sensible and intelligible world",
+   "h": "Almost eleven years of silence"
+  },
+  {
+   "at": "7.5",
+   "type": "quote",
+   "src": "Letter to Marcus Herz · 1772",
+   "text": "On what is the reference of our representations to their objects grounded?",
+   "tag": "the decisive question"
+  },
+  {
+   "at": "8.1",
+   "type": "compare",
+   "kicker": "A paradox, from Thomas’s standpoint",
+   "a": {
+    "h": "Wolff",
+    "small": "the metaphysics Kant knew"
+   },
+   "b": {
+    "h": "Thomas",
+    "small": "another metaphysics"
+   },
+   "arrow": "was not that of",
+   "small": "Kant rebelled against Wolff’s metaphysics"
+  },
+  {
+   "at": "8.3",
+   "type": "term",
+   "kicker": "Wolff",
+   "term": "science of the possible",
+   "def": "what things can be without contradiction; existence, almost a complement"
+  },
+  {
+   "at": "8.4",
+   "type": "vs",
+   "kicker": "Gilson · <i>Being and Essence</i>",
+   "no": {
+    "h": "Ontology of essence",
+    "d": "prepared by late scholastics"
+   },
+   "yes": {
+    "h": "Act of being",
+    "d": "what is most intimate and perfect<br>in each thing (Thomas)"
+   }
+  },
+  {
+   "at": "8.5",
+   "type": "big",
+   "kicker": "A metaphysics in the manner of geometry",
+   "h": "Far from the real, defenseless before skepticism"
+  },
+  {
+   "at": "8.6",
+   "type": "pills",
+   "kicker": "He accepts the challenge of Hume and Kant, not their diagnosis",
+   "h2": "and shares the “dare to know”:",
+   "pills": [
+    "thinking for oneself",
+    "learning from teachers",
+    "the truth, wherever it comes from"
+   ]
+  },
+  {
+   "at": "9.1",
+   "type": "compare",
+   "kicker": "The dilemma",
+   "a": {
+    "h": "Wolff",
+    "small": "pure reason: the systems clash"
+   },
+   "b": {
+    "h": "Hume",
+    "small": "more honest, but no foundation for Newton"
+   },
+   "arrow": "what now?"
+  },
+  {
+   "at": "9.4",
+   "type": "mega",
+   "kicker": "Reason before its own tribunal",
+   "word": "critique",
+   "h2": "sources · scope · limits"
+  }
+ ]
+}

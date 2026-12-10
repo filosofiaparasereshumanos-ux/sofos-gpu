@@ -1,0 +1,43 @@
+{
+  "bg": [
+    { "at": "1.2", "img": "academia/s8-09.jpg", "move": "in" },
+    { "at": "2.1", "img": "academia/sem-8.jpg", "move": "up" },
+    { "at": "3.1", "img": "e-38.jpg", "move": "l" },
+    { "at": "3.4", "img": "esc-heidegger.jpg", "move": "r" },
+    { "at": "4.1", "img": "e-24.jpg", "move": "in" },
+    { "at": "5.1", "img": "academia/s8-09.jpg", "move": "out" },
+    { "at": "6.1", "img": "e-27.jpg", "move": "up" },
+    { "at": "7.1", "img": "e-28.jpg", "move": "l" },
+    { "at": "8.1", "img": "esc-aristoteles.jpg", "move": "in" },
+    { "at": "8.6", "img": "esc-tomas.jpg", "move": "r" },
+    { "at": "8.7", "img": "e-23.jpg", "move": "up" },
+    { "at": "9.2", "img": "e-39.jpg", "move": "out" }
+  ],
+  "beats": [
+    { "at": "1.2", "type": "big", "kicker": "La filosofía habla en español", "h": "José Ortega y Gasset", "small": "nacido en Madrid en 1883" },
+    { "at": "1.3", "type": "chain", "kicker": "Una misión", "nodes": [ { "h": "Alemania", "small": "estudia con neokantianos" }, { "h": "España", "small": "a la altura de la filosofía europea" } ], "arrows": [ "→ vuelve →" ] },
+    { "at": "1.4", "type": "chips", "kicker": "Maestro de toda una generación", "items": [ "catedrático de metafísica en Madrid", "<i>Revista de Occidente</i>" ] },
+    { "at": "2.1", "type": "quote", "src": "Ortega · <i>Meditaciones del Quijote</i> · 1914", "text": "Yo soy yo y mi circunstancia, y si no la salvo a ella no me salvo yo." },
+    { "at": "2.2", "type": "pills", "strike": [ "una conciencia aislada", "una cosa más del mundo" ], "h2": "la realidad radical: <em>mi vida</em>", "pills": [ "yo haciendo algo con las cosas" ] },
+    { "at": "2.4", "type": "term", "term": "Raciovitalismo", "def": "la razón no se opone a la vida: es una función de ella" },
+    { "at": "3.1", "type": "compare", "sym": true, "kicker": "Razón histórica · <i>Historia como sistema</i>", "a": { "h": "NATURALEZA", "small": "un ente con esencia fija" }, "b": { "h": "HISTORIA", "small": "un quehacer, un proyecto" }, "small": "«el ser humano no tiene naturaleza, sino que tiene historia»" },
+    { "at": "3.4", "type": "duo", "a": "heidegger", "b": "sartre", "small": "Ortega decía haber llegado antes a algunas ideas;", "big": "sus intérpretes aún discuten cuánto" },
+    { "at": "4.1", "type": "mega", "kicker": "María Zambrano, malagueña, alumna de Ortega", "word": "razón poética", "small": "acoge lo que la razón conceptual deja fuera: lo sagrado, el sueño, la piedad" },
+    { "at": "4.2", "type": "chips", "kicker": "Más de cuarenta años de exilio", "items": [ "México", "Cuba", "Puerto Rico", "Italia", "Francia", "Suiza" ], "small": "Premio Cervantes, 1988 · una de las grandes pensadoras en nuestra lengua" },
+    { "at": "5.1", "type": "big", "kicker": "El metafísico más profundo en español", "h": "Xavier Zubiri", "small": "nacido en San Sebastián en 1898" },
+    { "at": "5.2", "type": "list", "kicker": "Su formación", "items": [ "alumno de Ortega", "Husserl y Heidegger en Friburgo", "la física de su tiempo", "Aristóteles y Tomás en sus lenguas" ] },
+    { "at": "5.4", "type": "chips", "kicker": "Sus obras mayores", "items": [ "<i>Sobre la esencia</i> · 1962", "<i>Inteligencia sentiente</i> · 1980–1983" ] },
+    { "at": "6.1", "type": "thesis", "left": "sentir + inteligir", "right": "un solo acto", "small": "primer error de la tradición: la inteligencia concipiente, que los separa" },
+    { "at": "6.4", "type": "term", "term": "Inteligencia sentiente", "def": "sentimos inteligiendo e inteligimos sintiendo" },
+    { "at": "6.5", "type": "pills", "kicker": "Segundo error", "h2": "poner el ser y el juicio <em>antes</em> de la realidad", "pills": [ "logificación de la inteligencia", "entificación de la realidad" ] },
+    { "at": "7.1", "type": "compare", "sym": true, "kicker": "La diferencia está en la formalidad", "a": { "h": "ANIMAL", "small": "el calor como estímulo" }, "b": { "h": "SER HUMANO", "small": "el calor que calienta «de suyo»" } },
+    { "at": "7.4", "type": "thesis", "left": "realidad", "op": "→", "right": "ser", "small": "la formalidad de realidad es lo primero; el ser es posterior", "tag": "la realidad: lo que se presenta como «de suyo»" },
+    { "at": "8.1", "type": "checks", "h2": "¿Un realista? Agradecería a Ortega…", "items": [ "el rechazo del idealismo", "el yo, siempre ante las cosas" ] },
+    { "at": "8.3", "type": "duo", "a": "aristoteles", "b": "tomas", "small": "Zubiri, un interlocutor de primera:", "big": "no hay conocimiento intelectual sin los sentidos" },
+    { "at": "8.4", "type": "big", "kicker": "Pero hay discrepancias", "h": "La historia es posible por una naturaleza racional y libre" },
+    { "at": "8.6", "type": "compare", "sym": true, "a": { "h": "ZUBIRI", "small": "la realidad antes del ser" }, "b": { "h": "TOMÁS", "small": "el ser, acto más íntimo de lo real" }, "small": "varios tomistas han discutido esa tesis" },
+    { "at": "8.7", "type": "term", "kicker": "Zubiri y la apertura a Dios", "term": "Religación", "def": "estamos atados al poder de lo real, que nos hace ser: cerca de la dependencia de la criatura respecto del Creador" },
+    { "at": "9.2", "type": "words", "kicker": "Zubiri une todo el semestre", "items": [ "viene de la fenomenología", "responde a Heidegger", "dialoga con la escolástica" ], "small": "aviso honesto: un vocabulario difícil" },
+    { "at": "9.4", "type": "big", "kicker": "La semana próxima, la última", "h": "Cruzamos el océano: América Latina" }
+  ]
+}

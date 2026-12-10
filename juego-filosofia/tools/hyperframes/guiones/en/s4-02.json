@@ -1,0 +1,43 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s4-02.jpg", "move": "in" },
+    { "at": "1.3", "img": "e-23.jpg", "move": "up" },
+    { "at": "2.1", "img": "e-2.jpg", "move": "r" },
+    { "at": "3.2", "img": "e-35.jpg", "move": "l" },
+    { "at": "4.1", "img": "e-3.jpg", "move": "in" },
+    { "at": "4.3", "img": "e-34.jpg", "move": "zoom" },
+    { "at": "5.1", "img": "academia/sem-4.jpg", "move": "out" },
+    { "at": "6.2", "img": "e-1.jpg", "move": "r" },
+    { "at": "6.3", "img": "e-24.jpg", "move": "l" },
+    { "at": "7.1", "img": "e-3.jpg", "move": "up" },
+    { "at": "8.1", "img": "e-39.jpg", "move": "in" },
+    { "at": "8.4", "img": "e-26.jpg", "move": "zoom" }
+  ],
+  "beats": [
+    { "at": "1.2", "type": "chain", "kicker": "From question to concept", "nodes": [ { "h": "Faith and reason", "small": "the question" }, { "h": "Conceptual work", "small": "today" } ] },
+    { "at": "1.3", "type": "list", "kicker": "3rd and 4th centuries", "h2": "Thinking with Greek categories a God who…", "items": [ "creates the world freely", "creates out of nothing", "is at once one and three" ] },
+    { "at": "1.4", "type": "big", "h": "The vocabulary of philosophy<br>changed forever" },
+    { "at": "2.1", "type": "big", "kicker": "Origen of Alexandria · around 185", "h": "The first great Christian systematic thinker", "small": "son of a martyr · heard Ammonius Saccas, teacher of Plotinus? (disputed)" },
+    { "at": "2.3", "type": "timeline", "kicker": "The life of Origen", "points": [ { "y": "c. 185", "t": "born" }, { "y": "Alexandria", "t": "teaches" }, { "y": "Caesarea", "t": "in Palestine" }, { "y": "c. 254", "t": "dies after the persecution of Decius" } ] },
+    { "at": "2.4", "type": "chips", "kicker": "An immense output", "items": [ "Biblical commentaries", "Hexapla", "On First Principles" ], "hl": [1], "small": "the Hexapla compares the Hebrew text and its Greek versions in six columns" },
+    { "at": "3.1", "type": "big", "kicker": "<i>On First Principles</i>", "h": "Read with caution", "small": "survives mainly in the Latin translation of Rufinus, who softened some passages" },
+    { "at": "3.2", "type": "steps", "src": "Origen · the senses of Scripture", "small": "just as a human being has body, soul and spirit", "items": [ "literal · body", "moral · soul", "spiritual · spirit" ] },
+    { "at": "3.3", "type": "chain", "kicker": "A bold speculation", "nodes": [ { "h": "God", "small": "always good and almighty" }, { "h": "Creatures", "small": "he has always had them" } ], "arrows": [ "→ therefore →" ], "small": "always someone over whom to exercise his power" },
+    { "at": "3.4", "type": "mega", "kicker": "Souls preexisted, and in the end…", "word": "apokatastasis", "h2": "all creatures might return to God" },
+    { "at": "4.1", "type": "pills", "kicker": "Second Council of Constantinople · 553", "h2": "Origenist doctrines are condemned, but…", "pills": [ "Origen’s own?", "his later followers’?" ] },
+    { "at": "4.3", "type": "vs", "kicker": "Against the eternity of the world", "no": { "h": "Necessary emanation", "d": "of the divine, as in Plotinus" }, "yes": { "h": "Creation out of nothing", "d": "the fruit of a free decision" } },
+    { "at": "5.1", "type": "quote", "src": "The followers of Arius, presbyter of Alexandria", "text": "There was a time when he was not.", "tag": "the Son: the first and highest of creatures, but a creature" },
+    { "at": "5.3", "type": "eq", "kicker": "Council of Nicaea · 325 · “begotten, not made”", "terms": [ { "gr": "ὁμός", "tr": "homós", "me": "same" }, { "gr": "οὐσία", "tr": "ousía", "me": "substance" } ], "result": { "gr": "ὁμοούσιος", "tr": "homooúsios", "me": "consubstantial with the Father" } },
+    { "at": "5.4", "type": "big", "kicker": "For the first time", "h": "A philosophical term not found in the Bible", "small": "enters a profession of faith" },
+    { "at": "6.1", "type": "big", "kicker": "The problem", "h": "If they share one substance,<br>how are they distinct?" },
+    { "at": "6.2", "type": "chips", "kicker": "The Cappadocians · in present-day Turkey", "items": [ "Basil of Caesarea", "Gregory of Nazianzus", "Gregory of Nyssa" ], "small": "Nazianzus, Basil’s friend · Gregory of Nyssa, his younger brother" },
+    { "at": "6.3", "type": "compare", "sym": true, "kicker": "Behind them: Macrina, the elder sister", "a": { "h": "Macrina", "small": "discusses the soul and the resurrection" }, "b": { "h": "Socrates", "small": "in the <i>Phaedo</i>" }, "arrow": "like" },
+    { "at": "7.1", "type": "list", "kicker": "The solution: distinguish two words", "items": [ "<b>οὐσία</b> · ousía · substance or essence: what is common", "<b>ὑπόστασις</b> · hypóstasis: what subsists as a particular" ] },
+    { "at": "7.3", "type": "compare", "sym": true, "kicker": "Basil’s example", "a": { "h": "“living being”", "small": "ousía · the common" }, "b": { "h": "“this man”", "small": "hypóstasis · the proper" } },
+    { "at": "7.4", "type": "thesis", "left": "1 ousía", "op": "·", "right": "3 hypóstasis", "small": "Father, Son and Holy Spirit", "tag": "Constantinople, 381: confirms Nicaea and affirms the divinity of the Spirit" },
+    { "at": "8.1", "type": "chain", "kicker": "What it means for metaphysics", "nodes": [ { "h": "WHAT", "small": "what a reality is" }, { "h": "WHO", "small": "the one who subsists" } ], "arrows": [ "≠" ] },
+    { "at": "8.3", "type": "big", "kicker": "By way of Boethius · week five", "h": "The concept of person" },
+    { "at": "8.4", "type": "mega", "kicker": "Gregory of Nyssa · God is infinite", "word": "epéktasis", "h2": "the soul advances toward him without end", "small": "a perpetual growth" },
+    { "at": "8.5", "type": "compare", "kicker": "The infinite", "a": { "h": "Imperfection", "small": "for many Greeks" }, "b": { "h": "Fullness", "small": "here" } }
+  ]
+}

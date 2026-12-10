@@ -1,0 +1,773 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-7.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.6",
+   "img": "e-28.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-heidegger.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.5",
+   "img": "esc-descartes.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.1",
+   "img": "academia/s8-05.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.7",
+   "img": "esc-sartre.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "obras/girasoles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.5",
+   "img": "e-17.jpg",
+   "move": "up"
+  },
+  {
+   "at": "5.4",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.1",
+   "img": "e-6.jpg",
+   "move": "out"
+  },
+  {
+   "at": "7.1",
+   "img": "obras/caminante.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.6",
+   "img": "e-25.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-sartre.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.1",
+   "img": "e-37.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.1",
+   "img": "obras/meninas.jpg",
+   "move": "up"
+  },
+  {
+   "at": "11.1",
+   "img": "academia/sem-8.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.1",
+   "img": "esc-beauvoir.jpg",
+   "move": "r"
+  },
+  {
+   "at": "13.1",
+   "img": "obras/vigee-lebrun.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.1",
+   "img": "e-5.jpg",
+   "move": "l"
+  },
+  {
+   "at": "14.4",
+   "img": "esc-camus.jpg",
+   "move": "r"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.5",
+   "img": "e-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "16.1",
+   "img": "e-26.jpg",
+   "move": "l"
+  },
+  {
+   "at": "16.7",
+   "img": "esc-beauvoir.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "Freiburg, May 27, 1933",
+   "h": "<i>The Self-Assertion<br>of the German University</i>",
+   "small": "the rectoral address: a service of knowledge joined to labor service and military service"
+  },
+  {
+   "at": "1.3",
+   "type": "list",
+   "kicker": "Joined the Nazi party weeks earlier",
+   "items": [
+    "pays his dues until 1945",
+    "resigns the rectorship in April 1934",
+    "never breaks publicly with the regime",
+    "barred from teaching until 1951: a denazification commission"
+   ]
+  },
+  {
+   "at": "1.6",
+   "type": "big",
+   "kicker": "Todtnauberg, 1967",
+   "h": "Paul Celan: the hope<br>for a word to come",
+   "small": "his parents died in a Nazi camp · that word never came"
+  },
+  {
+   "at": "2.1",
+   "type": "compare",
+   "kicker": "Die Kehre · the turn",
+   "a": {
+    "h": "From Dasein",
+    "small": "reaching being by analyzing man"
+   },
+   "b": {
+    "h": "Being itself",
+    "small": "gives itself and withdraws, in different epochs"
+   },
+   "arrow": "turn",
+   "small": "thus the history of being is born"
+  },
+  {
+   "at": "2.4",
+   "type": "steps",
+   "src": "The history of being",
+   "items": [
+    "the Greeks: <i>phýsis</i>, what springs forth",
+    "Plato: idea, what is seen",
+    "Middle Ages: created being",
+    "modernity: object of a subject"
+   ]
+  },
+  {
+   "at": "2.5",
+   "type": "big",
+   "kicker": "<i>The Age of the World Picture</i> · 1938",
+   "h": "The world itself<br>becomes a picture",
+   "small": "something man sets before himself in order to master it"
+  },
+  {
+   "at": "3.1",
+   "type": "chain",
+   "kicker": "1946",
+   "nodes": [
+    {
+     "h": "Jean Beaufret",
+     "small": "how to give “humanism” its meaning back?"
+    },
+    {
+     "h": "Heidegger",
+     "small": "<i>Letter on Humanism</i>"
+    },
+    {
+     "h": "Sartre",
+     "small": "also a reply to him"
+    }
+   ]
+  },
+  {
+   "at": "3.3",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Every humanism, from within metaphysics",
+   "no": {
+    "h": "Rational animal",
+    "d": "without asking about the truth of being"
+   },
+   "yes": {
+    "h": "Too low",
+    "d": "not too high"
+   }
+  },
+  {
+   "at": "3.5",
+   "type": "quote",
+   "src": "Heidegger · <i>Letter on Humanism</i>",
+   "text": "Language is the home of being, and in its dwelling the human being lives.",
+   "tag": "not the lord of beings, but the shepherd of being"
+  },
+  {
+   "at": "3.7",
+   "type": "duo",
+   "a": "heidegger",
+   "b": "sartre",
+   "small": "“Existence precedes essence”: to reverse a metaphysical proposition…",
+   "big": "is still metaphysics"
+  },
+  {
+   "at": "4.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>The Origin of the Work of Art</i> · 1935-1936",
+   "a": {
+    "h": "Peasant woman’s shoes",
+    "small": "a painting by Van Gogh"
+   },
+   "b": {
+    "h": "A Greek temple",
+    "small": "in a rocky valley"
+   }
+  },
+  {
+   "at": "4.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "World",
+    "small": "the work opens it up"
+   },
+   "b": {
+    "h": "Earth",
+    "small": "what closes itself off and sustains"
+   },
+   "small": "art, a happening of truth, not a decoration"
+  },
+  {
+   "at": "4.5",
+   "type": "big",
+   "kicker": "Hölderlin, his poet",
+   "h": "“…poetically man dwells<br>upon this earth”",
+   "small": "full of merit, yet poetically: Heidegger’s motto"
+  },
+  {
+   "at": "4.7",
+   "type": "words",
+   "kicker": "<i>Building Dwelling Thinking</i> · 1951",
+   "items": [
+    "earth",
+    "sky",
+    "divinities",
+    "mortals"
+   ],
+   "small": "truly dwelling: caring for things and letting them be"
+  },
+  {
+   "at": "5.1",
+   "type": "vs",
+   "soft": true,
+   "kicker": "<i>The Question Concerning Technology</i> · 1953",
+   "no": {
+    "h": "A means to ends",
+    "d": "correct, but not yet true"
+   },
+   "yes": {
+    "h": "Its essence",
+    "d": "what the definition does not show"
+   }
+  },
+  {
+   "at": "5.4",
+   "type": "list",
+   "kicker": "The four causes · a silver chalice",
+   "items": [
+    "matter: the silver",
+    "form: the chalice shape",
+    "end: the rite of sacrifice",
+    "the silversmith brings the three together"
+   ]
+  },
+  {
+   "at": "5.5",
+   "type": "mega",
+   "kicker": "A bringing forth",
+   "word": "poíesis",
+   "h2": "letting appear, as in the <i>Symposium</i>",
+   "small": "tékhne let appear what nature offered: very close to realism"
+  },
+  {
+   "at": "6.1",
+   "type": "compare",
+   "kicker": "Modern technology challenges: herausfordern",
+   "a": {
+    "h": "Waiting",
+    "small": "the farmer entrusts the seed to the soil"
+   },
+   "b": {
+    "h": "Demanding",
+    "small": "energy to extract and store; a food industry"
+   }
+  },
+  {
+   "at": "6.4",
+   "type": "vs",
+   "soft": true,
+   "kicker": "The Rhine",
+   "no": {
+    "h": "The power plant",
+    "d": "the river, a supplier of water pressure"
+   },
+   "yes": {
+    "h": "The old bridge",
+    "d": "let the river be a river"
+   }
+  },
+  {
+   "at": "6.5",
+   "type": "term",
+   "term": "Gestell",
+   "def": "setting-in-place: everything appears as standing-reserve, <i>Bestand</i>, stock available on demand"
+  },
+  {
+   "at": "6.7",
+   "type": "big",
+   "kicker": "The greatest danger",
+   "h": "Man himself,<br>a resource",
+   "small": "we already speak of human resources"
+  },
+  {
+   "at": "7.1",
+   "type": "quote",
+   "src": "Hölderlin, quoted by Heidegger",
+   "text": "Where danger is, what saves grows as well.",
+   "tag": "not destroying the machines, but changing the way we look"
+  },
+  {
+   "at": "7.4",
+   "type": "mega",
+   "kicker": "In his hometown, 1955",
+   "word": "Gelassenheit",
+   "h2": "releasement: saying both yes and no to technical devices",
+   "small": "using them without being chained by them, open to mystery"
+  },
+  {
+   "at": "7.6",
+   "type": "big",
+   "kicker": "There are shadows too · Bremen, 1949",
+   "h": "An inadmissible<br>comparison",
+   "small": "mechanized agriculture and the extermination camps: it dissolves guilt into technology"
+  },
+  {
+   "at": "7.8",
+   "type": "quote",
+   "src": "Interview of 1966, published in 1976",
+   "text": "Only a god could save us now."
+  },
+  {
+   "at": "8.1",
+   "type": "sage",
+   "id": "sartre",
+   "h2": "Paris, 1905 · École Normale Supérieure",
+   "tag": "1929: first place in the national exam; second, Simone de Beauvoir"
+  },
+  {
+   "at": "8.4",
+   "type": "big",
+   "kicker": "Berlin, 1933 · <i>Nausea</i>, 1938",
+   "h": "The root of a chestnut tree",
+   "small": "Roquentin discovers that existence is contingent: there for no reason, superfluous"
+  },
+  {
+   "at": "8.6",
+   "type": "timeline",
+   "kicker": "The most famous intellectual in the world",
+   "points": [
+    {
+     "y": "1940",
+     "t": "prisoner"
+    },
+    {
+     "y": "1943",
+     "t": "Being and Nothingness"
+    },
+    {
+     "y": "1964",
+     "t": "turns down the Nobel"
+    },
+    {
+     "y": "1980",
+     "t": "50,000 in Paris"
+    }
+   ]
+  },
+  {
+   "at": "9.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>Being and Nothingness</i> · two regions",
+   "a": {
+    "h": "l’en-soi",
+    "small": "the in-itself: massive, opaque, like a stone"
+   },
+   "b": {
+    "h": "le pour-soi",
+    "small": "consciousness: it is what it is not and is not what it is"
+   }
+  },
+  {
+   "at": "9.4",
+   "type": "big",
+   "h": "Through consciousness<br>nothingness enters the world"
+  },
+  {
+   "at": "9.6",
+   "type": "chain",
+   "kicker": "An appointment with Pierre",
+   "nodes": [
+    {
+     "h": "I arrive late"
+    },
+    {
+     "h": "the café",
+     "small": "background of an absence"
+    },
+    {
+     "h": "Pierre is not there"
+    }
+   ],
+   "small": "that nothingness was not in the things: my expectation brings it"
+  },
+  {
+   "at": "9.9",
+   "type": "term",
+   "term": "Freedom",
+   "def": "the power to negate, to take a distance from what is given"
+  },
+  {
+   "at": "9.10",
+   "type": "thesis",
+   "id": "sartre",
+   "left": "in-itself + for-itself",
+   "op": "=",
+   "right": "God",
+   "small": "what man would like to be: a contradiction",
+   "tag": "man, a useless passion"
+  },
+  {
+   "at": "10.1",
+   "type": "mega",
+   "kicker": "The look",
+   "word": "le regard",
+   "h2": "through a keyhole… and someone sees me",
+   "small": "I discover myself as an object for another, and feel shame"
+  },
+  {
+   "at": "10.5",
+   "type": "big",
+   "kicker": "<i>No Exit</i>",
+   "h": "The other steals<br>my world",
+   "small": "he pins me down as what I am for him: a conflict between freedoms"
+  },
+  {
+   "at": "10.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Bad faith",
+   "a": {
+    "h": "The waiter",
+    "small": "plays at being a waiter, like a thing"
+   },
+   "b": {
+    "h": "The first date",
+    "small": "the hand, as if it were just an object"
+   },
+   "small": "consciousness deceives itself so as not to bear its freedom"
+  },
+  {
+   "at": "11.1",
+   "type": "big",
+   "kicker": "Paris, October 29, 1945",
+   "h": "<i>Existentialism<br>Is a Humanism</i>",
+   "small": "in a packed hall"
+  },
+  {
+   "at": "11.2",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "The paper knife",
+    "d": "manufactured according to a prior concept"
+   },
+   "yes": {
+    "h": "Man",
+    "d": "Sartre contrasts him with the manufactured object"
+   }
+  },
+  {
+   "at": "11.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Christian",
+    "small": "Jaspers, Gabriel Marcel"
+   },
+   "b": {
+    "h": "Atheist",
+    "small": "Heidegger and Sartre"
+   },
+   "small": "two existentialisms"
+  },
+  {
+   "at": "11.4",
+   "type": "big",
+   "kicker": "If God does not exist",
+   "h": "Forlorn",
+   "small": "no values written in any heaven · the line attributed to a character in Dostoevsky"
+  },
+  {
+   "at": "11.5",
+   "type": "list",
+   "kicker": "A student, during the occupation",
+   "h2": "No morality can decide for him",
+   "items": [
+    "join the Free French?",
+    "stay with his mother, who lived only for him?"
+   ]
+  },
+  {
+   "at": "11.7",
+   "type": "thesis",
+   "id": "sartre",
+   "left": "choosing for myself",
+   "op": "=",
+   "right": "choosing for everyone",
+   "small": "that is why freedom weighs on us as anguish"
+  },
+  {
+   "at": "12.1",
+   "type": "sage",
+   "id": "beauvoir",
+   "h2": "Paris, 1908: a bourgeois Catholic family; loses her faith at around fourteen",
+   "tag": "1929: second place in the exam, the youngest candidate"
+  },
+  {
+   "at": "12.3",
+   "type": "chips",
+   "kicker": "With Sartre, a pact of shared life without marriage",
+   "items": [
+    "<i>The Mandarins</i> · Goncourt 1954",
+    "philosophical essays"
+   ]
+  },
+  {
+   "at": "12.5",
+   "type": "pills",
+   "kicker": "<i>The Ethics of Ambiguity</i> · 1947",
+   "h2": "The human condition is ambiguous",
+   "pills": [
+    "freedom and thing",
+    "subjects and objects",
+    "individuals and community"
+   ]
+  },
+  {
+   "at": "12.6",
+   "type": "big",
+   "h": "To will oneself free is to will<br>others to be free",
+   "small": "oppression, a contradiction of freedom itself"
+  },
+  {
+   "at": "13.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>The Second Sex</i>, 1949 · what is a woman?",
+   "a": {
+    "h": "He",
+    "small": "the Subject, the Absolute: the human, plain and simple"
+   },
+   "b": {
+    "h": "She",
+    "small": "the Other: defined in relation to him"
+   }
+  },
+  {
+   "at": "13.5",
+   "type": "checks",
+   "no": true,
+   "h2": "Volume I · facts and myths: none fixes a destiny",
+   "items": [
+    "biology",
+    "psychoanalysis",
+    "historical materialism"
+   ]
+  },
+  {
+   "at": "13.6",
+   "type": "timeline",
+   "kicker": "Lived experience",
+   "points": [
+    {
+     "y": "Volume II",
+     "t": "childhood to old age"
+    },
+    {
+     "y": "1956",
+     "t": "on the Index"
+    }
+   ],
+   "small": "the basis of feminism in the second half of the century"
+  },
+  {
+   "at": "13.8",
+   "type": "term",
+   "term": "Body",
+   "def": "Beauvoir did not deny it: a situation one takes up"
+  },
+  {
+   "at": "14.1",
+   "type": "vs",
+   "kicker": "Merleau-Ponty · <i>Phenomenology of Perception</i>",
+   "no": {
+    "h": "Absolute freedom",
+    "d": "an objection to Sartre, 1945"
+   },
+   "yes": {
+    "h": "Embodied freedom",
+    "d": "in a body and a world with prior meaning"
+   }
+  },
+  {
+   "at": "14.3",
+   "type": "pills",
+   "kicker": "Gabriel Marcel · a Christian philosophy of existence",
+   "pills": [
+    "fidelity",
+    "hope",
+    "the mystery of being"
+   ]
+  },
+  {
+   "at": "14.4",
+   "type": "sage",
+   "id": "camus",
+   "h2": "He rejected the label of existentialist",
+   "tag": "1952: breaks with Sartre over his indulgence toward Soviet communism"
+  },
+  {
+   "at": "14.5",
+   "type": "words",
+   "kicker": "<i>Critique of Dialectical Reason</i> · 1960",
+   "big": "existentialism and Marxism: a freedom conditioned by",
+   "items": [
+    "scarcity",
+    "labor",
+    "history"
+   ]
+  },
+  {
+   "at": "15.1",
+   "type": "checks",
+   "h2": "Realist assessment: Heidegger is right",
+   "items": [
+    "technology is not neutral",
+    "it can turn nature and man into mere stock"
+   ]
+  },
+  {
+   "at": "15.3",
+   "type": "mega",
+   "kicker": "What has been lost",
+   "word": "final cause"
+  },
+  {
+   "at": "15.4",
+   "type": "quote",
+   "src": "Aristotle · <i>Physics</i> II, 8, 199a15-17",
+   "text": "Art imitates nature and in part completes what nature cannot finish.",
+   "tag": "technology is good when it serves the ends of things and of the person"
+  },
+  {
+   "at": "15.5",
+   "type": "compare",
+   "kicker": "The paper knife is Thomas’s own analogy",
+   "a": {
+    "h": "The craftsman",
+    "small": "the plan in his mind"
+   },
+   "b": {
+    "h": "God",
+    "small": "the ideas of things in the divine mind"
+   },
+   "arrow": "as",
+   "small": "<i>Summa</i> I, q. 15, a. 1"
+  },
+  {
+   "at": "15.8",
+   "type": "duo",
+   "a": "aristoteles",
+   "b": "sartre",
+   "small": "Aristotle recognized natures without a personal creator:",
+   "big": "denying God is not enough to deny human nature"
+  },
+  {
+   "at": "16.1",
+   "type": "quote",
+   "src": "Thomas · <i>Summa</i> I, q. 83, a. 1",
+   "text": "Man is free because he judges “by a comparison of reason.”",
+   "tag": "but the will by nature wills the good · I-II, q. 10, a. 1"
+  },
+  {
+   "at": "16.6",
+   "type": "vs",
+   "no": {
+    "h": "A sentence",
+    "d": ""
+   },
+   "yes": {
+    "h": "A power",
+    "d": "to choose the means toward an end we do not invent"
+   }
+  },
+  {
+   "at": "16.7",
+   "type": "sage",
+   "id": "beauvoir",
+   "h2": "Right in her denunciation: woman has often been treated as the Other"
+  },
+  {
+   "at": "16.8",
+   "type": "compare",
+   "a": {
+    "h": "“Incomplete male”",
+    "small": "an error inherited from Aristotelian biology · I, q. 92"
+   },
+   "b": {
+    "h": "Image of God",
+    "small": "in man and woman alike · I, q. 93, a. 4"
+   },
+   "arrow": "but the same Thomas"
+  },
+  {
+   "at": "16.14",
+   "type": "thesis",
+   "left": "soul",
+   "op": "=",
+   "right": "form of the body",
+   "small": "sexual difference is not merely culture, and it does not lessen the equal dignity of the person"
+  }
+ ],
+ "fin": "Now, let’s read Heidegger on technology, Sartre in his lecture and Beauvoir in The Second Sex."
+}

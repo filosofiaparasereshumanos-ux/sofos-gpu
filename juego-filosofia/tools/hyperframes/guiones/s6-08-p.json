@@ -1,0 +1,878 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-5.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "e-28.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-leibniz.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.6",
+   "img": "e-39.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-descartes.jpg",
+   "move": "out"
+  },
+  {
+   "at": "3.4",
+   "img": "e-18.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "e-29.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "academia/s6-08.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.6",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.6",
+   "img": "obras/gran-ola.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "e-37.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.1",
+   "img": "e-31.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.7",
+   "img": "e-23.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.1",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "10.5",
+   "img": "obras/nenufares.jpg",
+   "move": "r"
+  },
+  {
+   "at": "11.1",
+   "img": "e-38.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.1",
+   "img": "e-29.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.1",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "13.4",
+   "img": "esc-newton.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.7",
+   "img": "esc-locke.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-tomas.jpg",
+   "move": "up"
+  },
+  {
+   "at": "16.1",
+   "img": "e-3.jpg",
+   "move": "r"
+  },
+  {
+   "at": "16.6",
+   "img": "academia/sem-6.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "timeline",
+   "kicker": "Leipzig, Alemania arruinada",
+   "points": [
+    {
+     "y": "1646",
+     "t": "nace"
+    },
+    {
+     "y": "6 años",
+     "t": "muere su padre"
+    }
+   ],
+   "small": "al final de la guerra de los Treinta Años; le queda una biblioteca"
+  },
+  {
+   "at": "1.3",
+   "type": "pills",
+   "kicker": "Latín casi solo",
+   "h2": "y lecturas por su cuenta",
+   "pills": [
+    "los clásicos",
+    "los Padres de la Iglesia",
+    "los escolásticos"
+   ]
+  },
+  {
+   "at": "1.5",
+   "type": "compare",
+   "kicker": "El Rosental, a los quince años · carta a Remond, 1714",
+   "a": {
+    "h": "Formas sustanciales",
+    "small": "las de Aristóteles"
+   },
+   "b": {
+    "h": "Mecanicismo",
+    "small": "todo por figura y movimiento"
+   },
+   "arrow": "gana"
+  },
+  {
+   "at": "1.7",
+   "type": "chain",
+   "kicker": "Más tarde, al profundizar en la mecánica",
+   "nodes": [
+    {
+     "h": "ciencia moderna"
+    },
+    {
+     "h": "formas y fuerzas"
+    },
+    {
+     "h": "lo mejor de la tradición"
+    }
+   ],
+   "arrows": [
+    "vuelve a",
+    "reconcilia con"
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "timeline",
+   "kicker": "Un consejero de príncipes",
+   "points": [
+    {
+     "y": "1666",
+     "t": "doctor en derecho"
+    },
+    {
+     "y": "1672",
+     "t": "a París"
+    },
+    {
+     "y": "1675",
+     "t": "cálculo"
+    }
+   ],
+   "small": "un plan diplomático que fracasó"
+  },
+  {
+   "at": "2.3",
+   "type": "chips",
+   "kicker": "Cuatro años decisivos en París",
+   "items": [
+    "Huygens",
+    "Arnauld",
+    "Malebranche",
+    "cálculo infinitesimal"
+   ],
+   "hl": [
+    3
+   ],
+   "small": "Huygens le enseñó matemática superior"
+  },
+  {
+   "at": "2.4",
+   "type": "big",
+   "kicker": "La Haya, 1676",
+   "h": "Varias conversaciones<br>con Spinoza",
+   "small": "luego, bibliotecario y consejero en Hannover hasta 1716"
+  },
+  {
+   "at": "2.6",
+   "type": "timeline",
+   "kicker": "Obras breves, publicadas tarde",
+   "points": [
+    {
+     "y": "1686",
+     "t": "Discurso"
+    },
+    {
+     "y": "1695",
+     "t": "Sistema nuevo"
+    },
+    {
+     "y": "1704",
+     "t": "Nuevos ensayos"
+    },
+    {
+     "y": "1710",
+     "t": "Teodicea"
+    },
+    {
+     "y": "1714",
+     "t": "Monadología"
+    }
+   ]
+  },
+  {
+   "at": "3.1",
+   "type": "thesis",
+   "id": "descartes",
+   "left": "cuerpo",
+   "op": "=",
+   "right": "extensión",
+   "small": "y se conserva la cantidad de movimiento: masa por velocidad",
+   "tag": "el punto de partida es la física"
+  },
+  {
+   "at": "3.3",
+   "type": "compare",
+   "kicker": "1686 · un error de Descartes",
+   "a": {
+    "h": "m · v",
+    "small": "cantidad de movimiento"
+   },
+   "b": {
+    "h": "m · v²",
+    "small": "fuerza viva"
+   },
+   "arrow": "lo que se conserva"
+  },
+  {
+   "at": "3.4",
+   "type": "big",
+   "kicker": "La consecuencia filosófica",
+   "h": "En los cuerpos hay<br>algo activo, no geométrico",
+   "small": "si hay fuerza, hay algo más que extensión"
+  },
+  {
+   "at": "3.6",
+   "type": "vs",
+   "soft": true,
+   "kicker": "<i>Sistema nuevo</i>",
+   "no": {
+    "h": "Descartes",
+    "d": "desprecia las formas sustanciales"
+   },
+   "yes": {
+    "h": "Leibniz",
+    "d": "un moderno las rehabilita, de un modo nuevo"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "quote",
+   "src": "Leibniz · carta a Arnauld, 1687",
+   "text": "Lo que no es verdaderamente un ser tampoco es verdaderamente un ser.",
+   "tag": "el segundo motivo: la unidad"
+  },
+  {
+   "at": "4.3",
+   "type": "eq",
+   "kicker": "Dos sentidos de la palabra",
+   "terms": [
+    {
+     "gr": "no uno",
+     "me": "no verdaderamente uno"
+    }
+   ],
+   "result": {
+    "gr": "no ente",
+    "me": "no verdaderamente ente"
+   }
+  },
+  {
+   "at": "4.4",
+   "type": "chips",
+   "kicker": "Agregados",
+   "items": [
+    "un rebaño",
+    "un montón de piedras",
+    "un ejército"
+   ],
+   "small": "su unidad la pone nuestra mente al contarlos"
+  },
+  {
+   "at": "4.6",
+   "type": "chain",
+   "kicker": "Si los cuerpos fueran pura extensión",
+   "nodes": [
+    {
+     "h": "agregados",
+     "small": "de agregados, sin término"
+    },
+    {
+     "h": "unidades",
+     "small": "verdaderas"
+    },
+    {
+     "h": "mónadas",
+     "small": "monás: unidad"
+    }
+   ],
+   "arrows": [
+    "exigen",
+    "→"
+   ]
+  },
+  {
+   "at": "4.9",
+   "type": "vs",
+   "no": {
+    "h": "Un átomo",
+    "d": "con extensión, figura y partes"
+   },
+   "yes": {
+    "h": "Un punto metafísico",
+    "d": "una unidad de fuerza"
+   }
+  },
+  {
+   "at": "5.1",
+   "type": "list",
+   "kicker": "<i>Monadología</i> · lo simple",
+   "items": [
+    "no perece por división",
+    "no se forma por composición",
+    "empieza solo por creación",
+    "termina solo por aniquilación"
+   ]
+  },
+  {
+   "at": "5.3",
+   "type": "quote",
+   "src": "<i>Monadología</i> § 7",
+   "text": "Las mónadas no tienen ventanas.",
+   "tag": "nada puede entrar desde fuera: no hay partes que mover"
+  },
+  {
+   "at": "5.5",
+   "type": "pills",
+   "kicker": "Un dardo contra la escuela",
+   "strike": [
+    "especies sensibles"
+   ],
+   "h2": "Los accidentes no se pasean fuera de las sustancias",
+   "pills": [
+    "cada sustancia, cerrada"
+   ]
+  },
+  {
+   "at": "5.6",
+   "type": "compare",
+   "kicker": "Conocer",
+   "a": {
+    "h": "Aristóteles y Tomás",
+    "small": "recibir la forma sin la materia"
+   },
+   "b": {
+    "h": "Leibniz",
+    "small": "cada mónada lo saca de su propio fondo"
+   },
+   "arrow": "niega la recepción"
+  },
+  {
+   "at": "5.9",
+   "type": "big",
+   "kicker": "Tenlo presente toda la semana",
+   "h": "Aquí se separa<br>con más claridad del realismo"
+  },
+  {
+   "at": "6.1",
+   "type": "term",
+   "kicker": "Sin partes, se distinguen por sus percepciones",
+   "term": "Identidad de los indiscernibles",
+   "def": "no puede haber dos mónadas exactamente iguales"
+  },
+  {
+   "at": "6.4",
+   "type": "big",
+   "kicker": "Herrenhausen · cuarta carta a Clarke",
+   "h": "Dos hojas<br>perfectamente iguales",
+   "small": "el desafío de la electora Sofía: las buscó en vano"
+  },
+  {
+   "at": "6.6",
+   "type": "chain",
+   "kicker": "No es una curiosidad botánica",
+   "nodes": [
+    {
+     "h": "dos cosas idénticas"
+    },
+    {
+     "h": "Dios sin razón",
+     "small": "para ponerlas aquí o allá"
+    },
+    {
+     "h": "viola la razón suficiente"
+    }
+   ],
+   "small": "objeción desde Kant: dos gotas de agua podrían diferir solo por su lugar"
+  },
+  {
+   "at": "7.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "La vida interior de una mónada",
+   "a": {
+    "h": "Percepción",
+    "small": "una multitud en la unidad"
+   },
+   "b": {
+    "h": "Apetición",
+    "small": "de una percepción a otra"
+   }
+  },
+  {
+   "at": "7.4",
+   "type": "vs",
+   "kicker": "Un descubrimiento adelantado",
+   "no": {
+    "h": "Los cartesianos",
+    "d": "cuentan por nada lo que no advertimos"
+   },
+   "yes": {
+    "h": "Leibniz",
+    "d": "no toda percepción es consciente"
+   }
+  },
+  {
+   "at": "7.6",
+   "type": "big",
+   "kicker": "<i>Nuevos ensayos</i> · prefacio",
+   "h": "Para oír el mar,<br>oyes cada ola",
+   "small": "aunque ninguna se distinga por separado"
+  },
+  {
+   "at": "7.8",
+   "type": "pills",
+   "kicker": "Las pequeñas percepciones explican",
+   "h2": "y, reflexiva, la percepción es <em>apercepción</em>",
+   "pills": [
+    "el hábito",
+    "el gusto",
+    "los presentimientos",
+    "el sueño"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "steps",
+   "src": "§ 17 · el argumento del molino",
+   "items": [
+    "una máquina que piensa",
+    "agrandada como un molino",
+    "dentro, solo piezas que se empujan"
+   ],
+   "small": "nunca nada que explique una percepción"
+  },
+  {
+   "at": "8.4",
+   "type": "thesis",
+   "left": "percepción",
+   "op": "≠",
+   "right": "figuras y movimientos",
+   "small": "hay que buscarla en lo simple"
+  },
+  {
+   "at": "8.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "¿Prueba algo o muestra ignorancia?",
+   "a": {
+    "h": "Hoy se discute",
+    "small": "su alcance"
+   },
+   "b": {
+    "h": "El realismo comparte",
+    "small": "conocer no es desplazar partes"
+   }
+  },
+  {
+   "at": "8.9",
+   "type": "term",
+   "kicker": "Con la palabra de Aristóteles",
+   "term": "entelequia",
+   "def": "una perfección en sí que hace a la mónada fuente de sus acciones: autómatas incorporales"
+  },
+  {
+   "at": "9.1",
+   "type": "steps",
+   "src": "Grados de mónadas",
+   "items": [
+    "desnudas: percepción confusa",
+    "almas: sentimiento y memoria",
+    "espíritus: verdades eternas"
+   ],
+   "small": "nos elevan a la ciencia, al yo y a Dios"
+  },
+  {
+   "at": "9.5",
+   "type": "compare",
+   "kicker": "§ 30 · por la reflexión pensamos en el yo",
+   "a": {
+    "h": "Leibniz",
+    "small": "desnudas, almas, espíritus"
+   },
+   "b": {
+    "h": "Aristóteles",
+    "small": "vegetativa, sensitiva, intelectiva"
+   },
+   "arrow": "recuerda a",
+   "sym": true
+  },
+  {
+   "at": "9.7",
+   "type": "words",
+   "kicker": "Los espíritus, al final de la <i>Monadología</i>",
+   "big": "ciudad de Dios",
+   "items": [
+    "espejos del universo",
+    "imágenes de Dios",
+    "Dios arquitecto, monarca y padre"
+   ],
+   "small": "el reino moral dentro del reino natural"
+  },
+  {
+   "at": "10.1",
+   "type": "quote",
+   "src": "<i>Monadología</i> § 56",
+   "text": "Cada mónada es un espejo viviente y perpetuo del universo."
+  },
+  {
+   "at": "10.2",
+   "type": "big",
+   "kicker": "Una misma ciudad mirada desde distintos lados",
+   "h": "Tantos universos<br>como mónadas",
+   "small": "perspectivas de uno solo"
+  },
+  {
+   "at": "10.3",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Qué representan",
+    "d": "todas representan todo"
+   },
+   "yes": {
+    "h": "Con qué claridad",
+    "d": "distinta su región, el cuerpo; confuso el resto"
+   }
+  },
+  {
+   "at": "10.5",
+   "type": "words",
+   "kicker": "Cada porción de materia",
+   "items": [
+    "un jardín lleno de plantas",
+    "un estanque lleno de peces",
+    "y cada gota, otro jardín"
+   ]
+  },
+  {
+   "at": "11.1",
+   "type": "big",
+   "kicker": "Armonía preestablecida · aclaración de 1696",
+   "h": "Dos relojes que marcan<br>siempre la misma hora",
+   "small": "hay tres maneras de explicarlo"
+  },
+  {
+   "at": "11.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Influencia real",
+    "small": "uno mueve al otro: Descartes y la escuela"
+   },
+   "b": {
+    "h": "Asistencia",
+    "small": "el artesano los ajusta: ocasionalistas"
+   }
+  },
+  {
+   "at": "11.6",
+   "type": "thesis",
+   "id": "leibniz",
+   "left": "concordancia",
+   "op": "=",
+   "right": "exactitud inicial",
+   "small": "cada reloj sigue sus propias leyes",
+   "tag": "la tercera vía: la de Leibniz"
+  },
+  {
+   "at": "11.8",
+   "type": "list",
+   "kicker": "Una fórmula sorprendente",
+   "items": [
+    "los cuerpos, como si no hubiera almas",
+    "las almas, como si no hubiera cuerpos",
+    "ambos, como si se influyeran"
+   ]
+  },
+  {
+   "at": "12.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Todo descansa en dos principios",
+   "a": {
+    "h": "Contradicción",
+    "small": "verdades necesarias"
+   },
+   "b": {
+    "h": "Razón suficiente",
+    "small": "nada sucede sin razón, aunque casi nunca la conozcamos"
+   }
+  },
+  {
+   "at": "12.4",
+   "type": "quote",
+   "src": "<i>Principios de la naturaleza y de la gracia</i>",
+   "text": "¿Por qué hay algo y no más bien nada?",
+   "tag": "un gran principio poco empleado"
+  },
+  {
+   "at": "12.5",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "la nada",
+     "small": "más simple y fácil"
+    },
+    {
+     "h": "el mundo",
+     "small": "pide una razón"
+    },
+    {
+     "h": "no en la serie",
+     "small": "de lo contingente"
+    }
+   ]
+  },
+  {
+   "at": "12.8",
+   "type": "big",
+   "kicker": "§ 36 · la causa de que yo escriba ahora",
+   "h": "Alargar la serie<br>no la explica",
+   "small": "infinitas figuras, movimientos e inclinaciones del alma"
+  },
+  {
+   "at": "13.1",
+   "type": "thesis",
+   "left": "razón última",
+   "op": "=",
+   "right": "sustancia necesaria",
+   "small": "fuera de la serie: Dios, uno solo, y basta",
+   "tag": "lleva consigo la razón de su existencia"
+  },
+  {
+   "at": "13.3",
+   "type": "term",
+   "kicker": "§ 47 · cómo nacen las mónadas",
+   "term": "fulguraciones",
+   "def": "continuas, de la divinidad, limitadas por la receptividad de la criatura"
+  },
+  {
+   "at": "13.4",
+   "type": "duo",
+   "a": "leibniz",
+   "b": "newton",
+   "small": "Samuel Clarke, portavoz de Newton:",
+   "big": "espacio, tiempo y providencia"
+  },
+  {
+   "at": "13.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Relojero torpe",
+    "small": "Leibniz del Dios newtoniano"
+   },
+   "b": {
+    "h": "Dios ausente",
+    "small": "Clarke del Dios de Leibniz"
+   },
+   "small": "la muerte de Leibniz interrumpió la discusión"
+  },
+  {
+   "at": "14.1",
+   "type": "checks",
+   "h2": "La gratitud del realista",
+   "items": [
+    "unidad y actividad en los cuerpos",
+    "las formas sustanciales recuperadas",
+    "el lenguaje de la entelequia"
+   ]
+  },
+  {
+   "at": "14.4",
+   "type": "thesis",
+   "id": "aristoteles",
+   "left": "ente",
+   "op": "=",
+   "right": "uno",
+   "small": "<i>Metafísica</i> IV; Tomás, al tratar de los trascendentales",
+   "tag": "pura tradición"
+  },
+  {
+   "at": "14.5",
+   "type": "list",
+   "kicker": "También aprovechable",
+   "items": [
+    "el molino: el pensamiento no es mecanismo",
+    "las pequeñas percepciones",
+    "compatibles con el conocimiento habitual del alma de sí"
+   ]
+  },
+  {
+   "at": "14.7",
+   "type": "quote",
+   "src": "Leibniz frente a Locke",
+   "text": "Nada hay en el entendimiento que no haya estado antes en los sentidos, excepto el entendimiento mismo.",
+   "tag": "un tomista lo acepta: la luz del entendimiento agente"
+  },
+  {
+   "at": "15.1",
+   "type": "sage",
+   "id": "aristoteles",
+   "quote": "El alma es en cierto modo todas las cosas.",
+   "tag": "<i>De anima</i> III · al conocer se hace intencionalmente lo conocido"
+  },
+  {
+   "at": "15.3",
+   "type": "vs",
+   "kicker": "El cognoscente tiene también la forma de otro",
+   "no": {
+    "h": "Espejo cerrado",
+    "d": "la mónada sin ventanas"
+   },
+   "yes": {
+    "h": "Apertura",
+    "d": "así es el conocimiento"
+   }
+  },
+  {
+   "at": "15.4",
+   "type": "big",
+   "kicker": "Si nada entra en la mónada",
+   "h": "La verdad depende<br>de un acuerdo programado",
+   "small": "representa el mundo solo porque Dios así lo dispuso"
+  },
+  {
+   "at": "15.5",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "Dios obra en todo agente sin quitarle su operación propia",
+   "tag": "<i>Suma de teología</i> I, q. 105, a. 5 · causas verdaderas, aunque segundas"
+  },
+  {
+   "at": "15.8",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Trato real",
+    "small": "entre las cosas"
+   },
+   "b": {
+    "h": "Coreografía",
+    "small": "la armonía preestablecida"
+   },
+   "small": "por ingeniosa que sea, lo sustituye"
+  },
+  {
+   "at": "16.1",
+   "type": "checks",
+   "h2": "La razón suficiente: el realista acepta",
+   "items": [
+    "todo ente es inteligible",
+    "lo que comienza a ser tiene causa"
+   ]
+  },
+  {
+   "at": "16.3",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Leibniz pide algo más",
+   "no": {
+    "h": "Como un teorema",
+    "d": "todo deducible, hasta las elecciones libres"
+   },
+   "yes": {
+    "h": "La semana próxima",
+    "d": "cómo intenta evitarlo"
+   }
+  },
+  {
+   "at": "16.6",
+   "type": "thesis",
+   "left": "ser",
+   "op": "=",
+   "right": "acto",
+   "small": "no se deduce de conceptos: se encuentra, primero en las cosas sensibles",
+   "tag": "Tomás"
+  },
+  {
+   "at": "16.7",
+   "type": "compare",
+   "kicker": "¿Por qué hay algo y no nada? Dios",
+   "a": {
+    "h": "Un concepto",
+    "small": "que obligue a Dios"
+   },
+   "b": {
+    "h": "Una libertad",
+    "small": "que da el ser por amor"
+   },
+   "arrow": "no, sino",
+   "small": "el realismo responde sin encerrar a las criaturas en sí mismas"
+  }
+ ],
+ "fin": "Ahora, a leer la Monadología y los Principios de la naturaleza y de la gracia con tus propios ojos."
+}

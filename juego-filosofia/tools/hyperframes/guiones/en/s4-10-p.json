@@ -1,0 +1,853 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s4-10.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.2",
+   "img": "obras/patio-leones.jpg",
+   "move": "r"
+  },
+  {
+   "at": "1.5",
+   "img": "e-16.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-averroes.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.6",
+   "img": "e-26.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.1",
+   "img": "e-36.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "e-28.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.5",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "5.1",
+   "img": "e-31.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.5",
+   "img": "esc-algazali.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.1",
+   "img": "e-18.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.6",
+   "img": "e-37.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "8.1",
+   "img": "e-3.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.3",
+   "img": "esc-tomas.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-maimonides.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.4",
+   "img": "e-14.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.1",
+   "img": "e-35.jpg",
+   "move": "r"
+  },
+  {
+   "at": "10.6",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "11.1",
+   "img": "esc-maimonides.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "up"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-b-suma.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.4",
+   "img": "e-35.jpg",
+   "move": "up"
+  },
+  {
+   "at": "15.1",
+   "img": "academia/sem-4.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.4",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "chain",
+   "kicker": "12th-century Córdoba",
+   "nodes": [
+    {
+     "h": "Almoravids"
+    },
+    {
+     "h": "Almohads",
+     "small": "from the middle of the century"
+    }
+   ],
+   "arrows": [
+    "→"
+   ],
+   "small": "a rigorous doctrine of the unity of God; persecution of Christians and Jews"
+  },
+  {
+   "at": "1.3",
+   "type": "big",
+   "kicker": "A paradox",
+   "h": "Almohad caliphs<br>who protect philosophy",
+   "small": "the chronicler al-Marrakushi tells of the scene that changed everything"
+  },
+  {
+   "at": "1.5",
+   "type": "compare",
+   "kicker": "Around 1169",
+   "a": {
+    "h": "Ibn Tufayl",
+    "small": "author of <i>The Self-Taught Philosopher</i>"
+   },
+   "b": {
+    "h": "Abu Yaqub Yusuf",
+    "small": "the caliph"
+   },
+   "arrow": "presents the young Ibn Rushd"
+  },
+  {
+   "at": "1.6",
+   "type": "list",
+   "kicker": "The caliph’s question",
+   "h2": "The heavens: eternal or created?",
+   "items": [
+    "Ibn Rushd, frightened, pretends to know no philosophy",
+    "the caliph discusses it with Ibn Tufayl",
+    "the young man loses his fear"
+   ]
+  },
+  {
+   "at": "1.9",
+   "type": "big",
+   "kicker": "The commission of his life",
+   "h": "To explain Aristotle<br>so that everyone can understand him"
+  },
+  {
+   "at": "2.1",
+   "type": "timeline",
+   "kicker": "Ibn Rushd",
+   "points": [
+    {
+     "y": "1126",
+     "t": "born in Córdoba"
+    },
+    {
+     "y": "qadi",
+     "t": "Seville and Córdoba"
+    },
+    {
+     "y": "1182",
+     "t": "court physician"
+    }
+   ],
+   "small": "grandson of a famous qadi, trained as a jurist; for the Latins, the Commentator"
+  },
+  {
+   "at": "2.4",
+   "type": "steps",
+   "src": "A bitter twist",
+   "items": [
+    "1195: exiled to Lucena",
+    "books of philosophy burned",
+    "rehabilitated; dies in Marrakesh, 1198"
+   ],
+   "small": "the caliph al-Mansur, under pressure from the jurists"
+  },
+  {
+   "at": "2.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "What the young Ibn Arabi saw",
+   "a": {
+    "h": "The coffin",
+    "small": "loaded on a mule, toward Córdoba"
+   },
+   "b": {
+    "h": "His books",
+    "small": "balancing the load on the other side"
+   },
+   "small": "had his wishes been fulfilled?"
+  },
+  {
+   "at": "3.1",
+   "type": "words",
+   "kicker": "<i>Decisive Treatise</i>, c. 1179 · a legal opinion",
+   "big": "According to the sharia, is philosophizing…?",
+   "items": [
+    "permitted",
+    "forbidden",
+    "recommended",
+    "obligatory"
+   ]
+  },
+  {
+   "at": "3.4",
+   "type": "chain",
+   "kicker": "The answer",
+   "nodes": [
+    {
+     "h": "philosophy",
+     "small": "examines beings as the work of the Artisan"
+    },
+    {
+     "h": "the law",
+     "small": "invites us to examine them"
+    },
+    {
+     "h": "commands us to philosophize"
+    }
+   ]
+  },
+  {
+   "at": "3.5",
+   "type": "quote",
+   "src": "The Quran, cited by Averroes",
+   "text": "Reflect, you who have eyes.",
+   "tag": "“Have they not considered the kingdom of the heavens and the earth?”"
+  },
+  {
+   "at": "3.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Learning the best way of reasoning",
+   "a": {
+    "h": "The jurist",
+    "small": "legal reasoning"
+   },
+   "b": {
+    "h": "The philosopher",
+    "small": "the demonstrative syllogism"
+   }
+  },
+  {
+   "at": "3.7",
+   "type": "big",
+   "kicker": "Learning from other peoples",
+   "h": "It does not matter whose<br>knife it was",
+   "small": "but whether it cuts well"
+  },
+  {
+   "at": "4.1",
+   "type": "pills",
+   "kicker": "The foreseen objection",
+   "h2": "Philosophy has led some astray",
+   "pills": [
+    "a physician’s answer"
+   ]
+  },
+  {
+   "at": "4.3",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Forbidding water to a thirsty man",
+   "no": {
+    "h": "Choking",
+    "d": "an accident"
+   },
+   "yes": {
+    "h": "Dying of thirst",
+    "d": "essential"
+   }
+  },
+  {
+   "at": "4.5",
+   "type": "thesis",
+   "left": "truth",
+   "op": "+",
+   "right": "truth",
+   "small": "truth does not contradict truth: it agrees with it and bears witness to it",
+   "tag": "the law is true; demonstration cannot contradict it"
+  },
+  {
+   "at": "4.6",
+   "type": "term",
+   "kicker": "If a demonstration clashes with the apparent sense",
+   "term": "Tawil",
+   "def": "To interpret: carrying an expression from its proper sense to its figurative one, by the rules of Arabic; by likeness, cause or effect."
+  },
+  {
+   "at": "5.1",
+   "type": "list",
+   "kicker": "Who interprets? The three classes",
+   "items": [
+    "through demonstration · few",
+    "through dialectical arguments",
+    "through rhetoric, images and examples · the majority"
+   ],
+   "h2": "the miraculous Quran speaks to all three at once"
+  },
+  {
+   "at": "5.5",
+   "type": "vs",
+   "kicker": "What must not be done",
+   "no": {
+    "h": "Divulging",
+    "d": "takes away literal faith, giving nothing in return"
+   },
+   "yes": {
+    "h": "Reserving",
+    "d": "demonstrative interpretation for those who can follow it"
+   },
+   "small": "that is why he reproaches al-Ghazali for his books for the general public"
+  },
+  {
+   "at": "5.7",
+   "type": "pills",
+   "kicker": "On theoretical questions, no certain consensus of the learned",
+   "strike": [
+    "declaring the philosophers unbelievers"
+   ],
+   "h2": "for the three theses al-Ghazali condemned",
+   "pills": [
+    "not lawful"
+   ]
+  },
+  {
+   "at": "5.8",
+   "type": "mega",
+   "kicker": "A beautiful formula",
+   "word": "milk sister",
+   "h2": "philosophy, companion of the law"
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "<i>The Incoherence of the Incoherence</i>",
+   "h": "Denying causes<br>is sophistry",
+   "small": "he answers al-Ghazali point by point"
+  },
+  {
+   "at": "6.3",
+   "type": "chain",
+   "kicker": "Intelligence perceives through causes",
+   "nodes": [
+    {
+     "h": "denies causes"
+    },
+    {
+     "h": "denies intelligence"
+    },
+    {
+     "h": "denies science"
+    }
+   ]
+  },
+  {
+   "at": "6.5",
+   "type": "list",
+   "kicker": "What do they mean by “custom”?",
+   "items": [
+    "God’s? In him there are no acquired habits",
+    "things’? That is called nature",
+    "ours? Regularity would be only in us"
+   ]
+  },
+  {
+   "at": "6.12",
+   "type": "vs",
+   "kicker": "Without natures of their own",
+   "no": {
+    "h": "One single thing",
+    "d": "with no names or definitions of their own"
+   },
+   "yes": {
+    "h": "Defending causes",
+    "d": "is defending reason itself"
+   }
+  },
+  {
+   "at": "7.1",
+   "type": "eq",
+   "kicker": "Great commentary on <i>On the Soul</i> III",
+   "terms": [
+    {
+     "gr": "material intellect",
+     "me": "receives universals"
+    }
+   ],
+   "result": {
+    "gr": "only one",
+    "me": "a separate, eternal substance, for all humanity"
+   }
+  },
+  {
+   "at": "7.3",
+   "type": "checks",
+   "h2": "His reason is serious",
+   "items": [
+    "a bodily intellect would grasp the individual, not the universal",
+    "teacher and student understand the same thing"
+   ]
+  },
+  {
+   "at": "7.6",
+   "type": "compare",
+   "kicker": "How, then, does each person think?",
+   "a": {
+    "h": "His images",
+    "small": "each person’s own"
+   },
+   "b": {
+    "h": "Common intellect",
+    "small": "the same for all"
+   },
+   "arrow": "ittisal · copulatio"
+  },
+  {
+   "at": "7.8",
+   "type": "big",
+   "kicker": "A grave consequence",
+   "h": "What is immortal in me<br>would not be mine",
+   "small": "his final position, after changing his mind several times"
+  },
+  {
+   "at": "8.1",
+   "type": "chain",
+   "kicker": "From the 1220s on",
+   "nodes": [
+    {
+     "h": "Michael Scot",
+     "small": "translates"
+    },
+    {
+     "h": "Paris",
+     "small": "arts faculty"
+    },
+    {
+     "h": "Siger of Brabant",
+     "small": "Aristotle according to the Commentator"
+    }
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "list",
+   "kicker": "1270",
+   "items": [
+    "Thomas: <i>On the Unity of the Intellect</i>",
+    "Tempier condemns thirteen theses",
+    "“the intellect of all men is one in number”",
+    "“man understands”, false or improper"
+   ]
+  },
+  {
+   "at": "8.4",
+   "type": "timeline",
+   "kicker": "Afterward",
+   "points": [
+    {
+     "y": "1277",
+     "t": "219 theses"
+    },
+    {
+     "y": "Padua",
+     "t": "until the 16th century"
+    }
+   ],
+   "small": "so-called Latin Averroism"
+  },
+  {
+   "at": "8.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A Latin and Hebrew legacy",
+   "a": {
+    "h": "Translations",
+    "small": "preserve many of his works"
+   },
+   "b": {
+    "h": "Arabic originals",
+    "small": "lost"
+   }
+  },
+  {
+   "at": "9.1",
+   "type": "sage",
+   "id": "maimonides",
+   "h2": "The other Cordoban: Moses ben Maimon",
+   "tag": "son of a rabbinic judge"
+  },
+  {
+   "at": "9.3",
+   "type": "timeline",
+   "kicker": "A long exile",
+   "points": [
+    {
+     "y": "southern Spain"
+    },
+    {
+     "y": "Fez"
+    },
+    {
+     "y": "land of Israel",
+     "t": "brief stay"
+    },
+    {
+     "y": "Fustat",
+     "t": "next to Cairo"
+    }
+   ]
+  },
+  {
+   "at": "9.4",
+   "type": "pills",
+   "kicker": "In Egypt",
+   "h2": "His brother David drowns in the Indian Ocean with the family fortune",
+   "pills": [
+    "physician",
+    "court of Saladin’s vizier",
+    "leader of the Jewish community"
+   ]
+  },
+  {
+   "at": "9.6",
+   "type": "chips",
+   "kicker": "His works",
+   "items": [
+    "Commentary on the Mishnah",
+    "<i>Mishneh Torah</i>",
+    "<i>Guide for the Perplexed</i>"
+   ],
+   "hl": [
+    2
+   ],
+   "small": "the thirteen principles · a code of the law in Hebrew · in Arabic in Hebrew letters"
+  },
+  {
+   "at": "9.7",
+   "type": "duo",
+   "a": "moises",
+   "b": "maimonides",
+   "small": "died in 1204 · a saying sums him up:",
+   "big": "from Moses to Moses,<br>there was none like Moses"
+  },
+  {
+   "at": "10.1",
+   "type": "vs",
+   "kicker": "For the perplexed believer",
+   "no": {
+    "h": "Choosing",
+    "d": "between faith and reason"
+   },
+   "yes": {
+    "h": "Learning to read",
+    "d": "a Bible that speaks of hands, eyes and feelings"
+   }
+  },
+  {
+   "at": "10.3",
+   "type": "eq",
+   "kicker": "“Let us make man in our image”",
+   "terms": [
+    {
+     "gr": "tsélem",
+     "me": "image"
+    }
+   ],
+   "result": {
+    "gr": "intellectual apprehension",
+    "me": "not a bodily shape"
+   }
+  },
+  {
+   "at": "10.4",
+   "type": "big",
+   "kicker": "A principle of the sages",
+   "h": "The Torah speaks in the<br>language of human beings",
+   "small": "and the author scatters his ideas on purpose, for the prepared reader"
+  },
+  {
+   "at": "10.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A very dark night, with lightning",
+   "a": {
+    "h": "Moses",
+    "small": "flashes almost without pause"
+   },
+   "b": {
+    "h": "Others",
+    "small": "barely one in the whole night"
+   },
+   "small": "such is our knowledge of the divine"
+  },
+  {
+   "at": "11.1",
+   "type": "thesis",
+   "left": "God",
+   "op": "≠",
+   "right": "essence + qualities",
+   "small": "an added attribute would introduce composition",
+   "tag": "the center of the <i>Guide</i>: the attributes"
+  },
+  {
+   "at": "11.3",
+   "type": "sage",
+   "id": "moises",
+   "h2": "He asks to see God’s glory: he is shown his ways",
+   "tag": "attributes of action: mercy, graciousness"
+  },
+  {
+   "at": "11.5",
+   "type": "big",
+   "kicker": "Negative attributes",
+   "h": "Each demonstrated negation<br>brings you closer to him"
+  },
+  {
+   "at": "11.7",
+   "type": "pills",
+   "kicker": "Someone knows a ship exists, but not what it is",
+   "strike": [
+    "accident",
+    "mineral",
+    "plant",
+    "flat",
+    "spherical"
+   ],
+   "h2": "With each negation he comes closer to the idea",
+   "pills": [
+    "“for you, silence is praise”"
+   ]
+  },
+  {
+   "at": "12.1",
+   "type": "list",
+   "kicker": "Three opinions on the origin of the world",
+   "items": [
+    "<b>Torah</b> · creation from nothing, including time",
+    "<b>Plato</b> · formation from eternal matter",
+    "<b>Aristotle</b> · eternity of the world"
+   ],
+   "h2": "Aristotle did not demonstrate it, and knew it"
+  },
+  {
+   "at": "12.3",
+   "type": "big",
+   "kicker": "A parable: a child raised on an island",
+   "h": "Months in the womb,<br>without breathing or eating?",
+   "small": "the error: inferring the origin of something from its finished state"
+  },
+  {
+   "at": "12.4",
+   "type": "quote",
+   "src": "Maimonides · <i>Guide</i> II, 25 (paraphrase)",
+   "text": "The gates of interpretation are not closed: if eternity were demonstrated, he would interpret the texts.",
+   "tag": "as he did with God’s corporeality"
+  },
+  {
+   "at": "12.5",
+   "type": "checks",
+   "no": true,
+   "h2": "But Aristotelian eternity…",
+   "items": [
+    "is not demonstrated",
+    "would destroy the law",
+    "would make miracles impossible"
+   ]
+  },
+  {
+   "at": "13.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "The assessment from realism",
+   "tag": "he read both with enormous profit"
+  },
+  {
+   "at": "13.3",
+   "type": "quote",
+   "src": "Thomas · <i>Summa Theologiae</i> I, q. 76, a. 1 (paraphrase)",
+   "text": "Each one perceives that it is he himself who understands.",
+   "tag": "the thesis of the single intellect does not hold up"
+  },
+  {
+   "at": "13.5",
+   "type": "pills",
+   "kicker": "With one intellect for all",
+   "strike": [
+    "“this man understands”",
+    "merit",
+    "responsibility",
+    "personal immortality"
+   ],
+   "h2": "The intellect: a power of the soul, the form of this body",
+   "pills": [
+    "intellectual soul"
+   ]
+  },
+  {
+   "at": "13.7",
+   "type": "big",
+   "kicker": "<i>On the Unity of the Intellect</i> · a challenge",
+   "h": "Let him not speak in corners:<br>let him write, if he dares",
+   "small": "nor before boys unable to judge"
+  },
+  {
+   "at": "14.1",
+   "type": "vs",
+   "kicker": "Against the elitism of the three classes",
+   "no": {
+    "h": "A few",
+    "d": "after a long time, with many errors"
+   },
+   "yes": {
+    "h": "Revelation",
+    "d": "fitting even for what reason reaches · <i>Summa</i> I, q. 1"
+   },
+   "small": "the truth that saves is not a privilege of philosophers"
+  },
+  {
+   "at": "14.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Thomas cites “Rabbi Moses”",
+   "a": {
+    "h": "That the world began",
+    "small": "held by faith, not demonstrated"
+   },
+   "b": {
+    "h": "The contrary",
+    "small": "cannot be demonstrated either"
+   }
+  },
+  {
+   "at": "14.6",
+   "type": "chain",
+   "kicker": "<i>Summa</i> I, q. 13 · if names only denied or named effects",
+   "nodes": [
+    {
+     "h": "God, cause of bodies"
+    },
+    {
+     "h": "God, a “body”?"
+    }
+   ],
+   "arrows": [
+    "→"
+   ],
+   "small": "whoever says “God lives” says something about God himself"
+  },
+  {
+   "at": "14.9",
+   "type": "term",
+   "kicker": "The names of perfection",
+   "term": "Analogy",
+   "def": "They are said of God truly, though imperfectly."
+  },
+  {
+   "at": "15.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "End of the fourth semester · two men from Córdoba",
+   "a": {
+    "h": "Averroes",
+    "small": "a Muslim"
+   },
+   "b": {
+    "h": "Maimonides",
+    "small": "a Jew"
+   },
+   "small": "reason and revelation come from the same God: they cannot truly contradict each other"
+  },
+  {
+   "at": "15.3",
+   "type": "checks",
+   "h2": "Both teach us",
+   "items": [
+    "to read sacred texts intelligently",
+    "to love Aristotle without ceasing to believe"
+   ]
+  },
+  {
+   "at": "15.4",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Thomas, with gratitude, corrects them",
+   "no": {
+    "h": "Against Averroes",
+    "d": "each thinks with his own intellect; truth, for all"
+   },
+   "yes": {
+    "h": "Against Maimonides",
+    "d": "we can say something true and positive about God"
+   }
+  },
+  {
+   "at": "15.5",
+   "type": "chips",
+   "kicker": "In the reading",
+   "items": [
+    "Averroes before the law",
+    "the bishops of Paris",
+    "Maimonides and the perplexed"
+   ],
+   "small": "three different traditions seeking the same truth"
+  }
+ ],
+ "fin": "Now read Averroes, the bishops of Paris and Maimonides: three traditions, one and the same truth."
+}

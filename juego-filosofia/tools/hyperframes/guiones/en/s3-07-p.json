@@ -1,0 +1,909 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s3-07.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "e-35.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "academia/sem-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "e-3.jpg",
+   "move": "out"
+  },
+  {
+   "at": "3.6",
+   "img": "e-23.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.3",
+   "img": "obras/jardin-delicias.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.9",
+   "img": "e-29.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.4",
+   "img": "e-35.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "e-23.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.9",
+   "img": "e-26.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "e-34.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.5",
+   "img": "esc-platon.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.1",
+   "img": "obras/creacion-adan.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "10.1",
+   "img": "e-27.jpg",
+   "move": "r"
+  },
+  {
+   "at": "10.7",
+   "img": "e-26.jpg",
+   "move": "up"
+  },
+  {
+   "at": "11.1",
+   "img": "esc-platon.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.1",
+   "img": "esc-agustin.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.6",
+   "img": "esc-maimonides.jpg",
+   "move": "l"
+  },
+  {
+   "at": "13.1",
+   "img": "academia/sem-3.jpg",
+   "move": "out"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.1",
+   "img": "e-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "15.13",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "Alexandria in the time of Augustus",
+   "h": "The second city<br>of the Empire",
+   "small": "with its Museum, its Library and its lighthouse"
+  },
+  {
+   "at": "1.3",
+   "type": "pills",
+   "kicker": "Perhaps a hundred thousand Jews · the Delta quarter",
+   "h2": "They spoke Greek and prayed in Greek",
+   "pills": [
+    "synagogues",
+    "courts",
+    "council of elders"
+   ]
+  },
+  {
+   "at": "1.5",
+   "type": "chain",
+   "kicker": "According to the Letter of Aristeas",
+   "nodes": [
+    {
+     "h": "72 sages",
+     "small": "who came from Jerusalem"
+    },
+    {
+     "h": "the Law",
+     "small": "for Ptolemy II"
+    },
+    {
+     "h": "the Seventy",
+     "small": "the name of the version"
+    }
+   ],
+   "arrows": [
+    "translate",
+    "→"
+   ]
+  },
+  {
+   "at": "1.6",
+   "type": "vs",
+   "kicker": "Philo, <i>Life of Moses</i>",
+   "no": {
+    "h": "Mere interpreters",
+    "d": "just translators"
+   },
+   "yes": {
+    "h": "Prophets and priests",
+    "d": "each, working separately, wrote the same words"
+   }
+  },
+  {
+   "at": "1.7",
+   "type": "thesis",
+   "left": "Greek text",
+   "op": "=",
+   "right": "inspired",
+   "small": "as inspired as the Hebrew",
+   "tag": "every Greek word, read with a philosopher’s precision"
+  },
+  {
+   "at": "2.1",
+   "type": "big",
+   "kicker": "The richest family in the community",
+   "h": "Gold and silver for the gates<br>of the temple in Jerusalem",
+   "small": "his brother Alexander · his nephew Tiberius Julius Alexander, prefect of Egypt"
+  },
+  {
+   "at": "2.4",
+   "type": "words",
+   "kicker": "The full Greek education · enkýklios paideía",
+   "items": [
+    "grammar",
+    "rhetoric",
+    "geometry",
+    "music",
+    "dialectic"
+   ]
+  },
+  {
+   "at": "2.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "An allegory of learning",
+   "a": {
+    "h": "Hagar",
+    "small": "the handmaid: preparatory learning"
+   },
+   "b": {
+    "h": "Sarah",
+    "small": "the mistress: wisdom"
+   },
+   "small": "one must pass through Hagar, but not stay with her"
+  },
+  {
+   "at": "2.7",
+   "type": "list",
+   "kicker": "The year 38 · Alexandria",
+   "items": [
+    "attacks on the Jews, tolerated by the prefect Flaccus",
+    "Philo, by then old, leads the embassy to Caligula",
+    "Caligula mocks them: why don’t they eat pork?",
+    "he tells it in <i>Against Flaccus</i> and <i>Embassy to Gaius</i>"
+   ]
+  },
+  {
+   "at": "3.1",
+   "type": "chips",
+   "kicker": "An immense work · 1 · Allegorical Commentary",
+   "items": [
+    "<i>Allegories of the Laws</i>",
+    "<i>On the Migration of Abraham</i>"
+   ],
+   "small": "Genesis 2 to 41, verse by verse"
+  },
+  {
+   "at": "3.3",
+   "type": "chain",
+   "kicker": "2 · Exposition of the Law · for a wider audience",
+   "nodes": [
+    {
+     "h": "creation",
+     "small": "<i>On the Creation of the World</i>"
+    },
+    {
+     "h": "the patriarchs",
+     "small": "their lives"
+    },
+    {
+     "h": "the laws",
+     "small": "the Decalogue and the special laws"
+    }
+   ]
+  },
+  {
+   "at": "3.4",
+   "type": "list",
+   "kicker": "3 · and also",
+   "items": [
+    "<i>Questions and Answers</i>: largely only in Armenian",
+    "<i>On Providence</i>",
+    "<i>On the Eternity of the World</i>"
+   ]
+  },
+  {
+   "at": "3.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Who preserved him?",
+   "a": {
+    "h": "Christian hands",
+    "small": "the library of Caesarea, the one Eusebius used"
+   },
+   "b": {
+    "h": "Rabbinic Judaism",
+    "small": "in Hebrew and Aramaic: did not preserve him"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The method",
+   "a": {
+    "h": "rhetón",
+    "small": "the literal sense"
+   },
+   "b": {
+    "h": "hypónoia",
+    "small": "the deeper sense: allegory"
+   }
+  },
+  {
+   "at": "4.3",
+   "type": "vs",
+   "kicker": "When the letter would say something unworthy of God",
+   "no": {
+    "h": "God tills the soil",
+    "d": "“far be it from us” to think so"
+   },
+   "yes": {
+    "h": "Paradise is virtue",
+    "d": "which God plants in the soul"
+   }
+  },
+  {
+   "at": "4.7",
+   "type": "chain",
+   "kicker": "The story of Eden",
+   "nodes": [
+    {
+     "h": "pleasure",
+     "small": "the serpent"
+    },
+    {
+     "h": "the senses",
+     "small": "Eve · aísthesis"
+    },
+    {
+     "h": "the intellect",
+     "small": "Adam"
+    }
+   ],
+   "arrows": [
+    "seduces",
+    "deceives"
+   ]
+  },
+  {
+   "at": "4.8",
+   "type": "compare",
+   "kicker": "Abraham leaves Chaldea",
+   "a": {
+    "h": "Chaldea",
+    "small": "astrologers: idolatry of the visible cosmos"
+   },
+   "b": {
+    "h": "the Creator",
+    "small": "whom the soul seeks"
+   }
+  },
+  {
+   "at": "4.9",
+   "type": "eq",
+   "kicker": "Numbers speak too",
+   "terms": [
+    {
+     "gr": "1",
+     "me": "one"
+    },
+    {
+     "gr": "2",
+     "me": "two"
+    },
+    {
+     "gr": "3",
+     "me": "three"
+    }
+   ],
+   "result": {
+    "gr": "6",
+    "me": "the first perfect number: the sum of its parts"
+   }
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "But not an unbridled allegorist",
+   "h": "Souls without bodies,<br>alone in a desert",
+   "small": "so live those who grasp the meaning of the Sabbath or circumcision and stop observing them"
+  },
+  {
+   "at": "5.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Philo’s rule",
+   "a": {
+    "h": "The letter",
+    "small": "like the body, the house of the soul"
+   },
+   "b": {
+    "h": "The meaning",
+    "small": "like the soul"
+   },
+   "small": "this double fidelity is his hallmark"
+  },
+  {
+   "at": "5.6",
+   "type": "thesis",
+   "left": "Law of Moses",
+   "op": "=",
+   "right": "law of nature",
+   "small": "a philosophical background"
+  },
+  {
+   "at": "5.8",
+   "type": "mega",
+   "kicker": "Whoever observes the Law",
+   "word": "kosmopolítes",
+   "h2": "citizen of the world",
+   "small": "the word is Stoic; the content, biblical"
+  },
+  {
+   "at": "6.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The center is God · two principles",
+   "a": {
+    "h": "Numbers",
+    "small": "“God is not like a man”"
+   },
+   "b": {
+    "h": "Deuteronomy",
+    "small": "“as a man educates his son”"
+   }
+  },
+  {
+   "at": "6.5",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Teaching concession",
+    "d": "for those who cannot understand more"
+   },
+   "yes": {
+    "h": "The truth",
+    "d": "God is not like a man"
+   }
+  },
+  {
+   "at": "6.6",
+   "type": "term",
+   "kicker": "We know that he is, but not what he is",
+   "term": "ápoios",
+   "def": "without qualities: not empty, but nothing in creatures is attributed to him as they have it"
+  },
+  {
+   "at": "6.9",
+   "type": "mega",
+   "kicker": "At the burning bush, according to the Septuagint",
+   "word": "egó eimi ho ón",
+   "h2": "“I am he who is”",
+   "small": "no name properly fits him: being belongs to him alone"
+  },
+  {
+   "at": "7.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The powers · dynámeis",
+   "a": {
+    "h": "theós",
+    "small": "God: the creative power"
+   },
+   "b": {
+    "h": "kýrios",
+    "small": "Lord: the royal power"
+   },
+   "small": "the two biblical names of God"
+  },
+  {
+   "at": "7.4",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Mamre: three men visit Abraham",
+   "no": {
+    "h": "Three",
+    "d": "seen by the still imperfect soul"
+   },
+   "yes": {
+    "h": "A single reality",
+    "d": "seen by the purified soul: the Father and his powers"
+   }
+  },
+  {
+   "at": "7.6",
+   "type": "pills",
+   "kicker": "Above the powers, the Logos",
+   "h2": "In a text preserved by Eusebius: “second god”",
+   "pills": [
+    "image of God",
+    "firstborn",
+    "high priest of the universe",
+    "instrument"
+   ]
+  },
+  {
+   "at": "7.9",
+   "type": "big",
+   "h": "The greatest boldness<br>and the greatest danger",
+   "small": "the role of the Logos, with a list of causes that recalls Aristotle"
+  },
+  {
+   "at": "8.2",
+   "type": "list",
+   "kicker": "<i>On the Cherubim</i>",
+   "h2": "For something to come into being",
+   "items": [
+    "by which: the cause",
+    "from which: the matter",
+    "through which: the instrument",
+    "for the sake of which: the end"
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "words",
+   "kicker": "In the world",
+   "items": [
+    "cause · God",
+    "matter · the four elements",
+    "instrument · the Logos",
+    "end · the Creator’s goodness"
+   ],
+   "small": "but the Logos is not only an instrument"
+  },
+  {
+   "at": "8.5",
+   "type": "thesis",
+   "left": "Logos",
+   "op": "=",
+   "right": "intelligible world",
+   "small": "the image of the architect · the seal of which the visible world is the impression",
+   "tag": "<i>On the Creation of the World</i>"
+  },
+  {
+   "at": "8.7",
+   "type": "compare",
+   "a": {
+    "h": "A separate heaven",
+    "small": "Plato’s Ideas"
+   },
+   "b": {
+    "h": "The mind of God",
+    "small": "one of the most fruitful transformations"
+   }
+  },
+  {
+   "at": "9.1",
+   "type": "vs",
+   "kicker": "Creation out of nothing? What he does defend",
+   "no": {
+    "h": "An eternal world",
+    "d": "denying its origin does away with providence"
+   },
+   "yes": {
+    "h": "The world was made",
+    "d": "a father takes care of what he begets"
+   }
+  },
+  {
+   "at": "9.4",
+   "type": "checks",
+   "h2": "The six days…",
+   "items": [
+    "do not mean God needed time",
+    "indicate an order",
+    "time began with the world"
+   ]
+  },
+  {
+   "at": "9.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "But elsewhere",
+   "a": {
+    "h": "Formless matter",
+    "small": "that God sets in order, as in the <i>Timaeus</i>"
+   },
+   "b": {
+    "h": "Exact amount",
+    "small": "of matter, in <i>On Providence</i>"
+   }
+  },
+  {
+   "at": "9.6",
+   "type": "big",
+   "kicker": "Harry Wolfson and other scholars",
+   "h": "He prepares the doctrine,<br>but does not settle it",
+   "small": "the prudent view"
+  },
+  {
+   "at": "10.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Genesis tells the creation of man twice",
+   "a": {
+    "h": "Chapter 1",
+    "small": "in his image"
+   },
+   "b": {
+    "h": "Chapter 2",
+    "small": "clay and a breath of life"
+   }
+  },
+  {
+   "at": "10.4",
+   "type": "vs",
+   "soft": true,
+   "kicker": "For Philo, two different men",
+   "no": {
+    "h": "The sensible man",
+    "d": "body and soul, mortal"
+   },
+   "yes": {
+    "h": "The man as Idea",
+    "d": "incorporeal, neither male nor female, incorruptible"
+   }
+  },
+  {
+   "at": "10.5",
+   "type": "chain",
+   "kicker": "The image of an image",
+   "nodes": [
+    {
+     "h": "God"
+    },
+    {
+     "h": "the Logos"
+    },
+    {
+     "h": "the intellect"
+    }
+   ],
+   "arrows": [
+    "his image",
+    "its image"
+   ],
+   "small": "and the intellect can ascend"
+  },
+  {
+   "at": "10.7",
+   "type": "mega",
+   "kicker": "A famous expression",
+   "word": "méthe nephálios",
+   "h2": "“sober intoxication”",
+   "small": "the soul longs to see the King himself, but the pure light dazzles it"
+  },
+  {
+   "at": "11.1",
+   "type": "chips",
+   "kicker": "Philo is not alone · Middle Platonism",
+   "items": [
+    "Eudorus",
+    "Plutarch",
+    "Alcinous",
+    "Numenius"
+   ],
+   "small": "Alexandria, one of its centers"
+  },
+  {
+   "at": "11.3",
+   "type": "quote",
+   "src": "Eudorus · 1st c. BC, from the <i>Theaetetus</i>",
+   "text": "Becoming like God as far as possible.",
+   "tag": "the goal of life"
+  },
+  {
+   "at": "11.4",
+   "type": "big",
+   "kicker": "Plutarch, priest at Delphi",
+   "h": "“You are”",
+   "small": "only God truly is, in a single present with no past or future"
+  },
+  {
+   "at": "11.5",
+   "type": "list",
+   "kicker": "Alcinous · a Platonic handbook",
+   "h2": "Three principles",
+   "items": [
+    "God",
+    "the Ideas: the thought of God",
+    "matter"
+   ]
+  },
+  {
+   "at": "11.6",
+   "type": "steps",
+   "src": "Three ways to the ineffable God",
+   "items": [
+    "abstraction",
+    "analogy",
+    "ascent through beauty"
+   ],
+   "small": "Numenius, in the 2nd century, will speak of three gods"
+  },
+  {
+   "at": "12.1",
+   "type": "chain",
+   "kicker": "A legacy above all Christian",
+   "nodes": [
+    {
+     "h": "Clement and Origen",
+     "small": "allegory and Logos"
+    },
+    {
+     "h": "Ambrose",
+     "small": "paradise, the six days"
+    },
+    {
+     "h": "Augustine"
+    }
+   ]
+  },
+  {
+   "at": "12.4",
+   "type": "list",
+   "kicker": "Eusebius and Jerome",
+   "items": [
+    "the Therapeutae of Lake Mareotis: the first monks?",
+    "Philo, among the ecclesiastical writers",
+    "the legend: he conversed with Peter in Rome"
+   ]
+  },
+  {
+   "at": "12.6",
+   "type": "timeline",
+   "kicker": "Judaism forgot him",
+   "points": [
+    {
+     "y": "15 centuries",
+     "t": "oblivion"
+    },
+    {
+     "y": "16th century",
+     "t": "Azariah de’ Rossi"
+    }
+   ],
+   "small": "the Italian humanist rediscovers him and calls him Yedidyah"
+  },
+  {
+   "at": "12.7",
+   "type": "chips",
+   "kicker": "Thinking through revelation with Greek philosophy",
+   "items": [
+    "Jews",
+    "Christians",
+    "Muslims"
+   ],
+   "small": "the first great attempt: that is why he matters to all"
+  },
+  {
+   "at": "13.1",
+   "type": "pills",
+   "kicker": "Debate 1 · more philosopher or more exegete?",
+   "strike": [
+    "eclecticism without order"
+   ],
+   "h2": "For a long time he was accused of mixing",
+   "pills": [
+    "Platonism",
+    "Stoicism",
+    "Pythagoreanism"
+   ]
+  },
+  {
+   "at": "13.4",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Philosopher",
+    "d": "who decorates his system with biblical quotations"
+   },
+   "yes": {
+    "h": "Commentator",
+    "d": "on Scripture, using philosophy to understand it"
+   }
+  },
+  {
+   "at": "13.5",
+   "type": "chain",
+   "kicker": "Debate 2 · his relationship to Christianity",
+   "nodes": [
+    {
+     "h": "the Logos",
+     "small": "firstborn, “second god”"
+    },
+    {
+     "h": "4th century",
+     "small": "the debates"
+    },
+    {
+     "h": "Arius",
+     "small": "the Son, a superior creature"
+    }
+   ]
+  },
+  {
+   "at": "13.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Debate 3 · Hellenization",
+   "a": {
+    "h": "Betrayal?",
+    "small": "reading the Bible with Plato"
+   },
+   "b": {
+    "h": "Discovery?",
+    "small": "a rational depth that was really there"
+   },
+   "small": "it depends on how we understand faith and reason"
+  },
+  {
+   "at": "14.1",
+   "type": "big",
+   "kicker": "The assessment from realism",
+   "h": "Reason and revelation<br>are not enemies",
+   "small": "the God who speaks in Scripture made the intelligible world"
+  },
+  {
+   "at": "14.3",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "The Ideas, in the divine mind, as the model in the artist’s mind",
+   "tag": "<i>Summa Theologiae</i> I, q. 15, a. 1"
+  },
+  {
+   "at": "14.7",
+   "type": "quote",
+   "src": "Thomas Aquinas · I, q. 13, a. 11",
+   "text": "It does not signify a form, but being itself.",
+   "tag": "“He who is,” the most proper name of God"
+  },
+  {
+   "at": "14.10",
+   "type": "checks",
+   "h2": "Natural reason can know of God…",
+   "items": [
+    "“that he exists”",
+    "what belongs to him as first cause of all things"
+   ]
+  },
+  {
+   "at": "14.13",
+   "type": "chain",
+   "kicker": "Against the eternity of the world: something true",
+   "nodes": [
+    {
+     "h": "God makes it"
+    },
+    {
+     "h": "the world depends",
+     "small": "on God for its being"
+    },
+    {
+     "h": "God cares for it"
+    }
+   ]
+  },
+  {
+   "at": "15.1",
+   "type": "list",
+   "kicker": "Realism corrects Philo",
+   "h2": "on four points",
+   "items": [
+    "the intermediaries",
+    "silence about God",
+    "allegory",
+    "man"
+   ]
+  },
+  {
+   "at": "15.2",
+   "type": "vs",
+   "kicker": "1 · The intermediaries · I, q. 45, a. 5",
+   "no": {
+    "h": "A second god",
+    "d": "no creature can be an instrument in creating"
+   },
+   "yes": {
+    "h": "Consubstantial with the Father",
+    "d": "Nicaea: all things were made through the Word"
+   }
+  },
+  {
+   "at": "15.5",
+   "type": "compare",
+   "kicker": "2 · Silence about God",
+   "a": {
+    "h": "His essence",
+    "small": "we do not know it"
+   },
+   "b": {
+    "h": "The names",
+    "small": "say something true of him, by analogy"
+   },
+   "small": "God contains all perfections in an eminent way · I, q. 13, a. 5"
+  },
+  {
+   "at": "15.10",
+   "type": "quote",
+   "src": "Thomas Aquinas · I, q. 1, a. 10, ad 1",
+   "text": "All the senses are founded on one, the literal, and from it alone can an argument be drawn.",
+   "tag": "3 · allegory"
+  },
+  {
+   "at": "15.13",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "soul",
+   "op": "=",
+   "right": "form of the body",
+   "small": "not two men, but only one",
+   "tag": "4 · man · I, q. 76, a. 1"
+  }
+ ],
+ "fin": "Now read Philo with your own eyes: the creation of the world and the city the architect conceives."
+}

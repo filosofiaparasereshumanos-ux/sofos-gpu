@@ -1,0 +1,289 @@
+{
+  "bg": [
+    {
+      "at": "1.1",
+      "img": "academia/s5-07.jpg",
+      "move": "in"
+    },
+    {
+      "at": "1.4",
+      "img": "e-26.jpg",
+      "move": "up"
+    },
+    {
+      "at": "2.1",
+      "img": "esc-aristoteles.jpg",
+      "move": "l"
+    },
+    {
+      "at": "3.1",
+      "img": "e-25.jpg",
+      "move": "r"
+    },
+    {
+      "at": "4.1",
+      "img": "e-34.jpg",
+      "move": "in"
+    },
+    {
+      "at": "5.1",
+      "img": "academia/sem-5.jpg",
+      "move": "out"
+    },
+    {
+      "at": "6.1",
+      "img": "e-25.jpg",
+      "move": "l"
+    },
+    {
+      "at": "6.4",
+      "img": "esc-king.jpg",
+      "move": "r"
+    },
+    {
+      "at": "7.1",
+      "img": "e-23.jpg",
+      "move": "up"
+    },
+    {
+      "at": "8.1",
+      "img": "academia/s5-07.jpg",
+      "move": "out"
+    },
+    {
+      "at": "8.3",
+      "img": "esc-tomas.jpg",
+      "move": "in"
+    }
+  ],
+  "beats": [
+    {
+      "at": "1.1",
+      "type": "big",
+      "kicker": "Segunda parte de la <i>Suma Teológica</i>",
+      "h": "El movimiento del ser humano hacia Dios",
+      "small": "empieza por la felicidad"
+    },
+    {
+      "at": "1.2",
+      "type": "chain",
+      "nodes": [
+        {
+          "h": "Todo agente",
+          "small": "obra por un fin"
+        },
+        {
+          "h": "Un fin último"
+        }
+      ],
+      "arrows": [
+        "debe haber →"
+      ],
+      "small": "¿en qué consiste la felicidad?"
+    },
+    {
+      "at": "1.4",
+      "type": "pills",
+      "kicker": "Ninguno basta",
+      "strike": [
+        "riquezas",
+        "honores",
+        "fama",
+        "poder",
+        "bienes del cuerpo",
+        "placer"
+      ],
+      "h2": "ni siquiera los bienes del alma",
+      "pills": [
+        "solo el <b>bien universal</b> sacia la voluntad: Dios"
+      ]
+    },
+    {
+      "at": "1.5",
+      "type": "mega",
+      "kicker": "La felicidad perfecta",
+      "word": "visión",
+      "h2": "de la esencia divina"
+    },
+    {
+      "at": "2.1",
+      "type": "sage",
+      "id": "aristoteles",
+      "h2": "en esta vida, una felicidad imperfecta",
+      "tag": "la actividad según la virtud"
+    },
+    {
+      "at": "2.3",
+      "type": "term",
+      "kicker": "Las virtudes son hábitos",
+      "term": "hábito",
+      "def": "una disposición estable que perfecciona nuestras potencias"
+    },
+    {
+      "at": "2.4",
+      "type": "chips",
+      "kicker": "Virtudes cardinales · un término medio según la recta razón",
+      "items": [
+        "prudencia",
+        "justicia",
+        "fortaleza",
+        "templanza"
+      ]
+    },
+    {
+      "at": "2.5",
+      "type": "pills",
+      "kicker": "Virtudes teologales",
+      "h2": "no se adquieren por repetición: Dios las infunde",
+      "pills": [
+        "fe",
+        "esperanza",
+        "caridad"
+      ]
+    },
+    {
+      "at": "3.1",
+      "type": "quote",
+      "src": "Tomás · el tratado de la ley",
+      "text": "Una ordenación de la razón al bien común, promulgada por quien tiene a su cargo la comunidad."
+    },
+    {
+      "at": "3.3",
+      "type": "chips",
+      "kicker": "Cuatro elementos de la ley",
+      "items": [
+        "obra de la razón",
+        "el bien común",
+        "autoridad legítima",
+        "conocida"
+      ],
+      "small": "no la mera voluntad, ni el bien de un grupo"
+    },
+    {
+      "at": "4.1",
+      "type": "term",
+      "kicker": "Hay varios niveles",
+      "term": "ley eterna",
+      "def": "el plan de la sabiduría divina que dirige todas las cosas"
+    },
+    {
+      "at": "4.3",
+      "type": "compare",
+      "a": {
+        "h": "ley eterna"
+      },
+      "b": {
+        "h": "ley natural",
+        "small": "en la criatura racional"
+      },
+      "arrow": "participación",
+      "small": "providentes para nosotros y para los demás ·<br>la luz de la razón: qué es bueno y qué es malo"
+    },
+    {
+      "at": "5.1",
+      "type": "thesis",
+      "left": "hacer el bien",
+      "op": "·",
+      "right": "evitar el mal",
+      "small": "el primer precepto de la ley natural",
+      "tag": "evidente en la razón práctica, como la no contradicción en la teórica"
+    },
+    {
+      "at": "5.3",
+      "type": "steps",
+      "src": "Los preceptos siguen nuestras inclinaciones",
+      "small": "con todos los seres · con los animales · propias de la razón",
+      "items": [
+        "conservar la vida",
+        "unión de varón y mujer, educar a los hijos",
+        "conocer la verdad sobre Dios, vivir en sociedad"
+      ]
+    },
+    {
+      "at": "6.1",
+      "type": "list",
+      "kicker": "La ley humana deriva de la natural",
+      "items": [
+        "<b>por conclusión</b>: «no matar», de «no hacer daño»",
+        "<b>por determinación</b>: la pena que se fija a un delito"
+      ]
+    },
+    {
+      "at": "6.2",
+      "type": "sage",
+      "id": "agustin",
+      "quote": "No parece ser ley la que no es justa.",
+      "h2": "la ley injusta es corrupción de la ley",
+      "tag": "no obliga en conciencia · citado por Tomás"
+    },
+    {
+      "at": "6.4",
+      "type": "sage",
+      "id": "king",
+      "h2": "citó esta doctrina",
+      "tag": "carta desde la cárcel de Birmingham · 1963"
+    },
+    {
+      "at": "7.1",
+      "type": "compare",
+      "kicker": "Fe y razón · dos clases de verdades sobre Dios",
+      "a": {
+        "h": "superan la razón",
+        "small": "la Trinidad"
+      },
+      "b": {
+        "h": "accesibles a ella",
+        "small": "que Dios existe y es uno"
+      },
+      "small": "<i>Suma contra los gentiles</i>",
+      "sym": true
+    },
+    {
+      "at": "7.3",
+      "type": "pills",
+      "kicker": "Aun estas convenía revelarlas",
+      "h2": "por la razón solo las alcanzarían",
+      "pills": [
+        "pocos",
+        "tras mucho tiempo",
+        "con mezcla de errores"
+      ]
+    },
+    {
+      "at": "7.4",
+      "type": "term",
+      "term": "preámbulos de la fe",
+      "def": "verdades que la razón puede demostrar y que la fe presupone"
+    },
+    {
+      "at": "7.5",
+      "type": "big",
+      "h": "La razón no contradice a la fe",
+      "small": "ambas vienen de Dios"
+    },
+    {
+      "at": "7.6",
+      "type": "quote",
+      "src": "Tomás · <i>Suma Teológica</i>",
+      "text": "La gracia no destruye la naturaleza, sino que la perfecciona."
+    },
+    {
+      "at": "8.1",
+      "type": "list",
+      "kicker": "Discusiones vivas",
+      "items": [
+        "¿requiere la ley natural a Dios para obligar?",
+        "Grisez y Finnis: una nueva teoría, centrada en bienes básicos",
+        "otros tomistas la consideran infiel a Tomás"
+      ]
+    },
+    {
+      "at": "8.3",
+      "type": "mega",
+      "kicker": "Fines de 1273 · según sus primeros testigos",
+      "word": "paja",
+      "h2": "todo lo escrito, comparado con lo que había visto",
+      "small": "Tomás deja de escribir"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "bg": [
+    { "at": "1.2", "img": "academia/s8-10.jpg", "move": "in" },
+    { "at": "1.3", "img": "e-8.jpg", "move": "r" },
+    { "at": "2.1", "img": "esc-locke.jpg", "move": "l" },
+    { "at": "3.1", "img": "e-9.jpg", "move": "up" },
+    { "at": "4.1", "img": "e-8.jpg", "move": "out" },
+    { "at": "5.1", "img": "e-25.jpg", "move": "in" },
+    { "at": "6.1", "img": "esc-descartes.jpg", "move": "r" },
+    { "at": "7.1", "img": "academia/sem-8.jpg", "move": "up" },
+    { "at": "7.8", "img": "esc-lascasas.jpg", "move": "l" },
+    { "at": "8.1", "img": "obras/escuela-atenas.jpg", "move": "zoom" },
+    { "at": "8.3", "img": "e-39.jpg", "move": "in" },
+    { "at": "9.1", "img": "academia/s8-10.jpg", "move": "out" }
+  ],
+  "beats": [
+    { "at": "1.2", "type": "big", "kicker": "La última semana del programa", "h": "¿Hay una filosofía latinoamericana?" },
+    { "at": "1.3", "type": "timeline", "kicker": "Andrés Bello, maestro del joven Bolívar", "points": [ { "y": "1781", "t": "nace en Caracas" }, { "y": "Londres", "t": "casi 20 años" }, { "y": "Chile", "t": "el Código Civil" }, { "y": "1843", "t": "primer rector" } ], "small": "de la Universidad de Chile" },
+    { "at": "2.1", "type": "chips", "kicker": "<i>Filosofía del entendimiento</i> · póstuma", "items": [ "Locke", "Berkeley", "Reid", "los ideólogos franceses" ], "small": "no ser original a toda costa: pensar con rigor desde América" },
+    { "at": "2.3", "type": "quote", "src": "Bello · discurso de instalación de la universidad", "text": "Todas las verdades se tocan.", "tag": "el lema de esta Academia" },
+    { "at": "3.1", "type": "chain", "kicker": "México · Ateneo de la Juventud · 1909", "nodes": [ { "h": "el Ateneo" }, { "h": "positivismo oficial", "small": "del Porfiriato" } ], "arrows": [ "→ contra →" ] },
+    { "at": "3.2", "type": "quote", "src": "José Vasconcelos · lema de la Universidad Nacional", "text": "Por mi raza hablará el espíritu.", "tag": "secretario de Educación Pública, 1921–1924" },
+    { "at": "3.3", "type": "compare", "sym": true, "a": { "h": "<i>La raza cósmica</i>", "small": "1925: una quinta raza, síntesis de todas" }, "b": { "h": "HOY", "small": "distancia crítica: lenguaje racial, menosprecio de indígenas y afrodescendientes" } },
+    { "at": "4.1", "type": "chain", "kicker": "La filosofía nace de la propia circunstancia", "nodes": [ { "h": "Ortega" }, { "h": "José Gaos", "small": "exiliado español" }, { "h": "Leopoldo Zea", "small": "<i>El positivismo en México</i>, 1943" } ] },
+    { "at": "4.2", "type": "big", "kicker": "Augusto Salazar Bondy · 1968", "h": "¿Existe una filosofía de nuestra América?", "small": "aún no: una cultura dependiente produce un pensamiento imitativo" },
+    { "at": "4.3", "type": "term", "kicker": "Zea responde · 1969", "term": "Filosofía sin más", "def": "pensar desde aquí es filosofar, sin adjetivos que lo disminuyan" },
+    { "at": "5.1", "type": "timeline", "kicker": "Filosofía de la liberación · Argentina, años setenta", "points": [ { "y": "1934", "t": "Dussel nace en Mendoza" }, { "y": "1975", "t": "exilio en México" }, { "y": "2023", "t": "muere en México" } ] },
+    { "at": "5.3", "type": "term", "kicker": "<i>Filosofía de la liberación</i> · 1977 · inspirado en Levinas", "term": "Exterioridad", "def": "el otro, el pobre, el excluido, que interpela desde fuera del sistema" },
+    { "at": "6.1", "type": "compare", "a": { "h": "«yo conquisto»", "small": "1492" }, "b": { "h": "«yo pienso»", "small": "Descartes" }, "arrow": "antes que", "small": "la modernidad europea, constituida negando al otro americano" },
+    { "at": "6.3", "type": "chips", "kicker": "¿Desde dónde se filosofa?", "items": [ "Arturo Andrés Roig", "Juan Carlos Scannone" ], "small": "lo pensaron desde ángulos distintos" },
+    { "at": "7.1", "type": "big", "kicker": "Una mirada realista, con Bello", "h": "La verdad no tiene patria", "small": "aunque cada uno la busque desde su lugar" },
+    { "at": "7.3", "type": "checks", "h2": "El realista da razón a…", "items": [ "Zea: pensar desde América es filosofar sin más", "Dussel: la dignidad del pobre y del excluido" ] },
+    { "at": "7.5", "type": "list", "kicker": "Dos precisiones", "items": [ "la circunstancia condiciona el pensar, pero no lo encierra", "una verdad hallada en Chile o México vale también en Atenas" ] },
+    { "at": "7.7", "type": "pills", "h2": "el otro nos interpela porque comparte <em>nuestra naturaleza</em>", "pills": [ "la de persona", "fundamento de una ley natural que obliga a todos" ] },
+    { "at": "7.8", "type": "sage", "id": "lascasas", "h2": "siglo XVI: ya se enseñaba a Tomás en México y en Lima", "tag": "Vitoria y Las Casas defendieron a los indígenas" },
+    { "at": "8.1", "type": "chips", "kicker": "Ocho semestres", "items": [ "Sumer · presocráticos", "Platón · Aristóteles", "Plotino · Agustín · Anselmo", "Avicena · Maimónides", "Tomás · Escoto · Ockham", "Suárez · Descartes · Spinoza · Leibniz", "Hume · Kant · Hegel", "crisis y regreso de la metafísica" ], "hl": [7] },
+    { "at": "8.3", "type": "big", "kicker": "Una sola pregunta te acompañó", "h": "¿Qué es el ser?", "small": "¿por qué hay algo y no más bien nada?" },
+    { "at": "9.1", "type": "steps", "small": "te esperan tres pasos… y el certificado de la Academia", "items": [ "examen del semestre", "examen integral", "ensayo final" ] },
+    { "at": "9.6", "type": "big", "kicker": "Ha sido un honor acompañarte", "h": "Todas las verdades se tocan.", "small": "sigue buscándolas" }
+  ]
+}

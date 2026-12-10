@@ -1,0 +1,43 @@
+{
+  "bg": [
+    {"at": "1.2", "img": "academia/s6-01.jpg", "move": "in"},
+    {"at": "2.1", "img": "e-4.jpg", "move": "up"},
+    {"at": "3.1", "img": "e-29.jpg", "move": "r"},
+    {"at": "4.1", "img": "e-26.jpg", "move": "l"},
+    {"at": "5.1", "img": "e-34.jpg", "move": "in"},
+    {"at": "5.3", "img": "esc-copernico.jpg", "move": "l"},
+    {"at": "6.1", "img": "esc-platon.jpg", "move": "r"},
+    {"at": "7.1", "img": "esc-pico.jpg", "move": "in"},
+    {"at": "7.3", "img": "obras/creacion-adan.jpg", "move": "zoom"},
+    {"at": "8.1", "img": "esc-aristoteles.jpg", "move": "l"},
+    {"at": "8.5", "img": "academia/sem-6.jpg", "move": "out"}
+  ],
+  "beats": [
+    {"at": "1.2", "type": "chain", "kicker": "Last semester: high Scholasticism", "nodes": [{"h": "Thomas Aquinas", "small": "the great synthesis"}, {"h": "Duns Scotus", "small": "univocity of being"}, {"h": "Ockham", "small": "the razor"}], "small": "fewer demonstrations for natural reason, more weight for faith"},
+    {"at": "1.3", "type": "chips", "kicker": "Metaphysics after the crisis", "items": ["Salamanca", "Descartes", "Spinoza", "Leibniz"], "hl": [0], "small": "first reborn as a new Scholasticism; then it changes its skin"},
+    {"at": "1.4", "type": "big", "kicker": "15th century", "h": "A German cardinal<br>and the humanists of Florence"},
+    {"at": "2.1", "type": "timeline", "kicker": "Nicholas of Cusa", "points": [{"y": "1401", "t": "born in Kues"}, {"y": "1437", "t": "return from Constantinople"}, {"y": "1440", "t": "<em>On Learned Ignorance</em>"}, {"y": "1464", "t": "dies a cardinal"}]},
+    {"at": "2.3", "type": "big", "kicker": "An apparent paradox", "h": "The highest knowledge:<br>knowing that we do not know"},
+    {"at": "2.4", "type": "vs", "no": {"h": "Skepticism"}, "yes": {"h": "Precise awareness", "d": "no proportion between the finite and the infinite"}},
+    {"at": "3.1", "type": "steps", "src": "A polygon inscribed in a circle", "small": "if you multiply its sides…", "items": ["more sides", "more and more like it", "never coincides with the circle"]},
+    {"at": "3.4", "type": "list", "kicker": "Our understanding before truth", "items": ["advances by degrees", "conjectures", "draws closer", "but never grasps it completely"]},
+    {"at": "3.5", "type": "compare", "a": {"h": "POLYGON", "small": "our knowledge"}, "b": {"h": "CIRCLE", "small": "truth"}, "small": "recognizing that distance without despairing:<br><b>learned ignorance</b>"},
+    {"at": "4.1", "type": "mega", "kicker": "From this comes the", "word": "coincidence", "h2": "of opposites", "small": "in finite things there is always a more and a less"},
+    {"at": "4.3", "type": "thesis", "left": "maximum", "right": "minimum", "small": "in the absolute maximum, which is God, there is no more or less"},
+    {"at": "4.4", "type": "chain", "kicker": "Geometry once again", "nodes": [{"h": "Circle", "small": "enlarged"}, {"h": "∞", "small": "to infinity"}, {"h": "Straight line", "small": "its circumference"}]},
+    {"at": "4.5", "type": "compare", "kicker": "What reason holds apart is united in the infinite", "a": {"h": "Discursive reason", "small": "recognizes its limits"}, "b": {"h": "Intellectual vision", "small": "how we reach God"}, "arrow": "beyond"},
+    {"at": "5.1", "type": "list", "kicker": "Bold cosmological consequences", "h2": "If God alone is the absolute maximum…", "items": ["the universe has no fixed center", "and no precise boundaries", "the Earth need not be the motionless center"]},
+    {"at": "5.3", "type": "compare", "a": {"h": "Closed cosmos", "small": "and hierarchical"}, "b": {"h": "Universe", "small": "no fixed center"}, "arrow": "Cusa cracks it", "small": "not yet Copernicus’s system, a century later.<br>Giordano Bruno would read him with enthusiasm."},
+    {"at": "6.1", "type": "chain", "kicker": "Meanwhile, in Florence", "nodes": [{"h": "Cosimo de’ Medici", "small": "patron of"}, {"h": "Ficino", "small": "translates into Latin"}, {"h": "Plato · Plotinus", "small": "dialogues (1484) · <i>Enneads</i>"}]},
+    {"at": "6.2", "type": "thesis", "left": "Platonism", "op": "↔", "right": "Christianity", "small": "Ficino wants to show that they converge"},
+    {"at": "6.3", "type": "pills", "kicker": "<i>Platonic Theology</i>", "h2": "the soul at the <em>center</em> of the universe", "pills": ["<b>immortal</b>", "bond between the <b>bodily</b> and the <b>divine</b>"]},
+    {"at": "6.4", "type": "term", "term": "Florentine Platonism", "def": "Plato read in Greek, and not only through Augustine or Pseudo-Dionysius"},
+    {"at": "7.1", "type": "sage", "id": "pico", "h2": "1486: nine hundred theses for a great disputation in Rome", "tag": "suspended by Pope Innocent VIII · its introduction: <i>On the Dignity of Man</i>"},
+    {"at": "7.3", "type": "steps", "src": "God to Adam: no fixed place, no face of his own", "small": "…so that he may shape himself by his own choice", "items": ["sink to the level of the beasts", "choose", "rise up to the divine"]},
+    {"at": "7.4", "type": "vs", "kicker": "Human dignity", "no": {"h": "A fixed rank", "d": "in the hierarchy"}, "yes": {"h": "Freedom", "d": "to choose one’s own rank"}},
+    {"at": "8.1", "type": "big", "kicker": "Pietro Pomponazzi · Padua and Bologna", "h": "Another face of the Renaissance:<br>critical Aristotelianism"},
+    {"at": "8.2", "type": "chain", "kicker": "<i>On the Immortality of the Soul</i> · 1516", "nodes": [{"h": "Reason", "small": "following Aristotle"}, {"h": "Images", "small": "the intellect depends on them"}, {"h": "No proof", "small": "that the soul is immortal"}]},
+    {"at": "8.3", "type": "pills", "kicker": "Pomponazzi", "h2": "he claimed to accept it <em>by faith</em>", "pills": ["the book was <b>burned</b> in Venice"]},
+    {"at": "8.5", "type": "big", "kicker": "The question of the whole semester", "h": "How far does reason reach?", "small": "when it speaks of God, the soul, and freedom"}
+  ]
+}

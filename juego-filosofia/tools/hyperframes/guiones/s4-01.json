@@ -1,0 +1,43 @@
+{
+  "bg": [
+    { "at": "1.2", "img": "academia/s4-01.jpg", "move": "in" },
+    { "at": "1.3", "img": "e-23.jpg", "move": "up" },
+    { "at": "2.1", "img": "e-1.jpg", "move": "r" },
+    { "at": "3.1", "img": "e-17.jpg", "move": "l" },
+    { "at": "4.1", "img": "e-35.jpg", "move": "in" },
+    { "at": "5.1", "img": "academia/sem-4.jpg", "move": "up" },
+    { "at": "5.4", "img": "esc-socrates.jpg", "move": "r" },
+    { "at": "6.1", "img": "e-14.jpg", "move": "l" },
+    { "at": "7.1", "img": "e-2.jpg", "move": "in" },
+    { "at": "8.1", "img": "e-39.jpg", "move": "out" },
+    { "at": "8.2", "img": "e-16.jpg", "move": "r" }
+  ],
+  "beats": [
+    { "at": "1.2", "type": "chips", "kicker": "En el semestre anterior", "items": [ "Estoicos", "Epicúreos", "Escépticos", "Plotino", "Proclo" ], "hl": [3, 4], "small": "todo pensado desde lo Uno" },
+    { "at": "1.3", "type": "big", "kicker": "Un actor nuevo", "h": "Dios se ha hecho hombre", "small": "muerto crucificado · resucitado" },
+    { "at": "1.5", "type": "compare", "sym": true, "kicker": "La gran pregunta de los próximos mil años", "a": { "h": "FE", "small": "la comunidad cristiana" }, "b": { "h": "RAZÓN", "small": "los filósofos" }, "arrow": "¿?" },
+    { "at": "2.1", "type": "big", "kicker": "Hechos de los Apóstoles · capítulo 17", "h": "El primer encuentro" },
+    { "at": "2.2", "type": "chain", "kicker": "Pablo de Tarso · hacia el año 50", "nodes": [ { "h": "Atenas" }, { "h": "Ágora", "small": "epicúreos y estoicos" }, { "h": "Areópago" } ] },
+    { "at": "2.3", "type": "big", "kicker": "Un altar en la ciudad", "h": "«Al Dios desconocido»" },
+    { "at": "2.4", "type": "list", "kicker": "«Lo que ustedes veneran sin conocer»", "h2": "el Dios…", "items": [ "que hizo el mundo", "que no habita en templos hechos por manos humanas", "que no está lejos de ninguno de nosotros" ] },
+    { "at": "3.1", "type": "list", "kicker": "Pablo cita a poetas griegos", "h2": "la atribución a Epiménides es discutida", "items": [ "«En él vivimos, nos movemos y existimos» — ¿Epiménides?", "«Porque somos también de su linaje» — Arato, <i>Fenómenos</i>" ] },
+    { "at": "3.3", "type": "pills", "kicker": "La resurrección de los muertos", "pills": [ "unos se burlan", "otros: «te oiremos en otra ocasión»" ] },
+    { "at": "3.4", "type": "big", "kicker": "Solo unos pocos lo siguen", "h": "Dionisio, miembro del Areópago", "small": "volverá en la semana seis" },
+    { "at": "4.1", "type": "quote", "src": "Pablo · Primera carta a los Corintios", "text": "Los judíos piden señales y los griegos buscan sabiduría; pero yo predico a un Cristo crucificado.", "tag": "escándalo para los judíos · locura para los paganos" },
+    { "at": "4.3", "type": "compare", "sym": true, "kicker": "Una tensión que recorrerá los siglos", "a": { "h": "SOSPECHA", "small": "Colosenses · «filosofías vanas»" }, "b": { "h": "APRECIO", "small": "Romanos · Dios se deja ver en la creación" } },
+    { "at": "4.5", "type": "big", "h": "¿La fe rechaza la filosofía<br>o la necesita?" },
+    { "at": "5.1", "type": "chips", "kicker": "Justino busca la verdad", "items": [ "estoicos", "peripatéticos", "pitagóricos", "platónicos", "los profetas" ], "hl": [4], "small": "nacido en Flavia Neápolis, Samaria · <i>Diálogo con Trifón</i>" },
+    { "at": "5.2", "type": "big", "kicker": "Justino · enseña en Roma · mártir hacia el 165", "h": "Cristiano sin quitarse el manto de filósofo" },
+    { "at": "5.3", "type": "term", "kicker": "La idea central de Justino", "term": "Logos seminal", "def": "El Logos divino, hecho carne en Cristo, sembró semillas de verdad en todos los seres humanos." },
+    { "at": "5.4", "type": "duo", "a": "socrates", "b": "heraclito", "small": "vivieron según el logos", "big": "cristianos antes de Cristo" },
+    { "at": "6.1", "type": "big", "kicker": "En el extremo opuesto", "h": "Tertuliano de Cartago", "small": "el primer gran teólogo en latín" },
+    { "at": "6.2", "type": "quote", "src": "Tertuliano · <i>Sobre la prescripción de los herejes</i>", "text": "¿Qué tiene que ver Atenas con Jerusalén? ¿Qué la Academia con la Iglesia?", "tag": "las herejías nacen de la filosofía" },
+    { "at": "6.5", "type": "vs", "kicker": "Ojo con la cita", "no": { "h": "«Creo porque es absurdo»", "d": "no aparece así en su obra" }, "yes": { "h": "«Es cierto porque es imposible»", "d": "<i>Sobre la carne de Cristo</i> · paradoja retórica" } },
+    { "at": "7.1", "type": "big", "kicker": "Una tercera vía", "h": "Clemente de Alejandría", "small": "maestro en la ciudad más culta del Mediterráneo" },
+    { "at": "7.2", "type": "chain", "kicker": "Clemente · <i>Stromata</i>", "nodes": [ { "h": "Filosofía", "small": "a los griegos" }, { "h": "Cristo" } ], "arrows": [ "→ pedagogo →" ], "small": "como la ley a los hebreos · no salva, pero prepara el camino" },
+    { "at": "7.4", "type": "vs", "kicker": "Contra los gnósticos", "no": { "h": "Salvación para una élite", "d": "de iluminados" }, "yes": { "h": "La fe, comienzo del conocimiento", "d": "el sabio cristiano une fe y saber" } },
+    { "at": "8.1", "type": "list", "kicker": "Tres actitudes para todo el semestre", "items": [ "<b>Justino</b> · apropiación: semillas del mismo Logos", "<b>Tertuliano</b> · sospecha: la razón deforma la fe", "<b>Clemente</b> · pedagogía: la filosofía prepara" ] },
+    { "at": "8.2", "type": "chips", "kicker": "Cada uno en su tradición", "items": [ "Agustín", "Anselmo", "Avicena", "Averroes", "Maimónides" ], "small": "darán su propia respuesta" },
+    { "at": "8.3", "type": "pills", "h2": "heredan de los griegos el mismo problema", "pills": [ "cristianos", "musulmanes", "judíos" ] }
+  ]
+}

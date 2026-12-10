@@ -1,0 +1,773 @@
+{
+  "bg": [
+    {
+      "at": "1.1",
+      "img": "esc-kant.jpg",
+      "move": "in"
+    },
+    {
+      "at": "1.4",
+      "img": "esc-hume.jpg",
+      "move": "l"
+    },
+    {
+      "at": "1.7",
+      "img": "e-6.jpg",
+      "move": "r"
+    },
+    {
+      "at": "2.1",
+      "img": "e-31.jpg",
+      "move": "up"
+    },
+    {
+      "at": "2.5",
+      "img": "esc-kant.jpg",
+      "move": "out"
+    },
+    {
+      "at": "3.1",
+      "img": "academia/s7-09.jpg",
+      "move": "in"
+    },
+    {
+      "at": "3.8",
+      "img": "e-27.jpg",
+      "move": "zoom"
+    },
+    {
+      "at": "4.1",
+      "img": "e-29.jpg",
+      "move": "l"
+    },
+    {
+      "at": "5.1",
+      "img": "e-38.jpg",
+      "move": "r"
+    },
+    {
+      "at": "5.7",
+      "img": "obras/caminante.jpg",
+      "move": "up"
+    },
+    {
+      "at": "6.1",
+      "img": "e-37.jpg",
+      "move": "in"
+    },
+    {
+      "at": "7.1",
+      "img": "e-23.jpg",
+      "move": "out"
+    },
+    {
+      "at": "7.6",
+      "img": "obras/tres-mayo.jpg",
+      "move": "l"
+    },
+    {
+      "at": "8.1",
+      "img": "esc-hegel.jpg",
+      "move": "r"
+    },
+    {
+      "at": "8.3",
+      "img": "esc-spinoza.jpg",
+      "move": "in"
+    },
+    {
+      "at": "8.5",
+      "img": "esc-schiller.jpg",
+      "move": "up"
+    },
+    {
+      "at": "9.1",
+      "img": "e-28.jpg",
+      "move": "zoom"
+    },
+    {
+      "at": "10.1",
+      "img": "obras/noche-estrellada.jpg",
+      "move": "out"
+    },
+    {
+      "at": "11.1",
+      "img": "e-34.jpg",
+      "move": "in"
+    },
+    {
+      "at": "11.5",
+      "img": "esc-hegel.jpg",
+      "move": "r"
+    },
+    {
+      "at": "12.1",
+      "img": "e-26.jpg",
+      "move": "up"
+    },
+    {
+      "at": "13.1",
+      "img": "academia/sem-7.jpg",
+      "move": "in"
+    },
+    {
+      "at": "13.3",
+      "img": "esc-kierkegaard.jpg",
+      "move": "l"
+    },
+    {
+      "at": "14.1",
+      "img": "esc-aristoteles.jpg",
+      "move": "r"
+    },
+    {
+      "at": "14.5",
+      "img": "esc-tomas.jpg",
+      "move": "in"
+    },
+    {
+      "at": "16.1",
+      "img": "esc-b-suma.jpg",
+      "move": "zoom"
+    }
+  ],
+  "beats": [
+    {
+      "at": "1.1",
+      "type": "big",
+      "kicker": "Reinhold · <i>Cartas sobre la filosofía kantiana</i>",
+      "h": "Un primer principio único<br>del que todo se derive",
+      "small": "lo que, según él, le faltaba a Kant"
+    },
+    {
+      "at": "1.4",
+      "type": "quote",
+      "src": "Jacobi · apéndice de 1787 a su libro sobre Hume",
+      "text": "Sin la cosa en sí no se podía entrar en el sistema, y con ella no se podía permanecer."
+    },
+    {
+      "at": "1.6",
+      "type": "chain",
+      "kicker": "La conclusión de los jóvenes",
+      "nodes": [
+        {
+          "h": "Jacobi",
+          "small": "1787"
+        },
+        {
+          "h": "<i>Enesidemo</i>",
+          "small": "Schulze, 1792"
+        },
+        {
+          "h": "sistema sin cosa en sí"
+        }
+      ],
+      "arrows": [
+        "→",
+        "→"
+      ]
+    },
+    {
+      "at": "2.1",
+      "type": "list",
+      "kicker": "Johann Gottlieb Fichte venía de abajo",
+      "items": [
+        "hijo de un tejedor de cintas de Rammenau",
+        "el pastor de gansos que repite el sermón",
+        "el barón von Miltitz le paga Pforta"
+      ]
+    },
+    {
+      "at": "2.5",
+      "type": "big",
+      "kicker": "1790 · la lectura de Kant",
+      "h": "«Vivo en un mundo nuevo»",
+      "small": "una conversión"
+    },
+    {
+      "at": "2.6",
+      "type": "timeline",
+      "kicker": "Famoso de un día para otro",
+      "points": [
+        {
+          "y": "1791",
+          "t": "visita a Kant"
+        },
+        {
+          "y": "1792",
+          "t": "Ensayo anónimo"
+        },
+        {
+          "y": "1794",
+          "t": "cátedra en Jena"
+        }
+      ],
+      "small": "<i>Ensayo de una crítica de toda revelación</i>: todos creyeron que era de Kant"
+    },
+    {
+      "at": "3.1",
+      "type": "mega",
+      "kicker": "Jena, 1794",
+      "word": "Wissenschaftslehre",
+      "h2": "doctrina de la ciencia: la ciencia de la ciencia",
+      "small": "el fundamento de todo saber"
+    },
+    {
+      "at": "3.3",
+      "type": "vs",
+      "soft": true,
+      "kicker": "Un principio que no se demuestra",
+      "no": {
+        "h": "Tatsache",
+        "d": "un hecho: algo ya dado"
+      },
+      "yes": {
+        "h": "Tathandlung",
+        "d": "acción originaria que se produce a sí misma"
+      }
+    },
+    {
+      "at": "3.6",
+      "type": "big",
+      "h": "El yo no es primero una cosa:<br>es lo que hace al ponerse",
+      "small": "acción y producto son uno y lo mismo"
+    },
+    {
+      "at": "3.8",
+      "type": "compare",
+      "kicker": "Intuición intelectual",
+      "a": {
+        "h": "Kant",
+        "small": "no la tenemos"
+      },
+      "b": {
+        "h": "Fichte",
+        "small": "no intuimos cosas: nos captamos actuando"
+      },
+      "sym": true
+    },
+    {
+      "at": "4.1",
+      "type": "thesis",
+      "left": "A",
+      "op": "=",
+      "right": "A",
+      "small": "no afirma que A exista: si A está puesto, está puesto",
+      "tag": "la proposición más cierta"
+    },
+    {
+      "at": "4.4",
+      "type": "big",
+      "kicker": "¿Quién pone esa conexión?",
+      "h": "El yo que juzga"
+    },
+    {
+      "at": "4.6",
+      "type": "thesis",
+      "left": "yo",
+      "op": "=",
+      "right": "yo",
+      "small": "o, mejor, «yo soy»: el yo se pone a sí mismo de modo absoluto",
+      "tag": "primer principio"
+    },
+    {
+      "at": "4.8",
+      "type": "steps",
+      "src": "Los tres principios",
+      "items": [
+        "el yo se pone",
+        "se le opone un no yo",
+        "yo y no yo, divisibles, se limitan"
+      ],
+      "small": "si ambos lo fueran todo, se anularían"
+    },
+    {
+      "at": "5.1",
+      "type": "chain",
+      "kicker": "La parte práctica, la decisiva",
+      "nodes": [
+        {
+          "h": "Anstoss",
+          "small": "choque, resistencia"
+        },
+        {
+          "h": "Streben",
+          "small": "esfuerzo infinito"
+        },
+        {
+          "h": "tarea interminable"
+        }
+      ],
+      "arrows": [
+        "despierta",
+        "→"
+      ],
+      "small": "si eliminara el no yo, dejaría de actuar y de ser yo"
+    },
+    {
+      "at": "5.5",
+      "type": "big",
+      "kicker": "El mundo",
+      "h": "Material sensibilizado<br>de nuestro deber",
+      "small": "no para ser contemplado, sino transformado por la libertad"
+    },
+    {
+      "at": "5.7",
+      "type": "quote",
+      "src": "Fichte · <i>El destino del hombre</i>, 1800",
+      "text": "Estás aquí para actuar, y tu acción, y solo tu acción, determina tu valor.",
+      "tag": "«el primer sistema de la libertad»"
+    },
+    {
+      "at": "6.1",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Solo dos sistemas posibles",
+      "a": {
+        "h": "Dogmatismo",
+        "small": "la cosa en sí → determinismo"
+      },
+      "b": {
+        "h": "Idealismo",
+        "small": "el yo libre → la experiencia"
+      },
+      "small": "ninguno refuta al otro: cada uno niega el punto de partida del contrario"
+    },
+    {
+      "at": "6.6",
+      "type": "big",
+      "kicker": "¿Cómo se decide?",
+      "h": "Depende de qué clase<br>de hombre se es",
+      "small": "por el interés"
+    },
+    {
+      "at": "6.8",
+      "type": "vs",
+      "soft": true,
+      "no": {
+        "h": "Dogmático",
+        "d": "se encuentra solo en las cosas"
+      },
+      "yes": {
+        "h": "Idealista",
+        "d": "consciente de su independencia"
+      }
+    },
+    {
+      "at": "6.10",
+      "type": "quote",
+      "src": "Fichte · <i>Primera introducción</i>, 1797",
+      "text": "Fíjate en ti mismo, aparta la mirada de todo lo que te rodea y vuélvela hacia tu interior.",
+      "tag": "la filosofía empieza por un acto de libertad"
+    },
+    {
+      "at": "7.1",
+      "type": "thesis",
+      "left": "Dios",
+      "op": "=",
+      "right": "orden moral",
+      "small": "«vivo y activo»: no necesitamos otro ni podemos concebir otro",
+      "tag": "artículo de 1798"
+    },
+    {
+      "at": "7.2",
+      "type": "list",
+      "kicker": "La disputa del ateísmo",
+      "items": [
+        "1799: pierde la cátedra",
+        "Jacobi: la palabra «nihilismo»",
+        "Kant: «sistema enteramente insostenible»"
+      ]
+    },
+    {
+      "at": "7.6",
+      "type": "timeline",
+      "kicker": "Berlín",
+      "points": [
+        {
+          "y": "1807-1808",
+          "t": "Discursos"
+        },
+        {
+          "y": "rector",
+          "t": "nueva universidad"
+        },
+        {
+          "y": "1814",
+          "t": "muere de tifus"
+        }
+      ],
+      "small": "tras la derrota frente a Napoleón; su mujer cuidaba heridos"
+    },
+    {
+      "at": "8.1",
+      "type": "chips",
+      "kicker": "El seminario de Tubinga",
+      "items": [
+        "Schelling",
+        "Hegel",
+        "Hölderlin"
+      ],
+      "hl": [
+        0
+      ],
+      "small": "leían a Kant, a Spinoza y a Platón, y celebraban la Revolución"
+    },
+    {
+      "at": "8.4",
+      "type": "big",
+      "kicker": "Hacia 1796 · letra de Hegel",
+      "h": "El programa de sistema<br>más antiguo del idealismo",
+      "small": "¿su autor? Hegel, Schelling o Hölderlin: se discute"
+    },
+    {
+      "at": "8.5",
+      "type": "chips",
+      "kicker": "Jena y los románticos",
+      "items": [
+        "Goethe",
+        "los hermanos Schlegel",
+        "Novalis",
+        "Tieck"
+      ],
+      "small": "a los veinte, un ensayo fichteano; a los veintitrés, profesor"
+    },
+    {
+      "at": "8.8",
+      "type": "big",
+      "kicker": "Hegel, sobre Schelling",
+      "h": "Hizo su formación<br>filosófica en público",
+      "small": "un genio precoz y cambiante"
+    },
+    {
+      "at": "9.1",
+      "type": "big",
+      "kicker": "El límite de Fichte",
+      "h": "Si la naturaleza es solo obstáculo,<br>¿cómo llega a la conciencia?",
+      "small": "produce organismos, se ordena a sí misma"
+    },
+    {
+      "at": "9.3",
+      "type": "vs",
+      "kicker": "Filosofía de la naturaleza",
+      "no": {
+        "h": "Mecanismo inerte",
+        "d": ""
+      },
+      "yes": {
+        "h": "Productividad inconsciente",
+        "d": ""
+      }
+    },
+    {
+      "at": "9.5",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Una distinción de Spinoza",
+      "a": {
+        "h": "natura naturans",
+        "small": "productividad"
+      },
+      "b": {
+        "h": "natura naturata",
+        "small": "producto"
+      }
+    },
+    {
+      "at": "9.6",
+      "type": "words",
+      "kicker": "Polaridades en todos los niveles",
+      "items": [
+        "atracción y repulsión",
+        "polos magnéticos",
+        "cargas eléctricas",
+        "afinidades químicas",
+        "irritabilidad y sensibilidad"
+      ]
+    },
+    {
+      "at": "9.7",
+      "type": "thesis",
+      "left": "naturaleza",
+      "op": "=",
+      "right": "espíritu visible",
+      "small": "y el espíritu, la naturaleza invisible",
+      "tag": "en el hombre la naturaleza abre los ojos"
+    },
+    {
+      "at": "10.1",
+      "type": "compare",
+      "sym": true,
+      "kicker": "<i>Sistema del idealismo trascendental</i>, 1800",
+      "a": {
+        "h": "Naturaleza",
+        "small": "lo objetivo llega a lo subjetivo"
+      },
+      "b": {
+        "h": "Trascendental",
+        "small": "lo subjetivo se hace objetivo"
+      }
+    },
+    {
+      "at": "10.3",
+      "type": "steps",
+      "src": "Historia de la autoconciencia",
+      "items": [
+        "sensación · intuición",
+        "reflexión · voluntad",
+        "historia"
+      ],
+      "small": "en la acción libre, consciente e inconsciente siguen separados"
+    },
+    {
+      "at": "10.5",
+      "type": "mega",
+      "kicker": "¿Dónde se unen?",
+      "word": "el arte",
+      "h2": "el genio: plena conciencia y una fuerza que no controla"
+    },
+    {
+      "at": "10.8",
+      "type": "pills",
+      "kicker": "La obra de arte",
+      "h2": "identidad visible de libertad y naturaleza",
+      "pills": [
+        "único órgano verdadero y eterno",
+        "documento de la filosofía"
+      ]
+    },
+    {
+      "at": "11.1",
+      "type": "term",
+      "kicker": "Filosofía de la identidad · 1801",
+      "term": "Razón absoluta",
+      "def": "la indiferencia total de lo subjetivo y lo objetivo"
+    },
+    {
+      "at": "11.3",
+      "type": "big",
+      "h": "Nada fuera de lo absoluto",
+      "small": "las cosas finitas: predominio cuantitativo de un polo · muy cerca de Spinoza"
+    },
+    {
+      "at": "11.5",
+      "type": "quote",
+      "src": "Hegel · prefacio de la <i>Fenomenología</i>, 1807",
+      "text": "El absoluto concebido como la noche en que todas las vacas son negras.",
+      "tag": "Schelling se sintió aludido; la amistad terminó"
+    },
+    {
+      "at": "11.8",
+      "type": "big",
+      "kicker": "Una objeción seria",
+      "h": "¿Por qué hay algo distinto<br>de lo absoluto?",
+      "small": "si es pura indiferencia, ¿de dónde las diferencias reales?"
+    },
+    {
+      "at": "12.1",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Sobre la esencia de la libertad humana · 1809",
+      "a": {
+        "h": "Fundamento",
+        "small": "oscuridad, anhelo sin entendimiento"
+      },
+      "b": {
+        "h": "Existencia",
+        "small": "la luz que se eleva sobre él"
+      },
+      "small": "distinción en Dios mismo"
+    },
+    {
+      "at": "12.4",
+      "type": "term",
+      "kicker": "El fondo oscuro",
+      "term": "El resto",
+      "def": "la base inasible de la realidad, que nunca se resuelve en entendimiento"
+    },
+    {
+      "at": "12.5",
+      "type": "vs",
+      "kicker": "El mal, según Schelling",
+      "no": {
+        "h": "Mera carencia",
+        "d": ""
+      },
+      "yes": {
+        "h": "Rebelión",
+        "d": "del deseo propio contra el orden de la luz"
+      }
+    },
+    {
+      "at": "12.6",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Una reconciliación",
+      "a": {
+        "h": "Idealismo",
+        "small": "el alma"
+      },
+      "b": {
+        "h": "Realismo",
+        "small": "el cuerpo"
+      },
+      "small": "solo los dos juntos forman un todo vivo"
+    },
+    {
+      "at": "13.1",
+      "type": "chips",
+      "kicker": "Berlín, 1841: contra el hegelianismo",
+      "items": [
+        "Kierkegaard",
+        "Engels",
+        "Bakunin"
+      ],
+      "small": "entre los oyentes de la lección inaugural"
+    },
+    {
+      "at": "13.4",
+      "type": "compare",
+      "a": {
+        "h": "Filosofía negativa",
+        "small": "lo que las cosas son, en el pensamiento"
+      },
+      "b": {
+        "h": "Filosofía positiva",
+        "small": "parte de la existencia"
+      },
+      "arrow": "que algo exista no se deduce"
+    },
+    {
+      "at": "13.7",
+      "type": "sage",
+      "id": "kierkegaard",
+      "h2": "«El niño del pensamiento saltó de alegría»",
+      "tag": "decepcionado, dejó de asistir; la semilla quedó en el existencialismo"
+    },
+    {
+      "at": "14.1",
+      "type": "checks",
+      "h2": "Valoremos con justicia",
+      "items": [
+        "Fichte: el yo es actividad, no cosa",
+        "la libertad y la tarea moral, centrales",
+        "Schelling: la naturaleza es viva y ordenada"
+      ]
+    },
+    {
+      "at": "14.4",
+      "type": "duo",
+      "a": "aristoteles",
+      "b": "descartes",
+      "small": "Schelling, más cerca del primero:",
+      "big": "la naturaleza, principio de movimiento"
+    },
+    {
+      "at": "14.5",
+      "type": "thesis",
+      "id": "tomas",
+      "left": "esencia",
+      "op": "≠",
+      "right": "ser",
+      "small": "un hombre o un fénix: entiendo qué es sin saber si existe",
+      "tag": "<i>Sobre el ente y la esencia</i>, cap. 4"
+    },
+    {
+      "at": "15.1",
+      "type": "compare",
+      "kicker": "Dónde está el error",
+      "a": {
+        "h": "Fichte",
+        "small": "el yo: acción = producto"
+      },
+      "b": {
+        "h": "Tomás",
+        "small": "eso, solo en Dios"
+      },
+      "arrow": "I, q. 54",
+      "small": "en ninguna criatura la acción es su sustancia"
+    },
+    {
+      "at": "15.6",
+      "type": "chain",
+      "kicker": "I, q. 79 y q. 87",
+      "nodes": [
+        {
+          "h": "tablilla",
+          "small": "nada escrito"
+        },
+        {
+          "h": "conoce otra cosa"
+        },
+        {
+          "h": "se conoce a sí",
+          "small": "por sus actos"
+        }
+      ],
+      "arrows": [
+        "→",
+        "y así"
+      ]
+    },
+    {
+      "at": "15.11",
+      "type": "big",
+      "h": "El yo humano no se pone:<br>se recibe",
+      "small": "actividad que brota de una naturaleza recibida, al contacto con lo real"
+    },
+    {
+      "at": "16.1",
+      "type": "vs",
+      "kicker": "I, q. 3, a. 8 · contra David de Dinant",
+      "no": {
+        "h": "Dios = materia primera",
+        "d": ""
+      },
+      "yes": {
+        "h": "Dios no entra en composición",
+        "d": "con nada"
+      }
+    },
+    {
+      "at": "16.4",
+      "type": "compare",
+      "sym": true,
+      "a": {
+        "h": "Fase de lo absoluto",
+        "small": "Schelling"
+      },
+      "b": {
+        "h": "Criatura",
+        "small": "hecha libremente de la nada (I, q. 45)"
+      }
+    },
+    {
+      "at": "16.7",
+      "type": "vs",
+      "kicker": "La raíz del mal",
+      "no": {
+        "h": "Fondo oscuro de Dios",
+        "d": ""
+      },
+      "yes": {
+        "h": "Libertad de la criatura",
+        "d": "que se aparta del bien"
+      }
+    },
+    {
+      "at": "16.8",
+      "type": "compare",
+      "kicker": "La lección",
+      "a": {
+        "h": "Idealismo alemán",
+        "small": "verdades sobre libertad y vida"
+      },
+      "b": {
+        "h": "El precio",
+        "small": "el pensamiento, origen del ser"
+      },
+      "small": "el realista las devuelve a un mundo que no hemos hecho"
+    }
+  ],
+  "fin": "Ahora lee a Fichte y a Schelling en sus textos, y juzga si el yo se pone o se recibe."
+}

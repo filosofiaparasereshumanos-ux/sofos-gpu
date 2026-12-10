@@ -1,0 +1,349 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s4-09.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.2",
+   "img": "e-16.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-alkindi.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-alfarabi.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.2",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-avicena.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.3",
+   "img": "academia/sem-4.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "e-36.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.1",
+   "img": "e-37.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "6.4",
+   "img": "esc-descartes.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-algazali.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "e-16.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.4",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.7",
+   "img": "e-16.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "chips",
+   "kicker": "Baghdad, Abbasid caliphs · 8th to 10th centuries",
+   "items": [
+    "Aristotle",
+    "Galen",
+    "Euclid",
+    "Ptolemy",
+    "Plotinus",
+    "Proclus"
+   ],
+   "hl": [
+    0
+   ],
+   "small": "translated into Arabic, often by way of Syriac"
+  },
+  {
+   "at": "1.3",
+   "type": "mega",
+   "kicker": "From the Greek philosophía",
+   "word": "falsafa",
+   "h2": "philosophy of Greek inspiration written in Arabic"
+  },
+  {
+   "at": "2.1",
+   "type": "sage",
+   "id": "alkindi",
+   "quote": "We should not be ashamed to acknowledge the truth wherever it comes from.",
+   "tag": "“the philosopher of the Arabs” · <i>On First Philosophy</i>"
+  },
+  {
+   "at": "2.3",
+   "type": "vs",
+   "kicker": "Al-Kindi, unlike Aristotle",
+   "no": {
+    "h": "An eternal world",
+    "d": "an actual infinite is impossible"
+   },
+   "yes": {
+    "h": "A world with a beginning",
+    "d": "created by the true One"
+   }
+  },
+  {
+   "at": "3.1",
+   "type": "sage",
+   "id": "alfarabi",
+   "h2": "“the second teacher”, after Aristotle",
+   "tag": "dies in Damascus around 950"
+  },
+  {
+   "at": "3.2",
+   "type": "chain",
+   "kicker": "He organizes the sciences · a cosmology of emanation",
+   "nodes": [
+    {
+     "h": "The First",
+     "small": "thinks itself"
+    },
+    {
+     "h": "Intelligences",
+     "small": "linked to the spheres"
+    },
+    {
+     "h": "Agent intellect",
+     "small": "illuminates our minds"
+    }
+   ]
+  },
+  {
+   "at": "3.3",
+   "type": "big",
+   "kicker": "<i>The Virtuous City</i> · inspired by the <i>Republic</i>",
+   "h": "The ideal ruler: philosopher and prophet"
+  },
+  {
+   "at": "4.1",
+   "type": "sage",
+   "id": "avicena",
+   "h2": "the great systematic thinker · from near Bukhara to Hamadan",
+   "tag": "his <i>Canon of Medicine</i> was taught in Europe for centuries"
+  },
+  {
+   "at": "4.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "In created things",
+   "a": {
+    "h": "Essence",
+    "small": "what something is"
+   },
+   "b": {
+    "h": "Existence",
+    "small": "the fact that it is"
+   },
+   "small": "I can understand what something is without knowing whether it exists"
+  },
+  {
+   "at": "4.4",
+   "type": "vs",
+   "kicker": "Careful with the phoenix",
+   "no": {
+    "h": "Avicenna",
+    "d": "the example is not his"
+   },
+   "yes": {
+    "h": "Thomas Aquinas",
+    "d": "<i>On Being and Essence</i>"
+   }
+  },
+  {
+   "at": "4.5",
+   "type": "big",
+   "kicker": "If essence does not include existence…",
+   "h": "…it comes to it from another",
+   "small": "a much-debated distinction, which Thomas will rework in his own way"
+  },
+  {
+   "at": "5.1",
+   "type": "words",
+   "kicker": "The proof of God · everything that exists is…",
+   "items": [
+    "necessary in itself",
+    "possible in itself"
+   ]
+  },
+  {
+   "at": "5.3",
+   "type": "chain",
+   "kicker": "The possible exists only if another makes it necessary",
+   "nodes": [
+    {
+     "h": "Possible",
+     "small": "can be or not be"
+    },
+    {
+     "h": "Necessary through another"
+    },
+    {
+     "h": "Necessary in itself",
+     "small": "one, simple, cause of everything"
+    }
+   ],
+   "small": "not even the whole chain of possible beings explains itself"
+  },
+  {
+   "at": "5.6",
+   "type": "vs",
+   "soft": true,
+   "kicker": "A metaphysical proof: it does not start from…",
+   "no": {
+    "h": "Motion",
+    "d": "like Aristotle’s"
+   },
+   "yes": {
+    "h": "The contingency of being",
+    "d": "Avicenna"
+   }
+  },
+  {
+   "at": "6.1",
+   "type": "mega",
+   "kicker": "A thought experiment by Avicenna",
+   "word": "the flying man",
+   "h2": "created adult, sight veiled, suspended in the air",
+   "small": "perceiving nothing of your body or of the world: would you affirm your existence?"
+  },
+  {
+   "at": "6.4",
+   "type": "duo",
+   "a": "avicena",
+   "b": "descartes",
+   "small": "the soul grasps itself without the body",
+   "big": "a cogito? debated"
+  },
+  {
+   "at": "7.1",
+   "type": "sage",
+   "id": "algazali",
+   "h2": "<i>The Incoherence of the Philosophers</i> · c. 1095",
+   "tag": "Algazel · professor at the Nizamiyya madrasa in Baghdad"
+  },
+  {
+   "at": "7.3",
+   "type": "pills",
+   "kicker": "Twenty theses not demonstrated · in three, unbelief",
+   "pills": [
+    "the eternity of the world",
+    "God does not know particulars",
+    "no resurrection of the body"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "chain",
+   "kicker": "Against necessary causation",
+   "nodes": [
+    {
+     "h": "Fire"
+    },
+    {
+     "h": "Cotton",
+     "small": "burns"
+    }
+   ],
+   "arrows": [
+    "→ cause? →"
+   ],
+   "small": "we only observe that one event accompanies the other"
+  },
+  {
+   "at": "8.3",
+   "type": "term",
+   "kicker": "A 17th-century name (Malebranche)",
+   "term": "Occasionalism",
+   "def": "It is God who joins each event with the one that accompanies it, and he could refrain. Hume will raise a similar doubt, without God."
+  },
+  {
+   "at": "8.6",
+   "type": "checks",
+   "h2": "But al-Ghazali did not despise reason",
+   "items": [
+    "he accepted Aristotelian logic",
+    "his critique is philosophical",
+    "with the philosophers’ own weapons"
+   ]
+  },
+  {
+   "at": "9.1",
+   "type": "list",
+   "kicker": "What a realist recognizes in Avicenna",
+   "items": [
+    "the distinction between what a thing is and that it is",
+    "a proof of God from contingency",
+    "that Thomas Aquinas will put to use"
+   ]
+  },
+  {
+   "at": "9.3",
+   "type": "vs",
+   "kicker": "Thomas corrects him on two points",
+   "no": {
+    "h": "Being an accident · a necessary world",
+    "d": "through a chain of intelligences"
+   },
+   "yes": {
+    "h": "Being, the innermost act · free creation",
+    "d": "God produces the world freely"
+   }
+  },
+  {
+   "at": "9.4",
+   "type": "duo",
+   "a": "tomas",
+   "b": "algazali",
+   "small": "<i>Summa contra Gentiles</i>",
+   "big": "do creatures cause nothing?"
+  },
+  {
+   "at": "9.7",
+   "type": "thesis",
+   "left": "fire",
+   "op": "→",
+   "right": "really burns",
+   "small": "taking away from things their activity does not magnify God: it diminishes him",
+   "tag": "God acts in it as first cause: he gives it its being and its power to act"
+  }
+ ]
+}

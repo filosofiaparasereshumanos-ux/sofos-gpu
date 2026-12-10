@@ -1,0 +1,334 @@
+{
+ "bg": [
+  {
+   "at": "1.2",
+   "img": "esc-hegel.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-schopenhauer.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "academia/s8-01.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.4",
+   "img": "e-13.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-kierkegaard.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "e-23.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-marx.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "e-6.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.7",
+   "img": "academia/sem-8.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.1",
+   "img": "academia/s8-01.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.4",
+   "img": "esc-nietzsche.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "sage",
+   "id": "hegel",
+   "quote": "The real is rational.",
+   "h2": "history, the unfolding of Spirit as it comes to know itself",
+   "tag": "the summit of German idealism"
+  },
+  {
+   "at": "1.3",
+   "type": "big",
+   "kicker": "Hegel dies in 1831",
+   "h": "Philosophy, complete?",
+   "small": "this semester begins with those who refused to accept that"
+  },
+  {
+   "at": "2.1",
+   "type": "sage",
+   "id": "schopenhauer",
+   "quote": "The world is my representation.",
+   "h2": "<i>The World as Will and Representation</i> · 1819",
+   "tag": "Hegel’s contemporary and rival"
+  },
+  {
+   "at": "2.3",
+   "type": "compare",
+   "kicker": "From Kant: we know only phenomena",
+   "a": {
+    "h": "PHENOMENON",
+    "small": "representation: space, time, causality"
+   },
+   "b": {
+    "h": "THING IN ITSELF",
+    "small": "our own body, lived as willing"
+   },
+   "arrow": "a door"
+  },
+  {
+   "at": "3.1",
+   "type": "list",
+   "kicker": "The thing in itself: the will",
+   "h2": "a blind drive, without goal or reason, in…",
+   "items": [
+    "gravity",
+    "the growth of plants",
+    "animal instinct",
+    "human desire"
+   ]
+  },
+  {
+   "at": "3.2",
+   "type": "chain",
+   "kicker": "The will is never satisfied",
+   "nodes": [
+    {
+     "h": "Pain",
+     "small": "of wanting"
+    },
+    {
+     "h": "Boredom",
+     "small": "of having obtained"
+    }
+   ],
+   "arrows": [
+    "⇄"
+   ],
+   "small": "life swings between the two"
+  },
+  {
+   "at": "3.3",
+   "type": "steps",
+   "small": "paths to relief",
+   "items": [
+    "art, above all music",
+    "compassion",
+    "the denial of the will"
+   ]
+  },
+  {
+   "at": "3.4",
+   "type": "chips",
+   "kicker": "Among the first European readers",
+   "items": [
+    "Upanishads",
+    "Buddhism"
+   ],
+   "small": "in Anquetil-Duperron’s Latin translation"
+  },
+  {
+   "at": "4.1",
+   "type": "sage",
+   "id": "kierkegaard",
+   "h2": "the Dane",
+   "tag": "against the claim to enclose existence within a system"
+  },
+  {
+   "at": "4.3",
+   "type": "vs",
+   "kicker": "A system of logic is possible",
+   "no": {
+    "h": "A system of existence",
+    "d": "a palace… and living in the doghouse"
+   },
+   "yes": {
+    "h": "To exist",
+    "d": "to be on the way, to decide, to take risks"
+   }
+  },
+  {
+   "at": "5.1",
+   "type": "steps",
+   "src": "Kierkegaard · stages of existence",
+   "items": [
+    "<b>aesthetic</b><br>moments and weariness",
+    "<b>ethical</b><br>commitment",
+    "<b>religious</b><br>faith before God"
+   ]
+  },
+  {
+   "at": "5.4",
+   "type": "big",
+   "kicker": "<i>Fear and Trembling</i> · 1843",
+   "h": "Abraham throws himself into faith",
+   "small": "no logical transition between stages: only a <b>leap</b>"
+  },
+  {
+   "at": "5.6",
+   "type": "term",
+   "kicker": "<i>The Concept of Anxiety</i> · 1844",
+   "term": "Anxiety",
+   "def": "the dizziness of freedom before the possible"
+  },
+  {
+   "at": "6.1",
+   "type": "duo",
+   "a": "marx",
+   "b": "feuerbach",
+   "small": "a Young Hegelian of the left, he learns from Feuerbach:",
+   "big": "religion, a projection of the human essence"
+  },
+  {
+   "at": "6.3",
+   "type": "compare",
+   "kicker": "Historical materialism · what is decisive",
+   "a": {
+    "h": "IDEAS"
+   },
+   "b": {
+    "h": "MATERIAL CONDITIONS",
+    "small": "how we produce and relate to one another in work"
+   }
+  },
+  {
+   "at": "6.4",
+   "type": "quote",
+   "src": "Marx · 1859",
+   "text": "It is not consciousness that determines social being, but social being that determines consciousness."
+  },
+  {
+   "at": "7.1",
+   "type": "chain",
+   "kicker": "The dialectic, “back on its feet”",
+   "nodes": [
+    {
+     "h": "Hegel",
+     "small": "engine: Spirit"
+    },
+    {
+     "h": "Marx",
+     "small": "engine: class struggle"
+    }
+   ],
+   "arrows": [
+    "→ inversion →"
+   ]
+  },
+  {
+   "at": "7.2",
+   "type": "quote",
+   "src": "Marx · <i>Theses on Feuerbach</i> · 1845",
+   "text": "Until now they have only interpreted the world; the point is to change it.",
+   "tag": "πρᾶξις · praxis · action"
+  },
+  {
+   "at": "7.3",
+   "type": "vs",
+   "kicker": "Note one nuance",
+   "no": {
+    "h": "Classical metaphysics",
+    "d": "Marx did not do it"
+   },
+   "yes": {
+    "h": "Critique of metaphysics",
+    "d": "as ideology"
+   }
+  },
+  {
+   "at": "8.1",
+   "type": "duo",
+   "a": "aristoteles",
+   "b": "tomas",
+   "small": "a realist stocktaking: each rebel sees",
+   "big": "something true that Hegel forgot"
+  },
+  {
+   "at": "8.3",
+   "type": "list",
+   "kicker": "What they saw",
+   "items": [
+    "<b>Schopenhauer</b>: suffering and compassion",
+    "<b>Kierkegaard</b>: the single person; faith, a free decision",
+    "<b>Marx</b>: the human being works and can be exploited"
+   ]
+  },
+  {
+   "at": "8.6",
+   "type": "compare",
+   "kicker": "But they break the realist balance",
+   "a": {
+    "h": "Blind will",
+    "small": "Schopenhauer: the ground of reality"
+   },
+   "b": {
+    "h": "Being is good",
+    "small": "Thomas: evil is the privation of a good that is due"
+   },
+   "arrow": "versus"
+  },
+  {
+   "at": "8.8",
+   "type": "sage",
+   "id": "tomas",
+   "quote": "Grace does not destroy nature but perfects it.",
+   "tag": "reason prepares the way for faith"
+  },
+  {
+   "at": "8.9",
+   "type": "pills",
+   "strike": [
+    "spirit = a product of matter",
+    "person = his social class"
+   ],
+   "h2": "the human being: <em>a unity of body and soul</em>",
+   "pills": [
+    "open to truth",
+    "open to God"
+   ]
+  },
+  {
+   "at": "9.1",
+   "type": "words",
+   "kicker": "Against absolute reason",
+   "items": [
+    "the irrational will",
+    "the individual who decides",
+    "matter and labor"
+   ],
+   "small": "Schopenhauer · Kierkegaard · Marx"
+  },
+  {
+   "at": "9.3",
+   "type": "thesis",
+   "left": "the idea",
+   "op": "→",
+   "right": "life",
+   "small": "the center of metaphysics shifts",
+   "tag": "next week: Nietzsche"
+  }
+ ]
+}

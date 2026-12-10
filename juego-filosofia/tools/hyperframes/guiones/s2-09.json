@@ -1,0 +1,39 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s2-09.jpg", "move": "in" },
+    { "at": "2.1", "img": "e-34.jpg", "move": "up" },
+    { "at": "3.1", "img": "esc-aristoteles.jpg", "move": "l" },
+    { "at": "4.1", "img": "e-26.jpg", "move": "in" },
+    { "at": "5.1", "img": "e-34.jpg", "move": "r" },
+    { "at": "5.3", "img": "esc-avicena.jpg", "move": "l" },
+    { "at": "6.1", "img": "academia/sem-2.jpg", "move": "in" },
+    { "at": "7.1", "img": "e-28.jpg", "move": "up" },
+    { "at": "8.1", "img": "esc-averroes.jpg", "move": "r" },
+    { "at": "8.7", "img": "esc-tomas.jpg", "move": "in" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "compare", "sym": true, "kicker": "La <i>Metafísica</i> tiene dos nombres", "a": { "h": "Ciencia del ente", "small": "en cuanto ente · estudio de la sustancia" }, "b": { "h": "Ciencia teológica", "small": "la sustancia más alta, separada e inmóvil" } },
+    { "at": "1.3", "type": "term", "kicker": "Si solo existieran las sustancias naturales…", "term": "la física", "def": "sería la filosofía primera. ¿Existe una sustancia eterna e inmóvil? Responde el libro Lambda" },
+    { "at": "2.1", "type": "big", "kicker": "<i>Física</i>, libro VIII", "h": "El movimiento y el tiempo no comienzan ni terminan", "small": "todo comienzo supondría un antes, y antes ya habría tiempo" },
+    { "at": "2.3", "type": "steps", "src": "El argumento", "items": [ "un movimiento eterno: el giro del cielo", "lo movido es movido por otro", "no se puede ir al infinito", "un primer motor que mueve sin ser movido" ] },
+    { "at": "2.6", "type": "thesis", "left": "primer motor", "op": "=", "right": "acto puro", "small": "sin potencia ni materia: si no, podría no mover" },
+    { "at": "3.1", "type": "big", "kicker": "¿Cómo mueve algo que no se mueve?", "h": "Mueve como lo amado", "small": "como lo deseable y lo inteligible, sin moverse ellos mismos" },
+    { "at": "3.4", "type": "chain", "nodes": [ { "h": "El primer cielo", "small": "gira, tendiendo a su perfección" }, { "h": "Los demás movimientos", "small": "dependen de ese giro" } ] },
+    { "at": "3.5", "type": "vs", "soft": true, "no": { "h": "Creador del mundo", "d": "para Aristóteles, el mundo es eterno" }, "yes": { "h": "Causa final", "d": "aquello hacia lo cual todo tiende" } },
+    { "at": "3.6", "type": "quote", "src": "Aristóteles · <i>Metafísica</i> Lambda", "text": "De un principio así penden el cielo y la naturaleza." },
+    { "at": "4.1", "type": "big", "kicker": "¿Qué hace el primer motor?", "h": "Vive", "small": "y su vida es la mejor: la actividad de la inteligencia" },
+    { "at": "4.3", "type": "mega", "kicker": "¿Qué piensa? Lo más excelente: a sí mismo", "word": "νόησις νοήσεως", "h2": "nóesis noéseos · pensamiento de pensamiento", "small": "no algo inferior, ni cambiando de objeto" },
+    { "at": "4.6", "type": "pills", "kicker": "Aristóteles lo llama dios", "h2": "goza siempre del bien que nosotros alcanzamos solo a ratos", "pills": [ "¿conoce el mundo? Lo discutirán los <b>medievales</b>" ] },
+    { "at": "5.1", "type": "mega", "kicker": "Una precisión honesta · Lambda 8", "word": "47 · 55", "h2": "motores inmóviles, tantos como movimientos celestes", "small": "según los astrónomos de su tiempo · su relación con el primero es oscura" },
+    { "at": "5.3", "type": "chips", "kicker": "El argumento será retomado por…", "items": [ "Avicena", "Maimónides", "Tomás de Aquino" ], "hl": [2], "small": "su primera vía, la del movimiento, se inspira directamente en él" },
+    { "at": "6.1", "type": "term", "kicker": "<i>Acerca del alma</i> · el hilemorfismo en los vivos", "term": "el alma", "def": "forma del cuerpo: acto primero de un cuerpo natural que tiene vida en potencia, un cuerpo organizado" },
+    { "at": "6.4", "type": "compare", "sym": true, "kicker": "¿Son una sola cosa? No hay que preguntarlo", "a": { "h": "La cera", "small": "el cuerpo" }, "b": { "h": "La figura impresa", "small": "el alma" }, "small": "si el ojo fuera un animal, la vista sería su alma" },
+    { "at": "7.1", "type": "steps", "src": "Grados de alma", "items": [ "nutritiva<br><i>las plantas</i>", "sensitiva<br><i>los animales</i>", "intelecto · νοῦς<br><i>el ser humano</i>" ] },
+    { "at": "7.5", "type": "chain", "nodes": [ { "h": "Sentir", "small": "recibir la forma sensible sin la materia" }, { "h": "Entender", "small": "recibir las formas inteligibles" } ], "arrows": [ "de modo semejante" ], "small": "como la cera recibe la marca del anillo sin el hierro ni el oro" },
+    { "at": "7.6", "type": "quote", "src": "Aristóteles · <i>Acerca del alma</i>", "text": "El alma es, en cierto modo, todas las cosas." },
+    { "at": "8.1", "type": "big", "kicker": "Libro III, capítulo 5 · apenas una página", "h": "Uno de los textos más comentados de la historia" },
+    { "at": "8.2", "type": "compare", "sym": true, "a": { "h": "Llega a ser todo", "small": "un intelecto" }, "b": { "h": "Lo produce todo", "small": "como la luz hace pasar los colores al acto" } },
+    { "at": "8.3", "type": "term", "kicker": "separado · impasible · sin mezcla · acto por esencia", "term": "intelecto agente", "def": "solo él es inmortal y eterno; así lo llamará la tradición" },
+    { "at": "8.5", "type": "list", "kicker": "¿Qué es el intelecto agente?", "items": [ "¿Dios? · <i>Alejandro de Afrodisias</i>", "¿uno para todos? · <i>Averroes</i>", "¿una potencia de cada alma? · <i>Tomás</i>" ] }
+  ]
+}

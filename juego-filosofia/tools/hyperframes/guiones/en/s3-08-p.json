@@ -1,0 +1,789 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-2.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "academia/s3-08.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "academia/sem-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.3",
+   "img": "e-21.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "e-22.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.5",
+   "img": "esc-platon.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "e-37.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.6",
+   "img": "esc-platon.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.1",
+   "img": "e-23.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.1",
+   "img": "e-38.jpg",
+   "move": "out"
+  },
+  {
+   "at": "10.1",
+   "img": "e-26.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.1",
+   "img": "e-30.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.1",
+   "img": "e-13.jpg",
+   "move": "out"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-agustin.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.4",
+   "img": "esc-avicena.jpg",
+   "move": "l"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.8",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.3",
+   "img": "esc-tomas.jpg",
+   "move": "up"
+  },
+  {
+   "at": "15.12",
+   "img": "academia/sem-3.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "timeline",
+   "kicker": "Rome, in one of its harshest centuries",
+   "points": [
+    {
+     "y": "235",
+     "t": "chaos begins"
+    },
+    {
+     "y": "284",
+     "t": "20+ emperors"
+    }
+   ],
+   "small": "generals acclaimed by their troops and murdered soon afterward"
+  },
+  {
+   "at": "1.3",
+   "type": "pills",
+   "kicker": "In the midst of chaos",
+   "h2": "a man in Rome teaches that our true homeland lies elsewhere",
+   "pills": [
+    "invasions on the Rhine and the Danube",
+    "plague",
+    "inflation",
+    "wars with Persia"
+   ]
+  },
+  {
+   "at": "1.5",
+   "type": "checks",
+   "no": true,
+   "h2": "He never wanted to talk about…",
+   "items": [
+    "his family",
+    "his native city",
+    "his date of birth"
+   ]
+  },
+  {
+   "at": "1.6",
+   "type": "quote",
+   "src": "Plotinus, according to Porphyry",
+   "text": "Is it not enough to carry the image with which nature has clothed us, without also leaving behind an image of the image?",
+   "tag": "Amelius brings the painter Carterius into class, who paints him from memory"
+  },
+  {
+   "at": "2.1",
+   "type": "pills",
+   "kicker": "Ammonius Saccas wrote nothing",
+   "h2": "His disciples pledge not to divulge his teaching",
+   "pills": [
+    "Plotinus",
+    "Herennius",
+    "a certain Origen"
+   ]
+  },
+  {
+   "at": "2.3",
+   "type": "timeline",
+   "kicker": "Toward Persia, and back",
+   "points": [
+    {
+     "y": "c. 243",
+     "t": "with Gordian III"
+    },
+    {
+     "y": "Antioch",
+     "t": "barely escapes"
+    },
+    {
+     "y": "Rome",
+     "t": "26 years of teaching"
+    }
+   ],
+   "small": "eager to learn the wisdom of the Persians and the Indians"
+  },
+  {
+   "at": "2.6",
+   "type": "vs",
+   "soft": true,
+   "kicker": "His classes",
+   "no": {
+    "h": "Lectures",
+    "d": "not a monologue"
+   },
+   "yes": {
+    "h": "Discussions",
+    "d": "Numenius, Atticus or Alexander are read and freely discussed"
+   }
+  },
+  {
+   "at": "2.7",
+   "type": "big",
+   "kicker": "Porphyry recalls",
+   "h": "Three days asking how<br>the soul is united to the body",
+   "small": "Plotinus answered patiently, without tiring"
+  },
+  {
+   "at": "3.1",
+   "type": "list",
+   "kicker": "He begins to write at around fifty",
+   "items": [
+    "poor eyesight: never rereads what he writes",
+    "no care for handwriting or spelling",
+    "he cares only about the thought"
+   ]
+  },
+  {
+   "at": "3.3",
+   "type": "big",
+   "kicker": "He works it out entirely in his mind",
+   "h": "As if copying<br>from a book",
+   "small": "that is why the treatises are dense, sometimes abrupt, and demand slow reading"
+  },
+  {
+   "at": "3.5",
+   "type": "chain",
+   "kicker": "Gallienus and Salonina esteem him",
+   "nodes": [
+    {
+     "h": "a ruined town",
+     "small": "in Campania"
+    },
+    {
+     "h": "Platonopolis",
+     "small": "following the <i>Laws</i>"
+    },
+    {
+     "h": "came to nothing",
+     "small": "envy of courtiers"
+    }
+   ]
+  },
+  {
+   "at": "3.6",
+   "type": "quote",
+   "src": "To his physician Eustochius · Campania, 270",
+   "text": "Try to raise up the divine in us to the divine in the all.",
+   "tag": "his last words"
+  },
+  {
+   "at": "4.1",
+   "type": "steps",
+   "src": "Porphyry arranges the <i>Enneads</i> in ascent",
+   "items": [
+    "I · ethics",
+    "II and III · the physical world",
+    "IV · the soul",
+    "V · the Intellect · VI · the One"
+   ],
+   "small": "a path of ascent, like the prisoner’s in the cave"
+  },
+  {
+   "at": "4.4",
+   "type": "big",
+   "kicker": "<i>Ennead</i> VI, 9",
+   "h": "<i>On the Good<br>or the One</i>",
+   "small": "at the end, as the culmination, though chronologically one of the first"
+  },
+  {
+   "at": "4.6",
+   "type": "thesis",
+   "left": "beings",
+   "op": "←",
+   "right": "the one",
+   "small": "all beings are beings by the one",
+   "tag": "not only an army or a house"
+  },
+  {
+   "at": "4.9",
+   "type": "words",
+   "kicker": "Look at its scope",
+   "items": [
+    "health · the body ordered into unity",
+    "beauty · the one holding the parts together",
+    "virtue · the soul in a single harmony"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Is the One the same as being? No",
+   "a": {
+    "h": "Each being",
+    "small": "is one, but receives its unity"
+   },
+   "b": {
+    "h": "The One",
+    "small": "is not one more being"
+   }
+  },
+  {
+   "at": "5.4",
+   "type": "chain",
+   "kicker": "Nor is it the Intellect, which is already two",
+   "nodes": [
+    {
+     "h": "the thinker"
+    },
+    {
+     "h": "what is thought"
+    },
+    {
+     "h": "many Ideas"
+    }
+   ],
+   "small": "the principle must be prior to the Intellect and prior to being"
+  },
+  {
+   "at": "5.6",
+   "type": "mega",
+   "kicker": "Three texts of Plato · 1 · <i>Republic</i>",
+   "word": "epékeina tês ousías",
+   "h2": "the Good, beyond essence"
+  },
+  {
+   "at": "5.8",
+   "type": "list",
+   "kicker": "2 · <i>Parmenides</i> · 3 · <i>Seventh Letter</i>",
+   "items": [
+    "if the one is one: no parts, no shape, not in time",
+    "it can be neither named nor known",
+    "what matters most cannot be expressed like other teachings"
+   ]
+  },
+  {
+   "at": "5.10",
+   "type": "sage",
+   "id": "platon",
+   "h2": "Plotinus reads those pages as the secret key to Platonism"
+  },
+  {
+   "at": "6.1",
+   "type": "checks",
+   "no": true,
+   "h2": "We can speak of the One only by denying",
+   "items": [
+    "not something, nor quality, nor quantity",
+    "nor intellect, nor soul",
+    "neither in motion nor at rest",
+    "neither in a place nor in time"
+   ]
+  },
+  {
+   "at": "6.3",
+   "type": "term",
+   "kicker": "Even “cause” speaks of us, not of it",
+   "term": "aneídeon",
+   "def": "formless, because prior to all form; we receive from it while it remains in itself"
+  },
+  {
+   "at": "6.5",
+   "type": "eq",
+   "kicker": "The very name One is a negation",
+   "terms": [
+    {
+     "gr": "a-",
+     "me": "not"
+    },
+    {
+     "gr": "pollón",
+     "me": "many"
+    }
+   ],
+   "result": {
+    "gr": "Apollo",
+    "me": "as the Pythagoreans called it"
+   }
+  },
+  {
+   "at": "6.7",
+   "type": "vs",
+   "soft": true,
+   "kicker": "He also calls it the Good",
+   "no": {
+    "h": "Good for itself",
+    "d": "as if it had a quality"
+   },
+   "yes": {
+    "h": "The good for others",
+    "d": "what all desire · we speak circling around it"
+   }
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "The One does not think",
+   "h": "Thinking implies duality<br>and need",
+   "small": "but it is not unconscious, like a stone"
+  },
+  {
+   "at": "7.3",
+   "type": "mega",
+   "kicker": "A super-intellection",
+   "word": "hypernóesis",
+   "h2": "a kind of self-awareness different from the Intellect’s",
+   "small": "all we say of it is preceded by a “so to speak,” hoíon"
+  },
+  {
+   "at": "7.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Not less than thought, but more",
+   "a": {
+    "h": "Lack",
+    "small": "emptiness, atheism"
+   },
+   "b": {
+    "h": "Fullness",
+    "small": "Plotinus’s principle"
+   }
+  },
+  {
+   "at": "7.7",
+   "type": "list",
+   "kicker": "That is why he compares it to…",
+   "items": [
+    "a spring that never runs dry",
+    "the root of a great tree",
+    "the center of a circle and its radii"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "big",
+   "kicker": "<i>Ennead</i> V, 4",
+   "h": "How does everything else<br>proceed from the One?"
+  },
+  {
+   "at": "8.3",
+   "type": "pills",
+   "kicker": "Everything that reaches perfection produces something",
+   "h2": "Would the most perfect remain in itself, as if envious or powerless?",
+   "pills": [
+    "fire heats",
+    "snow cools",
+    "perfumes spread their scent",
+    "living things beget"
+   ]
+  },
+  {
+   "at": "8.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A technical distinction: two activities",
+   "a": {
+    "h": "Of the essence",
+    "small": "the thing itself: fire is heat"
+   },
+   "b": {
+    "h": "Going out from it",
+    "small": "gives off heat without ceasing to be fire"
+   }
+  },
+  {
+   "at": "8.8",
+   "type": "term",
+   "kicker": "The One remains, and from its fullness a second reality goes out",
+   "term": "próodos",
+   "def": "procession · “emanation” comes from later Latin: use it with care"
+  },
+  {
+   "at": "9.1",
+   "type": "big",
+   "kicker": "The most serious debate",
+   "h": "Free or necessary?",
+   "small": "as the sun its radiance: without inclination, will or movement"
+  },
+  {
+   "at": "9.3",
+   "type": "thesis",
+   "left": "will",
+   "op": "=",
+   "right": "being",
+   "small": "neither chance nor necessity from outside: cause of itself, it is as it wills to be",
+   "tag": "<i>On the Freedom and Will of the One</i> · VI, 8"
+  },
+  {
+   "at": "9.5",
+   "type": "vs",
+   "kicker": "A necessity that is not compulsion",
+   "no": {
+    "h": "A craftsman’s choice",
+    "d": "who could make or not make"
+   },
+   "yes": {
+    "h": "Overflowing abundance",
+    "d": "an eternal procession that adds nothing to the One"
+   }
+  },
+  {
+   "at": "10.1",
+   "type": "chain",
+   "kicker": "The movement has two phases",
+   "nodes": [
+    {
+     "h": "formless gaze",
+     "small": "goes out from the One"
+    },
+    {
+     "h": "epistrophé",
+     "small": "turns back and is filled"
+    },
+    {
+     "h": "Intellect and being"
+    }
+   ]
+  },
+  {
+   "at": "10.4",
+   "type": "quote",
+   "src": "Plotinus",
+   "text": "Its halting before the One made it be, and its gazing toward the One made it Intellect.",
+   "tag": "and what about us?"
+  },
+  {
+   "at": "10.6",
+   "type": "big",
+   "kicker": "<i>Ennead</i> V, 1",
+   "h": "What made souls forget<br>their father, God?"
+  },
+  {
+   "at": "10.7",
+   "type": "term",
+   "kicker": "The answer",
+   "term": "tólma",
+   "def": "audacity: the desire to belong to themselves, to move away in order to be independent"
+  },
+  {
+   "at": "10.8",
+   "type": "thesis",
+   "left": "to philosophize",
+   "op": "=",
+   "right": "to remember the origin",
+   "small": "like children raised far away, who no longer know who their parents are"
+  },
+  {
+   "at": "11.1",
+   "type": "compare",
+   "kicker": "The way back is inward",
+   "a": {
+    "h": "The external",
+    "small": "leave it all behind"
+   },
+   "b": {
+    "h": "The internal",
+    "small": "turn completely within"
+   },
+   "small": "absent from no one, yet absent from those who cannot receive it"
+  },
+  {
+   "at": "11.4",
+   "type": "vs",
+   "soft": true,
+   "kicker": "A choir around its leader",
+   "no": {
+    "h": "Toward the audience",
+    "d": "we get distracted and sing out of tune"
+   },
+   "yes": {
+    "h": "Toward the leader",
+    "d": "always around him; not always looking at him"
+   }
+  },
+  {
+   "at": "11.5",
+   "type": "mega",
+   "kicker": "Neither science nor thought",
+   "word": "parousía",
+   "h2": "a presence, superior to science",
+   "small": "ecstasy, simplification and self-surrender"
+  },
+  {
+   "at": "11.7",
+   "type": "compare",
+   "kicker": "In the sanctuary of the temple",
+   "a": {
+    "h": "The statues",
+    "small": "images left behind"
+   },
+   "b": {
+    "h": "The god himself",
+    "small": "no more images"
+   },
+   "small": "on the way out, the statues are the first thing he sees again"
+  },
+  {
+   "at": "12.1",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Influences from India?",
+   "no": {
+    "h": "Bréhier, 1920s",
+    "d": "for the similarity with the Upanishads"
+   },
+   "yes": {
+    "h": "Today, most scholars",
+    "d": "all explained from the Platonic tradition"
+   }
+  },
+  {
+   "at": "12.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A pantheist? No",
+   "a": {
+    "h": "All things",
+    "small": "insofar as they proceed from it"
+   },
+   "b": {
+    "h": "None of them",
+    "small": "because it transcends them all"
+   },
+   "small": "it is everywhere and nowhere"
+  },
+  {
+   "at": "12.6",
+   "type": "chain",
+   "kicker": "Philosophical effort or gift?",
+   "nodes": [
+    {
+     "h": "prepare"
+    },
+    {
+     "h": "purify oneself"
+    },
+    {
+     "h": "wait"
+    }
+   ],
+   "small": "the light comes suddenly, when it wills: something like prayer, though he does not speak of grace"
+  },
+  {
+   "at": "13.1",
+   "type": "sage",
+   "id": "agustin",
+   "h2": "The “books of the Platonists”: seeking God within, evil as privation",
+   "tag": "translated by Marius Victorinus · read in Milan"
+  },
+  {
+   "at": "13.3",
+   "type": "chain",
+   "kicker": "An incalculable influence",
+   "nodes": [
+    {
+     "h": "Plotinus"
+    },
+    {
+     "h": "Proclus"
+    },
+    {
+     "h": "Pseudo-Dionysius"
+    }
+   ],
+   "small": "and the whole of Christian mysticism"
+  },
+  {
+   "at": "13.4",
+   "type": "sage",
+   "id": "avicena",
+   "h2": "The <i>Theology of Aristotle</i>: an Arabic paraphrase of <i>Enneads</i> IV to VI",
+   "tag": "al-Kindi, Avicenna and many others believed it was the Stagirite’s"
+  },
+  {
+   "at": "13.5",
+   "type": "timeline",
+   "kicker": "A posterity in many cultures",
+   "points": [
+    {
+     "y": "1492",
+     "t": "Ficino, Florence"
+    },
+    {
+     "y": "Modern era",
+     "t": "Hegel, Bergson"
+    }
+   ],
+   "small": "the first complete Latin translation"
+  },
+  {
+   "at": "14.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "The assessment from realism",
+   "tag": "there is much that is true in Plotinus"
+  },
+  {
+   "at": "14.3",
+   "type": "checks",
+   "h2": "Plotinus sees clearly that…",
+   "items": [
+    "the principle is not one more thing among things",
+    "it is absolutely simple",
+    "everything depends on it at every instant",
+    "seeking God demands moral purification"
+   ]
+  },
+  {
+   "at": "14.5",
+   "type": "quote",
+   "src": "Thomas Aquinas · <i>On the Power of God</i> q. 7, a. 5, ad 14",
+   "text": "The ultimate in human knowledge of God is to know that one does not know him.",
+   "tag": "the truth of negative theology"
+  },
+  {
+   "at": "14.8",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "Being and one are convertible: everything that is, is one",
+   "tag": "<i>Metaphysics</i> IV · the error in the starting point"
+  },
+  {
+   "at": "14.10",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "one",
+   "op": "=",
+   "right": "undivided being",
+   "small": "“one adds nothing to being except the negation of division”",
+   "tag": "<i>Summa Theologiae</i> I, q. 11, a. 1"
+  },
+  {
+   "at": "15.1",
+   "type": "compare",
+   "kicker": "If the one is not prior to being…",
+   "a": {
+    "h": "Plotinus",
+    "small": "being as limited essence"
+   },
+   "b": {
+    "h": "Thomas",
+    "small": "esse, something deeper"
+   },
+   "small": "the principle is not beyond being"
+  },
+  {
+   "at": "15.3",
+   "type": "quote",
+   "src": "Thomas Aquinas · <i>On the Power of God</i> q. 7, a. 2, ad 9",
+   "text": "The actuality of all acts and the perfection of all perfections.",
+   "tag": "God is subsistent being itself · I, q. 4, a. 2"
+  },
+  {
+   "at": "15.9",
+   "type": "duo",
+   "a": "aristoteles",
+   "b": "tomas",
+   "small": "in God, understanding and being are the same · I, q. 14, a. 4",
+   "big": "“thought thinking itself”"
+  },
+  {
+   "at": "15.12",
+   "type": "vs",
+   "kicker": "I, q. 19, a. 4",
+   "no": {
+    "h": "Necessity of nature",
+    "d": "like an overflowing"
+   },
+   "yes": {
+    "h": "Will",
+    "d": "and he creates each thing immediately"
+   }
+  },
+  {
+   "at": "15.15",
+   "type": "big",
+   "kicker": "Finally",
+   "h": "Union does not dissolve<br>the person",
+   "small": "the beatific vision: a gift that elevates the soul without annulling it"
+  }
+ ],
+ "fin": "Now read Plotinus slowly, with a slow reading: the One, beyond being, in his own words."
+}

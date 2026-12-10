@@ -1,0 +1,345 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s3-10.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "e-2.jpg",
+   "move": "r"
+  },
+  {
+   "at": "1.4",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.3",
+   "img": "e-39.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.2",
+   "img": "e-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "e-23.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-platon.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-hipatia.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "e-24.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-tomas.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.8",
+   "img": "e-23.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.1",
+   "img": "e-1.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.3",
+   "img": "academia/sem-4.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "chips",
+   "kicker": "Plotinus’s heirs",
+   "items": [
+    "Porphyry",
+    "Iamblichus",
+    "Proclus",
+    "Hypatia"
+   ],
+   "hl": [
+    0
+   ],
+   "small": "Porphyry is born in Tyre, in Phoenicia, around 234"
+  },
+  {
+   "at": "1.3",
+   "type": "list",
+   "kicker": "Besides editing the <i>Enneads</i>",
+   "items": [
+    "a treatise on abstinence from meat",
+    "a letter on the gods and the daemons",
+    "<i>Against the Christians</i>, in fifteen books",
+    "ordered burned: only fragments survive"
+   ]
+  },
+  {
+   "at": "1.4",
+   "type": "mega",
+   "kicker": "His most influential work: a schoolbook",
+   "word": "Isagoge",
+   "h2": "“introduction” to Aristotle’s <i>Categories</i>"
+  },
+  {
+   "at": "2.2",
+   "type": "chips",
+   "kicker": "The five predicables",
+   "items": [
+    "genus",
+    "species",
+    "difference",
+    "property",
+    "accident"
+   ]
+  },
+  {
+   "at": "2.3",
+   "type": "chain",
+   "kicker": "The tree of Porphyry",
+   "nodes": [
+    {
+     "h": "substance",
+     "small": "the highest genus"
+    },
+    {
+     "h": "body · living thing",
+     "small": "animal"
+    },
+    {
+     "h": "human being",
+     "small": "Socrates, Plato…"
+    }
+   ]
+  },
+  {
+   "at": "3.1",
+   "type": "list",
+   "kicker": "Genera and species: three unanswered questions",
+   "items": [
+    "do they really exist, or only in thought?",
+    "are they corporeal or incorporeal?",
+    "separate from sensible things, or in them?"
+   ]
+  },
+  {
+   "at": "3.2",
+   "type": "compare",
+   "a": {
+    "h": "ISAGOGE",
+    "small": "Boethius translates and comments, 6th c."
+   },
+   "b": {
+    "h": "UNIVERSALS",
+    "small": "a problem for next semester"
+   },
+   "arrow": "in Latin"
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "Iamblichus of Chalcis, in Syria · † c. 325",
+   "h": "A religious turn",
+   "small": "the soul descended entirely: reason alone is not enough to return to the divine"
+  },
+  {
+   "at": "4.3",
+   "type": "term",
+   "term": "theurgy",
+   "def": "“divine work”: rites, symbols and prayers that the gods themselves have given"
+  },
+  {
+   "at": "4.4",
+   "type": "pills",
+   "kicker": "Iamblichus also fixed",
+   "pills": [
+    "more levels between the One and the world",
+    "an order for reading Plato’s dialogues"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "timeline",
+   "kicker": "Proclus · the last great pagan synthesis",
+   "points": [
+    {
+     "y": "412",
+     "t": "born in Constantinople"
+    },
+    {
+     "y": "485",
+     "t": "dies in Athens"
+    }
+   ],
+   "small": "he headed the Platonic school of Athens"
+  },
+  {
+   "at": "5.2",
+   "type": "chain",
+   "kicker": "<i>Elements of Theology</i>: 211 propositions",
+   "nodes": [
+    {
+     "h": "remaining"
+    },
+    {
+     "h": "procession"
+    },
+    {
+     "h": "return"
+    }
+   ],
+   "small": "everything caused remains in its cause, proceeds from it and returns to it"
+  },
+  {
+   "at": "5.4",
+   "type": "mega",
+   "kicker": "Between the One and the Intellect",
+   "word": "henads",
+   "h2": "divine unities",
+   "small": "they correspond to the gods of the Greek tradition"
+  },
+  {
+   "at": "6.1",
+   "type": "sage",
+   "id": "hipatia",
+   "h2": "mathematician, astronomer and Platonic philosopher",
+   "tag": "daughter of Theon · Synesius calls her “mother, sister and teacher”"
+  },
+  {
+   "at": "6.3",
+   "type": "checks",
+   "h2": "She taught pagans and Christians alike",
+   "items": [
+    "edited works of Ptolemy with her father",
+    "mathematical commentaries, not securely preserved"
+   ]
+  },
+  {
+   "at": "6.4",
+   "type": "big",
+   "kicker": "Alexandria, 415",
+   "h": "Murdered by a mob",
+   "small": "amid the conflict between the prefect Orestes and the bishop Cyril"
+  },
+  {
+   "at": "7.1",
+   "type": "checks",
+   "no": true,
+   "h2": "Separating history from legend",
+   "items": [
+    "no evidence she died for science against faith",
+    "nothing to do with the destruction of the Library"
+   ]
+  },
+  {
+   "at": "7.3",
+   "type": "pills",
+   "kicker": "Socrates Scholasticus, the main source",
+   "h2": "a crime that brought disgrace on Cyril and the Church of Alexandria",
+   "pills": [
+    "one of the most respected minds of her time",
+    "date of birth: disputed"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "checks",
+   "h2": "A realist would value",
+   "items": [
+    "the rigor of Proclus",
+    "everything caused depends on its cause and tends to return"
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "commented on the <i>Book of Causes</i>",
+   "tag": "the first cause influences the effect more intimately than secondary causes"
+  },
+  {
+   "at": "8.4",
+   "type": "chain",
+   "kicker": "But he would correct the core of the system",
+   "nodes": [
+    {
+     "h": "the First"
+    },
+    {
+     "h": "intermediaries",
+     "small": "henads, intelligences, souls"
+    },
+    {
+     "h": "the last"
+    }
+   ],
+   "small": "as if the First could reach the last only by steps"
+  },
+  {
+   "at": "8.6",
+   "type": "vs",
+   "kicker": "For Thomas",
+   "no": {
+    "h": "Secondary causes create",
+    "d": "they truly act, but do not create"
+   },
+   "yes": {
+    "h": "Only God gives being",
+    "d": "to each thing, immediately, by creation"
+   }
+  },
+  {
+   "at": "8.8",
+   "type": "big",
+   "kicker": "Nor does theurgy convince",
+   "h": "Not a technique for moving the gods",
+   "small": "but the free acknowledgment of a personal God; reason keeps its role"
+  },
+  {
+   "at": "9.1",
+   "type": "mega",
+   "word": "529",
+   "h2": "Justinian forbids pagans to teach",
+   "small": "the school of Athens ceases to function · the details are debated"
+  },
+  {
+   "at": "9.2",
+   "type": "chips",
+   "kicker": "Neoplatonism did not die",
+   "items": [
+    "Augustine",
+    "Pseudo-Dionysius",
+    "the Islamic world",
+    "the Latin West"
+   ],
+   "small": "the <i>Book of Causes</i>, drawn from Proclus"
+  },
+  {
+   "at": "9.3",
+   "type": "duo",
+   "a": "agustin",
+   "b": "maimonides",
+   "small": "fourth semester: the Church Fathers and early Scholasticism",
+   "big": "best of luck on the exam!"
+  }
+ ]
+}

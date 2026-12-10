@@ -1,0 +1,868 @@
+{
+  "bg": [
+    {
+      "at": "1.1",
+      "img": "e-7.jpg",
+      "move": "in"
+    },
+    {
+      "at": "1.5",
+      "img": "e-22.jpg",
+      "move": "l"
+    },
+    {
+      "at": "2.1",
+      "img": "esc-platon.jpg",
+      "move": "r"
+    },
+    {
+      "at": "2.9",
+      "img": "esc-ockham.jpg",
+      "move": "l"
+    },
+    {
+      "at": "3.4",
+      "img": "e-18.jpg",
+      "move": "up"
+    },
+    {
+      "at": "4.1",
+      "img": "e-29.jpg",
+      "move": "in"
+    },
+    {
+      "at": "4.4",
+      "img": "academia/s8-07.jpg",
+      "move": "r"
+    },
+    {
+      "at": "5.1",
+      "img": "esc-wittgenstein.jpg",
+      "move": "l"
+    },
+    {
+      "at": "6.1",
+      "img": "e-28.jpg",
+      "move": "up"
+    },
+    {
+      "at": "6.7",
+      "img": "esc-aristoteles.jpg",
+      "move": "l"
+    },
+    {
+      "at": "7.1",
+      "img": "e-35.jpg",
+      "move": "out"
+    },
+    {
+      "at": "7.8",
+      "img": "e-1.jpg",
+      "move": "r"
+    },
+    {
+      "at": "8.7",
+      "img": "e-31.jpg",
+      "move": "l"
+    },
+    {
+      "at": "8.8",
+      "img": "esc-mill.jpg",
+      "move": "in"
+    },
+    {
+      "at": "9.2",
+      "img": "esc-kant.jpg",
+      "move": "l"
+    },
+    {
+      "at": "9.4",
+      "img": "e-34.jpg",
+      "move": "zoom"
+    },
+    {
+      "at": "10.1",
+      "img": "e-37.jpg",
+      "move": "out"
+    },
+    {
+      "at": "11.1",
+      "img": "e-39.jpg",
+      "move": "in"
+    },
+    {
+      "at": "11.8",
+      "img": "e-29.jpg",
+      "move": "up"
+    },
+    {
+      "at": "12.4",
+      "img": "e-25.jpg",
+      "move": "l"
+    },
+    {
+      "at": "12.6",
+      "img": "academia/sem-8.jpg",
+      "move": "up"
+    },
+    {
+      "at": "13.5",
+      "img": "esc-socrates.jpg",
+      "move": "r"
+    },
+    {
+      "at": "13.8",
+      "img": "esc-aristoteles.jpg",
+      "move": "in"
+    },
+    {
+      "at": "14.1",
+      "img": "esc-tomas.jpg",
+      "move": "l"
+    },
+    {
+      "at": "15.2",
+      "img": "e-3.jpg",
+      "move": "in"
+    },
+    {
+      "at": "15.11",
+      "img": "esc-aristoteles.jpg",
+      "move": "out"
+    }
+  ],
+  "beats": [
+    {
+      "at": "1.1",
+      "type": "compare",
+      "a": {
+        "h": "Viena",
+        "small": "quiso enterrar la metafísica"
+      },
+      "b": {
+        "h": "Sus herederos",
+        "small": "la desentierran"
+      },
+      "arrow": "casi sin quererlo"
+    },
+    {
+      "at": "1.3",
+      "type": "timeline",
+      "kicker": "Willard Van Orman Quine",
+      "points": [
+        {
+          "y": "1908",
+          "t": "Akron, Ohio"
+        },
+        {
+          "y": "Harvard",
+          "t": "con Whitehead"
+        },
+        {
+          "y": "1932",
+          "t": "viaje a Europa"
+        },
+        {
+          "y": "2000",
+          "t": "muere"
+        }
+      ]
+    },
+    {
+      "at": "1.5",
+      "type": "chain",
+      "nodes": [
+        {
+          "h": "Viena",
+          "small": "reuniones del Círculo"
+        },
+        {
+          "h": "Praga",
+          "small": "Carnap le lee, hoja por hoja, <i>La sintaxis lógica del lenguaje</i>"
+        }
+      ],
+      "small": "su maestro: amigos toda la vida, y toda la vida en desacuerdo"
+    },
+    {
+      "at": "1.8",
+      "type": "pills",
+      "kicker": "Medio siglo en Harvard",
+      "h2": "Su programa: una ontología de <em>paisaje desértico</em>",
+      "pills": [
+        "frases cortas",
+        "juegos de palabras",
+        "ejemplos inesperados"
+      ]
+    },
+    {
+      "at": "2.1",
+      "type": "big",
+      "kicker": "<i>Sobre lo que hay</i> · 1948",
+      "h": "«Pegaso no existe»:<br>¿de qué hablo?",
+      "small": "un viejo enigma: «la barba de Platón»"
+    },
+    {
+      "at": "2.4",
+      "type": "sage",
+      "id": "platon",
+      "h2": "Ya tropezó con ello en el <i>Sofista</i>",
+      "tag": "decir lo que no es parece imposible: decirlo ya es tratarlo como algo"
+    },
+    {
+      "at": "2.5",
+      "type": "words",
+      "kicker": "McX y Wyman inventan entidades",
+      "big": "Pegaso sería…",
+      "items": [
+        "una idea en la mente",
+        "un posible no actualizado"
+      ]
+    },
+    {
+      "at": "2.7",
+      "type": "chain",
+      "kicker": "Quine responde con Russell",
+      "nodes": [
+        {
+          "h": "nombre"
+        },
+        {
+          "h": "descripción"
+        },
+        {
+          "h": "cuantificadores"
+        }
+      ],
+      "arrows": [
+        "se reescribe",
+        "se analiza"
+      ],
+      "small": "no hay nada que sea alado, caballo y nacido de Medusa"
+    },
+    {
+      "at": "2.9",
+      "type": "sage",
+      "id": "ockham",
+      "h2": "Su navaja afeita la barba de Platón",
+      "tag": "no hace falta un Pegaso fantasmal"
+    },
+    {
+      "at": "3.1",
+      "type": "vs",
+      "soft": true,
+      "kicker": "El criterio del compromiso ontológico",
+      "no": {
+        "h": "Qué hay",
+        "d": "para eso, Quine remite a la ciencia"
+      },
+      "yes": {
+        "h": "Qué dice una teoría que hay",
+        "d": "lo que deben recorrer sus variables para ser verdadera"
+      }
+    },
+    {
+      "at": "3.4",
+      "type": "compare",
+      "sym": true,
+      "kicker": "<i>Dos dogmas del empirismo</i> · 1951",
+      "a": {
+        "h": "Analíticas",
+        "small": "verdaderas por el significado"
+      },
+      "b": {
+        "h": "Sintéticas",
+        "small": "verdaderas por los hechos"
+      },
+      "small": "todas las definiciones de analiticidad son circulares"
+    },
+    {
+      "at": "3.5",
+      "type": "vs",
+      "kicker": "Contra el reduccionismo",
+      "no": {
+        "h": "Uno por uno",
+        "d": "los enunciados ante la experiencia"
+      },
+      "yes": {
+        "h": "Como un cuerpo",
+        "d": "una red: cualquier parte puede revisarse, incluso la lógica"
+      }
+    },
+    {
+      "at": "3.7",
+      "type": "chain",
+      "nodes": [
+        {
+          "h": "holismo"
+        },
+        {
+          "h": "naturalismo"
+        },
+        {
+          "h": "filosofía",
+          "small": "continuación de la ciencia"
+        }
+      ],
+      "small": "la metafísica regresa, como el rincón más abstracto de la física"
+    },
+    {
+      "at": "4.1",
+      "type": "vs",
+      "soft": true,
+      "kicker": "Quine desconfiaba de la necesidad",
+      "no": {
+        "h": "De las cosas",
+        "d": "sin sentido"
+      },
+      "yes": {
+        "h": "De los enunciados",
+        "d": "solo ahí cabe hablar de «necesariamente verdadero»"
+      }
+    },
+    {
+      "at": "4.3",
+      "type": "term",
+      "kicker": "1946 Barcan Marcus · 1953 Quine, con desdén",
+      "term": "«Esencialismo aristotélico»",
+      "def": "una cosa tiene unas propiedades necesariamente y otras de modo contingente, sea cual sea la manera de nombrarla"
+    },
+    {
+      "at": "4.4",
+      "type": "compare",
+      "sym": true,
+      "kicker": "<i>Palabra y objeto</i> · 1960 · un ejemplo burlón",
+      "a": {
+        "h": "Matemáticos",
+        "small": "necesariamente racionales, no necesariamente bípedos"
+      },
+      "b": {
+        "h": "Ciclistas",
+        "small": "necesariamente bípedos, no necesariamente racionales"
+      }
+    },
+    {
+      "at": "4.6",
+      "type": "big",
+      "kicker": "Kripke le dará la vuelta",
+      "h": "¿Y un ciclista<br>que es matemático?",
+      "small": "para Quine, la necesidad depende de cómo describimos al individuo"
+    },
+    {
+      "at": "5.1",
+      "type": "big",
+      "kicker": "Oxford · lenguaje ordinario: Austin, Ryle",
+      "h": "Strawson,<br><i>Sobre el referir</i> (1950)",
+      "small": "nacido en Londres en 1919: una crítica a la teoría de las descripciones de Russell"
+    },
+    {
+      "at": "5.3",
+      "type": "compare",
+      "sym": true,
+      "kicker": "«El rey de Francia es sabio»",
+      "a": {
+        "h": "Luis XIV",
+        "small": "un uso verdadero"
+      },
+      "b": {
+        "h": "Luis XV",
+        "small": "un uso falso"
+      },
+      "small": "distinguir la oración del uso que hacemos de ella"
+    },
+    {
+      "at": "5.5",
+      "type": "vs",
+      "kicker": "Hoy, ni verdadera ni falsa: falla un presupuesto",
+      "no": {
+        "h": "Afirma",
+        "d": "que el objeto existe"
+      },
+      "yes": {
+        "h": "Presupone",
+        "d": "la pregunta por su verdad no se plantea"
+      }
+    },
+    {
+      "at": "5.7",
+      "type": "sage",
+      "id": "russell",
+      "h2": "Respondió con irritación: Strawson confundía lógica y uso cotidiano",
+      "tag": "el debate sobre los presupuestos sigue vivo en la lingüística"
+    },
+    {
+      "at": "6.1",
+      "type": "big",
+      "kicker": "Nueve años después · <i>Individuos</i>",
+      "h": "¿Qué debemos poder<br>identificar y reidentificar?",
+      "small": "la estructura de nuestro pensamiento sobre el mundo"
+    },
+    {
+      "at": "6.3",
+      "type": "chain",
+      "kicker": "Los particulares básicos",
+      "nodes": [
+        {
+          "h": "cuerpos materiales",
+          "small": "un único sistema espacio temporal"
+        },
+        {
+          "h": "sucesos, estados mentales, sonidos",
+          "small": "dependen de ellos"
+        }
+      ],
+      "arrows": [
+        "permiten identificar"
+      ]
+    },
+    {
+      "at": "6.5",
+      "type": "pills",
+      "kicker": "Persona: un concepto primitivo",
+      "strike": [
+        "un alma pegada a un cuerpo"
+      ],
+      "h2": "un ente al que se atribuyen predicados…",
+      "pills": [
+        "corporales: pesar setenta kilos",
+        "mentales: recordar, sufrir"
+      ]
+    },
+    {
+      "at": "6.7",
+      "type": "sage",
+      "id": "aristoteles",
+      "h2": "<i>Categorías</i>: la sustancia primera, «este hombre», «este caballo»",
+      "tag": "Strawson llamaba descriptiva a su metafísica"
+    },
+    {
+      "at": "7.1",
+      "type": "timeline",
+      "kicker": "Saul Kripke · hijo de un rabino",
+      "points": [
+        {
+          "y": "1940",
+          "t": "Omaha"
+        },
+        {
+          "y": "18 años",
+          "t": "lógica modal"
+        },
+        {
+          "y": "1970",
+          "t": "Princeton"
+        },
+        {
+          "y": "2022",
+          "t": "muere"
+        }
+      ],
+      "small": "un prodigio: la semántica de mundos posibles lleva su nombre"
+    },
+    {
+      "at": "7.4",
+      "type": "chain",
+      "kicker": "<i>El nombrar y la necesidad</i>",
+      "nodes": [
+        {
+          "h": "enero de 1970",
+          "small": "tres conferencias sin texto"
+        },
+        {
+          "h": "1972",
+          "small": "grabadas y publicadas"
+        },
+        {
+          "h": "1980",
+          "small": "el libro"
+        }
+      ],
+      "small": "pocas conferencias orales han cambiado tanto una disciplina"
+    },
+    {
+      "at": "7.8",
+      "type": "thesis",
+      "left": "nombre propio",
+      "op": "=",
+      "right": "descripción",
+      "small": "«Aristóteles»: «el discípulo de Platón y maestro de Alejandro»",
+      "tag": "la teoría descriptiva, que Kripke atribuye a Frege y Russell"
+    },
+    {
+      "at": "8.1",
+      "type": "compare",
+      "sym": true,
+      "kicker": "El argumento modal",
+      "a": {
+        "h": "No enseñar a Alejandro",
+        "small": "pudo ocurrir"
+      },
+      "b": {
+        "h": "No ser Aristóteles",
+        "small": "imposible"
+      },
+      "small": "«Aristóteles» no significa «el maestro de Alejandro»"
+    },
+    {
+      "at": "8.3",
+      "type": "list",
+      "kicker": "Otros dos argumentos",
+      "items": [
+        "epistémico: «Aristóteles enseñó a Alejandro» no es a priori",
+        "semántico: se usa bien un nombre sin descripción",
+        "«un físico» basta para referirse a Feynman"
+      ]
+    },
+    {
+      "at": "8.7",
+      "type": "chain",
+      "kicker": "Una imagen, no una teoría completa",
+      "nodes": [
+        {
+          "h": "bautismo inicial",
+          "small": "señalando o describiendo"
+        },
+        {
+          "h": "cadena causal",
+          "small": "de hablante en hablante"
+        }
+      ]
+    },
+    {
+      "at": "8.8",
+      "type": "sage",
+      "id": "mill",
+      "h2": "Los nombres propios denotan sin connotar",
+      "tag": "de ahí el designador rígido: el mismo individuo en todo mundo posible en que existe"
+    },
+    {
+      "at": "9.2",
+      "type": "list",
+      "kicker": "Kant las fundió; Kripke las separa",
+      "items": [
+        "necesario / contingente · metafísico",
+        "a priori / a posteriori · epistemológico",
+        "analítico / sintético · semántico"
+      ]
+    },
+    {
+      "at": "9.4",
+      "type": "thesis",
+      "left": "Héspero",
+      "op": "=",
+      "right": "Fósforo",
+      "small": "identidad necesaria, aunque se descubrió mirando el cielo",
+      "tag": "necesaria a posteriori"
+    },
+    {
+      "at": "9.6",
+      "type": "words",
+      "kicker": "También las clases naturales",
+      "items": [
+        "agua · H₂O",
+        "oro · número atómico 79"
+      ],
+      "small": "designadores rígidos de sustancias que la química descubre"
+    },
+    {
+      "at": "9.7",
+      "type": "big",
+      "kicker": "Al revés: contingente a priori",
+      "h": "La barra de París<br>mide un metro",
+      "small": "se sabe a priori, aunque podría haber medido otra cosa"
+    },
+    {
+      "at": "9.8",
+      "type": "sage",
+      "id": "descartes",
+      "h2": "Un argumento de sabor cartesiano",
+      "tag": "Kripke, contra la identidad entre mente y cerebro"
+    },
+    {
+      "at": "10.1",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Esencialismo de origen",
+      "a": {
+        "h": "Esta mesa",
+        "small": "hecha de cierto trozo de madera"
+      },
+      "b": {
+        "h": "Una mesa de hielo",
+        "small": "idéntica, pero no sería esta"
+      }
+    },
+    {
+      "at": "10.3",
+      "type": "vs",
+      "kicker": "Isabel II no podría haber nacido de otros padres",
+      "no": {
+        "h": "La descripción",
+        "d": "el ciclista matemático de Quine"
+      },
+      "yes": {
+        "h": "El individuo",
+        "d": "designado rígidamente: de él depende la necesidad"
+      }
+    },
+    {
+      "at": "10.5",
+      "type": "big",
+      "kicker": "La identidad a través de los mundos",
+      "h": "No buscamos a Nixon<br>con un telescopio",
+      "small": "hablamos de Nixon y estipulamos: Nixon perdiendo las elecciones"
+    },
+    {
+      "at": "10.8",
+      "type": "vs",
+      "kicker": "El individuo viene dado desde el principio",
+      "no": {
+        "h": "Lugares",
+        "d": "otros mundos que observar"
+      },
+      "yes": {
+        "h": "Estados posibles de este mundo",
+        "d": "modos de pensar cómo podrían haber sido las cosas"
+      }
+    },
+    {
+      "at": "11.1",
+      "type": "timeline",
+      "kicker": "David Lewis: el camino opuesto",
+      "points": [
+        {
+          "y": "1941",
+          "t": "Oberlin, Ohio"
+        },
+        {
+          "y": "Harvard",
+          "t": "alumno de Quine"
+        },
+        {
+          "y": "Princeton",
+          "t": "profesor"
+        },
+        {
+          "y": "2001",
+          "t": "muere"
+        }
+      ],
+      "small": "convenciones, causalidad, contrafácticos, mente, probabilidad"
+    },
+    {
+      "at": "11.4",
+      "type": "thesis",
+      "left": "mundos posibles",
+      "op": "=",
+      "right": "tan concretos como el nuestro",
+      "small": "aislados espacial y causalmente de él",
+      "tag": "<i>Sobre la pluralidad de los mundos</i> · 1986"
+    },
+    {
+      "at": "11.5",
+      "type": "big",
+      "kicker": "«Actual» funciona como «aquí»",
+      "h": "Cada mundo es actual<br>para sus habitantes",
+      "small": "¿por qué creer algo tan extraño? Por su utilidad teórica"
+    },
+    {
+      "at": "11.8",
+      "type": "list",
+      "kicker": "Un paraíso para filósofos",
+      "h2": "Como los conjuntos en matemática, los mundos permiten analizar…",
+      "items": [
+        "la necesidad",
+        "los contrafácticos",
+        "las propiedades",
+        "el contenido de los pensamientos"
+      ]
+    },
+    {
+      "at": "12.1",
+      "type": "compare",
+      "kicker": "Ningún individuo está en dos mundos",
+      "a": {
+        "h": "Humphrey",
+        "small": "pierde en 1968"
+      },
+      "b": {
+        "h": "Su contrapartida",
+        "small": "muy semejante a él, gana"
+      },
+      "arrow": "en otro mundo",
+      "small": "Kripke, con humor: a Humphrey no le importaría en absoluto"
+    },
+    {
+      "at": "12.4",
+      "type": "list",
+      "kicker": "Más objeciones",
+      "items": [
+        "la «mirada incrédula»",
+        "¿cómo conocer mundos sin contacto causal?",
+        "toda atrocidad posible ocurriría realmente"
+      ]
+    },
+    {
+      "at": "12.6",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Versiones moderadas",
+      "a": {
+        "h": "Plantinga",
+        "small": "1974: estados de cosas abstractos y máximos"
+      },
+      "b": {
+        "h": "Armstrong",
+        "small": "recombinaciones de los elementos reales"
+      },
+      "small": "casi nadie siguió a Lewis; casi todos discutieron con él"
+    },
+    {
+      "at": "13.1",
+      "type": "chips",
+      "kicker": "La metafísica analítica vuelve a",
+      "items": [
+        "universales",
+        "causalidad",
+        "identidad personal",
+        "tiempo",
+        "propiedades"
+      ],
+      "small": "una recepción enorme en las últimas décadas del siglo"
+    },
+    {
+      "at": "13.4",
+      "type": "big",
+      "kicker": "Kit Fine · <i>Esencia y modalidad</i> · 1994",
+      "h": "La esencia no se reduce<br>a la necesidad"
+    },
+    {
+      "at": "13.5",
+      "type": "sage",
+      "id": "socrates",
+      "h2": "Pertenece necesariamente al conjunto cuyo único miembro es él…",
+      "tag": "…pero eso no es parte de lo que Sócrates es"
+    },
+    {
+      "at": "13.7",
+      "type": "thesis",
+      "left": "esencia",
+      "op": "=",
+      "right": "definición real",
+      "small": "mucho más cercana a Aristóteles"
+    },
+    {
+      "at": "13.8",
+      "type": "chips",
+      "kicker": "La corriente neoaristotélica",
+      "items": [
+        "Jonathan Lowe",
+        "David Oderberg",
+        "potencias causales",
+        "formas sustanciales",
+        "hilemorfismo"
+      ],
+      "hl": [
+        2,
+        3,
+        4
+      ],
+      "small": "con instrumentos analíticos"
+    },
+    {
+      "at": "14.1",
+      "type": "sage",
+      "id": "tomas",
+      "h2": "La valoración: hay mucho que celebrar",
+      "tag": "Quine devolvió su dignidad a «¿qué hay?», la pregunta de Aristóteles por el ente"
+    },
+    {
+      "at": "14.5",
+      "type": "quote",
+      "src": "Aristóteles · <i>Categorías</i>",
+      "text": "Si no existieran las sustancias primeras, sería imposible que existiera cualquier otra cosa.",
+      "tag": "Strawson recuperó la primacía de la sustancia individual"
+    },
+    {
+      "at": "14.6",
+      "type": "checks",
+      "h2": "Kripke mostró que…",
+      "items": [
+        "la ciencia descubre naturalezas reales",
+        "las clases naturales no son convenciones",
+        "los nombres se enganchan a las cosas mismas"
+      ]
+    },
+    {
+      "at": "14.7",
+      "type": "chain",
+      "kicker": "Lo habría aprobado Tomás",
+      "nodes": [
+        {
+          "h": "palabras"
+        },
+        {
+          "h": "conceptos"
+        },
+        {
+          "h": "cosas"
+        }
+      ],
+      "arrows": [
+        "significan mediante",
+        "son de las"
+      ]
+    },
+    {
+      "at": "14.8",
+      "type": "term",
+      "kicker": "<i>El ente y la esencia</i>",
+      "term": "Materia signada",
+      "def": "determinada por la cantidad, es lo que individúa: la esencia de lo compuesto incluye la materia"
+    },
+    {
+      "at": "15.2",
+      "type": "quote",
+      "src": "Tomás · <i>Comentario a la Metafísica</i> XII, lección 1",
+      "text": "Ente se dice como lo que tiene ser.",
+      "tag": "ens dicitur quasi esse habens · el ser es acto, no lugar en una variable"
+    },
+    {
+      "at": "15.4",
+      "type": "vs",
+      "kicker": "Dios conoce los posibles: «ciencia de simple inteligencia»",
+      "no": {
+        "h": "Lewis",
+        "d": "mundos concretos sin causa y sin unidad"
+      },
+      "yes": {
+        "h": "Tomás",
+        "d": "posible: el predicado no repugna al sujeto"
+      }
+    },
+    {
+      "at": "15.10",
+      "type": "steps",
+      "src": "¿Dónde están los posibles?",
+      "items": [
+        "no en otros universos",
+        "en las potencias de las criaturas",
+        "en la inteligencia y el poder de Dios"
+      ]
+    },
+    {
+      "at": "15.11",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Kripke se queda en la necesidad",
+      "a": {
+        "h": "Necesidad",
+        "small": "qué es inseparable de la cosa"
+      },
+      "b": {
+        "h": "Forma sustancial",
+        "small": "qué la hace ser lo que es"
+      }
+    }
+  ],
+  "fin": "Ahora, a leer a Quine, Kripke y Lewis, y los textos antiguos con los que dialogan."
+}

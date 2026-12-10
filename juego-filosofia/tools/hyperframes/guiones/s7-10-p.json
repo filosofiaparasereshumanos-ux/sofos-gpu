@@ -1,0 +1,804 @@
+{
+  "bg": [
+    {
+      "at": "1.1",
+      "img": "esc-hegel.jpg",
+      "move": "in"
+    },
+    {
+      "at": "1.4",
+      "img": "e-6.jpg",
+      "move": "l"
+    },
+    {
+      "at": "2.1",
+      "img": "academia/s7-10.jpg",
+      "move": "up"
+    },
+    {
+      "at": "2.5",
+      "img": "e-28.jpg",
+      "move": "in"
+    },
+    {
+      "at": "3.1",
+      "img": "esc-spinoza.jpg",
+      "move": "out"
+    },
+    {
+      "at": "3.4",
+      "img": "e-34.jpg",
+      "move": "zoom"
+    },
+    {
+      "at": "4.1",
+      "img": "obras/noche-estrellada.jpg",
+      "move": "l"
+    },
+    {
+      "at": "5.1",
+      "img": "e-27.jpg",
+      "move": "r"
+    },
+    {
+      "at": "5.7",
+      "img": "e-25.jpg",
+      "move": "in"
+    },
+    {
+      "at": "6.10",
+      "img": "esc-marx.jpg",
+      "move": "l"
+    },
+    {
+      "at": "7.1",
+      "img": "e-2.jpg",
+      "move": "r"
+    },
+    {
+      "at": "7.5",
+      "img": "obras/libertad.jpg",
+      "move": "out"
+    },
+    {
+      "at": "8.1",
+      "img": "e-37.jpg",
+      "move": "in"
+    },
+    {
+      "at": "9.1",
+      "img": "e-29.jpg",
+      "move": "zoom"
+    },
+    {
+      "at": "10.1",
+      "img": "e-39.jpg",
+      "move": "up"
+    },
+    {
+      "at": "10.6",
+      "img": "esc-kant.jpg",
+      "move": "l"
+    },
+    {
+      "at": "11.1",
+      "img": "e-6.jpg",
+      "move": "r"
+    },
+    {
+      "at": "12.1",
+      "img": "obras/venus-milo.jpg",
+      "move": "in"
+    },
+    {
+      "at": "12.3",
+      "img": "e-23.jpg",
+      "move": "up"
+    },
+    {
+      "at": "13.1",
+      "img": "esc-feuerbach.jpg",
+      "move": "l"
+    },
+    {
+      "at": "13.4",
+      "img": "esc-marx.jpg",
+      "move": "r"
+    },
+    {
+      "at": "14.1",
+      "img": "esc-aristoteles.jpg",
+      "move": "out"
+    },
+    {
+      "at": "14.9",
+      "img": "esc-tomas.jpg",
+      "move": "in"
+    },
+    {
+      "at": "15.6",
+      "img": "esc-parmenides.jpg",
+      "move": "l"
+    },
+    {
+      "at": "16.1",
+      "img": "esc-b-suma.jpg",
+      "move": "zoom"
+    },
+    {
+      "at": "16.8",
+      "img": "academia/sem-7.jpg",
+      "move": "out"
+    }
+  ],
+  "beats": [
+    {
+      "at": "1.1",
+      "type": "sage",
+      "id": "hegel",
+      "h2": "Un filósofo tardío: Stuttgart, 1770",
+      "tag": "en Tubinga, con Schelling y Hölderlin, lo llamaban «el viejo»"
+    },
+    {
+      "at": "1.4",
+      "type": "compare",
+      "kicker": "Una carrera lenta",
+      "a": {
+        "h": "Schelling",
+        "small": "célebre a los veintitrés"
+      },
+      "b": {
+        "h": "Hegel",
+        "small": "a los treinta, sin obra"
+      },
+      "sym": true,
+      "small": "preceptor en Berna y en Fráncfort"
+    },
+    {
+      "at": "1.6",
+      "type": "timeline",
+      "kicker": "Jena",
+      "points": [
+        {
+          "y": "1801",
+          "t": "Fichte y Schelling"
+        },
+        {
+          "y": "1806",
+          "t": "Napoleón"
+        },
+        {
+          "y": "1807",
+          "t": "Fenomenología"
+        }
+      ],
+      "small": "en su primer escrito todavía tomaba partido por Schelling"
+    },
+    {
+      "at": "1.8",
+      "type": "big",
+      "kicker": "Carta a Niethammer",
+      "h": "El emperador,<br>esa alma del mundo",
+      "small": "salía a caballo a reconocer el terreno"
+    },
+    {
+      "at": "2.1",
+      "type": "chain",
+      "kicker": "La <i>Fenomenología del espíritu</i>",
+      "nodes": [
+        {
+          "h": "conciencia natural"
+        },
+        {
+          "h": "figuras sucesivas"
+        },
+        {
+          "h": "saber absoluto"
+        }
+      ],
+      "arrows": [
+        "una escalera",
+        "→"
+      ],
+      "small": "una novela de formación: aprende, a su costa, que su verdad no lo era"
+    },
+    {
+      "at": "2.4",
+      "type": "words",
+      "kicker": "El recorrido",
+      "items": [
+        "el camino de la duda",
+        "o mejor, de la desesperación"
+      ]
+    },
+    {
+      "at": "2.5",
+      "type": "steps",
+      "src": "Una imagen vegetal",
+      "items": [
+        "el capullo",
+        "la flor lo «refuta»",
+        "el fruto"
+      ],
+      "small": "todos, momentos necesarios de una unidad orgánica"
+    },
+    {
+      "at": "2.8",
+      "type": "big",
+      "h": "La vida del todo"
+    },
+    {
+      "at": "3.1",
+      "type": "thesis",
+      "left": "lo verdadero",
+      "op": "=",
+      "right": "sustancia y sujeto",
+      "small": "no solo sustancia, sino también sujeto",
+      "tag": "la tesis central del prefacio"
+    },
+    {
+      "at": "3.2",
+      "type": "list",
+      "kicker": "Tres absolutos",
+      "items": [
+        "<b>Spinoza</b>: sustancia infinita e inmóvil",
+        "<b>Schelling</b>: identidad indiferente",
+        "<b>Hegel</b>: se pone, se hace otro, vuelve a sí"
+      ]
+    },
+    {
+      "at": "3.5",
+      "type": "quote",
+      "src": "Hegel · <i>Fenomenología</i>, prefacio",
+      "text": "Lo verdadero es el todo.",
+      "tag": "lo absoluto es esencialmente resultado: solo al final es lo que es"
+    },
+    {
+      "at": "3.7",
+      "type": "pills",
+      "kicker": "Contra una idea dulzona de Dios",
+      "strike": [
+        "juego del amor consigo mismo"
+      ],
+      "pills": [
+        "la seriedad",
+        "el dolor",
+        "la paciencia",
+        "el trabajo de lo negativo"
+      ]
+    },
+    {
+      "at": "3.8",
+      "type": "big",
+      "kicker": "La vida del espíritu",
+      "h": "No se asusta ante la muerte:<br>la soporta",
+      "small": "y se mantiene en ella"
+    },
+    {
+      "at": "4.1",
+      "type": "words",
+      "kicker": "La certeza sensible",
+      "big": "cree ser lo más rico",
+      "items": [
+        "esto",
+        "aquí",
+        "ahora"
+      ]
+    },
+    {
+      "at": "4.3",
+      "type": "chain",
+      "kicker": "Un experimento sencillo",
+      "nodes": [
+        {
+          "h": "«el ahora es la noche»"
+        },
+        {
+          "h": "lo escribimos"
+        },
+        {
+          "h": "al mediodía",
+          "small": "se ha quedado rancia"
+        }
+      ],
+      "arrows": [
+        "→",
+        "→"
+      ]
+    },
+    {
+      "at": "4.7",
+      "type": "term",
+      "kicker": "El ahora se conserva",
+      "term": "Universal",
+      "def": "ni noche ni día, sino indiferente a ambos; lo mismo el aquí y el esto"
+    },
+    {
+      "at": "4.9",
+      "type": "vs",
+      "kicker": "El lenguaje, más verdadero que la opinión",
+      "no": {
+        "h": "Lo singular",
+        "d": "lo que queremos decir"
+      },
+      "yes": {
+        "h": "Lo universal",
+        "d": "lo que decimos"
+      }
+    },
+    {
+      "at": "4.10",
+      "type": "big",
+      "h": "Lo inefable no es lo más profundo,<br>sino lo más pobre",
+      "small": "todo saber está ya mediado por conceptos"
+    },
+    {
+      "at": "5.1",
+      "type": "chain",
+      "kicker": "Autoconciencia",
+      "nodes": [
+        {
+          "h": "deseo",
+          "small": "consume el objeto"
+        },
+        {
+          "h": "el objeto renace"
+        },
+        {
+          "h": "otra autoconciencia"
+        }
+      ],
+      "arrows": [
+        "→",
+        "satisfacción en"
+      ],
+      "small": "necesita ser reconocida"
+    },
+    {
+      "at": "5.6",
+      "type": "quote",
+      "src": "Hegel · <i>Fenomenología</i>",
+      "text": "Un yo que es un nosotros, y un nosotros que es un yo."
+    },
+    {
+      "at": "5.7",
+      "type": "big",
+      "kicker": "El reconocimiento empieza con violencia",
+      "h": "Una lucha<br>a vida o muerte",
+      "small": "probar que no se está atado a la vida natural"
+    },
+    {
+      "at": "5.9",
+      "type": "compare",
+      "a": {
+        "h": "Arriesga la vida",
+        "small": "señor"
+      },
+      "b": {
+        "h": "Teme a la muerte",
+        "small": "cede: siervo"
+      },
+      "sym": true,
+      "small": "quien no arriesga la vida no alcanza la verdad del reconocimiento"
+    },
+    {
+      "at": "6.1",
+      "type": "vs",
+      "soft": true,
+      "kicker": "La relación se invierte",
+      "no": {
+        "h": "El señor",
+        "d": "solo goza; depende del trabajo ajeno"
+      },
+      "yes": {
+        "h": "El siervo",
+        "d": "la angustia ante la muerte lo sacudió entero"
+      }
+    },
+    {
+      "at": "6.5",
+      "type": "quote",
+      "src": "Hegel cita la Escritura",
+      "text": "El temor del señor es el principio de la sabiduría."
+    },
+    {
+      "at": "6.6",
+      "type": "term",
+      "kicker": "Y además trabaja",
+      "term": "Trabajo",
+      "def": "deseo refrenado, desaparición contenida: el trabajo forma"
+    },
+    {
+      "at": "6.8",
+      "type": "thesis",
+      "left": "verdad del señor",
+      "op": "=",
+      "right": "el siervo",
+      "small": "al dar forma a las cosas, se ve en algo permanente y descubre su independencia"
+    },
+    {
+      "at": "6.10",
+      "type": "chips",
+      "kicker": "Sus lectores",
+      "items": [
+        "Marx: el trabajo en la historia",
+        "Kojève: la filosofía francesa"
+      ]
+    },
+    {
+      "at": "7.1",
+      "type": "list",
+      "kicker": "Figuras tomadas de la historia",
+      "items": [
+        "<b>estoicismo</b>: libre en el pensamiento",
+        "<b>conciencia desgraciada</b>: la piedad medieval",
+        "<b>razón</b>, y <b>espíritu</b>: la vida de un pueblo"
+      ]
+    },
+    {
+      "at": "7.5",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Dos lecturas",
+      "a": {
+        "h": "<i>Antígona</i>",
+        "small": "ley de la familia contra ley de la ciudad"
+      },
+      "b": {
+        "h": "Revolución",
+        "small": "libertad absoluta sin mediación → el terror"
+      },
+      "small": "una muerte que no significa más que cortar una cabeza de col"
+    },
+    {
+      "at": "7.6",
+      "type": "steps",
+      "src": "El final del recorrido",
+      "items": [
+        "moralidad kantiana",
+        "religión",
+        "saber absoluto"
+      ],
+      "small": "el espíritu se sabe a sí mismo como espíritu"
+    },
+    {
+      "at": "8.1",
+      "type": "vs",
+      "kicker": "Negación determinada",
+      "no": {
+        "h": "La nada vacía",
+        "d": "el escéptico: solo pérdida"
+      },
+      "yes": {
+        "h": "Nada de algo",
+        "d": "tiene contenido: un paso adelante"
+      }
+    },
+    {
+      "at": "8.5",
+      "type": "list",
+      "kicker": "<i>Enciclopedia</i> · tres lados de lo lógico",
+      "items": [
+        "<b>abstracto</b>: el entendimiento fija y separa",
+        "<b>dialéctico</b>: lo fijo pasa a su opuesto",
+        "<b>especulativo</b>: la unidad de los opuestos"
+      ]
+    },
+    {
+      "at": "8.9",
+      "type": "mega",
+      "kicker": "Superación",
+      "word": "aufheben",
+      "h2": "suprimir y conservar a la vez",
+      "small": "como si la lengua alemana fuera especulativa"
+    },
+    {
+      "at": "9.1",
+      "type": "quote",
+      "src": "Hegel · <i>Ciencia de la lógica</i>, introducción",
+      "text": "La exposición de Dios tal como es en su esencia eterna, antes de la creación de la naturaleza y de un espíritu finito.",
+      "tag": "el reino del pensamiento puro, la verdad sin velo"
+    },
+    {
+      "at": "9.3",
+      "type": "eq",
+      "kicker": "El comienzo",
+      "terms": [
+        {
+          "gr": "ser",
+          "me": "puro, sin determinación"
+        },
+        {
+          "gr": "nada",
+          "me": "lo mismo que el ser"
+        }
+      ],
+      "result": {
+        "gr": "devenir",
+        "me": "el desaparecer de cada uno en el otro"
+      }
+    },
+    {
+      "at": "9.4",
+      "type": "steps",
+      "src": "<i>Ciencia de la lógica</i>",
+      "items": [
+        "ser: Dasein, cualidad, cantidad, medida",
+        "esencia: esencia y apariencia",
+        "concepto: la idea absoluta"
+      ]
+    },
+    {
+      "at": "10.1",
+      "type": "list",
+      "kicker": "<i>Enciclopedia</i>, 1817",
+      "items": [
+        "<b>lógica</b>: la idea en y para sí",
+        "<b>naturaleza</b>: la idea en su ser otro",
+        "<b>espíritu</b>: la idea que vuelve a sí"
+      ]
+    },
+    {
+      "at": "10.2",
+      "type": "steps",
+      "src": "Espíritu objetivo",
+      "items": [
+        "derecho abstracto: persona, propiedad",
+        "<i>Moralität</i>: la conciencia, Kant",
+        "<i>Sittlichkeit</i>: familia, sociedad, Estado"
+      ]
+    },
+    {
+      "at": "10.6",
+      "type": "duo",
+      "a": "hegel",
+      "b": "kant",
+      "small": "el deber por el deber, una identidad vacía:",
+      "big": "el contenido, en las instituciones"
+    },
+    {
+      "at": "11.1",
+      "type": "quote",
+      "src": "Hegel · <i>Filosofía del derecho</i>, 1820",
+      "text": "Lo racional es real y lo real es racional.",
+      "tag": "comprender lo que es, porque lo que es, es la razón"
+    },
+    {
+      "at": "11.2",
+      "type": "big",
+      "h": "La filosofía es su tiempo<br>captado en pensamientos",
+      "small": "cada individuo es hijo de su tiempo"
+    },
+    {
+      "at": "11.3",
+      "type": "pills",
+      "kicker": "La filosofía llega siempre tarde",
+      "strike": [
+        "enseñar cómo debe ser el mundo"
+      ],
+      "pills": [
+        "cuando la realidad ya se formó",
+        "gris sobre gris: no rejuvenece, conoce"
+      ]
+    },
+    {
+      "at": "11.6",
+      "type": "big",
+      "kicker": "Una imagen célebre",
+      "h": "El búho de Minerva<br>vuela al caer el crepúsculo"
+    },
+    {
+      "at": "12.1",
+      "type": "steps",
+      "src": "El espíritu absoluto",
+      "items": [
+        "arte: intuición sensible",
+        "religión: representación",
+        "filosofía: concepto"
+      ],
+      "small": "la escultura griega · la encarnación y la Trinidad"
+    },
+    {
+      "at": "12.5",
+      "type": "compare",
+      "a": {
+        "h": "Religión",
+        "small": "el mismo contenido"
+      },
+      "b": {
+        "h": "Filosofía",
+        "small": "en su forma más alta"
+      },
+      "arrow": "<i>Vorstellung</i> → concepto",
+      "small": "el arte, en su destino supremo, es algo del pasado"
+    },
+    {
+      "at": "12.7",
+      "type": "vs",
+      "kicker": "La historia de la filosofía",
+      "no": {
+        "h": "Galería de opiniones",
+        "d": ""
+      },
+      "yes": {
+        "h": "Desarrollo necesario",
+        "d": "cada sistema conserva un momento de verdad"
+      }
+    },
+    {
+      "at": "13.1",
+      "type": "compare",
+      "sym": true,
+      "kicker": "1831: la escuela se divide",
+      "a": {
+        "h": "Derecha",
+        "small": "cristiana y conservadora"
+      },
+      "b": {
+        "h": "Izquierda",
+        "small": "Strauss, Feuerbach, Bauer"
+      }
+    },
+    {
+      "at": "13.3",
+      "type": "sage",
+      "id": "feuerbach",
+      "h2": "Dios, la esencia del hombre proyectada fuera de sí"
+    },
+    {
+      "at": "13.4",
+      "type": "sage",
+      "id": "marx",
+      "h2": "La dialéctica, cabeza abajo: ponerla sobre sus pies",
+      "tag": "epílogo de <i>El capital</i>, 1873"
+    },
+    {
+      "at": "13.5",
+      "type": "sage",
+      "id": "kierkegaard",
+      "h2": "Un sistema que lo explica todo, menos la existencia del que lo piensa"
+    },
+    {
+      "at": "13.6",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Siglo XX",
+      "a": {
+        "h": "Acusado",
+        "small": "de justificar el poder del Estado"
+      },
+      "b": {
+        "h": "Admirado",
+        "small": "filósofo de la historia y del reconocimiento"
+      },
+      "small": "pocas filosofías han provocado tanto amor y tanta hostilidad"
+    },
+    {
+      "at": "14.1",
+      "type": "checks",
+      "h2": "Hegel ve verdades profundas",
+      "items": [
+        "la verdad tiene forma de totalidad",
+        "la realidad es dinámica",
+        "nos hacemos en relación con otros",
+        "la vida ética, en comunidades concretas"
+      ]
+    },
+    {
+      "at": "14.7",
+      "type": "duo",
+      "a": "hegel",
+      "b": "aristoteles",
+      "small": "contra el saber inmediato, coinciden:",
+      "big": "lo que decimos es universal"
+    },
+    {
+      "at": "14.9",
+      "type": "big",
+      "kicker": "La primera página de la <i>Lógica</i>",
+      "h": "Para Hegel, el ser<br>es lo más vacío"
+    },
+    {
+      "at": "14.11",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Tomás distingue lo que Hegel confunde",
+      "a": {
+        "h": "Ser común",
+        "small": "lo más abstracto: no añade nada"
+      },
+      "b": {
+        "h": "Ser divino",
+        "small": "no admite añadido: es plenitud"
+      },
+      "small": "<i>Suma de teología</i> I, q. 3, a. 4, ad 1"
+    },
+    {
+      "at": "15.1",
+      "type": "thesis",
+      "id": "tomas",
+      "left": "esse",
+      "op": "=",
+      "right": "lo más perfecto",
+      "small": "se compara con todas las cosas como acto: la actualidad de toda forma",
+      "tag": "I, q. 4, a. 1, ad 3"
+    },
+    {
+      "at": "15.5",
+      "type": "big",
+      "h": "El devenir no exige<br>que ser y nada se identifiquen"
+    },
+    {
+      "at": "15.6",
+      "type": "compare",
+      "kicker": "Aristóteles ante Parménides · <i>Física</i> I, 8",
+      "a": {
+        "h": "Potencia",
+        "small": "lo que puede ser"
+      },
+      "b": {
+        "h": "Acto",
+        "small": "lo que llega a ser"
+      },
+      "arrow": "no desde la nada absoluta"
+    },
+    {
+      "at": "15.7",
+      "type": "quote",
+      "src": "Aristóteles · <i>Metafísica</i> IV, 3",
+      "text": "Es imposible que lo mismo se dé y no se dé a la vez en lo mismo y en el mismo sentido.",
+      "tag": "vale para el ser antes que para la lógica"
+    },
+    {
+      "at": "16.1",
+      "type": "vs",
+      "kicker": "I, q. 9, a. 1",
+      "no": {
+        "h": "Absoluto resultado",
+        "d": "pensar y ser identificados"
+      },
+      "yes": {
+        "h": "Acto puro",
+        "d": "inmutable; crea libremente"
+      }
+    },
+    {
+      "at": "16.5",
+      "type": "big",
+      "kicker": "Cornelio Fabro · <i>Introducción al ateísmo moderno</i>, 1964",
+      "h": "La culminación del principio<br>moderno de inmanencia"
+    },
+    {
+      "at": "16.6",
+      "type": "chain",
+      "kicker": "El realista acoge su sentido de la totalidad",
+      "nodes": [
+        {
+          "h": "el ser"
+        },
+        {
+          "h": "el pensamiento"
+        }
+      ],
+      "arrows": [
+        "fundamento de"
+      ],
+      "small": "no producto del pensamiento, sino su fundamento"
+    },
+    {
+      "at": "16.7",
+      "type": "big",
+      "kicker": "La historia importa, y mucho",
+      "h": "Pero no es el tribunal último",
+      "small": "por encima de ella, una verdad y un bien que la juzgan"
+    },
+    {
+      "at": "16.8",
+      "type": "term",
+      "kicker": "Cerramos el semestre",
+      "term": "El esfuerzo del concepto",
+      "def": "lo que piden los textos de Hegel: leerlos con paciencia"
+    }
+  ],
+  "fin": "Ahora lee a Hegel con paciencia: la Fenomenología, la Lógica y el prefacio de la Filosofía del derecho."
+}

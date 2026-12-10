@@ -1,0 +1,35 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "esc-zaratustra.jpg", "move": "in" },
+    { "at": "2.1", "img": "e-21.jpg", "move": "up" },
+    { "at": "3.1", "img": "academia/s1-06.jpg", "move": "l" },
+    { "at": "4.1", "img": "esc-zaratustra.jpg", "move": "out" },
+    { "at": "5.1", "img": "e-23.jpg", "move": "in" },
+    { "at": "5.2", "img": "esc-ciro.jpg", "move": "r" },
+    { "at": "6.1", "img": "e-21.jpg", "move": "out" },
+    { "at": "6.3", "img": "esc-mani.jpg", "move": "l" },
+    { "at": "6.4", "img": "esc-agustin.jpg", "move": "r" },
+    { "at": "7.1", "img": "academia/sem-1.jpg", "move": "in" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "sage", "id": "zaratustra", "dates": "fecha muy discutida", "h2": "a quien los griegos llamaron Zoroastro", "tag": "el altiplano iranio" },
+    { "at": "1.2", "type": "timeline", "kicker": "Una fecha muy discutida", "points": [ { "y": "1500–1000", "t": "a.C. · por la lengua arcaica de sus himnos" }, { "y": "siglo VI a.C.", "t": "según otros estudiosos" } ] },
+    { "at": "1.3", "type": "big", "kicker": "Lo que conservamos de su propia voz", "h": "Los Gathas", "small": "diecisiete himnos incluidos en el Avesta, libro sagrado del zoroastrismo" },
+    { "at": "2.1", "type": "term", "kicker": "Una intuición moral y cósmica a la vez", "term": "Ahura Mazda", "def": "el «Señor Sabio», el creador bueno" },
+    { "at": "2.3", "type": "vs", "kicker": "Un enfrentamiento atraviesa el mundo", "no": { "h": "Druj", "d": "la mentira, el engaño" }, "yes": { "h": "Asha", "d": "la verdad, el orden recto" } },
+    { "at": "2.4", "type": "compare", "a": { "h": "MAAT", "small": "Egipto · el orden" }, "b": { "h": "ASHA", "small": "Persia · el orden en lucha" }, "arrow": "un acento nuevo" },
+    { "at": "3.1", "type": "pills", "kicker": "Lo decisivo · Yasna 30", "h2": "dos espíritus primordiales, gemelos", "pills": [ "uno eligió el <b>bien</b>", "otro eligió el <b>mal</b>" ] },
+    { "at": "3.3", "type": "quote", "src": "Zaratustra · Yasna 30", "text": "Escuchad con los oídos lo mejor, y contemplad con mente clara; que cada hombre elija por sí mismo.", "tag": "cada ser humano debe elegir, con su propia mente" },
+    { "at": "3.5", "type": "big", "h": "La dignidad humana:<br>la libertad de elegir el bien" },
+    { "at": "4.1", "type": "eq", "kicker": "La tríada que conocen todos sus fieles", "terms": [ { "gr": "humata", "me": "buenos pensamientos" }, { "gr": "hukhta", "me": "buenas palabras" }, { "gr": "hvarshta", "me": "buenas obras" } ] },
+    { "at": "4.2", "type": "checks", "h2": "No basta con pensar bien: hay que…", "items": [ "decir la verdad", "obrar con justicia" ] },
+    { "at": "4.3", "type": "chain", "kicker": "La historia del mundo tiene una dirección", "nodes": [ { "h": "el bien triunfará" }, { "h": "un juicio" }, { "h": "la renovación", "small": "del mundo" } ] },
+    { "at": "5.1", "type": "chips", "kicker": "Ideas que aparecen después", "items": [ "el juicio final", "la resurrección", "un salvador", "el combate bien / mal" ], "small": "en el judaísmo tardío, el cristianismo y el islam" },
+    { "at": "5.2", "type": "sage", "id": "ciro", "h2": "permitió a los judíos exiliados en Babilonia regresar a Jerusalén", "tag": "¿cuánto se debe a la influencia persa? · se discute" },
+    { "at": "6.1", "type": "big", "kicker": "Una pregunta que atravesará los siglos", "h": "¿De dónde viene el mal?" },
+    { "at": "6.2", "type": "term", "term": "el problema del mal", "def": "si existe un creador bueno, ¿por qué hay mal en el mundo?" },
+    { "at": "6.3", "type": "chain", "kicker": "Dualismo: dos principios opuestos", "nodes": [ { "h": "los Gathas", "small": "¿dualismo? se discute" }, { "h": "Mani", "small": "siglo III · explícito" }, { "h": "Agustín", "small": "maniqueo antes de convertirse" } ] },
+    { "at": "6.4", "type": "sage", "id": "agustin", "h2": "el mal no es una sustancia, sino privación del bien", "tag": "lo estudiaremos en el semestre 4" },
+    { "at": "7.1", "type": "chips", "kicker": "En el juego: Persia", "items": [ "Zaratustra", "Ciro", "Mani" ] }
+  ]
+}

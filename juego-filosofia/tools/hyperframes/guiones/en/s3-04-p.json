@@ -1,0 +1,785 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-2.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "academia/s3-04.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-28.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.5",
+   "img": "e-32.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.1",
+   "img": "e-31.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.6",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.1",
+   "img": "e-38.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "e-27.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.4",
+   "img": "esc-galeno.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-seneca.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "academia/sem-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.4",
+   "img": "e-25.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-epicteto.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.4",
+   "img": "e-30.jpg",
+   "move": "out"
+  },
+  {
+   "at": "10.1",
+   "img": "esc-marcoaurelio.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.5",
+   "img": "obras/caminante.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "11.1",
+   "img": "esc-ciceron.jpg",
+   "move": "l"
+  },
+  {
+   "at": "11.5",
+   "img": "e-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "12.1",
+   "img": "e-37.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.6",
+   "img": "esc-agustin.jpg",
+   "move": "r"
+  },
+  {
+   "at": "13.1",
+   "img": "e-4.jpg",
+   "move": "l"
+  },
+  {
+   "at": "13.3",
+   "img": "esc-descartes.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.5",
+   "img": "e-7.jpg",
+   "move": "up"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-b-suma.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.9",
+   "img": "academia/sem-3.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "vs",
+   "soft": true,
+   "kicker": "A bridge: Panaetius of Rhodes, in Rome with Scipio Aemilianus",
+   "no": {
+    "h": "The perfect sage",
+    "d": "he spoke less of him"
+   },
+   "yes": {
+    "h": "The person making progress",
+    "d": "and a treatise on duties, which Cicero adapted"
+   }
+  },
+  {
+   "at": "1.3",
+   "type": "pills",
+   "kicker": "Posidonius taught Cicero and Pompey in Rhodes",
+   "h2": "The philosophy of the Roman elite fit with…",
+   "pills": [
+    "gravity",
+    "constancy",
+    "a sense of duty"
+   ]
+  },
+  {
+   "at": "1.5",
+   "type": "big",
+   "kicker": "Cato the Younger · Utica, 46 BC",
+   "h": "A night reading the <i>Phaedo</i>,<br>rather than submit",
+   "small": "Seneca will cite him many times as a model of freedom"
+  },
+  {
+   "at": "2.1",
+   "type": "vs",
+   "kicker": "Oikeíosis, appropriation · Chrysippus: the first impulse",
+   "no": {
+    "h": "Pleasure",
+    "d": "as Epicurus said"
+   },
+   "yes": {
+    "h": "Self-preservation",
+    "d": "its own: its constitution and the awareness of it"
+   }
+  },
+  {
+   "at": "2.3",
+   "type": "chips",
+   "kicker": "Pleasure, a by-product",
+   "items": [
+    "animals that frolic",
+    "plants that bloom"
+   ],
+   "small": "in the human being, reason becomes the craftsman of the impulses"
+  },
+  {
+   "at": "2.5",
+   "type": "steps",
+   "src": "Cicero · the child",
+   "items": [
+    "seeks what accords with his nature",
+    "learns to choose it consistently",
+    "discovers the order and harmony of conduct"
+   ],
+   "small": "then he begins to understand what the good is"
+  },
+  {
+   "at": "2.7",
+   "type": "big",
+   "kicker": "Reason does not reject the instincts",
+   "h": "It receives them like a letter<br>of recommendation",
+   "small": "and then rises above them"
+  },
+  {
+   "at": "3.1",
+   "type": "steps",
+   "src": "Hierocles, 2nd century · concentric circles",
+   "items": [
+    "oneself",
+    "the family",
+    "relatives, neighbors, fellow citizens",
+    "all of humanity"
+   ]
+  },
+  {
+   "at": "3.4",
+   "type": "compare",
+   "kicker": "The moral task",
+   "a": {
+    "h": "The outer circles",
+    "small": ""
+   },
+   "b": {
+    "h": "Toward the center",
+    "small": "treating those far away like those nearby"
+   },
+   "arrow": "draw in"
+  },
+  {
+   "at": "3.6",
+   "type": "chain",
+   "kicker": "The end of life",
+   "nodes": [
+    {
+     "h": "Zeno",
+     "small": "living consistently · homologouménos"
+    },
+    {
+     "h": "Cleanthes",
+     "small": "“with nature”"
+    },
+    {
+     "h": "Chrysippus",
+     "small": "according to experience of what happens by nature"
+    }
+   ],
+   "small": "our natures are parts of the nature of the whole"
+  },
+  {
+   "at": "3.7",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Cicero: the sage, like an archer",
+   "no": {
+    "h": "Hitting the target",
+    "d": "the result does not depend on him"
+   },
+   "yes": {
+    "h": "Doing everything possible",
+    "d": "good aim does"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "pills",
+   "kicker": "Only virtue is good · among indifferents",
+   "pills": [
+    "proegména · preferred",
+    "axía · a certain value",
+    "dispreferred"
+   ]
+  },
+  {
+   "at": "4.3",
+   "type": "term",
+   "kicker": "Cicero translates them as officia",
+   "term": "kathékonta",
+   "def": "duties: appropriate actions, like caring for one’s health, honoring one’s parents or serving one’s country"
+  },
+  {
+   "at": "4.4",
+   "type": "compare",
+   "kicker": "The same action: returning a deposit",
+   "a": {
+    "h": "Kathékon",
+    "small": "a mere duty"
+   },
+   "b": {
+    "h": "Katórthoma",
+    "small": "a right action, a perfect deed"
+   },
+   "arrow": "disposition of the sage"
+  },
+  {
+   "at": "4.6",
+   "type": "big",
+   "kicker": "Paradoxes: only the sage is king, free and rich",
+   "h": "One drowns a hand’s breadth down<br>as at the bottom of the sea",
+   "small": "“all sins are equal” · Thomas Aquinas will discuss it"
+  },
+  {
+   "at": "5.1",
+   "type": "list",
+   "kicker": "Four families: good or evil, present or future",
+   "items": [
+    "present good · <b>pleasure</b>",
+    "present evil · <b>distress</b>",
+    "future good · <b>desire</b>",
+    "future evil · <b>fear</b>"
+   ]
+  },
+  {
+   "at": "5.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "What is a passion?",
+   "a": {
+    "h": "Zeno",
+    "small": "an excessive impulse"
+   },
+   "b": {
+    "h": "Chrysippus",
+    "small": "a judgment: distress is the fresh opinion of an evil"
+   }
+  },
+  {
+   "at": "5.4",
+   "type": "sage",
+   "id": "galeno",
+   "h2": "Posidonius, following Plato: there are irrational parts in the soul",
+   "tag": "we know this from Galen"
+  },
+  {
+   "at": "5.5",
+   "type": "term",
+   "kicker": "To account for common experience",
+   "term": "propátheiai",
+   "def": "first movements: the sage turns pale in a storm, but does not assent that an evil is happening to him"
+  },
+  {
+   "at": "5.6",
+   "type": "chips",
+   "kicker": "Eupátheiai · three good feelings",
+   "items": [
+    "joy",
+    "caution",
+    "rational wish"
+   ],
+   "small": "none corresponds to distress: the sage has no present evils"
+  },
+  {
+   "at": "6.1",
+   "type": "sage",
+   "id": "seneca",
+   "h2": "Córdoba, around 4 BC",
+   "tag": "a wealthy family of Baetica · Stoic and Pythagorean teachers · a famous orator"
+  },
+  {
+   "at": "6.3",
+   "type": "chain",
+   "kicker": "Seneca and power",
+   "nodes": [
+    {
+     "h": "Corsica",
+     "small": "Claudius exiles him in 41, for eight years"
+    },
+    {
+     "h": "Agrippina",
+     "small": "brings him back to educate Nero"
+    },
+    {
+     "h": "governs",
+     "small": "in effect, with the prefect Burrus"
+    }
+   ],
+   "small": "for the young emperor he writes <i>On Clemency</i>"
+  },
+  {
+   "at": "6.5",
+   "type": "big",
+   "kicker": "The year 65 · the Pisonian conspiracy",
+   "h": "The order to die",
+   "small": "Nero became a tyrant; Seneca tried to withdraw"
+  },
+  {
+   "at": "6.7",
+   "type": "quote",
+   "src": "Seneca to his friends, according to Tacitus, <i>Annals</i>",
+   "text": "I leave you the only and the finest thing I have: the image of my life.",
+   "tag": "he cut his veins and died conversing about philosophy"
+  },
+  {
+   "at": "7.1",
+   "type": "mega",
+   "kicker": "Written in his last years",
+   "word": "124",
+   "h2": "<i>Letters to Lucilius</i>",
+   "small": "spiritual direction in writing, with a maxim as a gift, sometimes from Epicurus"
+  },
+  {
+   "at": "7.3",
+   "type": "term",
+   "kicker": "Letter 1, on time",
+   "term": "vindica te tibi",
+   "def": "claim yourself for yourself, like someone recovering a usurped property"
+  },
+  {
+   "at": "7.4",
+   "type": "list",
+   "kicker": "Letter 47, on slaves",
+   "h2": "“A human being is a sacred thing to a human being”",
+   "items": [
+    "born of the same seeds",
+    "enjoys the same sky",
+    "dies just as his master does"
+   ]
+  },
+  {
+   "at": "7.6",
+   "type": "duo",
+   "a": "seneca",
+   "b": "pablo",
+   "small": "Tertullian: often “one of ours”; but his letters with Saint Paul are",
+   "big": "a late forgery"
+  },
+  {
+   "at": "8.1",
+   "type": "sage",
+   "id": "epicteto",
+   "quote": "Didn’t I tell you?",
+   "h2": "Born a slave, around 50, in Phrygia",
+   "tag": "his master twisted his leg until it broke · Celsus and Origen"
+  },
+  {
+   "at": "8.3",
+   "type": "compare",
+   "kicker": "He studied with Musonius Rufus · once free",
+   "a": {
+    "h": "Rome",
+    "small": "until Domitian expels the philosophers"
+   },
+   "b": {
+    "h": "Nicopolis",
+    "small": "in Epirus: young men from all over the empire"
+   },
+   "arrow": "founds a school"
+  },
+  {
+   "at": "8.5",
+   "type": "mega",
+   "kicker": "The central word",
+   "word": "προαίρεσις",
+   "h2": "proaíresis · faculty of choice, moral will",
+   "small": "the only thing truly ours: the correct use of impressions"
+  },
+  {
+   "at": "8.8",
+   "type": "pills",
+   "kicker": "Three exercises",
+   "pills": [
+    "desire and aversion",
+    "impulses and duties",
+    "assent"
+   ]
+  },
+  {
+   "at": "9.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The <i>Handbook</i>: remember what it is you love",
+   "a": {
+    "h": "A jug",
+    "small": "when it breaks, you will not be upset"
+   },
+   "b": {
+    "h": "Your child",
+    "small": "a mortal human being"
+   },
+   "small": "never say “I have lost it,” but “I have given it back”"
+  },
+  {
+   "at": "9.4",
+   "type": "big",
+   "kicker": "Life, a play",
+   "h": "You do not choose your role:<br>your task is to play it well",
+   "small": "whether beggar, cripple or ruler"
+  },
+  {
+   "at": "9.5",
+   "type": "quote",
+   "src": "Epictetus · <i>Discourses</i> I",
+   "text": "“I will put you in chains.” “What are you saying? Me? You will chain my leg, but not even Zeus can overpower my will.”",
+   "tag": "a condemned Stoic"
+  },
+  {
+   "at": "9.9",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "The greatness",
+    "small": "an impregnable inner freedom"
+   },
+   "b": {
+    "h": "The risk",
+    "small": "detaching itself from the affections"
+   }
+  },
+  {
+   "at": "10.1",
+   "type": "sage",
+   "id": "marcoaurelio",
+   "h2": "Born in 121, adopted by Antoninus Pius",
+   "tag": "<i>Meditations</i> I: his teacher Rusticus lent him his notes from Epictetus"
+  },
+  {
+   "at": "10.3",
+   "type": "timeline",
+   "kicker": "His reign: a great plague and wars on the Danube",
+   "points": [
+    {
+     "y": "161",
+     "t": "begins"
+    },
+    {
+     "y": "180",
+     "t": "ends"
+    }
+   ],
+   "small": "there he writes, in Greek, notes titled “To Himself”"
+  },
+  {
+   "at": "10.5",
+   "type": "checks",
+   "h2": "Not a treatise: spiritual exercises",
+   "items": [
+    "every morning: the ungrateful are his kin through reason",
+    "looking at things from above",
+    "not to be “Caesarified,” not dyed in purple"
+   ]
+  },
+  {
+   "at": "10.6",
+   "type": "big",
+   "kicker": "A shadow · Lyon, 177",
+   "h": "A persecution<br>of Christians",
+   "small": "and a disparaging mention in the <i>Meditations</i>, of disputed authenticity"
+  },
+  {
+   "at": "11.1",
+   "type": "thesis",
+   "left": "cosmopolitanism",
+   "op": "→",
+   "right": "natural law"
+  },
+  {
+   "at": "11.2",
+   "type": "quote",
+   "src": "Cicero · <i>Republic</i>, preserved by Lactantius",
+   "text": "There is a true law, right reason in agreement with nature, spread among all, constant and eternal.",
+   "tag": "not one in Rome and another in Athens · neither senate nor people can release us"
+  },
+  {
+   "at": "11.3",
+   "type": "duo",
+   "a": "ciceron",
+   "b": "pablo",
+   "small": "one of the most influential texts in law · the Fathers saw in it the law",
+   "big": "written on hearts"
+  },
+  {
+   "at": "11.5",
+   "type": "compare",
+   "a": {
+    "h": "Cicero",
+    "small": "<i>On Duties</i>"
+   },
+   "b": {
+    "h": "Ambrose",
+    "small": "<i>On the Duties of Ministers</i>"
+   },
+   "arrow": "follows its plan",
+   "small": "Stoic ethics enters Christian morality, purified and transformed"
+  },
+  {
+   "at": "12.1",
+   "type": "chain",
+   "kicker": "If health and life add nothing, why choose them?",
+   "nodes": [
+    {
+     "h": "Aristo of Chios",
+     "small": "disciple of Zeno"
+    },
+    {
+     "h": "no preferred",
+     "small": "denies preferred indifferents"
+    },
+    {
+     "h": "the theory is emptied",
+     "small": "say the critics"
+    }
+   ]
+  },
+  {
+   "at": "12.4",
+   "type": "big",
+   "kicker": "Plutarch, an entire treatise",
+   "h": "Against the common<br>notions",
+   "small": "and apátheia seemed inhuman"
+  },
+  {
+   "at": "12.6",
+   "type": "sage",
+   "id": "agustin",
+   "h2": "Christ wept at the tomb of Lazarus and was troubled in Gethsemane",
+   "tag": "well-ordered passions are good · against the Stoic who turned pale in the storm"
+  },
+  {
+   "at": "12.7",
+   "type": "list",
+   "kicker": "Other concerns",
+   "items": [
+    "suicide: “the door is open,” Epictetus repeats",
+    "accepting all as fate: resigning oneself to injustice?"
+   ]
+  },
+  {
+   "at": "13.1",
+   "type": "big",
+   "kicker": "Justus Lipsius, 1584 · Neostoicism",
+   "h": "<i>On Constancy</i>",
+   "small": "harmonizing Seneca with the faith in a Europe of religious wars"
+  },
+  {
+   "at": "13.3",
+   "type": "sage",
+   "id": "descartes",
+   "quote": "To try to conquer oneself rather than fortune, and to change one’s own desires rather than the order of the world.",
+   "tag": "provisional morality of the <i>Discourse on Method</i>"
+  },
+  {
+   "at": "13.4",
+   "type": "sage",
+   "id": "spinoza",
+   "h2": "Freedom as the understanding of necessity"
+  },
+  {
+   "at": "13.5",
+   "type": "chain",
+   "kicker": "20th century · cognitive therapy",
+   "nodes": [
+    {
+     "h": "Epictetus",
+     "small": "the opinions that disturb us"
+    },
+    {
+     "h": "Ellis and Beck",
+     "small": "acknowledge their debt"
+    }
+   ]
+  },
+  {
+   "at": "13.6",
+   "type": "vs",
+   "kicker": "Today, in self-help books",
+   "no": {
+    "h": "Productivity technique",
+    "d": "Stoicism reduced"
+   },
+   "yes": {
+    "h": "Physics, theology, justice",
+    "d": "inseparable for the Stoics"
+   }
+  },
+  {
+   "at": "14.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Realist assessment · Thomas knows the distinction",
+   "a": {
+    "h": "The interior act",
+    "small": "of the will: always in our power"
+   },
+   "b": {
+    "h": "External goods",
+    "small": "subject to fortune"
+   }
+  },
+  {
+   "at": "14.4",
+   "type": "checks",
+   "h2": "It entered the Christian tradition",
+   "items": [
+    "the dignity of every human being",
+    "inner freedom before the tyrant",
+    "natural law",
+    "the examination of conscience"
+   ]
+  },
+  {
+   "at": "14.5",
+   "type": "big",
+   "h": "On the passions,<br>realism corrects"
+  },
+  {
+   "at": "14.6",
+   "type": "vs",
+   "kicker": "Thomas and Augustine: a matter of words · I-II, q. 24, a. 2",
+   "no": {
+    "h": "Only disorder",
+    "d": "the Stoics call passions only the disordered movements"
+   },
+   "yes": {
+    "h": "Natural movements",
+    "d": "of the sensitive appetite, good when reason orders them"
+   }
+  },
+  {
+   "at": "14.9",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "It belongs to moral perfection to be moved toward the good with one’s affectivity too"
+  },
+  {
+   "at": "15.1",
+   "type": "vs",
+   "kicker": "Are all sins equal? · I-II, q. 73, a. 2",
+   "no": {
+    "h": "Equal",
+    "d": "the Stoic opinion Cicero records"
+   },
+   "yes": {
+    "h": "By degrees",
+    "d": "a little off right reason is not the same as a great deal"
+   }
+  },
+  {
+   "at": "15.5",
+   "type": "pills",
+   "kicker": "Virtue grows by degrees, like every habit",
+   "h2": "Bodily and external goods, instruments · I-II, q. 4, a. 7",
+   "pills": [
+    "they do not constitute happiness",
+    "they contribute to it"
+   ]
+  },
+  {
+   "at": "15.9",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Above all",
+   "a": {
+    "h": "Impersonal lógos",
+    "small": "of the cosmos"
+   },
+   "b": {
+    "h": "Personal God",
+    "small": "who knows and loves each one"
+   }
+  },
+  {
+   "at": "15.10",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Resignation",
+    "d": "before fate"
+   },
+   "kicker": "He permits evil to draw greater goods from it",
+   "yes": {
+    "h": "Trust",
+    "d": "in a providence that asks us to fight injustice"
+   }
+  },
+  {
+   "at": "15.11",
+   "type": "big",
+   "h": "Stoic fortitude,<br>warmed with hope"
+  }
+ ],
+ "fin": "Now, to read Epictetus, Seneca and Marcus Aurelius with your own eyes."
+}

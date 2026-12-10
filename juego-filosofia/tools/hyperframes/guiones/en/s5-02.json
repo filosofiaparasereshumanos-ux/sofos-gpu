@@ -1,0 +1,313 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s5-02.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "e-18.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "4.4",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-26.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.1",
+   "img": "e-23.jpg",
+   "move": "out"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.4",
+   "img": "e-26.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "academia/s5-02.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "Albert the Great",
+   "h": "Lauingen, Swabia, around 1200",
+   "small": "southern Germany · the exact date is disputed"
+  },
+  {
+   "at": "1.2",
+   "type": "timeline",
+   "kicker": "A life as friar and master",
+   "points": [
+    {
+     "y": "Padua",
+     "t": "studies and enters the Dominicans"
+    },
+    {
+     "y": "1245–1248",
+     "t": "master of theology in Paris"
+    },
+    {
+     "y": "Cologne",
+     "t": "organizes his order’s house of general studies"
+    },
+    {
+     "y": "Regensburg",
+     "t": "bishop for about two years"
+    },
+    {
+     "y": "1280",
+     "t": "dies in Cologne"
+    }
+   ]
+  },
+  {
+   "at": "1.5",
+   "type": "mega",
+   "kicker": "His contemporaries already called him",
+   "word": "Magnus",
+   "h2": "“the Great”",
+   "small": "and tradition called him the Universal Doctor"
+  },
+  {
+   "at": "2.1",
+   "type": "big",
+   "kicker": "His project",
+   "h": "All of Aristotle, intelligible to the Latins",
+   "small": "his brothers asked him for a book on the complete science of nature"
+  },
+  {
+   "at": "2.3",
+   "type": "eq",
+   "kicker": "The paraphrases: from logic to ethics and politics",
+   "terms": [
+    {
+     "gr": "Aristotle",
+     "me": "almost all his work"
+    },
+    {
+     "gr": "Avicenna · Averroes",
+     "me": "and other sources"
+    },
+    {
+     "gr": "digressions",
+     "me": "long, and his own"
+    }
+   ]
+  },
+  {
+   "at": "3.1",
+   "type": "chips",
+   "kicker": "Albert, naturalist",
+   "items": [
+    "minerals",
+    "plants",
+    "animals"
+   ],
+   "small": "his own observations · at times he corrects the ancients"
+  },
+  {
+   "at": "3.3",
+   "type": "vs",
+   "kicker": "Natural science",
+   "no": {
+    "h": "Accepting what is reported",
+    "d": "simply"
+   },
+   "yes": {
+    "h": "Investigating the causes",
+    "d": "in natural things"
+   }
+  },
+  {
+   "at": "3.4",
+   "type": "timeline",
+   "kicker": "Recognition",
+   "points": [
+    {
+     "y": "1931",
+     "t": "saint and Doctor of the Church"
+    },
+    {
+     "y": "1941",
+     "t": "Pius XII: patron of the natural sciences"
+    }
+   ]
+  },
+  {
+   "at": "4.1",
+   "type": "quote",
+   "src": "Albert · commentary <i>On Generation and Corruption</i>",
+   "text": "When I deal with natural things, God’s miracles are no concern of mine: I look for what nature can do by its own causes.",
+   "tag": "a distinction of methods"
+  },
+  {
+   "at": "4.3",
+   "type": "compare",
+   "a": {
+    "h": "NATURAL SCIENCE",
+    "small": "its own causes"
+   },
+   "b": {
+    "h": "THEOLOGY",
+    "small": "God’s miracles"
+   },
+   "small": "he does not deny miracles: he marks out what belongs to each branch of knowledge"
+  },
+  {
+   "at": "4.4",
+   "type": "vs",
+   "kicker": "Nor did he make Aristotle a god",
+   "no": {
+    "h": "If he was a god…",
+    "d": "he never erred"
+   },
+   "yes": {
+    "h": "If he was a man…",
+    "d": "he could err, just as we do"
+   },
+   "soft": true
+  },
+  {
+   "at": "5.1",
+   "type": "chips",
+   "kicker": "Not a pure Aristotelian",
+   "items": [
+    "Pseudo-Dionysius · the entire corpus",
+    "<i>Book of Causes</i> · paraphrase"
+   ],
+   "small": "an Arabic treatise that circulated under Aristotle’s name"
+  },
+  {
+   "at": "5.3",
+   "type": "chain",
+   "kicker": "Where the <i>Book of Causes</i> comes from",
+   "nodes": [
+    {
+     "h": "Proclus",
+     "small": "<i>Elements of Theology</i>"
+    },
+    {
+     "h": "Book of Causes",
+     "small": "Arabic treatise"
+    }
+   ],
+   "arrows": [
+    "derives →"
+   ],
+   "small": "Thomas noticed it c. 1272, after reading Moerbeke’s Proclus"
+  },
+  {
+   "at": "5.4",
+   "type": "pills",
+   "kicker": "The Neoplatonic heritage",
+   "pills": [
+    "being <b>flowing</b> forth from the first principle",
+    "the intellect as <b>light</b>"
+   ]
+  },
+  {
+   "at": "6.1",
+   "type": "quote",
+   "src": "Albert · commentary on the letters of Dionysius",
+   "text": "Certain people who, knowing nothing, want to attack the use of philosophy by every means… brute animals who blaspheme against what they do not understand.",
+   "tag": "defending philosophy within his own order"
+  },
+  {
+   "at": "6.3",
+   "type": "big",
+   "h": "Natural reason is a gift of God",
+   "small": "renouncing it would be ingratitude"
+  },
+  {
+   "at": "7.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "His influence, 1: Thomas’s teacher",
+   "tag": "in Paris and in Cologne"
+  },
+  {
+   "at": "7.3",
+   "type": "mega",
+   "kicker": "According to William of Tocco, Thomas’s first biographer",
+   "word": "“the dumb ox”",
+   "h2": "his bellowing would be heard throughout the world",
+   "small": "an edifying legend, not a reliable fact"
+  },
+  {
+   "at": "7.4",
+   "type": "chain",
+   "kicker": "His influence, 2: a German Dominican school",
+   "nodes": [
+    {
+     "h": "Albert"
+    },
+    {
+     "h": "Dietrich of Freiberg"
+    },
+    {
+     "h": "Meister Eckhart"
+    }
+   ],
+   "small": "with a Neoplatonic tone"
+  },
+  {
+   "at": "8.1",
+   "type": "checks",
+   "h2": "Thanks to Albert, a <em>complete</em> Aristotle",
+   "items": [
+    "read alongside his Arabic commentators",
+    "against a Neoplatonic background"
+   ]
+  },
+  {
+   "at": "8.2",
+   "type": "words",
+   "kicker": "An encyclopedic method",
+   "items": [
+    "expound",
+    "complete",
+    "harmonize"
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "compare",
+   "kicker": "His student would do something different",
+   "a": {
+    "h": "ALBERT",
+    "small": "paraphrase"
+   },
+   "b": {
+    "h": "THOMAS",
+    "small": "a new metaphysics centered on being"
+   },
+   "small": "Thomas Aquinas · the next five weeks"
+  }
+ ]
+}

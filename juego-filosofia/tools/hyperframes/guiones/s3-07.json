@@ -1,0 +1,44 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s3-07.jpg", "move": "in" },
+    { "at": "1.3", "img": "academia/sem-3.jpg", "move": "r" },
+    { "at": "2.1", "img": "esc-platon.jpg", "move": "l" },
+    { "at": "2.3", "img": "e-35.jpg", "move": "up" },
+    { "at": "4.1", "img": "e-23.jpg", "move": "in" },
+    { "at": "4.4", "img": "esc-maimonides.jpg", "move": "r" },
+    { "at": "5.1", "img": "e-34.jpg", "move": "out" },
+    { "at": "6.1", "img": "e-35.jpg", "move": "l" },
+    { "at": "7.1", "img": "esc-platon.jpg", "move": "up" },
+    { "at": "8.1", "img": "esc-tomas.jpg", "move": "in" },
+    { "at": "8.5", "img": "e-23.jpg", "move": "out" },
+    { "at": "9.1", "img": "academia/s3-07.jpg", "move": "r" },
+    { "at": "9.3", "img": "academia/s3-08.jpg", "move": "in" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "big", "kicker": "Alejandría, fundada por Alejandro en el 331 a.C.", "h": "Una gran comunidad judía<br>que hablaba griego", "small": "allí se tradujo la Biblia hebrea al griego: la versión de los Setenta" },
+    { "at": "1.3", "type": "timeline", "kicker": "Filón de Alejandría", "points": [
+      { "y": "c. 20 a.C.", "t": "nace en una familia rica e influyente" }, { "y": "c. 40 d.C.", "t": "embajada ante el emperador Calígula" } ], "small": "para defender a los judíos de su ciudad · la narró en un tratado" },
+    { "at": "2.1", "type": "duo", "a": "moises", "b": "platon", "small": "para Filón, la Ley de Moisés<br>y la mejor filosofía griega dicen", "big": "la misma verdad" },
+    { "at": "2.3", "type": "compare", "kicker": "¿Cómo conciliarlos?", "a": { "h": "el dios del Génesis", "small": "pasea por el jardín" }, "b": { "h": "el dios de los filósofos", "small": "inmaterial" }, "sym": true },
+    { "at": "2.4", "type": "words", "kicker": "La alegoría: bajo la letra, un sentido espiritual", "items": [ "paraíso · la virtud", "Adán · la mente", "Eva · la sensibilidad" ] },
+    { "at": "3.1", "type": "chain", "kicker": "Los estoicos ya la aplicaban a Homero", "nodes": [ { "h": "Filón", "small": "lectura bíblica" }, { "h": "Clemente", "small": "y Orígenes de Alejandría" }, { "h": "Edad Media", "small": "la exégesis cristiana" } ] },
+    { "at": "3.2", "type": "eq", "kicker": "Sin abandonar el sentido literal: cuidar los dos", "terms": [ { "gr": "el símbolo", "me": "como el alma" }, { "gr": "la letra", "me": "como el cuerpo" } ] },
+    { "at": "4.1", "type": "big", "kicker": "Dios, absolutamente trascendente", "h": "Sabemos que existe,<br>pero no qué es" },
+    { "at": "4.3", "type": "quote", "src": "Dios a Moisés en la zarza, según la versión griega", "text": "Yo soy el que es.", "tag": "Filón: el ser verdadero, del que no se puede decir ningún nombre propio" },
+    { "at": "4.4", "type": "chips", "kicker": "Una teología negativa que reaparecerá en", "items": [ "Plotino", "el Pseudo-Dionisio", "Maimónides" ] },
+    { "at": "5.1", "type": "mega", "kicker": "Entre el Dios inaccesible y el mundo", "word": "λόγος", "h2": "razón e imagen de Dios · instrumento de la creación", "small": "el lugar de las ideas · «primogénito de Dios», incluso «segundo dios»" },
+    { "at": "5.4", "type": "thesis", "left": "Ideas", "right": "pensamientos de Dios", "small": "como un arquitecto que diseña primero en su mente la ciudad", "tag": "el mundo inteligible: el Logos ya ocupado en crear" },
+    { "at": "6.1", "type": "sage", "id": "juan", "quote": "En el principio era el Logos.", "h2": "para Juan, el Logos se hizo carne: impensable para Filón", "tag": "¿conoció Juan a Filón? Una cuestión discutida" },
+    { "at": "6.3", "type": "compare", "kicker": "Lo que sí es seguro", "a": { "h": "Padres de la Iglesia", "small": "lo leyeron y conservaron sus obras" }, "b": { "h": "judaísmo rabínico", "small": "apenas lo tuvo en cuenta" }, "sym": true },
+    { "at": "7.1", "type": "big", "kicker": "Un movimiento más amplio", "h": "El platonismo medio", "small": "del siglo I a.C. al III d.C." },
+    { "at": "7.2", "type": "chips", "kicker": "Tras el escepticismo de la Academia, de vuelta a Platón", "items": [ "Plutarco de Queronea", "Alcínoo · un manual", "Numenio de Apamea" ], "small": "Platón leído como sistema, con elementos aristotélicos, estoicos y pitagóricos" },
+    { "at": "7.3", "type": "checks", "h2": "Afirman…", "items": [ "un dios supremo trascendente, a menudo el Bien", "las Ideas como pensamientos de ese dios" ] },
+    { "at": "8.1", "type": "sage", "id": "tomas", "h2": "las Ideas: el modelo del mundo en la mente divina", "tag": "<i>Suma de teología</i> · «Yo soy el que es», el nombre más propio de Dios" },
+    { "at": "8.3", "type": "chain", "kicker": "Dos correcciones · 1 · el intermediario", "nodes": [ { "h": "Dios supremo" }, { "h": "el Logos", "small": "casi un segundo dios" }, { "h": "lo material" } ], "small": "Filón cree que Dios no puede tocar directamente lo material" },
+    { "at": "8.5", "type": "vs", "kicker": "El realismo cristiano", "no": { "h": "Un dios subordinado", "d": "intermediario inferior" }, "yes": { "h": "Dios crea desde la nada", "d": "el Verbo es Dios mismo, como afirmará Nicea" } },
+    { "at": "8.6", "type": "compare", "kicker": "2 · De Dios no sabemos solo que existe", "a": { "h": "QUE EXISTE" }, "b": { "h": "ALGO DE LO QUE ES", "small": "por analogía, desde sus obras" }, "arrow": "y además" },
+    { "at": "8.8", "type": "big", "h": "La alegoría vale si respeta el texto", "small": "no si lo sustituye" },
+    { "at": "9.1", "type": "quote", "src": "Numenio", "text": "¿Qué es Platón sino un Moisés que habla en griego ático?", "tag": "Atenas y Jerusalén empiezan a buscarse y a discutir" },
+    { "at": "9.3", "type": "mega", "kicker": "La próxima semana: Plotino", "word": "lo Uno", "h2": "el último gran filósofo de la antigüedad pagana" }
+  ]
+}

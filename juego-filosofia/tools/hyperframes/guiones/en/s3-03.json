@@ -1,0 +1,355 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s3-03.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "academia/sem-3.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "e-34.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.3",
+   "img": "esc-heraclito.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "e-38.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.3",
+   "img": "e-29.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "e-27.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.6",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.9",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-ciceron.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.3",
+   "img": "academia/s3-04.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "mega",
+   "kicker": "Around 300 BC · Zeno of Citium teaches in Athens",
+   "word": "στοά",
+   "h2": "stoa · the painted portico, the Stoa Poikile",
+   "small": "hence the name <b>Stoics</b>"
+  },
+  {
+   "at": "1.3",
+   "type": "chain",
+   "kicker": "Disciple of the Cynic Crates and of teachers from the Academy",
+   "nodes": [
+    {
+     "h": "Zeno"
+    },
+    {
+     "h": "Cleanthes",
+     "small": "<i>Hymn to Zeus</i>"
+    },
+    {
+     "h": "Chrysippus of Soli",
+     "small": "the great systematizer"
+    }
+   ],
+   "small": "“if there had been no Chrysippus, there would have been no Stoa”"
+  },
+  {
+   "at": "2.1",
+   "type": "list",
+   "kicker": "Logic, physics and ethics: images of their unity",
+   "items": [
+    "<b>orchard</b> · logic = fence · physics = trees · ethics = fruit",
+    "<b>egg</b> · logic = shell · ethics = white · physics = yolk"
+   ]
+  },
+  {
+   "at": "2.4",
+   "type": "chain",
+   "kicker": "What matters is the idea",
+   "nodes": [
+    {
+     "h": "reasoning well"
+    },
+    {
+     "h": "understanding the world"
+    },
+    {
+     "h": "living well"
+    }
+   ],
+   "small": "the sources do not always assign the parts the same way"
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "Materialist, but very different from Epicurus",
+   "h": "Only bodies exist",
+   "small": "because only bodies can act and be acted upon"
+  },
+  {
+   "at": "3.3",
+   "type": "compare",
+   "kicker": "Two principles",
+   "a": {
+    "h": "MATTER",
+    "small": "passive · without qualities"
+   },
+   "b": {
+    "h": "LOGOS",
+    "small": "active · reason, “god”"
+   },
+   "arrow": "is in it"
+  },
+  {
+   "at": "3.4",
+   "type": "quote",
+   "src": "An ancient testimony",
+   "text": "God is not outside the world: it pervades it as honey pervades the honeycomb.",
+   "tag": "the cosmos, a living being, rational and well ordered"
+  },
+  {
+   "at": "4.1",
+   "type": "mega",
+   "word": "πνεῦμα",
+   "h2": "pneuma · a warm breath of fire and air",
+   "small": "it holds bodies together by its tension, <b>tónos</b>"
+  },
+  {
+   "at": "4.2",
+   "type": "steps",
+   "small": "what pneuma produces…",
+   "items": [
+    "stone · cohesion",
+    "plant · nature",
+    "animal · soul",
+    "human being · reason"
+   ]
+  },
+  {
+   "at": "4.3",
+   "type": "sage",
+   "id": "heraclito",
+   "h2": "ἐκπύρωσις · ekpýrosis, the conflagration",
+   "tag": "cycles: everything is resolved into fire and the world is regenerated exactly"
+  },
+  {
+   "at": "5.1",
+   "type": "compare",
+   "kicker": "Everything happens according to an order",
+   "a": {
+    "h": "fate",
+    "small": "heimarméne · the chain of causes"
+   },
+   "b": {
+    "h": "providence",
+    "small": "prónoia · that order, rational and good"
+   },
+   "arrow": "seen as"
+  },
+  {
+   "at": "5.3",
+   "type": "chain",
+   "kicker": "Freedom? · Chrysippus’s cylinder",
+   "nodes": [
+    {
+     "h": "the push",
+     "small": "external cause"
+    },
+    {
+     "h": "it rolls",
+     "small": "by its own shape"
+    }
+   ],
+   "small": "what happens comes from outside; how we assent, from our nature<br>— the first compatibilist theory?"
+  },
+  {
+   "at": "6.1",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "a logic of <em>terms</em>",
+   "tag": "syllogisms about all, some, none"
+  },
+  {
+   "at": "6.3",
+   "type": "chips",
+   "kicker": "Chrysippus: a logic of propositions",
+   "items": [
+    "if",
+    "and",
+    "or"
+   ],
+   "small": "how statements are connected"
+  },
+  {
+   "at": "6.4",
+   "type": "chain",
+   "kicker": "One of the five indemonstrables",
+   "nodes": [
+    {
+     "h": "if it is day,",
+     "small": "it is light"
+    },
+    {
+     "h": "it is day"
+    },
+    {
+     "h": "therefore it is light"
+    }
+   ],
+   "small": "<i>modus ponens</i> · 20th-century logicians saw Chrysippus as a forerunner"
+  },
+  {
+   "at": "7.1",
+   "type": "list",
+   "kicker": "Lekton, the sayable: “Dion walks”",
+   "items": [
+    "the sound of my voice · a body",
+    "Dion · a body",
+    "what I say, the meaning · <b>not</b> a body",
+    "a foreigner hears and sees, but does not grasp the meaning"
+   ]
+  },
+  {
+   "at": "7.4",
+   "type": "pills",
+   "kicker": "The lekton does not exist: it subsists",
+   "h2": "the incorporeals",
+   "pills": [
+    "the sayable",
+    "the void",
+    "place",
+    "time"
+   ]
+  },
+  {
+   "at": "7.6",
+   "type": "compare",
+   "kicker": "Complete lekta",
+   "a": {
+    "h": "propositions",
+    "small": "axiómata · true or false"
+   },
+   "b": {
+    "h": "questions, commands",
+    "small": "neither true nor false"
+   },
+   "sym": true
+  },
+  {
+   "at": "8.1",
+   "type": "checks",
+   "h2": "A realist would recognize its <em>greatness</em>",
+   "items": [
+    "the cosmos is intelligible, ordered and good",
+    "human reason participates in a higher reason",
+    "it will pass into providence and eternal law"
+   ]
+  },
+  {
+   "at": "8.4",
+   "type": "big",
+   "kicker": "Two decisive disagreements",
+   "h": "1 · Materialism"
+  },
+  {
+   "at": "8.6",
+   "type": "sage",
+   "id": "aristoteles",
+   "quote": "Being is said in many ways.",
+   "h2": "it is not reduced to body: thought itself proves it",
+   "tag": "the Stoics leave meaning, void and time “subsisting without existing”"
+  },
+  {
+   "at": "8.7",
+   "type": "big",
+   "kicker": "2 · The immanent god",
+   "h": "Soul of the world, like honey in the honeycomb",
+   "small": "renewed with it in cycles: not really distinct from the world"
+  },
+  {
+   "at": "8.9",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "God, subsistent being itself",
+   "tag": "transcendent · creates freely · in all things without being confused with any"
+  },
+  {
+   "at": "9.1",
+   "type": "term",
+   "kicker": "Zeno · the criterion of truth",
+   "term": "cataleptic impression",
+   "def": "comes from what is real, faithfully reproduces it, and could not come from what is not"
+  },
+  {
+   "at": "9.2",
+   "type": "steps",
+   "src": "Cicero · Zeno’s hand",
+   "items": [
+    "open hand · impression",
+    "curled fingers · assent",
+    "closed fist · comprehension",
+    "fist gripped tight · knowledge"
+   ]
+  },
+  {
+   "at": "9.3",
+   "type": "compare",
+   "kicker": "What comes next",
+   "a": {
+    "h": "ETHICS",
+    "small": "the fruit of the system · next week"
+   },
+   "b": {
+    "h": "SKEPTICS",
+    "small": "they will attack this point"
+   },
+   "arrow": "and then"
+  }
+ ]
+}

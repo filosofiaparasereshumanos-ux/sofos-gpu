@@ -1,0 +1,43 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s8-06.jpg", "move": "in" },
+    { "at": "2.1", "img": "e-29.jpg", "move": "up" },
+    { "at": "3.1", "img": "e-34.jpg", "move": "zoom" },
+    { "at": "4.1", "img": "e-22.jpg", "move": "r" },
+    { "at": "5.1", "img": "esc-wittgenstein.jpg", "move": "in" },
+    { "at": "6.4", "img": "academia/sem-8.jpg", "move": "l" },
+    { "at": "7.1", "img": "e-7.jpg", "move": "out" },
+    { "at": "8.1", "img": "esc-aristoteles.jpg", "move": "in" },
+    { "at": "8.5", "img": "esc-tomas.jpg", "move": "l" },
+    { "at": "9.1", "img": "esc-heidegger.jpg", "move": "r" },
+    { "at": "9.3", "img": "e-18.jpg", "move": "up" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "compare", "a": { "h": "fenomenología", "small": "y existencialismo · Alemania y Francia" }, "b": { "h": "filosofía analítica", "small": "otra línea" }, "arrow": "mientras tanto", "small": "punto de partida: no la existencia ni la conciencia, sino la lógica y el lenguaje" },
+    { "at": "1.3", "type": "big", "kicker": "Una sospecha fuerte", "h": "¿Y si la metafísica nace de malentendidos sobre el lenguaje?" },
+    { "at": "2.1", "type": "timeline", "kicker": "Gottlob Frege, matemático de Jena", "points": [ { "y": "1879", "t": "Conceptografía" }, { "y": "1884", "t": "Fundamentos" }, { "y": "1892", "t": "Sentido y referencia" } ], "small": "la lógica moderna de cuantificadores: la mayor renovación desde Aristóteles" },
+    { "at": "2.3", "type": "vs", "kicker": "El principio de contexto", "no": { "h": "La palabra aislada" }, "yes": { "h": "La palabra en una proposición", "d": "ahí se pregunta por su significado" } },
+    { "at": "3.1", "type": "compare", "kicker": "<i>Sobre sentido y referencia</i> · 1892", "a": { "h": "lucero de la mañana" }, "b": { "h": "lucero de la tarde" }, "arrow": "Venus", "small": "la misma referencia, dos sentidos: dos modos de presentarlo" },
+    { "at": "3.3", "type": "big", "kicker": "Un descubrimiento astronómico, no una trivialidad", "h": "«El lucero de la mañana es el lucero de la tarde»", "small": "la distinción reaparecerá en la semana siete" },
+    { "at": "4.1", "type": "chain", "kicker": "Una paradoja en el sistema de Frege", "nodes": [ { "h": "Bertrand Russell" }, { "h": "Gottlob Frege" } ], "arrows": [ "→ una carta, 1902 →" ], "small": "el conjunto de todos los conjuntos que no se pertenecen a sí mismos" },
+    { "at": "4.2", "type": "list", "kicker": "<i>Sobre el denotar</i> · 1905", "h2": "«El actual rey de Francia es calvo» dice que…", "items": [ "existe un rey de Francia", "solo uno", "y es calvo: <b>falso</b>, no sin sentido" ] },
+    { "at": "4.4", "type": "compare", "a": { "h": "GRAMÁTICA", "small": "engaña" }, "b": { "h": "FORMA LÓGICA", "small": "revela lo que realmente decimos" } },
+    { "at": "5.1", "type": "sage", "id": "wittgenstein", "quote": "El mundo es la totalidad de los hechos, no de las cosas.", "h2": "<i>Tractatus lógico-filosófico</i> · 1921", "tag": "alumno de Russell en Cambridge" },
+    { "at": "5.3", "type": "term", "term": "Teoría figurativa", "def": "la proposición es una figura lógica de un hecho posible: solo tiene sentido lo que puede figurar hechos" },
+    { "at": "5.4", "type": "pills", "strike": [ "falsas" ], "h2": "ética · estética · metafísica: <em>sin sentido</em>", "pills": [ "intentan decir lo que solo puede mostrarse" ] },
+    { "at": "6.1", "type": "big", "kicker": "Lo místico existe: se muestra", "h": "Una escalera que hay que tirar después de subir" },
+    { "at": "6.3", "type": "quote", "src": "<i>Tractatus</i> · la última frase", "text": "De lo que no se puede hablar, hay que callar." },
+    { "at": "6.4", "type": "chain", "kicker": "Wittgenstein contra Wittgenstein", "nodes": [ { "h": "<i>Tractatus</i>", "small": "1921" }, { "h": "<i>Investigaciones filosóficas</i>", "small": "1953, tras su muerte" } ], "arrows": [ "→ crítica →" ] },
+    { "at": "7.1", "type": "chips", "kicker": "El Círculo de Viena", "items": [ "Moritz Schlick", "Rudolf Carnap" ], "hl": [0], "small": "leyó el <i>Tractatus</i> como un manifiesto antimetafísico" },
+    { "at": "7.2", "type": "term", "kicker": "Positivismo lógico", "term": "Principio de verificación", "def": "una proposición tiene sentido solo si es verdad lógica o puede verificarse con la experiencia" },
+    { "at": "7.3", "type": "big", "kicker": "Rudolf Carnap · 1932", "h": "La superación de la metafísica", "small": "mediante el análisis lógico del lenguaje" },
+    { "at": "8.1", "type": "duo", "a": "aristoteles", "b": "tomas", "small": "mucho que aprender:", "big": "rigor lógico, desconfianza ante las palabras vacías" },
+    { "at": "8.3", "type": "pills", "kicker": "Un supuesto que el realista rechaza", "strike": [ "con sentido = verificable por los sentidos" ], "h2": "sería decidir de antemano que solo existe", "pills": [ "lo que se ve", "lo que se mide" ] },
+    { "at": "8.5", "type": "list", "kicker": "La inteligencia no solo registra hechos", "h2": "capta en ellos…", "items": [ "el ser", "la esencia", "la causa" ] },
+    { "at": "8.6", "type": "sage", "id": "aristoteles", "quote": "El ser se dice de muchas maneras.", "tag": "por analogía: no cabe en un solo signo lógico" },
+    { "at": "8.7", "type": "vs", "kicker": "Lo indecible", "no": { "h": "Condenado al silencio" }, "yes": { "h": "Conceptos analógicos", "d": "y humildes: la tarea de la metafísica" } },
+    { "at": "9.1", "type": "quote", "src": "Heidegger, citado por Carnap", "text": "La nada misma anonada.", "tag": "pseudoproposición: un sentimiento de la vida, como músicos sin talento musical" },
+    { "at": "9.3", "type": "list", "kicker": "El programa no cayó por una sola objeción", "items": [ "el principio no es verdad lógica ni verificable", "Popper: las leyes universales no se verifican", "Quine, 1951: contra lo analítico y lo sintético", "nunca se formuló un criterio satisfactorio" ] },
+    { "at": "9.5", "type": "big", "kicker": "La semana próxima", "h": "La metafísica vuelve por la puerta de la lógica" }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "bg": [
+    {
+      "at": "1.1",
+      "img": "academia/s5-04.jpg",
+      "move": "in"
+    },
+    {
+      "at": "1.3",
+      "img": "esc-aristoteles.jpg",
+      "move": "l"
+    },
+    {
+      "at": "2.1",
+      "img": "esc-tomas.jpg",
+      "move": "r"
+    },
+    {
+      "at": "3.1",
+      "img": "e-34.jpg",
+      "move": "up"
+    },
+    {
+      "at": "3.5",
+      "img": "e-35.jpg",
+      "move": "in"
+    },
+    {
+      "at": "4.1",
+      "img": "e-1.jpg",
+      "move": "l"
+    },
+    {
+      "at": "5.1",
+      "img": "e-23.jpg",
+      "move": "out"
+    },
+    {
+      "at": "6.2",
+      "img": "esc-aristoteles.jpg",
+      "move": "r"
+    },
+    {
+      "at": "7.1",
+      "img": "academia/sem-5.jpg",
+      "move": "up"
+    },
+    {
+      "at": "8.1",
+      "img": "esc-heidegger.jpg",
+      "move": "l"
+    },
+    {
+      "at": "8.3",
+      "img": "academia/s5-04.jpg",
+      "move": "out"
+    }
+  ],
+  "beats": [
+    {
+      "at": "1.1",
+      "type": "big",
+      "kicker": "En las criaturas, la esencia es distinta del ser",
+      "h": "¿Qué es ese ser?"
+    },
+    {
+      "at": "1.3",
+      "type": "sage",
+      "id": "aristoteles",
+      "h2": "la forma es el acto por excelencia",
+      "tag": "lo que hace que algo sea lo que es"
+    },
+    {
+      "at": "1.5",
+      "type": "chain",
+      "kicker": "Tomás da un paso más",
+      "nodes": [
+        {
+          "h": "la forma",
+          "small": "en potencia"
+        },
+        {
+          "h": "el ser",
+          "small": "su acto"
+        }
+      ],
+      "arrows": [
+        "respecto de →"
+      ]
+    },
+    {
+      "at": "1.6",
+      "type": "mega",
+      "kicker": "La gran originalidad de Tomás",
+      "word": "esse",
+      "h2": "el acto de ser",
+      "small": "el acto de los actos"
+    },
+    {
+      "at": "2.1",
+      "type": "quote",
+      "src": "Tomás · cuestiones disputadas sobre la potencia",
+      "text": "El ser es la actualidad de todos los actos y por eso la perfección de todas las perfecciones."
+    },
+    {
+      "at": "2.2",
+      "type": "big",
+      "kicker": "<i>Suma Teológica</i>",
+      "h": "Lo más íntimo de cada cosa",
+      "small": "lo que está en ella más profundamente"
+    },
+    {
+      "at": "2.3",
+      "type": "vs",
+      "no": {
+        "h": "Un mero hecho",
+        "d": "estar ahí"
+      },
+      "yes": {
+        "h": "La perfección más radical",
+        "d": "sin ella ninguna forma sería nada"
+      }
+    },
+    {
+      "at": "3.1",
+      "type": "thesis",
+      "left": "esencia",
+      "op": "mide",
+      "right": "ser",
+      "small": "el acto recibido en una potencia queda limitado por ella",
+      "tag": "la esencia recibe el ser"
+    },
+    {
+      "at": "3.3",
+      "type": "list",
+      "kicker": "Por eso el ser se tiene en grados diversos",
+      "items": [
+        "la piedra",
+        "la planta",
+        "el animal",
+        "el ser humano",
+        "el ángel"
+      ]
+    },
+    {
+      "at": "3.4",
+      "type": "term",
+      "kicker": "Dios no recibe el ser",
+      "term": "<i>Ipsum esse subsistens</i>",
+      "def": "el ser mismo subsistente, sin límite alguno"
+    },
+    {
+      "at": "3.5",
+      "type": "sage",
+      "id": "moises",
+      "quote": "El que es",
+      "h2": "en Dios, esencia y ser son idénticos",
+      "tag": "Éxodo · para Tomás, el nombre más propio de Dios"
+    },
+    {
+      "at": "4.1",
+      "type": "compare",
+      "kicker": "La doctrina de la participación",
+      "a": {
+        "h": "PLATÓN",
+        "small": "una idea platónica"
+      },
+      "b": {
+        "h": "TOMÁS",
+        "small": "la transforma"
+      },
+      "small": "participar: tener de modo parcial lo que otro tiene de modo total"
+    },
+    {
+      "at": "4.3",
+      "type": "big",
+      "h": "Dios <em>es</em> su ser",
+      "small": "las demás cosas no son su ser: participan del ser"
+    },
+    {
+      "at": "4.4",
+      "type": "vs",
+      "kicker": "La creación",
+      "no": {
+        "h": "Un cambio",
+        "d": "a partir de algo previo"
+      },
+      "yes": {
+        "h": "Comunicar el ser",
+        "d": "a partir de nada · dependencia total y continua"
+      }
+    },
+    {
+      "at": "5.1",
+      "type": "big",
+      "kicker": "Un problema serio",
+      "h": "«Dios es» · «la piedra es»",
+      "small": "¿usamos la palabra en el mismo sentido?"
+    },
+    {
+      "at": "5.3",
+      "type": "checks",
+      "no": true,
+      "h2": "Dos salidas que no sirven",
+      "items": [
+        "<b>unívocamente</b>: Dios sería un ente más",
+        "<b>equívocamente</b>: nada verdadero diríamos de Dios"
+      ]
+    },
+    {
+      "at": "5.5",
+      "type": "mega",
+      "kicker": "Un camino intermedio",
+      "word": "analogía",
+      "h2": "ni unívoca ni puramente equívoca",
+      "small": "según el orden de la criatura a Dios, su principio y causa · <i>Suma Teológica</i>"
+    },
+    {
+      "at": "6.2",
+      "type": "words",
+      "kicker": "El ejemplo clásico",
+      "big": "sano",
+      "items": [
+        "el animal",
+        "el alimento",
+        "el color del rostro"
+      ],
+      "small": "cada uno, por su relación con la salud del animal"
+    },
+    {
+      "at": "6.3",
+      "type": "sage",
+      "id": "aristoteles",
+      "quote": "El ente se dice de muchas maneras, pero siempre en relación con uno.",
+      "tag": "lo había dicho ya Aristóteles"
+    },
+    {
+      "at": "7.1",
+      "type": "big",
+      "kicker": "Los debates · 1498, el cardenal Cayetano",
+      "h": "Analogía de proporcionalidad propia",
+      "small": "para él, la verdadera analogía del ente"
+    },
+    {
+      "at": "7.3",
+      "type": "list",
+      "kicker": "Muchos estudiosos del siglo XX",
+      "h2": "Bernard Montagnes · Ralph McInerny",
+      "items": [
+        "los textos de Tomás no encajan en un único esquema",
+        "su vocabulario varía de una obra a otra"
+      ]
+    },
+    {
+      "at": "7.4",
+      "type": "compare",
+      "kicker": "También se discute el alcance del acto de ser",
+      "a": {
+        "h": "ACTO DE SER",
+        "small": "en el centro: Gilson · Fabro"
+      },
+      "b": {
+        "h": "ESENCIA",
+        "small": "lecturas más esencialistas"
+      },
+      "sym": true
+    },
+    {
+      "at": "8.1",
+      "type": "sage",
+      "id": "heidegger",
+      "h2": "la metafísica occidental habría olvidado el ser",
+      "tag": "semestre 8 · respuesta tomista: el ser como acto, no como cosa"
+    },
+    {
+      "at": "8.3",
+      "type": "list",
+      "kicker": "Quédate con tres ideas",
+      "items": [
+        "el ser es <b>acto</b>",
+        "las criaturas lo <b>participan</b>, limitado por su esencia",
+        "de Dios hablamos por <b>analogía</b>"
+      ]
+    }
+  ]
+}

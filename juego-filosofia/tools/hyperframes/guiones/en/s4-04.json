@@ -1,0 +1,43 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s4-04.jpg", "move": "in" },
+    { "at": "1.3", "img": "esc-agustin.jpg", "move": "r" },
+    { "at": "2.1", "img": "e-37.jpg", "move": "zoom" },
+    { "at": "3.1", "img": "e-29.jpg", "move": "l" },
+    { "at": "3.3", "img": "esc-platon.jpg", "move": "up" },
+    { "at": "4.1", "img": "academia/sem-4.jpg", "move": "in" },
+    { "at": "4.4", "img": "esc-tomas.jpg", "move": "r" },
+    { "at": "5.1", "img": "e-23.jpg", "move": "out" },
+    { "at": "6.1", "img": "e-2.jpg", "move": "l" },
+    { "at": "7.1", "img": "e-3.jpg", "move": "up" },
+    { "at": "7.3", "img": "e-22.jpg", "move": "in" },
+    { "at": "8.1", "img": "e-39.jpg", "move": "out" },
+    { "at": "8.3", "img": "esc-arendt.jpg", "move": "r" }
+  ],
+  "beats": [
+    { "at": "1.2", "type": "chips", "kicker": "Augustine, today", "items": [ "knowledge", "the Trinity", "history" ], "small": "one thread ties them together" },
+    { "at": "1.3", "type": "quote", "src": "Augustine · <i>On True Religion</i>", "text": "Do not go outside, return into yourself; truth dwells in the inner man.", "tag": "the road to truth runs inward" },
+    { "at": "1.5", "type": "big", "kicker": "What is often forgotten", "h": "Transcend yourself as well", "small": "if you find that your nature is changeable" },
+    { "at": "2.1", "type": "chain", "kicker": "From outside to inside, from inside upward", "nodes": [ { "h": "Things", "small": "external" }, { "h": "The soul", "small": "finds itself changeable" }, { "h": "The truth", "small": "unchangeable, above" } ], "arrows": [ "→ inward →", "↗ upward" ] },
+    { "at": "2.3", "type": "quote", "src": "Augustine · <i>Confessions</i>", "text": "God is more inward than my innermost self and higher than my highest.", "tag": "interiority is not shutting oneself in: it opens onto transcendence" },
+    { "at": "3.1", "type": "words", "kicker": "How do we know necessary truths?", "items": [ "7 + 3 = 10", "the eternal is preferable to the temporal" ], "small": "not from the senses, which show only changing things" },
+    { "at": "3.3", "type": "vs", "kicker": "In <i>On the Trinity</i>, Augustine rejects Plato", "no": { "h": "Recollection", "d": "Plato: the memory of a previous life" }, "yes": { "h": "Illumination", "d": "an intelligible light that comes from God" } },
+    { "at": "4.1", "type": "big", "kicker": "<i>On the Teacher</i> · a dialogue with his son Adeodatus", "h": "Words teach nothing by themselves", "small": "they only invite us to look" },
+    { "at": "4.2", "type": "term", "term": "The inner teacher", "def": "The Truth that dwells in the mind, which Augustine identifies with Christ." },
+    { "at": "4.3", "type": "compare", "sym": true, "kicker": "How should illumination be understood?", "a": { "h": "Contents", "small": "does God give them to us?" }, "b": { "h": "Light", "small": "or only the light to judge them?" }, "small": "one of the most disputed questions among his interpreters" },
+    { "at": "4.4", "type": "sage", "id": "tomas", "h2": "The light is in each person’s agent intellect", "tag": "a participation in the divine light that abstracts the intelligible from the sensible" },
+    { "at": "5.1", "type": "big", "kicker": "<i>On the Trinity</i> · fifteen books, some twenty years", "h": "Traces of the triune God in the soul", "small": "made in the image of God, says Genesis" },
+    { "at": "5.2", "type": "words", "kicker": "Above all, one triad", "items": [ "memory", "understanding", "will" ], "small": "also: the mind, its knowledge of itself and the love with which it loves itself" },
+    { "at": "5.3", "type": "thesis", "left": "three", "op": "=", "right": "one", "small": "one life, one mind, one essence", "tag": "I remember that I understand and will · I understand that I remember and will" },
+    { "at": "6.1", "type": "big", "kicker": "410 · Alaric’s Goths sack Rome", "h": "The Christians’ fault?", "small": "the pagans: Rome falls because it abandoned its gods" },
+    { "at": "6.3", "type": "list", "kicker": "<i>City of God</i> · 22 books · 413–426", "items": [ "<b>Books 1–10</b> · refute the accusation", "debate pagan religion and philosophy", "great esteem for the Platonists", "<b>Books 11–22</b> · origin, course and end of two cities" ] },
+    { "at": "7.1", "type": "compare", "sym": true, "kicker": "Two loves made two cities", "a": { "h": "EARTHLY", "small": "love of self to the contempt of God" }, "b": { "h": "HEAVENLY", "small": "love of God to the contempt of self" } },
+    { "at": "7.2", "type": "vs", "no": { "h": "Church and State", "d": "not simply that" }, "yes": { "h": "Mixed together in history", "d": "separated only at the end" } },
+    { "at": "7.3", "type": "quote", "src": "Augustine demythologizes power", "text": "Take away justice, and what are kingdoms but great bands of robbers?" },
+    { "at": "7.4", "type": "mega", "kicker": "Peace", "word": "tranquillitas ordinis", "h2": "the tranquility of order" },
+    { "at": "7.5", "type": "compare", "kicker": "History", "a": { "h": "CYCLE", "small": "for many Greeks" }, "b": { "h": "LINE", "small": "with meaning" } },
+    { "at": "8.1", "type": "chain", "kicker": "800 years of authority in the Latin West", "nodes": [ { "h": "Anselm", "small": "his follower" }, { "h": "Bonaventure", "small": "follows him closely" }, { "h": "Thomas", "small": "quotes him constantly" } ] },
+    { "at": "8.3", "type": "sage", "id": "arendt", "h2": "doctoral dissertation: the concept of love in Augustine", "tag": "Luther, Descartes and Pascal will read him too" },
+    { "at": "8.4", "type": "pills", "h2": "the Western way of thinking about…", "pills": [ "the self", "the will", "history" ] }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "bg": [
+    {
+      "at": "1.1",
+      "img": "academia/s5-08.jpg",
+      "move": "in"
+    },
+    {
+      "at": "1.4",
+      "img": "e-3.jpg",
+      "move": "l"
+    },
+    {
+      "at": "2.1",
+      "img": "esc-agustin.jpg",
+      "move": "r"
+    },
+    {
+      "at": "3.1",
+      "img": "e-26.jpg",
+      "move": "up"
+    },
+    {
+      "at": "4.3",
+      "img": "esc-agustin.jpg",
+      "move": "in"
+    },
+    {
+      "at": "5.1",
+      "img": "e-34.jpg",
+      "move": "out"
+    },
+    {
+      "at": "5.5",
+      "img": "esc-anselmo.jpg",
+      "move": "l"
+    },
+    {
+      "at": "6.2",
+      "img": "academia/sem-5.jpg",
+      "move": "r"
+    },
+    {
+      "at": "6.3",
+      "img": "esc-tomas.jpg",
+      "move": "in"
+    },
+    {
+      "at": "7.1",
+      "img": "e-3.jpg",
+      "move": "up"
+    },
+    {
+      "at": "7.3",
+      "img": "e-25.jpg",
+      "move": "l"
+    },
+    {
+      "at": "8.1",
+      "img": "academia/s5-08.jpg",
+      "move": "out"
+    },
+    {
+      "at": "8.4",
+      "img": "esc-ockham.jpg",
+      "move": "r"
+    }
+  ],
+  "beats": [
+    {
+      "at": "1.1",
+      "type": "mega",
+      "kicker": "Juan de Fidanza · Bagnoregio, cerca de Viterbo",
+      "word": "Buenaventura",
+      "h2": "hacia 1217 · algunos proponen 1221"
+    },
+    {
+      "at": "1.2",
+      "type": "chain",
+      "nodes": [
+        {
+          "h": "París",
+          "small": "con Alejandro de Hales"
+        },
+        {
+          "h": "Franciscano",
+          "small": "entra en la orden"
+        },
+        {
+          "h": "Maestro",
+          "small": "1257, como Tomás"
+        }
+      ],
+      "small": "reconocido por la universidad tras el conflicto con los seculares"
+    },
+    {
+      "at": "1.4",
+      "type": "timeline",
+      "kicker": "Gobierno y final",
+      "points": [
+        {
+          "y": "1257",
+          "t": "ministro general de los franciscanos, diecisiete años"
+        },
+        {
+          "y": "1273",
+          "t": "cardenal"
+        },
+        {
+          "y": "julio de 1274",
+          "t": "muere durante el concilio de Lyon"
+        }
+      ],
+      "small": "pocos meses después que Tomás"
+    },
+    {
+      "at": "2.1",
+      "type": "sage",
+      "id": "agustin",
+      "h2": "una tradición profundamente agustiniana",
+      "tag": "usa a Aristóteles, pero subordina la filosofía a la sabiduría cristiana"
+    },
+    {
+      "at": "2.3",
+      "type": "big",
+      "h": "La filosofía es un camino",
+      "small": "el peligro es detenerse en él"
+    },
+    {
+      "at": "2.4",
+      "type": "mega",
+      "word": "Cristo",
+      "h2": "el centro de todas las ciencias",
+      "small": "todos los saberes deben reconducirse a la teología"
+    },
+    {
+      "at": "3.1",
+      "type": "big",
+      "kicker": "1259 · monte Alverna",
+      "h": "<i>Itinerario de la mente hacia Dios</i>",
+      "small": "la visión de Francisco: un serafín de seis alas · seis grados de ascenso"
+    },
+    {
+      "at": "3.3",
+      "type": "list",
+      "kicker": "Prólogo · solo para un «hombre de deseos»",
+      "items": [
+        "no la lectura sin unción",
+        "ni la especulación sin devoción",
+        "ni la investigación sin admiración"
+      ]
+    },
+    {
+      "at": "4.1",
+      "type": "chain",
+      "kicker": "El ascenso",
+      "nodes": [
+        {
+          "h": "Fuera",
+          "small": "los vestigios de Dios"
+        },
+        {
+          "h": "Dentro"
+        },
+        {
+          "h": "Arriba"
+        }
+      ],
+      "small": "primero, Dios en sus vestigios del mundo sensible"
+    },
+    {
+      "at": "4.3",
+      "type": "eq",
+      "kicker": "Dentro: la mente, imagen de Dios",
+      "terms": [
+        {
+          "gr": "memoria"
+        },
+        {
+          "gr": "inteligencia"
+        },
+        {
+          "gr": "voluntad"
+        }
+      ],
+      "result": {
+        "gr": "Trinidad",
+        "me": "reflejada"
+      }
+    },
+    {
+      "at": "4.4",
+      "type": "compare",
+      "kicker": "Arriba: por encima de nosotros",
+      "a": {
+        "h": "Dios como ser"
+      },
+      "b": {
+        "h": "Dios como bien"
+      },
+      "sym": true
+    },
+    {
+      "at": "4.5",
+      "type": "mega",
+      "kicker": "Al final, inspirado en Dionisio",
+      "word": "exceso",
+      "h2": "místico",
+      "small": "el intelecto se detiene; el afecto pasa entero a Dios"
+    },
+    {
+      "at": "5.1",
+      "type": "thesis",
+      "left": "ser puro",
+      "right": "Dios",
+      "small": "el ser es lo primero que entra en el intelecto",
+      "tag": "capítulo quinto · sin mezcla de no ser"
+    },
+    {
+      "at": "5.3",
+      "type": "quote",
+      "src": "Buenaventura · <i>Itinerario</i>, capítulo 5",
+      "text": "Es admirable la ceguera del intelecto, que no considera lo que ve primero y sin lo cual nada puede conocer.",
+      "tag": "como el ojo atento a los colores no ve la luz"
+    },
+    {
+      "at": "5.5",
+      "type": "duo",
+      "a": "anselmo",
+      "b": "agustin",
+      "small": "fíjate en el",
+      "big": "eco"
+    },
+    {
+      "at": "6.2",
+      "type": "term",
+      "kicker": "De ahí su doctrina de la",
+      "term": "iluminación",
+      "def": "las razones eternas de Dios intervienen como regla: no vistas directamente, sino percibidas con las cosas"
+    },
+    {
+      "at": "6.3",
+      "type": "sage",
+      "id": "tomas",
+      "h2": "basta el intelecto agente",
+      "tag": "una luz creada que participa de la divina"
+    },
+    {
+      "at": "6.4",
+      "type": "checks",
+      "h2": "La ventaja, para el realismo tomista",
+      "items": [
+        "la luz natural tiene consistencia propia",
+        "sin restar nada a nuestra dependencia de Dios"
+      ]
+    },
+    {
+      "at": "6.5",
+      "type": "term",
+      "term": "ejemplarismo",
+      "def": "las cosas son copias de las ideas divinas"
+    },
+    {
+      "at": "6.6",
+      "type": "list",
+      "kicker": "¿Un mundo eterno?",
+      "items": [
+        "<b>Buenaventura</b>: demostrable que no puede ser eterno",
+        "<b>Tomás</b>: no puede demostrarse ni lo uno ni lo otro"
+      ]
+    },
+    {
+      "at": "7.1",
+      "type": "chips",
+      "kicker": "1273 · <i>Conferencias sobre el Hexamerón</i>",
+      "items": [
+        "eternidad del mundo",
+        "unidad del intelecto",
+        "necesidad de todo"
+      ],
+      "small": "los errores de ciertos filósofos · la tensión crece"
+    },
+    {
+      "at": "7.3",
+      "type": "timeline",
+      "kicker": "Las condenas de 1277",
+      "points": [
+        {
+          "y": "enero",
+          "t": "Juan XXI pide a Tempier que investigue"
+        },
+        {
+          "y": "7 de marzo",
+          "t": "Tempier condena 219 proposiciones"
+        },
+        {
+          "y": "Oxford",
+          "t": "once días después, Kilwardby condena treinta"
+        }
+      ],
+      "small": "reunidas con prisa y sin orden"
+    },
+    {
+      "at": "8.1",
+      "type": "list",
+      "kicker": "Lo que condena la lista",
+      "items": [
+        "la eternidad del mundo",
+        "la unidad del intelecto",
+        "el determinismo astral",
+        "«no hay estado más excelente que la filosofía»",
+        "límites al poder divino: «no podría hacer varios mundos»"
+      ]
+    },
+    {
+      "at": "8.2",
+      "type": "big",
+      "kicker": "¿Apuntaba a Tomás?",
+      "h": "Algunas tesis parecen tocarlo",
+      "small": "se discute cuántas · en 1325 se anuló en lo que lo tocaba"
+    },
+    {
+      "at": "8.3",
+      "type": "pills",
+      "kicker": "Pierre Duhem",
+      "strike": [
+        "1277: nacimiento de la ciencia moderna"
+      ],
+      "h2": "una tesis hoy muy matizada"
+    },
+    {
+      "at": "8.4",
+      "type": "chips",
+      "kicker": "Lo seguro: más acento en la omnipotencia y la libertad divinas",
+      "items": [
+        "Duns Escoto",
+        "Ockham"
+      ],
+      "small": "lo veremos en las próximas semanas"
+    }
+  ]
+}

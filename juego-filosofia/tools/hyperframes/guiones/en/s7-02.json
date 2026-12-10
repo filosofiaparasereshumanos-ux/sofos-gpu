@@ -1,0 +1,386 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "esc-locke.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "academia/s7-02.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-37.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "academia/sem-7.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.6",
+   "img": "esc-leibniz.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "e-27.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-galileo.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.3",
+   "img": "esc-democrito.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.1",
+   "img": "e-39.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-locke.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.1",
+   "img": "e-5.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.5",
+   "img": "e-27.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.7",
+   "img": "e-3.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "sage",
+   "id": "locke",
+   "h2": "physician · exile in Holland · returns after 1688",
+   "tag": "<i>Two Treatises of Government</i> · <i>Letter Concerning Toleration</i> · <i>Essay</i> (1690)"
+  },
+  {
+   "at": "1.3",
+   "type": "chain",
+   "kicker": "How the <i>Essay</i> began",
+   "nodes": [
+    {
+     "h": "An argument",
+     "small": "friends getting nowhere"
+    },
+    {
+     "h": "Examine",
+     "small": "our own abilities"
+    },
+    {
+     "h": "Delimit",
+     "small": "what objects the understanding can deal with"
+    }
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "pills",
+   "kicker": "Book one: against innate ideas",
+   "h2": "if they were engraved on the soul, everyone would know them",
+   "pills": [
+    "“whatever is, is”",
+    "“it is impossible for the same thing to be and not to be”"
+   ]
+  },
+  {
+   "at": "2.4",
+   "type": "quote",
+   "src": "Locke · <i>Essay</i>, book one",
+   "text": "To say a truth is imprinted on the mind without the mind perceiving it is close to a contradiction.",
+   "tag": "he denies not natural capacities, but ready-made ideas"
+  },
+  {
+   "at": "3.1",
+   "type": "mega",
+   "kicker": "A blank sheet · where does it all come from?",
+   "word": "experience",
+   "h2": "the materials of reason"
+  },
+  {
+   "at": "3.5",
+   "type": "compare",
+   "kicker": "Two sources of ideas",
+   "a": {
+    "h": "Sensation",
+    "small": "yellow · heat · hard"
+   },
+   "b": {
+    "h": "Reflection",
+    "small": "thinking · doubting · willing"
+   },
+   "small": "external things · the mind’s own operations"
+  },
+  {
+   "at": "3.6",
+   "type": "sage",
+   "id": "leibniz",
+   "quote": "There is nothing in the understanding that was not first in the senses, except the understanding itself.",
+   "tag": "the mind: a block of veined marble"
+  },
+  {
+   "at": "4.1",
+   "type": "pills",
+   "kicker": "Simple ideas · atoms of experience",
+   "pills": [
+    "received <b>passively</b>",
+    "cannot be <b>invented</b>",
+    "without tasting a pineapple, no idea of its <b>flavor</b>"
+   ]
+  },
+  {
+   "at": "4.3",
+   "type": "list",
+   "kicker": "Complex ideas",
+   "h2": "the mind composes them actively",
+   "items": [
+    "<b>modes</b> · triangle, gratitude, a dozen",
+    "<b>substances</b> · man, gold, lead",
+    "<b>relations</b> · cause, father"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "chain",
+   "kicker": "An inherited distinction",
+   "nodes": [
+    {
+     "h": "Democritus"
+    },
+    {
+     "h": "Galileo"
+    },
+    {
+     "h": "Boyle"
+    },
+    {
+     "h": "Locke"
+    }
+   ]
+  },
+  {
+   "at": "5.2",
+   "type": "words",
+   "kicker": "Primary qualities",
+   "items": [
+    "solidity",
+    "extension",
+    "figure",
+    "motion",
+    "number"
+   ],
+   "small": "inseparable from bodies: our ideas resemble them"
+  },
+  {
+   "at": "5.3",
+   "type": "pills",
+   "kicker": "Secondary qualities",
+   "h2": "powers of bodies to produce sensations in us",
+   "pills": [
+    "colors",
+    "sounds",
+    "tastes",
+    "smells"
+   ]
+  },
+  {
+   "at": "5.4",
+   "type": "compare",
+   "kicker": "The same water",
+   "a": {
+    "h": "Hot",
+    "small": "to one hand"
+   },
+   "b": {
+    "h": "Cold",
+    "small": "to the other"
+   }
+  },
+  {
+   "at": "6.1",
+   "type": "chain",
+   "kicker": "What holds up the qualities?",
+   "nodes": [
+    {
+     "h": "World"
+    },
+    {
+     "h": "Elephant"
+    },
+    {
+     "h": "Tortoise"
+    },
+    {
+     "h": "Something…",
+     "small": "he knew not what"
+    }
+   ]
+  },
+  {
+   "at": "6.4",
+   "type": "term",
+   "kicker": "Substance according to Locke",
+   "term": "a “something I know not what”",
+   "def": "a supposed support of qualities: it exists, but we have no clear idea of it"
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "Second edition · 1694",
+   "h": "Personal identity"
+  },
+  {
+   "at": "7.2",
+   "type": "thesis",
+   "id": "locke",
+   "left": "person",
+   "right": "consciousness",
+   "small": "not substance: it extends as far back as consciousness reaches"
+  },
+  {
+   "at": "7.4",
+   "type": "compare",
+   "a": {
+    "h": "Prince",
+    "small": "soul and memories"
+   },
+   "b": {
+    "h": "Cobbler",
+    "small": "the body"
+   },
+   "arrow": "enters",
+   "note": "that man would be the prince",
+   "small": "“person,” a forensic term: responsibility and punishment"
+  },
+  {
+   "at": "8.1",
+   "type": "vs",
+   "kicker": "Butler and Reid object",
+   "no": {
+    "h": "Memory constitutes",
+    "d": "identity"
+   },
+   "yes": {
+    "h": "Memory presupposes",
+    "d": "identity"
+   }
+  },
+  {
+   "at": "8.3",
+   "type": "chain",
+   "kicker": "Reid’s general",
+   "nodes": [
+    {
+     "h": "General"
+    },
+    {
+     "h": "Officer"
+    },
+    {
+     "h": "Flogged boy"
+    }
+   ],
+   "arrows": [
+    "remembers",
+    "remembers"
+   ],
+   "small": "the general does not remember the boy: would he be and not be the same person?"
+  },
+  {
+   "at": "8.4",
+   "type": "pills",
+   "kicker": "Locke’s legacy",
+   "h2": "explaining knowledge from experience… and two cracks",
+   "pills": [
+    "<b>substance</b>",
+    "the <b>self</b>"
+   ]
+  },
+  {
+   "at": "9.1",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "Locke is right: there are no innate ideas",
+   "tag": "<i>On the Soul</i>: the intellect, an unwritten tablet"
+  },
+  {
+   "at": "9.2",
+   "type": "vs",
+   "kicker": "But realism disagrees",
+   "no": {
+    "h": "We know ideas",
+    "d": "and from them we try<br>to reach things (Locke)"
+   },
+   "yes": {
+    "h": "We know things",
+    "d": "the idea is that by which<br>we know (Thomas)"
+   }
+  },
+  {
+   "at": "9.5",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Mind"
+    },
+    {
+     "h": "Idea",
+     "small": "a painting in the middle"
+    },
+    {
+     "h": "World"
+    }
+   ],
+   "arrows": [
+    "→",
+    "does it resemble?"
+   ],
+   "small": "what Berkeley and Hume will exploit"
+  },
+  {
+   "at": "9.6",
+   "type": "compare",
+   "kicker": "Substance",
+   "a": {
+    "h": "Locke",
+    "small": "a hidden support behind the qualities"
+   },
+   "b": {
+    "h": "Realism",
+    "small": "the very thing we understand"
+   }
+  },
+  {
+   "at": "9.7",
+   "type": "quote",
+   "src": "Boethius · definition of person",
+   "text": "An individual substance of a rational nature.",
+   "tag": "the person is not reduced to memory: it remains the same even when it forgets"
+  }
+ ]
+}

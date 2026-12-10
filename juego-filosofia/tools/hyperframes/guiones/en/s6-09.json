@@ -1,0 +1,342 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s6-09.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "e-34.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-leibniz.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "e-38.jpg",
+   "move": "up"
+  },
+  {
+   "at": "5.1",
+   "img": "e-28.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.1",
+   "img": "e-29.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "e-37.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-hume.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.2",
+   "img": "esc-leibniz.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.5",
+   "img": "e-39.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.7",
+   "img": "academia/sem-6.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "If there is a sufficient reason…",
+   "h": "Why this world and not another?"
+  },
+  {
+   "at": "1.2",
+   "type": "mega",
+   "kicker": "A famous and ridiculed thesis",
+   "word": "the best",
+   "h2": "of all possible worlds"
+  },
+  {
+   "at": "1.3",
+   "type": "pills",
+   "kicker": "Setting the caricature aside",
+   "strike": [
+    "everything is pleasant",
+    "there is no evil"
+   ],
+   "h2": "Leibniz says something…",
+   "pills": [
+    "more <b>precise</b>",
+    "and more <b>debatable</b>"
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "term",
+   "kicker": "In God’s intellect",
+   "term": "Possible worlds",
+   "def": "Infinitely many complete series of things that could exist together without contradiction."
+  },
+  {
+   "at": "2.2",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Infinitely many",
+     "small": "possible worlds"
+    },
+    {
+     "h": "One",
+     "small": "only one can exist"
+    },
+    {
+     "h": "Fitness",
+     "small": "its degree of perfection"
+    }
+   ],
+   "small": "there must be a reason for God to choose one"
+  },
+  {
+   "at": "2.4",
+   "type": "thesis",
+   "left": "variety + order",
+   "right": "the best",
+   "small": "the greatest possible variety with the greatest possible order",
+   "tag": "God, supremely wise and good, chooses like a geometer the most elegant solution"
+  },
+  {
+   "at": "3.1",
+   "type": "chips",
+   "kicker": "<i>Essays of Theodicy</i> · 1710",
+   "items": [
+    "the goodness of God",
+    "the freedom of man",
+    "the origin of evil"
+   ]
+  },
+  {
+   "at": "3.2",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The only long book he published in his lifetime",
+   "a": {
+    "h": "Sophia Charlotte",
+    "small": "queen of Prussia: conversations"
+   },
+   "b": {
+    "h": "Pierre Bayle",
+    "small": "reason cannot reconcile evil with a good God"
+   }
+  },
+  {
+   "at": "3.3",
+   "type": "eq",
+   "kicker": "A word coined by Leibniz",
+   "terms": [
+    {
+     "gr": "θεός",
+     "tr": "theós",
+     "me": "God"
+    },
+    {
+     "gr": "δίκη",
+     "tr": "díke",
+     "me": "justice"
+    }
+   ],
+   "result": {
+    "gr": "theodicy",
+    "me": "the justification of God in the face of evil"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "list",
+   "kicker": "Three kinds of evil",
+   "items": [
+    "<b>metaphysical</b>: the imperfection of every finite creature",
+    "<b>physical</b>: suffering",
+    "<b>moral</b>: sin"
+   ]
+  },
+  {
+   "at": "4.5",
+   "type": "big",
+   "kicker": "The ultimate origin of evil",
+   "h": "The essential limitation of creatures",
+   "small": "already in God’s ideas, prior to his will"
+  },
+  {
+   "at": "4.6",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "God wills moral evil"
+   },
+   "yes": {
+    "h": "He permits it",
+    "d": "with free creatures and some evils, the world can be better"
+   }
+  },
+  {
+   "at": "4.7",
+   "type": "quote",
+   "src": "Leibniz",
+   "text": "Sometimes a little bitterness is more pleasing than sugar."
+  },
+  {
+   "at": "5.1",
+   "type": "timeline",
+   "kicker": "The most famous objection: a novel",
+   "points": [
+    {
+     "y": "1755",
+     "t": "Lisbon earthquake"
+    },
+    {
+     "y": "1759",
+     "t": "Voltaire: <em>Candide</em>"
+    }
+   ],
+   "small": "Pangloss: all is for the best in the best of all possible worlds"
+  },
+  {
+   "at": "5.3",
+   "type": "big",
+   "kicker": "The satire distorts Leibniz, who never denied pain",
+   "h": "Can the good of the whole justify any suffering?"
+  },
+  {
+   "at": "6.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Logic · two kinds of truths",
+   "a": {
+    "h": "Of reason",
+    "small": "necessary; grounded in contradiction<br>“a triangle has three sides”"
+   },
+   "b": {
+    "h": "Of fact",
+    "small": "contingent; grounded in sufficient reason<br>“Caesar crossed the Rubicon”"
+   }
+  },
+  {
+   "at": "7.1",
+   "type": "thesis",
+   "left": "Caesar",
+   "op": "→",
+   "right": "the Rubicon",
+   "small": "the predicate is contained in the concept of the subject",
+   "tag": "the complete notion of Caesar includes that he will cross the Rubicon"
+  },
+  {
+   "at": "7.3",
+   "type": "big",
+   "h": "Does that not make it necessary?",
+   "small": "Leibniz says no"
+  },
+  {
+   "at": "7.5",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Reason",
+    "small": "finite analysis"
+   },
+   "b": {
+    "h": "Fact",
+    "small": "infinite analysis: only God encompasses it"
+   },
+   "small": "the contrary of a fact implies no contradiction:<br>reasons that <b>incline without necessitating</b>"
+  },
+  {
+   "at": "8.1",
+   "type": "chain",
+   "kicker": "A long line of descendants",
+   "nodes": [
+    {
+     "h": "Leibniz",
+     "small": "reason · fact"
+    },
+    {
+     "h": "Hume",
+     "small": "relations of ideas · matters of fact"
+    },
+    {
+     "h": "Kant",
+     "small": "analytic · synthetic"
+    }
+   ]
+  },
+  {
+   "at": "8.2",
+   "type": "big",
+   "kicker": "You may reject its optimism, but…",
+   "h": "God, freedom and evil in a single system",
+   "small": "the <i>Theodicy</i>, an obligatory reference on the problem of evil"
+  },
+  {
+   "at": "9.1",
+   "type": "checks",
+   "h2": "From Thomas Aquinas’s realism, we owe thanks for…",
+   "items": [
+    "evil is not a substance: it arises from limitation",
+    "God acts with wisdom, not on a whim"
+   ]
+  },
+  {
+   "at": "9.2",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Three disagreements · 1. creation",
+   "no": {
+    "h": "The best possible world",
+    "d": "a reason that compels choosing one"
+   },
+   "yes": {
+    "h": "Free creation",
+    "d": "God could always make better ones: a free gift"
+   }
+  },
+  {
+   "at": "9.5",
+   "type": "term",
+   "kicker": "2. So-called metaphysical evil",
+   "term": "Evil",
+   "def": "The privation of a good that is due, like blindness in the eye. Being finite is not a lack."
+  },
+  {
+   "at": "9.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "3. Truth",
+   "a": {
+    "h": "Leibniz",
+    "small": "inclusion of concepts: treats persons as concepts"
+   },
+   "b": {
+    "h": "Thomas",
+    "small": "adequation of the intellect with the thing that exists"
+   }
+  }
+ ]
+}

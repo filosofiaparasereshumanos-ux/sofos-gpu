@@ -1,0 +1,798 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s7-01.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "esc-bacon.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-4.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "e-37.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "e-18.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.2",
+   "img": "e-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "e-5.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.6",
+   "img": "esc-galileo.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-hobbes.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.5",
+   "img": "e-22.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.1",
+   "img": "e-29.jpg",
+   "move": "up"
+  },
+  {
+   "at": "10.1",
+   "img": "esc-hobbes.jpg",
+   "move": "out"
+  },
+  {
+   "at": "11.1",
+   "img": "e-38.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.1",
+   "img": "e-25.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.1",
+   "img": "e-35.jpg",
+   "move": "r"
+  },
+  {
+   "at": "13.4",
+   "img": "esc-locke.jpg",
+   "move": "l"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.4",
+   "img": "esc-aristoteles.jpg",
+   "move": "out"
+  },
+  {
+   "at": "15.1",
+   "img": "obras/tres-mayo.jpg",
+   "move": "r"
+  },
+  {
+   "at": "15.4",
+   "img": "obras/escuela-atenas.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "16.1",
+   "img": "academia/sem-7.jpg",
+   "move": "in"
+  },
+  {
+   "at": "16.5",
+   "img": "e-39.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "duo",
+   "a": "bacon",
+   "b": "hobbes",
+   "small": "they have almost nothing in common, and yet",
+   "big": "they push in the same direction"
+  },
+  {
+   "at": "1.3",
+   "type": "sage",
+   "id": "bacon",
+   "h2": "Son of Nicholas Bacon, Elizabeth’s Lord Keeper of the Great Seal",
+   "tag": "Cambridge · lawyer at Gray’s Inn · half a life seeking office"
+  },
+  {
+   "at": "1.6",
+   "type": "timeline",
+   "kicker": "Rise and fall",
+   "points": [
+    {
+     "y": "1605",
+     "t": "The Advancement of Learning"
+    },
+    {
+     "y": "James I",
+     "t": "Lord Chancellor"
+    },
+    {
+     "y": "1621",
+     "t": "falls for accepting gifts"
+    }
+   ],
+   "small": "“the justest judge in fifty years; the justest sentence in two hundred”"
+  },
+  {
+   "at": "2.1",
+   "type": "list",
+   "kicker": "Instauratio Magna · the Great Instauration",
+   "h2": "Six parts; he finished only the second, the <i>Novum Organum</i>",
+   "items": [
+    "classification of the sciences",
+    "<b>a new method</b>",
+    "a complete natural history",
+    "ladder of the intellect",
+    "forerunners of the new philosophy",
+    "the philosophy itself"
+   ]
+  },
+  {
+   "at": "2.3",
+   "type": "quote",
+   "src": "Daniel · title page of the <i>Novum Organum</i> (1620)",
+   "text": "Many shall pass through, and knowledge shall be increased.",
+   "tag": "a ship passes the Pillars of Hercules: Bacon, the Columbus of learning"
+  },
+  {
+   "at": "2.5",
+   "type": "compare",
+   "kicker": "Who are the ancients?",
+   "a": {
+    "h": "They",
+    "small": "the childhood of the world"
+   },
+   "b": {
+    "h": "We",
+    "small": "more accumulated experience"
+   },
+   "arrow": "the true ancients",
+   "small": "not venerable for being old"
+  },
+  {
+   "at": "3.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The heart of the method",
+   "a": {
+    "h": "anticipatio mentis",
+    "small": "anticipation of the mind"
+   },
+   "b": {
+    "h": "interpretatio naturae",
+    "small": "interpretation of nature"
+   }
+  },
+  {
+   "at": "3.3",
+   "type": "vs",
+   "no": {
+    "h": "Anticipation",
+    "d": "flies from a few cases to the general: the road now in use"
+   },
+   "yes": {
+    "h": "Interpretation",
+    "d": "the true road, not yet traveled"
+   }
+  },
+  {
+   "at": "3.5",
+   "type": "steps",
+   "src": "The interpretation of nature",
+   "items": [
+    "particular cases",
+    "intermediate axioms",
+    "what is most general"
+   ],
+   "small": "step by step, and only at the end"
+  },
+  {
+   "at": "3.7",
+   "type": "big",
+   "kicker": "Notice the image",
+   "h": "Principles, yes;<br>in a single leap, no",
+   "small": "the logic of the schools secures assent, but does not reach things"
+  },
+  {
+   "at": "4.1",
+   "type": "term",
+   "kicker": "Two details of his sharpness",
+   "term": "speculum inaequale",
+   "def": "an uneven mirror: the understanding mixes its own nature with that of things and distorts them"
+  },
+  {
+   "at": "4.4",
+   "type": "big",
+   "kicker": "An ancient anecdote",
+   "h": "The votive tablets<br>of those who escaped the shipwreck",
+   "small": "did he not now acknowledge the divine power?"
+  },
+  {
+   "at": "4.6",
+   "type": "quote",
+   "src": "The answer, with another question",
+   "text": "And where are the pictures of those who made their vows and drowned?"
+  },
+  {
+   "at": "4.7",
+   "type": "thesis",
+   "left": "one contrary case",
+   "op": ">",
+   "right": "a hundred favorable ones",
+   "small": "the force of the negative instance is greater",
+   "tag": "today, confirmation bias: Bacon described it four centuries ago"
+  },
+  {
+   "at": "5.1",
+   "type": "term",
+   "kicker": "Not only laws: forms",
+   "term": "Form",
+   "def": "what, when present, always produces a simple nature, like heat, and when absent, makes it disappear: an inner law of matter"
+  },
+  {
+   "at": "5.5",
+   "type": "list",
+   "kicker": "The tables of heat",
+   "items": [
+    "cases where it is present",
+    "similar cases where it is absent",
+    "cases where it increases or decreases",
+    "exclude whatever does not always accompany it"
+   ]
+  },
+  {
+   "at": "5.7",
+   "type": "mega",
+   "kicker": "After the exclusion",
+   "word": "vindemiatio prima",
+   "h2": "the first vintage: a provisional hypothesis",
+   "small": "heat: an expansive motion, held in check, that strives through the smaller parts"
+  },
+  {
+   "at": "5.8",
+   "type": "big",
+   "kicker": "A privileged instance",
+   "h": "instantia crucis",
+   "small": "like the signpost at a crossroads: it decides between two rival explanations"
+  },
+  {
+   "at": "6.2",
+   "type": "quote",
+   "src": "Bacon · <i>On the Dignity and Advancement of the Sciences</i>",
+   "text": "Like virgins consecrated to God: dedicated to something holy, but they bear no fruit.",
+   "tag": "final causes in physics"
+  },
+  {
+   "at": "6.4",
+   "type": "big",
+   "kicker": "Bacon does not deny ends",
+   "h": "Of no use<br>for producing effects",
+   "small": "a believer: ends belong to metaphysics and theology"
+  },
+  {
+   "at": "6.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two kinds of experiments",
+   "a": {
+    "h": "Light-bearing",
+    "small": "give light, teach causes"
+   },
+   "b": {
+    "h": "Fruit-bearing",
+    "small": "give immediate fruit"
+   }
+  },
+  {
+   "at": "6.7",
+   "type": "thesis",
+   "left": "light",
+   "op": "→",
+   "right": "all the fruits",
+   "small": "so often presented as a utilitarian, he asks for patience with the light-bearing"
+  },
+  {
+   "at": "6.8",
+   "type": "pills",
+   "kicker": "The New Atlantis",
+   "h2": "an island governed by an academy of sages",
+   "pills": [
+    "the House of Salomon"
+   ]
+  },
+  {
+   "at": "7.1",
+   "type": "chain",
+   "kicker": "An enormous reception",
+   "nodes": [
+    {
+     "h": "Royal Society",
+     "small": "1660 · its spiritual patron"
+    },
+    {
+     "h": "Thomas Sprat",
+     "small": "the prophet of the new science"
+    }
+   ]
+  },
+  {
+   "at": "7.3",
+   "type": "words",
+   "kicker": "The encyclopedists’ tree of knowledge",
+   "items": [
+    "memory",
+    "reason",
+    "imagination"
+   ],
+   "small": "taken from his classification of the faculties"
+  },
+  {
+   "at": "7.5",
+   "type": "quote",
+   "src": "William Harvey, according to Aubrey",
+   "text": "Bacon wrote philosophy like a Lord Chancellor.",
+   "tag": "the physician who discovered the circulation of the blood"
+  },
+  {
+   "at": "7.6",
+   "type": "checks",
+   "no": true,
+   "h2": "What Bacon did not grasp",
+   "items": [
+    "mathematics in the physics of Galileo and Kepler",
+    "bold hypotheses that are then put to the test"
+   ]
+  },
+  {
+   "at": "7.7",
+   "type": "pills",
+   "kicker": "Real science",
+   "strike": [
+    "filling in tables"
+   ],
+   "h2": "even so, his distrust of empty words and the negative instance are still alive",
+   "pills": [
+    "measurement",
+    "conjecture",
+    "experiment"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "sage",
+   "id": "hobbes",
+   "h2": "Malmesbury, 1588: the year of the Spanish Armada",
+   "tag": "fear and he were born twins"
+  },
+  {
+   "at": "8.3",
+   "type": "chips",
+   "kicker": "Oxford, the Cavendishes and Europe",
+   "items": [
+    "tutor and secretary",
+    "Galileo in Florence",
+    "Mersenne in Paris",
+    "Gassendi",
+    "Descartes"
+   ],
+   "hl": [
+    1,
+    4
+   ],
+   "small": "met Galileo; argued with Descartes"
+  },
+  {
+   "at": "8.5",
+   "type": "timeline",
+   "kicker": "Exile in France",
+   "points": [
+    {
+     "y": "1640",
+     "t": "flees to France"
+    },
+    {
+     "y": "1642",
+     "t": "On the Citizen"
+    },
+    {
+     "y": "1651",
+     "t": "Leviathan"
+    }
+   ],
+   "small": "he feared for his writings in favor of royal power"
+  },
+  {
+   "at": "8.6",
+   "type": "big",
+   "kicker": "Back in England",
+   "h": "He lived<br>to ninety-one",
+   "small": "he submitted to Cromwell and, in old age, translated Homer"
+  },
+  {
+   "at": "9.1",
+   "type": "chain",
+   "kicker": "From Padua and from Galileo",
+   "nodes": [
+    {
+     "h": "resolve",
+     "small": "take the clock apart into pieces"
+    },
+    {
+     "h": "compose",
+     "small": "put it back together"
+    }
+   ],
+   "small": "the state: dissolve it into individuals with their passions<br>and compose it again to see what holds it up"
+  },
+  {
+   "at": "9.4",
+   "type": "thesis",
+   "left": "reasoning",
+   "op": "=",
+   "right": "adding and subtracting names",
+   "small": "that is why the first task is to define well"
+  },
+  {
+   "at": "9.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Words",
+   "a": {
+    "h": "Counters",
+    "small": "for wise men, who do but reckon by them"
+   },
+   "b": {
+    "h": "Money",
+    "small": "for fools: the authority of an Aristotle or a Cicero"
+   }
+  },
+  {
+   "at": "9.7",
+   "type": "duo",
+   "a": "bacon",
+   "b": "hobbes",
+   "small": "like the idols of the marketplace:",
+   "big": "words without things"
+  },
+  {
+   "at": "10.1",
+   "type": "big",
+   "kicker": "A precise anthropology",
+   "h": "Good is whatever<br>each person desires",
+   "small": "no common rule taken from the nature of things"
+  },
+  {
+   "at": "10.3",
+   "type": "pills",
+   "kicker": "Hobbes expressly denies",
+   "strike": [
+    "an ultimate end",
+    "a highest good",
+    "the repose of a satisfied desire"
+   ],
+   "h2": "happiness is…",
+   "pills": [
+    "the continual progress of desire",
+    "from one object to another"
+   ]
+  },
+  {
+   "at": "10.5",
+   "type": "quote",
+   "src": "Hobbes · <i>Leviathan</i>",
+   "text": "A perpetual and restless desire of power after power, that ceases only in death.",
+   "tag": "not for more pleasure: he cannot secure the power he has without acquiring more"
+  },
+  {
+   "at": "10.7",
+   "type": "chain",
+   "kicker": "Chapter thirteen",
+   "nodes": [
+    {
+     "h": "these premises"
+    },
+    {
+     "h": "state of nature"
+    }
+   ],
+   "arrows": [
+    "conclusion"
+   ],
+   "small": "no longer a rhetorical exaggeration"
+  },
+  {
+   "at": "11.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two terms often confused",
+   "a": {
+    "h": "ius naturale",
+    "small": "the liberty to use one’s power to preserve one’s life"
+   },
+   "b": {
+    "h": "lex naturalis",
+    "small": "a precept of reason: forbids destroying one’s own life"
+   }
+  },
+  {
+   "at": "11.4",
+   "type": "big",
+   "h": "Right is liberty;<br>law is obligation."
+  },
+  {
+   "at": "11.5",
+   "type": "list",
+   "kicker": "The laws of nature",
+   "items": [
+    "1 · seek peace while there is hope",
+    "otherwise, use the advantages of war",
+    "2 · give up the right to all things, if others do too",
+    "3 · keep covenants: in this, <b>justice</b>"
+   ]
+  },
+  {
+   "at": "11.8",
+   "type": "vs",
+   "no": {
+    "h": "The fool",
+    "d": "there is no justice: break covenants when it pays"
+   },
+   "yes": {
+    "h": "Hobbes",
+    "d": "shut out of every alliance; lives by others’ mistakes"
+   }
+  },
+  {
+   "at": "12.1",
+   "type": "quote",
+   "src": "Hobbes · <i>Leviathan</i>",
+   "text": "Covenants without the sword are but words.",
+   "tag": "the laws of nature bind in conscience, not always in fact"
+  },
+  {
+   "at": "12.3",
+   "type": "chain",
+   "kicker": "The person · chapter sixteen",
+   "nodes": [
+    {
+     "h": "the multitude",
+     "small": "author: authorizes"
+    },
+    {
+     "h": "the sovereign",
+     "small": "actor, as in the theater"
+    }
+   ],
+   "arrows": [
+    "authorizes"
+   ]
+  },
+  {
+   "at": "12.6",
+   "type": "big",
+   "h": "His acts are,<br>in a certain sense, ours",
+   "small": "to accuse him of injustice would be to accuse ourselves"
+  },
+  {
+   "at": "12.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Head-on against Aristotle",
+   "a": {
+    "h": "Bees and ants",
+    "small": "society without a covenant: natural agreement"
+   },
+   "b": {
+    "h": "Men",
+    "small": "artificial agreement, born of a convention"
+   }
+  },
+  {
+   "at": "13.1",
+   "type": "pills",
+   "kicker": "Bishop John Bramhall",
+   "h2": "debates freedom according to Hobbes",
+   "pills": [
+    "absence of external impediments",
+    "the will: the last appetite before acting"
+   ]
+  },
+  {
+   "at": "13.3",
+   "type": "big",
+   "kicker": "Accused of atheism",
+   "h": "“The kingdom of darkness”",
+   "small": "parts III and IV: religion subject to the sovereign; his name for Rome and scholasticism"
+  },
+  {
+   "at": "13.4",
+   "type": "duo",
+   "a": "locke",
+   "b": "rousseau",
+   "small": "Locke: at the mercy of an armed man · Rousseau: the vices of civilized man",
+   "big": "two replies"
+  },
+  {
+   "at": "13.6",
+   "type": "words",
+   "kicker": "Even so, he defined modern politics",
+   "items": [
+    "the state as an artifice",
+    "security as the first end",
+    "the individual as the starting point"
+   ]
+  },
+  {
+   "at": "14.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "The assessment from realism",
+   "tag": "let us begin with what is true"
+  },
+  {
+   "at": "14.2",
+   "type": "checks",
+   "h2": "Bacon is right that…",
+   "items": [
+    "prejudices distort the mind",
+    "we must go to things themselves",
+    "a negative instance overturns a hasty generalization"
+   ]
+  },
+  {
+   "at": "14.3",
+   "type": "steps",
+   "src": "Thomas · commentary on the <i>Posterior Analytics</i>",
+   "items": [
+    "many memories",
+    "experience",
+    "the universal"
+   ],
+   "small": "realism never claimed to bypass the senses"
+  },
+  {
+   "at": "14.4",
+   "type": "quote",
+   "src": "Aristotle · <i>Metaphysics</i>",
+   "text": "All men by nature desire to know.",
+   "tag": "first philosophy is sought for its own sake: reducing science to power impoverishes it"
+  },
+  {
+   "at": "14.6",
+   "type": "vs",
+   "kicker": "Aristotelian induction",
+   "no": {
+    "h": "An enumeration",
+    "d": "counting cases"
+   },
+   "yes": {
+    "h": "A path",
+    "d": "from experience, the intellect sees what the thing is"
+   }
+  },
+  {
+   "at": "15.1",
+   "type": "checks",
+   "h2": "With Hobbes, equally fair: he is right to see…",
+   "items": [
+    "the force of fear",
+    "the need for a power that enforces the law",
+    "the fragility of peace when the state collapses",
+    "with Thomas: the passions in themselves are not sins"
+   ]
+  },
+  {
+   "at": "15.4",
+   "type": "mega",
+   "kicker": "Aristotle · <i>Politics</i>",
+   "word": "zóon politikón",
+   "h2": "man is by nature a political animal",
+   "small": "whoever cannot live in community is either a beast or a god"
+  },
+  {
+   "at": "15.5",
+   "type": "quote",
+   "src": "Thomas Aquinas · <i>Summa</i> · law",
+   "text": "An ordinance of reason for the common good, promulgated by whoever has care of the community.",
+   "tag": "among the natural inclinations, that of living in society"
+  },
+  {
+   "at": "15.6",
+   "type": "thesis",
+   "id": "agustin",
+   "left": "unjust law",
+   "op": "≠",
+   "right": "law",
+   "small": "law arises not from the will of the sovereign, but from reason",
+   "tag": "Thomas, with Augustine"
+  },
+  {
+   "at": "16.1",
+   "type": "pills",
+   "kicker": "Hold on to this synthesis",
+   "h2": "something healthy: it forces philosophy to answer to experience",
+   "pills": [
+    "suspicion of the words of the schools",
+    "a new confidence in method"
+   ]
+  },
+  {
+   "at": "16.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "What both lose",
+   "a": {
+    "h": "Bacon",
+    "small": "the contemplation of truth for its own sake"
+   },
+   "b": {
+    "h": "Hobbes",
+    "small": "the social and rational nature of man"
+   },
+   "small": "a political friendship prior to any contract"
+  },
+  {
+   "at": "16.5",
+   "type": "vs",
+   "kicker": "Realism’s answer",
+   "no": {
+    "h": "Manufacturing order",
+    "d": "out of fear"
+   },
+   "yes": {
+    "h": "Discovering order",
+    "d": "in things and persons; power at its service"
+   }
+  },
+  {
+   "at": "16.6",
+   "type": "chips",
+   "kicker": "Pencil in hand",
+   "items": [
+    "Bacon · <i>Novum Organum</i> I, 3 and 95",
+    "Hobbes · <i>Leviathan</i>, ch. 13"
+   ],
+   "small": "every sentence designed like a piece of a machine"
+  }
+ ],
+ "fin": "Now, read Bacon’s aphorisms and Hobbes’s chapter thirteen pencil in hand."
+}

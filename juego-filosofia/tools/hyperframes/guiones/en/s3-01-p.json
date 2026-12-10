@@ -1,0 +1,827 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-2.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.4",
+   "img": "academia/sem-3.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-socrates.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-diogenes.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.5",
+   "img": "e-25.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.1",
+   "img": "e-33.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-diogenes.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "obras/discobolo.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "7.1",
+   "img": "e-1.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.7",
+   "img": "esc-platon.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.1",
+   "img": "e-34.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.1",
+   "img": "obras/victoria-samotracia.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.4",
+   "img": "e-24.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.1",
+   "img": "e-39.jpg",
+   "move": "out"
+  },
+  {
+   "at": "11.1",
+   "img": "esc-epicteto.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.4",
+   "img": "esc-seneca.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.6",
+   "img": "e-3.jpg",
+   "move": "out"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "13.4",
+   "img": "obras/escuela-atenas.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "14.1",
+   "img": "e-32.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.1",
+   "img": "academia/sem-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.5",
+   "img": "e-38.jpg",
+   "move": "r"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "chips",
+   "kicker": "How the Cynics reach us",
+   "items": [
+    "dialogues",
+    "tragedies",
+    "a <i>Republic</i>",
+    "more than 60 titles"
+   ],
+   "small": "Diogenes and Antisthenes wrote a great deal: almost nothing survives"
+  },
+  {
+   "at": "1.4",
+   "type": "term",
+   "kicker": "<i>Lives</i> VI, some six hundred years later",
+   "term": "chreíai",
+   "def": "short scenes that end with a witty line"
+  },
+  {
+   "at": "1.5",
+   "type": "chain",
+   "kicker": "Diogenes, a magnet for sayings",
+   "nodes": [
+    {
+     "h": "school",
+     "small": "teaching writing"
+    },
+    {
+     "h": "copy and polish"
+    },
+    {
+     "h": "attribute",
+     "small": "to whichever character suits them best"
+    }
+   ]
+  },
+  {
+   "at": "1.7",
+   "type": "vs",
+   "soft": true,
+   "kicker": "The man with the lamp",
+   "no": {
+    "h": "A news report",
+    "d": "what happened, exactly"
+   },
+   "yes": {
+    "h": "A moral portrait",
+    "d": "the idea the scene embodies"
+   }
+  },
+  {
+   "at": "2.1",
+   "type": "chain",
+   "kicker": "Antisthenes · c. 445 BC",
+   "nodes": [
+    {
+     "h": "Gorgias",
+     "small": "the sophist"
+    },
+    {
+     "h": "Socrates",
+     "small": "8 km on foot every day, from the Piraeus to Athens"
+    }
+   ],
+   "arrows": [
+    "then, entirely"
+   ],
+   "small": "son of an Athenian father and a Thracian mother"
+  },
+  {
+   "at": "2.3",
+   "type": "quote",
+   "src": "Antisthenes, according to Diogenes Laertius",
+   "text": "Virtue can be taught and is enough for happiness, needing nothing more than the strength of Socrates.",
+   "tag": "he taught in the gymnasium of the Cynosarges"
+  },
+  {
+   "at": "2.5",
+   "type": "pills",
+   "kicker": "Virtue lies in deeds",
+   "strike": [
+    "many speeches",
+    "learning"
+   ],
+   "h2": "His heroes: figures of toil, <i>pónos</i>",
+   "pills": [
+    "Heracles",
+    "Cyrus"
+   ]
+  },
+  {
+   "at": "2.7",
+   "type": "vs",
+   "kicker": "A strange logical thesis",
+   "no": {
+    "h": "It is impossible to contradict",
+    "d": "of each thing only its definition can be said"
+   },
+   "yes": {
+    "h": "Aristotle",
+    "d": "a naive thesis · <i>Metaphysics</i> V"
+   }
+  },
+  {
+   "at": "3.1",
+   "type": "sage",
+   "id": "diogenes",
+   "h2": "Born in Sinope, on the shore of the Black Sea",
+   "tag": "his father Hicesias, a banker, charged with debasing the coinage"
+  },
+  {
+   "at": "3.3",
+   "type": "quote",
+   "src": "The oracle at Delphi, according to Diogenes Laertius",
+   "text": "Deface the currency.",
+   "tag": "paracharáttein to nómisma · first in a literal sense, then in a deeper one"
+  },
+  {
+   "at": "3.5",
+   "type": "eq",
+   "kicker": "A pun lost in translation",
+   "terms": [
+    {
+     "gr": "νόμος",
+     "tr": "nómos",
+     "me": "law, custom, convention"
+    }
+   ],
+   "result": {
+    "gr": "νόμισμα",
+    "tr": "nómisma",
+    "me": "the coin"
+   }
+  },
+  {
+   "at": "3.6",
+   "type": "pills",
+   "kicker": "Discredit the legal tender of opinion",
+   "h2": "A family disgrace turned <em>philosophical program</em>",
+   "pills": [
+    "honor",
+    "wealth",
+    "modesty",
+    "homeland"
+   ]
+  },
+  {
+   "at": "3.8",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Hold on to this opposition",
+   "a": {
+    "h": "nómos",
+    "small": "convention"
+   },
+   "b": {
+    "h": "phýsis",
+    "small": "nature"
+   },
+   "small": "the whole of Cynic philosophy is played out here"
+  },
+  {
+   "at": "4.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The sophists: Callicles in the <i>Gorgias</i>",
+   "a": {
+    "h": "Nature",
+    "small": "the strong should rule the weak"
+   },
+   "b": {
+    "h": "Law",
+    "small": "an invention of the weak"
+   }
+  },
+  {
+   "at": "4.3",
+   "type": "big",
+   "kicker": "The Cynics turn it around",
+   "h": "Not the ambition of the strong:<br>the simplicity of the animal"
+  },
+  {
+   "at": "4.5",
+   "type": "checks",
+   "h2": "The mouse running back and forth…",
+   "items": [
+    "not looking for a bed",
+    "not afraid of the dark",
+    "not craving delicacies"
+   ]
+  },
+  {
+   "at": "4.6",
+   "type": "quote",
+   "src": "Diogenes, seeing a child drink from cupped hands",
+   "text": "A child has beaten me in simplicity.",
+   "tag": "nature: what remains when you strip away everything superfluous"
+  },
+  {
+   "at": "5.1",
+   "type": "term",
+   "kicker": "The most shocking part of Cynicism",
+   "term": "anaídeia",
+   "def": "shamelessness: eating in the agora, doing in public what custom reserved for privacy"
+  },
+  {
+   "at": "5.3",
+   "type": "big",
+   "kicker": "A simple reasoning",
+   "h": "If something is not bad,<br>it is not bad to do it in public",
+   "small": "modesty, a convention like any other"
+  },
+  {
+   "at": "5.5",
+   "type": "list",
+   "kicker": "They called him a dog: he made it his emblem",
+   "h2": "The dog…",
+   "items": [
+    "lives in full view of everyone",
+    "barks at enemies",
+    "wags its tail at friends"
+   ]
+  },
+  {
+   "at": "5.7",
+   "type": "chain",
+   "kicker": "A shock pedagogy",
+   "nodes": [
+    {
+     "h": "scandal"
+    },
+    {
+     "h": "why am I scandalized?"
+    },
+    {
+     "h": "reasons or habit?"
+    }
+   ],
+   "small": "scandal is not an end, but a method"
+  },
+  {
+   "at": "6.1",
+   "type": "eq",
+   "kicker": "The second pillar",
+   "terms": [
+    {
+     "gr": "ἄσκησις",
+     "tr": "áskesis",
+     "me": "training, like an athlete’s"
+    }
+   ],
+   "result": {
+    "gr": "soul + body",
+    "me": "two exercises: neither is enough without the other"
+   }
+  },
+  {
+   "at": "6.3",
+   "type": "list",
+   "kicker": "The exercises of Diogenes",
+   "items": [
+    "in summer, rolling in the hot sand",
+    "in winter, embracing snow-covered statues",
+    "begging from statues: “practicing not getting anything”"
+   ]
+  },
+  {
+   "at": "6.5",
+   "type": "mega",
+   "kicker": "The goal of the training",
+   "word": "αὐτάρκεια",
+   "h2": "autárkeia · self-sufficiency",
+   "small": "depending on nothing that fortune can take away · the model, Heracles"
+  },
+  {
+   "at": "6.7",
+   "type": "vs",
+   "no": {
+    "h": "Pain for its own sake",
+    "d": "not what the Cynic seeks"
+   },
+   "yes": {
+    "h": "Stopping pain from ruling",
+    "d": "and contempt for pleasure, once practiced, becomes pleasant"
+   }
+  },
+  {
+   "at": "7.1",
+   "type": "eq",
+   "kicker": "The third pillar",
+   "terms": [
+    {
+     "gr": "πᾶν",
+     "tr": "pân",
+     "me": "all"
+    },
+    {
+     "gr": "ῥῆσις",
+     "tr": "rhêsis",
+     "me": "speaking"
+    }
+   ],
+   "result": {
+    "gr": "παρρησία",
+    "tr": "parrhesía",
+    "me": "for Diogenes, the most beautiful thing among human beings"
+   }
+  },
+  {
+   "at": "7.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Before the powerful",
+   "a": {
+    "h": "Philip",
+    "small": "“A spy on your insatiability”"
+   },
+   "b": {
+    "h": "Alexander",
+    "small": "“And I am Diogenes the dog”"
+   },
+   "small": "nor did he spare the philosophers"
+  },
+  {
+   "at": "7.7",
+   "type": "chain",
+   "kicker": "At the Academy",
+   "nodes": [
+    {
+     "h": "featherless biped",
+     "small": "Plato’s definition"
+    },
+    {
+     "h": "a plucked rooster",
+     "small": "“Here is Plato’s man”"
+    },
+    {
+     "h": "“with broad nails”",
+     "small": "what was added"
+    }
+   ]
+  },
+  {
+   "at": "7.8",
+   "type": "duo",
+   "a": "platon",
+   "b": "diogenes",
+   "small": "Plato called Diogenes",
+   "big": "“a Socrates gone mad”"
+  },
+  {
+   "at": "8.1",
+   "type": "quote",
+   "src": "Lines of tragedy Diogenes applied to himself",
+   "text": "Without a city, without a house, deprived of a homeland, a beggar, a wanderer, living from day to day.",
+   "tag": "kosmopolítes: its first sense is negative"
+  },
+  {
+   "at": "8.4",
+   "type": "pills",
+   "kicker": "Citizen of the world",
+   "h2": "owing nothing to any particular city",
+   "pills": [
+    "its laws",
+    "its offices",
+    "its honors"
+   ]
+  },
+  {
+   "at": "8.5",
+   "type": "big",
+   "kicker": "The only right citizenship",
+   "h": "The one that extends<br>to the cosmos",
+   "small": "but not yet a rational city ordered by a common law"
+  },
+  {
+   "at": "8.7",
+   "type": "compare",
+   "a": {
+    "h": "Cynics",
+    "small": "a protest"
+   },
+   "b": {
+    "h": "Stoics",
+    "small": "a great community of rational beings"
+   },
+   "arrow": "matures as theory",
+   "small": "an idea is born as protest and matures as theory"
+  },
+  {
+   "at": "9.1",
+   "type": "big",
+   "kicker": "Crates of Thebes · gave away his goods",
+   "h": "“The door-opener”",
+   "small": "he entered uninvited to give advice: a gentler Cynicism"
+  },
+  {
+   "at": "9.3",
+   "type": "chips",
+   "kicker": "The poem of the Pera, the Cynic’s knapsack",
+   "items": [
+    "thyme",
+    "garlic",
+    "figs",
+    "bread"
+   ],
+   "small": "a little city with no parasites or misers, where no one goes to war"
+  },
+  {
+   "at": "9.4",
+   "type": "list",
+   "kicker": "Hipparchia",
+   "items": [
+    "sister of Metrocles, a disciple of Crates",
+    "fell in love with his words and his life",
+    "turned down rich suitors"
+   ]
+  },
+  {
+   "at": "9.5",
+   "type": "quote",
+   "src": "Crates, before Hipparchia",
+   "text": "Here is the bridegroom, and these are his possessions.",
+   "tag": "she accepted, and lived at his side as a philosopher in public"
+  },
+  {
+   "at": "10.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "An ancient debate, still alive",
+   "a": {
+    "h": "Philosophical school",
+    "small": "Diogenes Laertius leans toward this"
+   },
+   "b": {
+    "h": "Way of life",
+    "small": ""
+   }
+  },
+  {
+   "at": "10.3",
+   "type": "big",
+   "kicker": "A much-quoted definition",
+   "h": "“A shortcut<br>to virtue”",
+   "small": "lovely and ambiguous"
+  },
+  {
+   "at": "10.5",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Its strength",
+    "small": "goes straight to the essential"
+   },
+   "b": {
+    "h": "Its weakness",
+    "small": "can skip necessary parts of the road"
+   }
+  },
+  {
+   "at": "10.7",
+   "type": "pills",
+   "kicker": "From Antisthenes to Diogenes, or an invented line?",
+   "h2": "What is certain: they saw themselves as <em>heirs of Socrates</em>",
+   "pills": [
+    "his poverty",
+    "his independence",
+    "questioning anyone in the public square"
+   ]
+  },
+  {
+   "at": "11.1",
+   "type": "big",
+   "kicker": "An enormous legacy",
+   "h": "Zeno of Citium,<br>a student of Crates",
+   "small": "a <i>Republic</i> with a very Cynic tone"
+  },
+  {
+   "at": "11.3",
+   "type": "sage",
+   "id": "epicteto",
+   "h2": "The true Cynic: a messenger and scout sent by Zeus",
+   "tag": "an entire discourse, in the source"
+  },
+  {
+   "at": "11.4",
+   "type": "vs",
+   "soft": true,
+   "kicker": "In Roman times",
+   "no": {
+    "h": "Beard and staff",
+    "d": "those who merely copied · Julian criticizes them"
+   },
+   "yes": {
+    "h": "Demetrius",
+    "d": "an admirable Cynic, a friend of Seneca"
+   }
+  },
+  {
+   "at": "11.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Some Christian authors",
+   "a": {
+    "h": "Cynics",
+    "small": ""
+   },
+   "b": {
+    "h": "Desert monks",
+    "small": ""
+   },
+   "small": "a kinship: poverty and freedom from the world"
+  },
+  {
+   "at": "11.6",
+   "type": "compare",
+   "kicker": "The word changed its meaning",
+   "a": {
+    "h": "Ancient Cynic",
+    "small": "believed passionately in virtue"
+   },
+   "b": {
+    "h": "Cynic today",
+    "small": "someone who believes in nothing"
+   },
+   "arrow": "today"
+  },
+  {
+   "at": "12.1",
+   "type": "checks",
+   "h2": "The assessment: first, <em>what is true</em>",
+   "items": [
+    "happiness does not depend on wealth, fame or power",
+    "virtue is not won with speeches",
+    "but with patient training"
+   ]
+  },
+  {
+   "at": "12.4",
+   "type": "quote",
+   "src": "Aristotle · <i>Nicomachean Ethics</i> II",
+   "text": "We become just by doing just acts, as we become lyre players by playing the lyre.",
+   "tag": "and the Christian tradition values voluntary poverty and asceticism"
+  },
+  {
+   "at": "12.6",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "poverty",
+   "op": "=",
+   "right": "means",
+   "small": "to remove obstacles to charity and contemplation",
+   "tag": "<i>Summa Theologiae</i> II-II, q. 186, a. 3"
+  },
+  {
+   "at": "12.9",
+   "type": "vs",
+   "no": {
+    "h": "The Cynic",
+    "d": "makes renunciation an end"
+   },
+   "yes": {
+    "h": "The realist",
+    "d": "orders it to a greater good"
+   }
+  },
+  {
+   "at": "13.1",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "The nature of a thing is its end",
+   "tag": "the deepest error of Cynicism"
+  },
+  {
+   "at": "13.3",
+   "type": "compare",
+   "a": {
+    "h": "Imitating the mouse",
+    "small": "does not make us more natural"
+   },
+   "b": {
+    "h": "Living according to reason",
+    "small": "that is what is natural in man"
+   },
+   "arrow": "fully developed"
+  },
+  {
+   "at": "13.4",
+   "type": "term",
+   "kicker": "<i>Politics</i> I, 1253a: a political animal",
+   "term": "λόγος",
+   "def": "speech, to make plain what is just and unjust: reason is communicative"
+  },
+  {
+   "at": "13.5",
+   "type": "vs",
+   "kicker": "City, law, family, customs",
+   "no": {
+    "h": "Counterfeit currency",
+    "d": "of nature"
+   },
+   "yes": {
+    "h": "Development",
+    "d": "of nature"
+   }
+  },
+  {
+   "at": "13.6",
+   "type": "big",
+   "kicker": "Thomas · natural law · I-II, q. 94, a. 2",
+   "h": "The inclination<br>to live in society",
+   "small": "whoever needs no one, Aristotle concludes, is either a beast or a god"
+  },
+  {
+   "at": "14.1",
+   "type": "term",
+   "kicker": "The same holds for modesty · <i>Ethics</i> IV",
+   "term": "αἰδώς · aidós",
+   "def": "shame: a feeling that suits the young, because it keeps them from doing what is base"
+  },
+  {
+   "at": "14.3",
+   "type": "vs",
+   "kicker": "Thomas: it protects the dignity of the person",
+   "no": {
+    "h": "Arbitrary convention",
+    "d": "as the Cynic said"
+   },
+   "yes": {
+    "h": "Natural defense",
+    "d": "of what is valuable and of one’s privacy"
+   }
+  },
+  {
+   "at": "14.5",
+   "type": "big",
+   "kicker": "Realism esteems parrhesía",
+   "h": "The truth must be spoken<br>even before the powerful"
+  },
+  {
+   "at": "14.6",
+   "type": "checks",
+   "h2": "Thomas: fraternal correction…",
+   "items": [
+    "at the right time",
+    "in the right way",
+    "seeking the good of the other",
+    "not one’s own display"
+   ]
+  },
+  {
+   "at": "15.1",
+   "type": "big",
+   "kicker": "The question of Diogenes",
+   "h": "How much of what is necessary<br>is really necessary?",
+   "small": "or is it counterfeit coin that circulates because no one examines it?"
+  },
+  {
+   "at": "15.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "The question",
+    "small": "philosophical, Socratic and healthy"
+   },
+   "b": {
+    "h": "The answer",
+    "small": "Cynic: incomplete"
+   }
+  },
+  {
+   "at": "15.5",
+   "type": "list",
+   "kicker": "Not stripping everything, but ordering everything",
+   "items": [
+    "external goods, as instruments",
+    "the emotions, as forces to be educated",
+    "the city, place of the good life"
+   ]
+  },
+  {
+   "at": "15.6",
+   "type": "pills",
+   "kicker": "Aristotle: happiness needs",
+   "h2": "it is hard to act well without…",
+   "pills": [
+    "resources",
+    "friends",
+    "a community"
+   ]
+  },
+  {
+   "at": "15.7",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Contempt",
+    "d": "its confusion"
+   },
+   "yes": {
+    "h": "Freedom with respect to things",
+    "d": "what it got right"
+   }
+  }
+ ],
+ "fin": "Now, to read the Cynics and Aristotle face to face in Diogenes Laertius."
+}

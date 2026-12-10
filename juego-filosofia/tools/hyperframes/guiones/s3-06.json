@@ -1,0 +1,43 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "e-2.jpg", "move": "in" },
+    { "at": "1.3", "img": "academia/s3-06.jpg", "move": "r" },
+    { "at": "2.1", "img": "esc-ciceron.jpg", "move": "l" },
+    { "at": "3.1", "img": "academia/sem-3.jpg", "move": "up" },
+    { "at": "3.5", "img": "esc-agustin.jpg", "move": "in" },
+    { "at": "4.1", "img": "e-25.jpg", "move": "out" },
+    { "at": "5.3", "img": "e-2.jpg", "move": "r" },
+    { "at": "5.4", "img": "esc-tomas.jpg", "move": "l" },
+    { "at": "6.1", "img": "esc-ciceron.jpg", "move": "in" },
+    { "at": "7.1", "img": "e-1.jpg", "move": "up" },
+    { "at": "8.1", "img": "e-3.jpg", "move": "out" },
+    { "at": "8.3", "img": "academia/s3-07.jpg", "move": "in" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "big", "kicker": "Roma conquista el Mediterráneo", "h": "146 a.C.: cae Corinto", "small": "Grecia queda bajo dominio romano" },
+    { "at": "1.3", "type": "quote", "src": "Horacio", "text": "La Grecia cautiva cautivó a su fiero vencedor.", "tag": "romanos que estudian en Atenas y Rodas · filósofos griegos que enseñan en Roma" },
+    { "at": "1.5", "type": "chain", "kicker": "Estoicismo medio: menos rigor, más práctica", "nodes": [ { "h": "Panecio de Rodas", "small": "amigo de Escipión Emiliano" }, { "h": "Posidonio", "small": "su discípulo" } ] },
+    { "at": "2.1", "type": "sage", "id": "ciceron", "h2": "el mayor orador de Roma · cónsul en el 63", "tag": "nacido en Arpino · asesinado por orden de Marco Antonio en el 43" },
+    { "at": "2.2", "type": "chips", "kicker": "Escuchó a todas las escuelas", "items": [ "Fedro · epicúreo", "Diodoto · estoico", "Filón de Larisa · académico", "Antíoco de Ascalón" ], "small": "se declaraba académico: seguir en cada cuestión lo más probable" },
+    { "at": "2.4", "type": "big", "kicker": "Sus obras filosóficas, en los últimos años", "h": "Lejos de la política,<br>tras la muerte de su hija Tulia" },
+    { "at": "3.1", "type": "eq", "kicker": "Crea el vocabulario filosófico latino", "terms": [ { "gr": "ποιότης", "tr": "poiótes" } ], "result": { "gr": "qualitas", "me": "cualidad" } },
+    { "at": "3.3", "type": "mega", "word": "essentia", "small": "Séneca se la atribuye a Cicerón; Quintiliano, a otros autores" },
+    { "at": "3.4", "type": "chips", "kicker": "Diálogos que exponen escuelas rivales", "items": [ "<i>Disputas tusculanas</i>", "<i>Sobre la naturaleza de los dioses</i>", "<i>Académicos</i>" ], "small": "por ellos conocemos buena parte de la filosofía helenística" },
+    { "at": "3.5", "type": "sage", "id": "agustin", "h2": "su vocación filosófica la despertó el <i>Hortensio</i>", "tag": "una obra de Cicerón hoy perdida" },
+    { "at": "4.1", "type": "chain", "kicker": "Su contribución más duradera: la ley natural", "nodes": [ { "h": "los estoicos" }, { "h": "Cicerón" }, { "h": "Occidente" } ], "arrows": [ "→", "transmite →" ] },
+    { "at": "4.2", "type": "quote", "src": "Cicerón · <i>Sobre la república</i>", "text": "La verdadera ley es la recta razón conforme a la naturaleza, difundida en todos, constante y eterna." },
+    { "at": "4.3", "type": "list", "kicker": "Una sola ley, eterna e inmutable", "items": [ "no una en Roma y otra en Atenas", "no una ahora y otra después", "para todos los pueblos y en todo tiempo", "quien no la obedece huye de sí mismo" ] },
+    { "at": "5.1", "type": "thesis", "left": "ley injusta", "op": "≠", "right": "ley", "small": "por encima de las leyes de cada ciudad, una norma universal que la razón puede conocer" },
+    { "at": "5.3", "type": "vs", "kicker": "<i>Sobre las leyes</i>: ¿en qué se funda la justicia?", "no": { "h": "Opinión y decretos", "d": "si bastaran los votos, podría votarse que el robo fuera justo" }, "yes": { "h": "La naturaleza" } },
+    { "at": "5.4", "type": "chips", "kicker": "La idea pasará a", "items": [ "Agustín", "Tomás de Aquino", "la Escuela de Salamanca", "el derecho moderno" ] },
+    { "at": "6.1", "type": "big", "kicker": "44 a.C. · para su hijo Marco", "h": "<i>Sobre los deberes</i>", "small": "su última obra filosófica, muy cerca de Panecio" },
+    { "at": "6.2", "type": "words", "kicker": "Las cuatro virtudes cardinales", "items": [ "sabiduría", "justicia", "fortaleza", "templanza" ], "small": "¿y si lo honesto parece chocar con lo útil?" },
+    { "at": "6.3", "type": "compare", "kicker": "El conflicto es solo aparente", "a": { "h": "LO HONESTO" }, "b": { "h": "LO ÚTIL" }, "arrow": "no se oponen", "sym": true, "small": "nada deshonesto es verdaderamente útil · quitarle algo a otro es más contrario a la naturaleza que la muerte" },
+    { "at": "7.1", "type": "big", "kicker": "«Eclecticismo»", "h": "Una etiqueta injusta", "small": "tomar de cada escuela lo más razonable · un término a menudo despectivo" },
+    { "at": "7.3", "type": "checks", "h2": "Cicerón no mezcla sin criterio", "items": [ "examina las posiciones", "las confronta", "adopta la más probable" ] },
+    { "at": "7.4", "type": "pills", "kicker": "Antíoco de Ascalón, en cambio", "h2": "decían lo mismo con palabras distintas", "pills": [ "académicos", "peripatéticos", "estoicos" ] },
+    { "at": "7.5", "type": "vs", "kicker": "El reparo de un realista", "no": { "h": "Lo meramente probable", "d": "no basta" }, "yes": { "h": "Un fundamento firme", "d": "para la ley natural que él defiende" } },
+    { "at": "8.1", "type": "compare", "kicker": "La filosofía se hace romana: práctica, jurídica, pública", "a": { "h": "GRIEGO" }, "b": { "h": "LATÍN" }, "arrow": "sus libros", "small": "durante siglos, en Occidente se leyó más el latín: así llegó todo a la Edad Media" },
+    { "at": "8.3", "type": "big", "kicker": "La próxima semana: Alejandría", "h": "Leer la Biblia con los ojos de Platón" }
+  ]
+}

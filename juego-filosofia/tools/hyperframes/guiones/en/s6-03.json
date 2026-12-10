@@ -1,0 +1,40 @@
+{
+  "bg": [
+    {"at": "1.1", "img": "academia/s6-03.jpg", "move": "in"},
+    {"at": "1.3", "img": "esc-agustin.jpg", "move": "r"},
+    {"at": "2.1", "img": "e-23.jpg", "move": "l"},
+    {"at": "3.1", "img": "e-27.jpg", "move": "up"},
+    {"at": "4.1", "img": "e-34.jpg", "move": "in"},
+    {"at": "5.3", "img": "e-35.jpg", "move": "l"},
+    {"at": "6.1", "img": "esc-teresa.jpg", "move": "r"},
+    {"at": "6.2", "img": "esc-tomas.jpg", "move": "in"},
+    {"at": "7.1", "img": "e-37.jpg", "move": "up"},
+    {"at": "8.1", "img": "e-3.jpg", "move": "l"},
+    {"at": "8.3", "img": "esc-leibniz.jpg", "move": "out"}
+  ],
+  "beats": [
+    {"at": "1.2", "type": "compare", "kicker": "An ancient problem", "a": {"h": "God", "small": "knows everything in advance;<br>everything depends on his causality"}, "b": {"h": "Freedom", "small": "how is it possible?"}, "arrow": "?"},
+    {"at": "1.3", "type": "chips", "kicker": "Already discussed by", "items": ["Augustine against Pelagius", "Boethius", "Thomas", "Scotus"], "small": "Boethius, in the <i>Consolation of Philosophy</i>"},
+    {"at": "1.4", "type": "big", "kicker": "Late 16th century: the problem explodes", "h": "Jesuits versus Dominicans"},
+    {"at": "2.1", "type": "timeline", "kicker": "Remember the context", "points": [{"y": "1525", "t": "Luther, <em>On the Bondage of the Will</em>"}, {"y": "1547", "t": "the Council of Trent replies"}]},
+    {"at": "2.3", "type": "compare", "a": {"h": "Luther", "small": "the will does not cooperate in its salvation"}, "b": {"h": "Trent", "small": "human beings cooperate with grace"}, "small": "free will was not extinguished by sin;<br>grace can be rejected"},
+    {"at": "2.4", "type": "big", "kicker": "But Trent did not explain…", "h": "How do God’s efficacious action and human freedom fit together?", "small": "a task for the theologians"},
+    {"at": "3.1", "type": "mega", "kicker": "Luis de Molina, Jesuit · Évora · Lisbon, 1588", "word": "Concordia", "h2": "of free will with the gifts of grace, foreknowledge, providence, predestination, and reprobation"},
+    {"at": "3.2", "type": "term", "kicker": "A demanding definition", "term": "Free will", "def": "When all the requisites for acting are in place, the agent can act or not act, or do one thing or its contrary."},
+    {"at": "4.1", "type": "chain", "kicker": "Three kinds of knowledge in God", "nodes": [{"h": "Natural", "small": "the possible and the necessary"}, {"h": "Middle", "small": "what each would do"}, {"h": "Free", "small": "what will in fact happen"}]},
+    {"at": "4.4", "type": "vs", "kicker": "Middle knowledge: what each free creature would do", "no": {"h": "He causes it"}, "yes": {"h": "He knows it", "d": "through the infinite penetration of his intellect"}},
+    {"at": "5.1", "type": "list", "kicker": "With this knowledge, God chooses…", "items": ["which circumstances to create", "which graces to offer", "knowing how each person would respond"]},
+    {"at": "5.2", "type": "vs", "kicker": "Grace turns out to be efficacious because…", "no": {"h": "It determines the will"}, "yes": {"h": "It is given where it will be accepted", "d": "complete providence, intact freedom"}},
+    {"at": "5.3", "type": "chain", "kicker": "First book of Samuel · David in Keilah", "nodes": [{"h": "If he stays", "small": "they will hand him over to Saul"}, {"h": "He leaves"}, {"h": "It never happens"}], "small": "God knows conditionals that are never realized"},
+    {"at": "6.1", "type": "mega", "kicker": "The Dominicans respond harshly", "word": "Báñez", "h2": "Domingo Báñez, professor at Salamanca", "small": "confessor to Teresa of Ávila"},
+    {"at": "6.2", "type": "thesis", "id": "tomas", "left": "potency", "op": "→", "right": "act", "small": "no creature passes without being moved by God, the first cause", "tag": "Báñez presents himself as the faithful interpreter of Thomas"},
+    {"at": "6.3", "type": "term", "term": "Physical premotion", "def": "God moves the will, and grace is efficacious of itself."},
+    {"at": "6.4", "type": "compare", "a": {"h": "Báñez", "small": "God moves the will to act freely, according to its mode"}, "b": {"h": "Jesuits", "small": "necessity in disguise"}, "arrow": "reply", "sym": true},
+    {"at": "7.1", "type": "list", "kicker": "The Dominicans accuse Molina", "h2": "First:", "items": ["God would depend on creatures", "his knowledge of what they would do would precede his will"]},
+    {"at": "7.3", "type": "big", "kicker": "Second: what about the foundation?", "h": "What makes true what I would choose?", "small": "in a situation that will never exist"},
+    {"at": "7.4", "type": "chips", "kicker": "20th century · the grounding objection", "items": ["Robert Adams", "Alvin Plantinga"], "small": "Adams renews the objection; Plantinga and others revive Molinism"},
+    {"at": "8.1", "type": "timeline", "kicker": "Congregation on the Helps · the helps of grace", "points": [{"y": "1597", "t": "Clement VIII sets it up in Rome"}, {"y": "1607", "t": "Paul V closes it"}], "small": "almost ten years of sessions"},
+    {"at": "8.2", "type": "pills", "kicker": "1607 · without condemning anyone", "strike": ["accusing each other of heresy"], "h2": "both schools may go on teaching", "pills": ["Jesuits", "Dominicans"]},
+    {"at": "8.3", "type": "duo", "a": "leibniz", "b": "pascal", "small": "the question remains open; it will return with", "big": "the <i>Theodicy</i> and the Jansenists"}
+  ]
+}

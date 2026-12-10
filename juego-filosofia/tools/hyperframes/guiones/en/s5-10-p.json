@@ -1,0 +1,845 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "esc-ockham.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.4",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "e-23.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.5",
+   "img": "e-25.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.1",
+   "img": "academia/s5-10.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.7",
+   "img": "e-27.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "e-29.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.7",
+   "img": "esc-platon.jpg",
+   "move": "up"
+  },
+  {
+   "at": "5.1",
+   "img": "e-37.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "e-39.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "e-31.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "e-34.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.6",
+   "img": "e-7.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.1",
+   "img": "e-18.jpg",
+   "move": "l"
+  },
+  {
+   "at": "10.1",
+   "img": "cos-campo-profundo.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.4",
+   "img": "e-35.jpg",
+   "move": "up"
+  },
+  {
+   "at": "11.1",
+   "img": "e-38.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.1",
+   "img": "e-4.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.4",
+   "img": "e-22.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.1",
+   "img": "e-6.jpg",
+   "move": "up"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.5",
+   "img": "esc-tomas.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.1",
+   "img": "academia/s5-10.jpg",
+   "move": "up"
+  },
+  {
+   "at": "15.5",
+   "img": "esc-tomas.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "compare",
+   "kicker": "A life in two halves",
+   "sym": true,
+   "a": {
+    "h": "Academic",
+    "small": ""
+   },
+   "b": {
+    "h": "Political",
+    "small": ""
+   }
+  },
+  {
+   "at": "1.2",
+   "type": "chain",
+   "kicker": "1323",
+   "nodes": [
+    {
+     "h": "John Lutterell",
+     "small": "former Oxford chancellor"
+    },
+    {
+     "h": "Avignon",
+     "small": "a list of theses"
+    },
+    {
+     "h": "the papal court",
+     "small": "Ockham summoned"
+    }
+   ],
+   "arrows": [
+    "travels to",
+    "→"
+   ]
+  },
+  {
+   "at": "1.4",
+   "type": "mega",
+   "kicker": "A commission of theologians examines",
+   "word": "51",
+   "h2": "propositions: heretical or erroneous",
+   "small": "but the pope never signed a condemnation"
+  },
+  {
+   "at": "1.5",
+   "type": "big",
+   "kicker": "While he waited in Avignon",
+   "h": "Michael of Cesena<br>and the poverty dispute",
+   "small": "minister general of the Franciscans"
+  },
+  {
+   "at": "1.6",
+   "type": "timeline",
+   "kicker": "The flight",
+   "points": [
+    {
+     "y": "May 1328",
+     "t": "by night"
+    },
+    {
+     "y": "Pisa",
+     "t": "Louis of Bavaria"
+    },
+    {
+     "y": "afterwards",
+     "t": "excommunicated"
+    }
+   ],
+   "small": "he never taught philosophy again"
+  },
+  {
+   "at": "2.1",
+   "type": "list",
+   "kicker": "1279 · Nicholas III approves the Franciscan doctrine",
+   "items": [
+    "the friars own nothing, not even in common",
+    "they only use things",
+    "ownership belongs to the Holy See"
+   ]
+  },
+  {
+   "at": "2.3",
+   "type": "timeline",
+   "kicker": "John XXII’s abrupt turn",
+   "points": [
+    {
+     "y": "1322",
+     "t": "renounces ownership"
+    },
+    {
+     "y": "1323",
+     "t": "declares it heretical"
+    }
+   ],
+   "small": "that Christ and the apostles had nothing, as property or in common"
+  },
+  {
+   "at": "2.5",
+   "type": "compare",
+   "kicker": "<i>Work of Ninety Days</i>",
+   "sym": true,
+   "a": {
+    "h": "Right to use",
+    "small": "can be defended in court"
+   },
+   "b": {
+    "h": "Simple use",
+    "small": "in fact: it implies no right"
+   }
+  },
+  {
+   "at": "2.6",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Michel Villey",
+    "d": "the birth of modern subjective rights"
+   },
+   "yes": {
+    "h": "Other historians",
+    "d": "the canonists had prepared it earlier"
+   }
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "<i>Summa of Logic</i>, around 1323",
+   "h": "Ockham is,<br>above all, a logician",
+   "small": "it begins with a theory of signs"
+  },
+  {
+   "at": "3.3",
+   "type": "words",
+   "kicker": "Following Boethius, three kinds of terms",
+   "items": [
+    "written",
+    "spoken",
+    "mental"
+   ],
+   "small": "concepts signify naturally, the same in all human beings"
+  },
+  {
+   "at": "3.5",
+   "type": "vs",
+   "kicker": "The word “man,” by convention, signifies…",
+   "no": {
+    "h": "The concept",
+    "d": "of man"
+   },
+   "yes": {
+    "h": "The men",
+    "d": "the very men the concept signifies"
+   }
+  },
+  {
+   "at": "3.7",
+   "type": "term",
+   "kicker": "A grammar of thought",
+   "term": "mental language",
+   "def": "nouns, verbs and propositions common to humanity; logic analyzes it"
+  },
+  {
+   "at": "4.1",
+   "type": "term",
+   "kicker": "Legacy of 13th-century logicians",
+   "term": "supposition",
+   "def": "the property a term has of standing for something within a proposition"
+  },
+  {
+   "at": "4.3",
+   "type": "list",
+   "kicker": "Three kinds of supposition",
+   "items": [
+    "personal · “man runs”: the individuals",
+    "simple · “man is a species”: the concept",
+    "material · “man is a noun”: the word"
+   ]
+  },
+  {
+   "at": "4.7",
+   "type": "compare",
+   "kicker": "“Man is a species”",
+   "sym": true,
+   "a": {
+    "h": "Realist",
+    "small": "the common nature, humanity"
+   },
+   "b": {
+    "h": "Ockham",
+    "small": "a concept"
+   },
+   "small": "a technical tool displaces a centuries-old metaphysical question"
+  },
+  {
+   "at": "5.1",
+   "type": "term",
+   "kicker": "The razor, against his own theory",
+   "term": "<i>fictum</i>",
+   "def": "a mental object with only objective being, the being of what is thought"
+  },
+  {
+   "at": "5.3",
+   "type": "compare",
+   "kicker": "<i>Summa of Logic</i> and <i>Quodlibets</i>",
+   "a": {
+    "h": "<i>fictum</i>",
+    "small": "early works"
+   },
+   "b": {
+    "h": "act of understanding",
+    "small": "a real quality of the soul"
+   },
+   "arrow": "why did he change?"
+  },
+  {
+   "at": "5.5",
+   "type": "vs",
+   "no": {
+    "h": "A mental object",
+    "d": "distinct from the act"
+   },
+   "yes": {
+    "h": "The act is enough",
+    "d": "pointless to do with more what can be done with fewer"
+   }
+  },
+  {
+   "at": "5.6",
+   "type": "pills",
+   "kicker": "For intuitive knowledge",
+   "strike": [
+    "intelligible species"
+   ],
+   "pills": [
+    "the singular thing",
+    "the intellect"
+   ],
+   "h2": "are enough"
+  },
+  {
+   "at": "5.7",
+   "type": "mega",
+   "kicker": "Admitting nothing that is not necessary",
+   "word": "economy",
+   "h2": "the hallmark of all his thought"
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "Against Scotus",
+   "h": "No formal distinction<br>outside the mind",
+   "small": "between things not really distinct there is no true distinction"
+  },
+  {
+   "at": "6.3",
+   "type": "duo",
+   "a": "socrates",
+   "b": "platon",
+   "small": "if they really shared the nature…",
+   "big": "annihilating one would harm the other"
+  },
+  {
+   "at": "6.4",
+   "type": "compare",
+   "kicker": "Nature and haecceity in one thing",
+   "sym": true,
+   "a": {
+    "h": "Common",
+    "small": ""
+   },
+   "b": {
+    "h": "Singular",
+    "small": ""
+   },
+   "small": "at once: contradictory"
+  },
+  {
+   "at": "6.5",
+   "type": "vs",
+   "kicker": "Everything that exists is singular of itself",
+   "no": {
+    "h": "Why are they individual?",
+    "d": "a badly posed question"
+   },
+   "yes": {
+    "h": "Why do we think them universally?",
+    "d": "what needs explaining"
+   }
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "The most delicate point",
+   "h": "Socrates and Plato<br>are alike in themselves",
+   "small": "more than Socrates and a donkey, with no third thing they share"
+  },
+  {
+   "at": "7.4",
+   "type": "words",
+   "kicker": "The concept, a natural sign",
+   "items": [
+    "smoke → fire",
+    "a groan → pain",
+    "“man” → similar individuals"
+   ]
+  },
+  {
+   "at": "7.5",
+   "type": "big",
+   "kicker": "The most disputed part",
+   "h": "If nothing is common,<br>what grounds similarity?",
+   "small": "critics: he takes for granted what he ought to explain"
+  },
+  {
+   "at": "7.8",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "A primitive fact",
+    "small": "demanding more is multiplying entities"
+   },
+   "b": {
+    "h": "20th century",
+    "small": "analytic philosophy repeats the dialogue"
+   },
+   "small": "what his defenders reply"
+  },
+  {
+   "at": "8.1",
+   "type": "mega",
+   "kicker": "The razor reduces the categories",
+   "word": "2",
+   "h2": "kinds of absolute things: substances and qualities"
+  },
+  {
+   "at": "8.3",
+   "type": "list",
+   "kicker": "Not added things",
+   "items": [
+    "quantity: parts outside one another",
+    "motion: the body in successive places"
+   ]
+  },
+  {
+   "at": "8.5",
+   "type": "thesis",
+   "left": "similar",
+   "op": "=",
+   "right": "both white",
+   "small": "relation is not a thing among things",
+   "tag": "Socrates and Plato, for example"
+  },
+  {
+   "at": "8.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Absolute",
+    "small": "“man,” “whiteness”"
+   },
+   "b": {
+    "h": "Connotative",
+    "small": "“father,” “similar,” “swift”"
+   },
+   "small": "analyzing them, many supposed entities dissolve"
+  },
+  {
+   "at": "8.8",
+   "type": "big",
+   "kicker": "A program reminiscent of the 20th century",
+   "h": "Solving metaphysics<br>by analyzing language"
+  },
+  {
+   "at": "9.1",
+   "type": "big",
+   "h": "What remains of science,<br>if there are only singulars?",
+   "small": "Ockham answers with a distinction"
+  },
+  {
+   "at": "9.3",
+   "type": "compare",
+   "kicker": "Science is about propositions",
+   "sym": true,
+   "a": {
+    "h": "Real",
+    "small": "terms stand for things: “all fire heats”"
+   },
+   "b": {
+    "h": "Rational",
+    "small": "terms stand for concepts: logic"
+   }
+  },
+  {
+   "at": "9.5",
+   "type": "vs",
+   "kicker": "Very demanding about causality",
+   "no": {
+    "h": "A priori",
+    "d": "it cannot be demonstrated that fire heats"
+   },
+   "yes": {
+    "h": "By experience",
+    "d": "only so do we know what causes what"
+   }
+  },
+  {
+   "at": "9.7",
+   "type": "term",
+   "kicker": "By absolute power",
+   "term": "effect without cause",
+   "def": "God can directly produce any effect of a secondary cause"
+  },
+  {
+   "at": "9.8",
+   "type": "sage",
+   "id": "hume",
+   "h2": "A forerunner in Ockham?",
+   "tag": "though he was not a skeptic about causality"
+  },
+  {
+   "at": "10.1",
+   "type": "vs",
+   "kicker": "Natural theology · there is a first being",
+   "soft": true,
+   "no": {
+    "h": "Production",
+    "d": ""
+   },
+   "yes": {
+    "h": "Conservation",
+    "d": "the argument he prefers"
+   }
+  },
+  {
+   "at": "10.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Successive",
+    "small": "like generations: conceivable to infinity"
+   },
+   "b": {
+    "h": "Simultaneous",
+    "small": "infinitely many conservers at once: impossible"
+   }
+  },
+  {
+   "at": "10.4",
+   "type": "checks",
+   "no": true,
+   "h2": "Not rigorously demonstrated: only shown probable",
+   "items": [
+    "that there is only one God",
+    "many of Thomas’s preambles of faith"
+   ]
+  },
+  {
+   "at": "10.5",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "What is proved",
+    "small": "shrinks"
+   },
+   "b": {
+    "h": "What is believed",
+    "small": "expands"
+   },
+   "small": "faith and reason do not contradict, but they begin to drift apart"
+  },
+  {
+   "at": "11.1",
+   "type": "big",
+   "kicker": "Commentary on the <i>Sentences</i> · an extreme example",
+   "h": "God could command<br>that he be hated",
+   "small": "and that act would be meritorious"
+  },
+  {
+   "at": "11.3",
+   "type": "term",
+   "kicker": "Cited a thousand times",
+   "term": "radical voluntarism",
+   "def": "the good would be good only because God commands it · but the question is more complex"
+  },
+  {
+   "at": "11.5",
+   "type": "chain",
+   "kicker": "<i>Quodlibets</i>",
+   "nodes": [
+    {
+     "h": "command to hate"
+    },
+    {
+     "h": "obeying God"
+    },
+    {
+     "h": "is already loving him"
+    }
+   ],
+   "small": "the creature could not carry it out"
+  },
+  {
+   "at": "11.6",
+   "type": "checks",
+   "h2": "Ockham is not an irrationalist",
+   "items": [
+    "the virtuous act, according to right reason",
+    "done because reason dictates it"
+   ]
+  },
+  {
+   "at": "11.8",
+   "type": "compare",
+   "a": {
+    "h": "Free command",
+    "small": "moral obligation"
+   },
+   "b": {
+    "h": "Ethics of duty",
+    "small": "and of law"
+   },
+   "arrow": "paved the way"
+  },
+  {
+   "at": "12.1",
+   "type": "chips",
+   "kicker": "The <i>via moderna</i>",
+   "items": [
+    "Paris",
+    "central Europe"
+   ],
+   "small": "a swift and lasting influence"
+  },
+  {
+   "at": "12.3",
+   "type": "compare",
+   "kicker": "In Paris",
+   "sym": true,
+   "a": {
+    "h": "Buridan",
+    "small": "<i>impetus</i>, the force impressed on a projectile"
+   },
+   "b": {
+    "h": "Oresme",
+    "small": "his disciple: the rotation of the Earth"
+   }
+  },
+  {
+   "at": "12.4",
+   "type": "timeline",
+   "kicker": "Prohibitions and condemnations",
+   "points": [
+    {
+     "y": "1339",
+     "t": "prohibition"
+    },
+    {
+     "y": "1340",
+     "t": "prohibition"
+    },
+    {
+     "y": "1347",
+     "t": "Autrecourt"
+    }
+   ],
+   "small": "condemned for pushing the critique of causality into skepticism"
+  },
+  {
+   "at": "12.5",
+   "type": "chain",
+   "kicker": "15th century",
+   "nodes": [
+    {
+     "h": "Ockham"
+    },
+    {
+     "h": "Gabriel Biel",
+     "small": "Tübingen"
+    },
+    {
+     "h": "Martin Luther",
+     "small": "Erfurt"
+    }
+   ],
+   "arrows": [
+    "→",
+    "reads him"
+   ],
+   "small": "Luther called Ockham his master, though he rejected scholasticism altogether"
+  },
+  {
+   "at": "13.1",
+   "type": "list",
+   "kicker": "Gilson’s school",
+   "h2": "the dissolver of the 13th-century synthesis",
+   "items": [
+    "separated faith from reason",
+    "emptied metaphysics",
+    "prepared modern skepticism"
+   ]
+  },
+  {
+   "at": "13.3",
+   "type": "checks",
+   "h2": "The other side",
+   "items": [
+    "a first-rate logician",
+    "a deeply religious thinker",
+    "defender of the freedom of the Church and the faithful"
+   ]
+  },
+  {
+   "at": "13.4",
+   "type": "compare",
+   "kicker": "Both images contain some truth",
+   "sym": true,
+   "a": {
+    "h": "Last scholastic",
+    "small": "the great Oxford master"
+   },
+   "b": {
+    "h": "First modern",
+    "small": "summit or crisis"
+   }
+  },
+  {
+   "at": "14.1",
+   "type": "quote",
+   "src": "Aristotle · <i>Metaphysics</i> VII",
+   "text": "None of the universals is a substance.",
+   "tag": "on this point, Ockham has Aristotle on his side"
+  },
+  {
+   "at": "14.3",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "A Humanity apart",
+    "d": "nor one more thing inside Socrates"
+   },
+   "yes": {
+    "h": "<i>Posterior Analytics</i>",
+    "d": "science is of the universal; form is in things"
+   }
+  },
+  {
+   "at": "14.5",
+   "type": "quote",
+   "src": "Thomas · <i>Summa</i> I, q. 85",
+   "text": "The nature itself, to which it happens to be understood or abstracted, exists only in singulars; but being understood or abstracted is in the intellect.",
+   "tag": "a distinction Ockham does not take up"
+  },
+  {
+   "at": "14.7",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Universality",
+    "small": "in the mind"
+   },
+   "b": {
+    "h": "What is universalized",
+    "small": "in things"
+   }
+  },
+  {
+   "at": "15.1",
+   "type": "big",
+   "kicker": "The question Ockham left open",
+   "h": "Why are Peter<br>and John alike?"
+  },
+  {
+   "at": "15.2",
+   "type": "thesis",
+   "left": "a form of man",
+   "op": "in",
+   "right": "each one",
+   "small": "the same nature, not numerically one, but according to its notion",
+   "tag": "similarity has a foundation in things"
+  },
+  {
+   "at": "15.4",
+   "type": "vs",
+   "kicker": "Science is…",
+   "no": {
+    "h": "Only about signs",
+    "d": ""
+   },
+   "yes": {
+    "h": "About reality",
+    "d": "through them: the species is that by which we know"
+   }
+  },
+  {
+   "at": "15.5",
+   "type": "compare",
+   "kicker": "God’s freedom is not threatened by his wisdom",
+   "sym": true,
+   "a": {
+    "h": "Nothing binds him",
+    "small": "outside himself"
+   },
+   "b": {
+    "h": "He does not act against",
+    "small": "what he himself is"
+   }
+  },
+  {
+   "at": "15.6",
+   "type": "pills",
+   "kicker": "Let us thank Ockham for his rigor",
+   "pills": [
+    "and let us keep, against his razor,",
+    "what is necessary to understand the world"
+   ]
+  }
+ ],
+ "fin": "Now, read Ockham in the Summa of Logic and the Quodlibets, and judge his razor."
+}
