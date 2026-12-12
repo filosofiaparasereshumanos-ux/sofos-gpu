@@ -25,3 +25,10 @@ Para que los votos de «la pregunta del día» se guarden durante el día y apar
 ## Estadísticas anónimas (opcional)
 
 Para ver qué épocas cuestan más, pega una vez `tools/cuentas4.sql` en **SQL Editor → Run**. Crea la tabla `odisea_metricas` y las funciones `odisea_metricas_sumar` y `odisea_metricas_ver`. El juego envía cada minuto contadores por día, evento y época (entradas, debates ganados, derrotas, aciertos, fallos, guía inicial terminada o saltada, torneos), sin ningún identificador del jugador. Los resultados se ven en `estadisticas.html` (por ejemplo, https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/estadisticas.html): la columna «Atasco» indica el porcentaje de debates perdidos en cada época. Los datos de más de 400 días se borran solos. Sin este paso el juego funciona igual y no envía nada.
+
+## Aula en vivo: código corto y estudiantes sin cuenta
+Pega una vez `tools/cuentas11.sql` en **SQL Editor → Run** (después de `cuentas2.sql`). Crea las tablas `odisea_aula_cortos` y `odisea_aula_libres` y las funciones `odisea_aula_corto`, `odisea_aula_abrir`, `odisea_aula_entregar`, `odisea_aula_panel` y `odisea_aula_mias`. Solo añade cosas.
+- El docente con cuenta recibe un código corto de 6 letras para su clase.
+- Los estudiantes escriben ese código y su nombre, sin crear cuenta: su avance le llega solo al docente (cada aparato tiene un identificador al azar).
+- El panel del docente muestra el avance por mundo, quién está activo y se actualiza cada minuto. Sus clases se recuperan al entrar desde otro aparato.
+Sin este paso, el modo aula funciona como antes (código largo y entregas de quienes tienen cuenta).
