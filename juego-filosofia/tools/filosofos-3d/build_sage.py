@@ -1,10 +1,10 @@
 # Etapa 2 (Blender como módulo de Python): arma un filósofo con esqueleto, túnica, barba y pelo,
 # y lo exporta a GLB. Uso: python3 build_sage.py socrates out.glb
-import os, sys, math, json
+import sys, math, json
 import numpy as np
 import bpy, bmesh
 from mathutils import Vector, Quaternion, Matrix
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, '/home/claude/fil3d')
 import mhbase
 
 LOOKS = {
@@ -16,6 +16,27 @@ LOOKS = {
                  'eyebrows/eyebrows-trans-down': 0.3},
         skin=0xbf9070, hair=0xdedad2, beard=0xdedad2, robe=0xc4b8a0, robe2=0x6d6250,
         beardLen=1.0, hairStyle='fringe', robeStyle='himation'),
+    # ---- Atenas: el resto del mundo de Sócrates (colores de túnica se tiñen en el juego)
+    'protagoras': dict(   # sofista viajero, maduro y seguro de sí, barba oscura cuidada
+        macro=dict(age=0.72, weight=0.55, height=0.55, muscle=0.5),
+        targets={'nose/nose-hump-incr': 0.5, 'nose/nose-scale-vert-incr': 0.3, 'eyebrows/eyebrows-angle-up': 0.3, 'chin/chin-prominent-incr': 0.3},
+        skin=0xc49372, hair=0x3a2a20, beard=0x3a2a20, robe=0x7b3f8c, robe2=0xd8b25a,
+        beardLen=0.8, hairStyle='full', curls=True, robeStyle='himation'),
+    'hipocrates': dict(   # médico mayor, calvo, barba corta y gris
+        macro=dict(age=0.8, weight=0.5, height=0.45, muscle=0.45),
+        targets={'nose/nose-scale-vert-incr': 0.4, 'nose/nose-point-down': 0.4, 'forehead/forehead-scale-vert-incr': 0.5, 'cheek/l-cheek-bones-incr': 0.3, 'cheek/r-cheek-bones-incr': 0.3},
+        skin=0xd0a07a, hair=0xd8d8d8, beard=0xd0d0d0, robe=0xf0ebe0, robe2=0x3a6a8a,
+        beardLen=0.35, hairStyle='fringe', robeStyle='himation'),
+    'platon': dict(       # ancho de espaldas (su apodo), barba plena, pelo ondulado
+        macro=dict(age=0.74, weight=0.6, height=0.58, muscle=0.72),
+        targets={'nose/nose-scale-vert-incr': 0.3, 'forehead/forehead-scale-vert-incr': 0.15, 'head/head-square': 0.3, 'eyebrows/eyebrows-trans-down': 0.2},
+        skin=0xc8a07e, hair=0x8c8378, beard=0x8c8378, robe=0xece6d8, robe2=0x4b5fa0,
+        beardLen=0.95, hairStyle='full', curls=True, robeStyle='himation'),
+    'aristoteles': dict(  # pelo corto, barba recortada, piernas delgadas según los antiguos
+        macro=dict(age=0.66, weight=0.45, height=0.5, muscle=0.45),
+        targets={'nose/nose-scale-vert-incr': 0.2, 'nose/nose-hump-incr': 0.3, 'chin/chin-prominent-incr': 0.2},
+        skin=0xc49372, hair=0x5a4a3a, beard=0x5a4a3a, robe=0xf0ebe0, robe2=0x9c3d2e,
+        beardLen=0.4, hairStyle='short', robeStyle='himation'),
 }
 
 S = 0.1  # MakeHuman trabaja en decímetros
@@ -299,7 +320,7 @@ def main(name, out):
         q[:, 2] = np.maximum(q[:, 2], zc - 0.55 * np.maximum(0, chin[1] - q[:, 1]) - (1 - front) * 0.06)
         q += N0 * (0.002 * np.sin(p[:, 0] * 150 + p[:, 1] * 40) * np.sin(p[:, 1] * 110) + 0.002)[:, None]
         return q
-    shell(beard_f, 0.009, 'barba', look['beard'], extra=beard_shape, strands=hc)
+    if look.get('beard') is not None: shell(beard_f, 0.009 if look['beardLen'] > 0.4 else 0.006, 'barba', look['beard'], extra=beard_shape, strands=hc)
     ear_y = hc[1] + 0.035
     if look.get('hairStyle') == 'fringe':
         hair_f = fmin(w_head - 0.4, Pb[:, 1] - (hc[1] - 0.005), (ear_y + 0.045 + np.clip(hc[2] - Pb[:, 2], 0, 0.1) * 0.5) - Pb[:, 1],
@@ -307,6 +328,23 @@ def main(name, out):
         def hair_shape(vs, Q, P0, N0):
             p = P0; return Q + N0 * (0.002 * np.sin(p[:, 1] * 90 + p[:, 0] * 50) + 0.008)[:, None]
         shell(hair_f, 0.012, 'pelo', look['hair'], extra=hair_shape, strands=hc)
+    elif look.get('hairStyle') in ('full', 'short'):
+        full = look['hairStyle'] == 'full'
+        hl = eye_y + (0.07 if full else 0.075)          # línea del pelo en la frente
+        back = hc[1] - (0.045 if full else 0.02)         # hasta dónde baja por la nuca
+        fz = (w_head > 0.5) & (np.abs(Pb[:, 0]) < 0.02) & (Pb[:, 1] > eye_y + 0.03) & (Pb[:, 1] < eye_y + 0.08)
+        zfr = Pb[fz, 2].max() - 0.01                     # frente de la frente: más atrás, la línea del pelo baja hacia la sien
+        behind_ear = (ear_y + 0.03) - Pb[:, 1] + 1.2 * np.clip(hc[2] - 0.012 - Pb[:, 2], 0, 1)  # sobre la oreja, no delante
+        hair_f = fmin(w_head - 0.4, Pb[:, 1] - back,
+                      Pb[:, 1] - (hl + 0.3 * np.abs(Pb[:, 0]) - 0.85 * np.clip(zfr - Pb[:, 2], 0, 0.15)) + 0.003 * np.sin(Pb[:, 0] * 160 + Pb[:, 2] * 90),
+                      fmax(Pb[:, 1] - (ear_y + 0.04), (hc[2] - 0.035) - Pb[:, 2]))
+        vol = look.get('hairVol', 0.008 if full else 0.004)
+        def hair_shape(vs, Q, P0, N0):
+            p = P0; up = np.clip((p[:, 1] - hc[1]) / 0.1, 0, 1)
+            wave = 0.0065 * (np.sin(p[:, 1] * 70 + p[:, 0] * 40) * np.sin(p[:, 2] * 65 - p[:, 0] * 30) + 0.4) if look.get('curls') else 0.0015 * np.sin(p[:, 1] * 90 + p[:, 0] * 50)
+            taper = np.clip(hair_f[vs] / 0.045, 0, 1)   # más delgado en los bordes: sin casco
+            return Q + N0 * (wave * taper + vol * taper * (0.5 + 0.5 * up))[:, None]
+        shell(hair_f, 0.004, 'pelo', look['hair'], extra=hair_shape, strands=hc)
 
     # ---- textura de piel pintada (cejas, labios, rubor, arrugas, manchas) en el mapa UV de MakeHuman
     eyes = [V[sorted({v for i, gg in enumerate(r['G']) if gg == g for v in r['F'][i]})].mean(0) for g in ('helper-l-eye', 'helper-r-eye')]
@@ -326,8 +364,8 @@ def main(name, out):
         ev = sorted({v for i, gg in enumerate(r['G']) if gg == g for v in r['F'][i]})
         E = V[ev]; c = E.mean(0); re = np.linalg.norm(E - c, axis=1).mean() * 0.97
         parts = []
-        bpy.ops.mesh.primitive_uv_sphere_add(segments=14, ring_count=8, radius=re, location=bl(c)); parts.append((bpy.context.active_object, 0xcdc3b6, 0.45))
-        bpy.ops.mesh.primitive_circle_add(vertices=14, radius=re * 0.62, fill_type='TRIFAN', location=bl(c + [0, 0, re * 0.84]), rotation=(math.pi / 2, 0, 0)); parts.append((bpy.context.active_object, look.get('iris', 0x3a2416), 0.15))
+        bpy.ops.mesh.primitive_uv_sphere_add(segments=14, ring_count=8, radius=re, location=bl(c)); parts.append((bpy.context.active_object, look.get('sclera', 0xb4aa9c), 0.45))
+        bpy.ops.mesh.primitive_circle_add(vertices=14, radius=re * 0.68, fill_type='TRIFAN', location=bl(c + [0, 0, re * 0.84]), rotation=(math.pi / 2, 0, 0)); parts.append((bpy.context.active_object, look.get('iris', 0x3a2416), 0.15))
         bpy.ops.mesh.primitive_circle_add(vertices=10, radius=re * 0.26, fill_type='TRIFAN', location=bl(c + [0, 0, re * 0.87]), rotation=(math.pi / 2, 0, 0)); parts.append((bpy.context.active_object, 0x050403, 0.1))
         for eo, colr, ro in parts:
             for p in eo.data.polygons: p.use_smooth = True
@@ -443,14 +481,17 @@ def hair_textures(hexcol, T=256, seed=1):
     bright = rng.uniform(0.72, 0.92, N)[sid] * (1 + 0.08 * np.sin(Vv * 6.283 * rng.integers(1, 4, N)[sid] + sid))
     prof = np.sin(fr * np.pi)
     base = np.array([((hexcol >> 16) & 255) / 255, ((hexcol >> 8) & 255) / 255, (hexcol & 255) / 255])
+    lum = base @ [0.3, 0.59, 0.11]
+    if lum < 0.3: base = np.clip(base * (0.3 / max(lum, 0.05)) ** 0.8, 0, 1)   # pelo oscuro: castaño visible, no negro plano   # pelo oscuro: que no quede negro plano
     col = base[None, None] * (bright * (0.8 + 0.2 * prof))[..., None]
+    if lum < 0.35: col = col + (0.07 * prof ** 3 * bright)[..., None] * np.array([1.0, 0.9, 0.8])   # brillo en la hebra
     col = np.clip(col, 0, 1)
     nx = np.cos(fr * np.pi) * 0.45; nz = np.sqrt(np.clip(1 - nx ** 2, 0, 1))
     nrm = np.stack([nx * 0.5 + 0.5, np.full_like(nx, 0.5), nz * 0.5 + 0.5], -1)
     def img(name, a, noncolor=False):
         im = bpy.data.images.new(name, T, T); im.pixels.foreach_set(np.concatenate([a, np.ones((T, T, 1))], 2).astype(np.float32).ravel())
         im.file_format = 'JPEG' if not noncolor else 'PNG'
-        if noncolor: im.colorspace_settings.name = 'Non-Color'
+        pass  # (Non-Color salía negro al exportar)
         return im
     return img('pelo-color-%x' % hexcol, col), img('pelo-normal', nrm, True)
 
@@ -470,7 +511,7 @@ def mat(o, name, hexcol, vcol=False, rough=None, tex=None, hairtex=False):
             tn2 = m.node_tree.nodes.new('ShaderNodeTexImage'); tn2.image = ni
             nm_ = m.node_tree.nodes.new('ShaderNodeNormalMap'); nm_.inputs['Strength'].default_value = 0.5
             m.node_tree.links.new(tn2.outputs['Color'], nm_.inputs['Color']); m.node_tree.links.new(nm_.outputs['Normal'], bsdf.inputs['Normal'])
-            bsdf.inputs['Roughness'].default_value = 0.95
+            bsdf.inputs['Roughness'].default_value = 0.95 if ((hexcol >> 16 & 255) * 0.3 + (hexcol >> 8 & 255) * 0.59 + (hexcol & 255) * 0.11) / 255 > 0.35 else 0.78
         if tex is not None:
             tn = m.node_tree.nodes.new('ShaderNodeTexImage'); tn.image = tex
             m.node_tree.links.new(tn.outputs['Color'], bsdf.inputs['Base Color'])

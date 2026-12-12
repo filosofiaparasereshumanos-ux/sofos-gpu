@@ -1,6 +1,6 @@
 // ============================================================================
 //  FILÓSOFOS EN 3D (prueba): cuerpo humano real en vez del muñeco de piezas.
-//  Por ahora solo Sócrates. El modelo se genera con tools/filosofos-3d (MakeHuman + Blender)
+//  Por mundos: Atenas completa por ahora. El modelo se genera con tools/filosofos-3d (MakeHuman + Blender)
 //  y se carga cuando aparece el pensador; mientras carga, o si falla, queda el muñeco de siempre.
 //  Los gestos (cabeza, brazos) siguen saliendo de Sage.update: aquí solo se copian a los huesos.
 // ============================================================================
@@ -8,7 +8,10 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
 import { clone as skClone } from 'three/addons/utils/SkeletonUtils.js';
 
-const FIG3D = { socrates: 'modelos/socrates.glb' }; // id del pensador -> archivo
+// pensadores que ya tienen cuerpo 3D (archivo modelos/<id>.glb). Cada modelo se baja solo cuando
+// aparece su pensador, o sea, al entrar a su mundo.
+const FIG3D_IDS = ['socrates', 'protagoras', 'hipocrates', 'platon', 'aristoteles'];
+const FIG3D = Object.fromEntries(FIG3D_IDS.map((id) => [id, 'modelos/' + id + '.glb']));
 const FIG3D_SCALE = 1.24; // el modelo mide 1,62 m; el muñeco del juego, unos 1,95
 const Fig3D = { loader: null, cache: new Map(), off: false };
 
