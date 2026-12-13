@@ -147,7 +147,7 @@ LOOKS = {
         skin=0xd8b08a, hair=0xd8d4cc, beard=0xd0ccc4, robe=0x8a5a3a, robe2=0x4a2a1a,
         beardLen=1.6, hairStyle='full', curls=True, longHair=True, hairLen=0.2, sleeves='long', robeStyle='himation'),
     'pico': dict(         # joven de melena rubia, sin barba
-        macro=dict(age=0.3, weight=0.42, height=0.55, muscle=0.5),
+        macro=dict(age=0.5, weight=0.4, height=0.55, muscle=0.5),
         targets={'nose/nose-scale-horiz-decr': 0.2, 'chin/chin-prominent-incr': 0.2, 'eyebrows/eyebrows-angle-up': 0.2},
         skin=0xe0b896, hair=0xc7a24a, beard=None, robe=0x8c1d2c, robe2=0xe0c84d,
         beardLen=0, hairStyle='full', curls=True, longHair=True, hairLen=0.14, sleeves='long', collar=True, robeStyle=None),
@@ -171,6 +171,42 @@ LOOKS = {
         targets={'nose/nose-scale-vert-incr': 0.3, 'eyebrows/eyebrows-angle-down': 0.2, 'chin/chin-prominent-incr': 0.2},
         skin=0xd2a684, hair=0x6b5240, beard=0x6b5240, robe=0x1d2a20, robe2=0xf2eee6,
         beardLen=0.12, beardStyle='chevron', hairStyle='short', ruff=True, sleeves='long', collar=True, outfit='coat', stockCol=0x1d1d1d, robeStyle=None),
+    # ---- Modernidad
+    'hobbes': dict(       # anciano de melena blanca, bigote y perilla
+        macro=dict(age=0.88, weight=0.45, height=0.55, muscle=0.42),
+        targets={'nose/nose-scale-vert-incr': 0.4, 'nose/nose-hump-incr': 0.3, 'forehead/forehead-scale-vert-incr': 0.4},
+        skin=0xd4aa88, hair=0xe8e6e0, beard=0xe0ded8, robe=0x2a2a2a, robe2=0xf0ece0,
+        beardLen=0.12, beardStyle='chevron', hairStyle='full', longHair=True, hairLen=0.12, stockCol=0x222222, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'descartes': dict(    # melena oscura, bigote fino, todo de negro
+        macro=dict(age=0.55, weight=0.42, height=0.5, muscle=0.42),
+        targets={'nose/nose-scale-vert-incr': 0.4, 'nose/nose-scale-horiz-incr': 0.2, 'eyebrows/eyebrows-trans-down': 0.2, 'chin/chin-prominent-decr': 0.2},
+        skin=0xd2a684, hair=0x2a2420, beard=0x2a2420, robe=0x1c1c22, robe2=0xf2eee6,
+        beardLen=0.1, beardStyle='mustache', hairStyle='full', curls=True, longHair=True, hairLen=0.12, stockCol=0x1a1a1a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'spinoza': dict(      # joven, ojos oscuros, melena negra, bigote
+        macro=dict(age=0.5, weight=0.4, height=0.48, muscle=0.42),
+        targets={'nose/nose-hump-incr': 0.5, 'nose/nose-scale-vert-incr': 0.3, 'eyebrows/eyebrows-trans-down': 0.2},
+        skin=0xc49372, hair=0x1e1a18, beard=0x1e1a18, robe=0x2a2a2e, robe2=0xe9e3d8,
+        beardLen=0.1, beardStyle='mustache', hairStyle='full', curls=True, longHair=True, hairLen=0.13, stockCol=0x1a1a1a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'locke': dict(        # cara alargada, melena castaña canosa, afeitado
+        macro=dict(age=0.72, weight=0.4, height=0.55, muscle=0.42),
+        targets={'nose/nose-scale-vert-incr': 0.5, 'nose/nose-hump-incr': 0.3, 'head/head-oval': 0.5, 'cheek/l-cheek-volume-decr': 0.4, 'cheek/r-cheek-volume-decr': 0.4},
+        skin=0xd2a684, hair=0x8a7a68, beard=None, robe=0x3a2e24, robe2=0xf2eee6,
+        beardLen=0, hairStyle='full', longHair=True, hairLen=0.13, stockCol=0x2a2a2a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'hume': dict(         # corpulento, peluca blanca con rulos
+        macro=dict(age=0.6, weight=0.8, height=0.52, muscle=0.4),
+        targets={'cheek/l-cheek-volume-incr': 0.6, 'cheek/r-cheek-volume-incr': 0.6, 'head/head-round': 0.4, 'chin/chin-prominent-decr': 0.2},
+        skin=0xd0a482, hair=0xe8e4dc, beard=None, robe=0x2f4a3a, robe2=0xf2eee6,
+        beardLen=0, hairStyle='full', hairVol=0.016, curls=True, longHair=True, hairLen=0.07, wigRolls=True, stockCol=0xe8e4da, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'rousseau': dict(     # peluca clara, rostro fino, casaca marrón
+        macro=dict(age=0.55, weight=0.42, height=0.5, muscle=0.42),
+        targets={'nose/nose-scale-vert-incr': 0.3, 'eyebrows/eyebrows-angle-up': 0.3, 'chin/chin-prominent-incr': 0.2},
+        skin=0xd4aa88, hair=0xd8d0c0, beard=None, robe=0x5a3a2a, robe2=0xd8cfa0,
+        beardLen=0, hairStyle='full', hairVol=0.014, curls=True, longHair=True, hairLen=0.06, wigRolls=True, stockCol=0xe8e4da, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'kant': dict(         # bajito y delgado, peluca blanca
+        macro=dict(age=0.82, weight=0.35, height=0.35, muscle=0.38),
+        targets={'nose/nose-scale-vert-incr': 0.4, 'nose/nose-hump-incr': 0.3, 'forehead/forehead-scale-vert-incr': 0.4, 'cheek/l-cheek-volume-decr': 0.4, 'cheek/r-cheek-volume-decr': 0.4},
+        skin=0xd2a888, hair=0xeeeae2, beard=None, robe=0x2a3a5a, robe2=0xf2eee6,
+        beardLen=0, hairStyle='full', hairVol=0.014, curls=True, longHair=True, hairLen=0.06, wigRolls=True, stockCol=0xe8e4da, sleeves='long', collar=True, outfit='coat', robeStyle=None),
 }
 
 S = 0.1  # MakeHuman trabaja en decímetros
@@ -480,15 +516,15 @@ def main(name, out):
         q += N0 * (0.012 * low * front)[:, None]
         q[:, 1] -= L_ * (low * front) ** 1.5
         zc = chin[2] + 0.012
-        q[:, 2] = np.maximum(q[:, 2], zc - 0.55 * np.maximum(0, chin[1] - q[:, 1]) - (1 - front) * 0.06)
+        q[:, 2] = np.where(p[:, 1] < mouth_y - 0.006, np.maximum(q[:, 2], zc - 0.55 * np.maximum(0, chin[1] - q[:, 1]) - (1 - front) * 0.06), q[:, 2])
         q += N0 * (0.002 * np.sin(p[:, 0] * 150 + p[:, 1] * 40) * np.sin(p[:, 1] * 110) + 0.002)[:, None]
         return q
     bst = look.get('beardStyle')
     if bst in ('mustache', 'chevron'):
-        must_ = fmin(Pb[:, 1] - (mouth_y - 0.003), 0.034 - np.abs(Pb[:, 0]))
+        must_ = fmin(Pb[:, 1] - (mouth_y + 0.004), 0.031 - np.abs(Pb[:, 0]))
         tuft_ = fmin(0.017 - np.abs(Pb[:, 0]), (mouth_y - 0.016) - Pb[:, 1]) if bst == 'chevron' else -np.ones(len(Pb))
         beard_f = fmin(beard_f, fmax(must_, tuft_))
-    if look.get('beard') is not None: shell(beard_f, 0.009 if look['beardLen'] > 0.4 else (0.0035 if bst else 0.006), 'barba', look['beard'], extra=beard_shape, strands=hc)
+    if look.get('beard') is not None: shell(beard_f, 0.009 if look['beardLen'] > 0.4 else (0.0025 if bst else 0.006), 'barba', look['beard'], extra=beard_shape, strands=hc)
     ear_y = hc[1] + 0.035
     if look.get('hairStyle') == 'fringe':
         hair_f = fmin(w_head - 0.4, Pb[:, 1] - (hc[1] - 0.005), (ear_y + 0.045 + np.clip(hc[2] - Pb[:, 2], 0, 0.1) * 0.5) - Pb[:, 1],
@@ -614,7 +650,8 @@ def main(name, out):
         F_ = [[j * NR_ + i, j * NR_ + i + 1, (j + 1) * NR_ + i + 1, (j + 1) * NR_ + i] for j in range(NA_ - 1) for i in range(NR_ - 1)]
         rigid(V_, F_, name, color, uvf=(lambda q: (math.atan2(q[0], q[2] - hc[2]) * 3.2 + 0.5, q[1] * 9)) if hairtex else None, hairtex=hairtex, rough=None if hairtex else 0.9)
     if look.get('longHair'):
-        curtain('melena', look['hair'], 78, 282, ear_y + 0.035, look.get('hairLen', 0.16), hair_vol + 0.006)
+        a0_, a1_ = (112, 248) if look.get('wigRolls') else (78, 282)
+        curtain('melena', look['hair'], a0_, a1_, ear_y + 0.035, look.get('hairLen', 0.16), hair_vol + 0.006)
     if hat in ('hood', 'veil'):
         # capucha (o toca de monja): cubre cabeza, cuello y hombros y deja la cara abierta
         w_neck = wsum(['neck01'])
@@ -681,13 +718,13 @@ def main(name, out):
         for sx in (1, -1):
             for k_, dy in enumerate((-0.012, 0.016)):
                 yk = ear_y + dy
-                R, cx_, cz_ = head_r(yk, np.array([sx * math.pi / 2]), hair_vol + 0.008)
+                R, cx_, cz_ = head_r(yk, np.array([sx * math.pi / 2]), hair_vol - 0.002)
                 x0 = cx_ + sx * R[0]
                 for i in range(10):
                     zt = hc[2] + 0.025 - 0.085 * i / 9
                     for k in range(8):
                         b2 = 2 * math.pi * k / 8
-                        V_.append(np.array([x0 + sx * 0.012 * (1 + math.cos(b2)) * 0.9, yk + 0.012 * math.sin(b2), zt]))
+                        V_.append(np.array([x0 + sx * 0.011 * (1 + math.cos(b2)), yk + 0.011 * math.sin(b2), zt]))
                 base_ = len(V_) - 80
                 F_ += [[base_ + i * 8 + k, base_ + i * 8 + (k + 1) % 8, base_ + (i + 1) * 8 + (k + 1) % 8, base_ + (i + 1) * 8 + k] for i in range(9) for k in range(8)]
         rigid(V_, F_, 'rulos', look['hair'], uvf=lambda q: (q[2] * 9, q[1] * 9), hairtex=True)
