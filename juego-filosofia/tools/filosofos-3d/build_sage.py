@@ -243,6 +243,42 @@ LOOKS = {
         targets={'eyebrows/eyebrows-trans-down': 0.6, 'eyebrows/eyebrows-angle-down': 0.3, 'forehead/forehead-scale-vert-incr': 0.3, 'nose/nose-scale-vert-incr': 0.3},
         skin=0xd2a684, hair=0x4a3a2a, beard=0x4a3a2a, brows=0x3a2a1e, robe=0x1a1a1e, robe2=0x5a2a2a,
         beardLen=0.1, beardStyle='walrus', hairStyle='full', stockCol=0x1a1a1e, sleeves='long', collar=True, outfit='coat', cravat=True, robeStyle=None),
+    # ---- Siglo XX
+    'wittgenstein': dict( # flaco, pelo ondulado, mirada intensa, sin corbata
+        macro=dict(age=0.6, weight=0.35, height=0.52, muscle=0.45),
+        targets={'eyebrows/eyebrows-trans-down': 0.4, 'nose/nose-scale-vert-incr': 0.3, 'cheek/l-cheek-volume-decr': 0.5, 'cheek/r-cheek-volume-decr': 0.5},
+        skin=0xd8b090, hair=0x6b5240, beard=None, robe=0x3a4048, robe2=0xd8d4cc, pantsCol=0x6a6050,
+        beardLen=0, hairStyle='full', curls=True, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'frankl': dict(       # calvo, gafas cuadradas
+        macro=dict(age=0.8, weight=0.45, height=0.5, muscle=0.42),
+        targets={'nose/nose-scale-vert-incr': 0.4, 'nose/nose-hump-incr': 0.3, 'forehead/forehead-scale-vert-incr': 0.4},
+        skin=0xd8b090, hair=0xb8b4ae, beard=None, robe=0x4a4a4a, robe2=0x2a2a2a, pantsCol=0x3a3a3a,
+        beardLen=0, hairStyle='fringe', glasses='square', sleeves='long', collar=True, outfit='suit', cravat=True, robeStyle=None),
+    'sartre': dict(       # bajo, gafas redondas, pelo peinado hacia atrás
+        macro=dict(age=0.66, weight=0.5, height=0.3, muscle=0.42),
+        targets={'nose/nose-scale-horiz-incr': 0.3, 'mouth/mouth-scale-horiz-incr': 0.2, 'cheek/l-cheek-volume-incr': 0.3, 'cheek/r-cheek-volume-incr': 0.3},
+        skin=0xd8b090, hair=0x4a4030, beard=None, robe=0x2a2a30, robe2=0x6a6a72, pantsCol=0x2a2a30,
+        beardLen=0, hairStyle='short', glasses='round', sleeves='long', collar=True, outfit='suit', cravat=True, robeStyle=None),
+    'beauvoir': dict(     # moño, falda a la rodilla
+        macro=dict(gender=0.0, age=0.55, weight=0.42, height=0.55, muscle=0.4),
+        targets={'nose/nose-scale-vert-incr': 0.2, 'eyebrows/eyebrows-angle-up': 0.2, 'chin/chin-prominent-incr': 0.1},
+        skin=0xe0b896, hair=0x4a2a1a, beard=None, robe=0x7a2a3a, robe2=0x2a2a30, fem=True, stockCol=0xc89c80,
+        beardLen=0, hairStyle='full', hairVol=0.012, bun=True, makeup=True, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'camus': dict(        # pelo oscuro hacia atrás, gabardina
+        macro=dict(age=0.5, weight=0.45, height=0.55, muscle=0.5),
+        targets={'nose/nose-scale-vert-incr': 0.2, 'chin/chin-prominent-incr': 0.2, 'eyebrows/eyebrows-trans-down': 0.2},
+        skin=0xc89c78, hair=0x2a2420, beard=None, robe=0x6a5a40, robe2=0x2a2a30, pantsCol=0x3a3a40,
+        beardLen=0, hairStyle='short', sleeves='long', collar=True, outfit='suit', cravat=True, robeStyle=None),
+    'arendt': dict(       # pelo corto oscuro, traje
+        macro=dict(gender=0.0, age=0.62, weight=0.48, height=0.5, muscle=0.4),
+        targets={'nose/nose-scale-vert-incr': 0.3, 'eyebrows/eyebrows-angle-down': 0.2},
+        skin=0xe0b896, hair=0x3a2a20, beard=None, robe=0x2a3a5a, robe2=0xe8e4d4, fem=True, stockCol=0xc89c80,
+        beardLen=0, hairStyle='full', hairVol=0.012, longHair=True, hairLen=0.035, makeup=True, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'heidegger': dict(    # bigote corto, pelo corto oscuro
+        macro=dict(age=0.68, weight=0.48, height=0.45, muscle=0.5),
+        targets={'eyebrows/eyebrows-trans-down': 0.3, 'nose/nose-scale-vert-incr': 0.3, 'forehead/forehead-scale-vert-incr': 0.2},
+        skin=0xd2a888, hair=0x2a2420, beard=0x2a2420, robe=0x3a3a2a, robe2=0x6a6a5a, pantsCol=0x3a3a2a,
+        beardLen=0.1, beardStyle='mustache', hairStyle='short', sleeves='long', collar=True, outfit='suit', cravat=True, robeStyle=None),
 }
 
 S = 0.1  # MakeHuman trabaja en decímetros
@@ -389,7 +425,8 @@ def main(name, out):
     f_v = fmax(np.abs(Pb[:, 0]) - (0.075 - (neck_y - Pb[:, 1]) * 0.45), nc[2] + 0.02 - Pb[:, 2], (neck_y - 0.13) - Pb[:, 1])
     if look.get('collar'):   # cuello cerrado (sin escote en V), ropa de los siglos XV en adelante
         f_neck = fmax(rneck - 0.075, (neck_y - 0.05) - Pb[:, 1]); f_v = np.ones(len(Pb))
-    tunic_f = fmin(f_cov, f_sleeve, f_neck, f_v, Pb[:, 1] - (hip_y - 0.03))
+    suit = look.get('outfit') == 'suit'
+    tunic_f = fmin(f_cov, f_sleeve, f_neck, f_v, Pb[:, 1] - (hip_y - (0.08 if suit else 0.03)))
     shell_v = tunic_f > 0
     nose_tip = Pb[np.argmax(np.where(Pb[:, 1] > hc[1] - 0.05, Pb[:, 2], -9))]
     mouth_y = nose_tip[1] - 0.034
@@ -490,6 +527,14 @@ def main(name, out):
     skirt.vertex_groups['root'].add(list(range(len(sv))), 1.0, 'REPLACE')
     skirt.parent = arm; a = skirt.modifiers.new('arm', 'ARMATURE'); a.object = arm
     mat(skirt, 'falda', look['robe'])
+    if suit:   # traje: sin faldón; pantalón y zapatos
+        bpy.data.objects.remove(skirt, do_unlink=True)
+        footw_ = wsum(['foot.L', 'foot.R'])
+        pants_f = fmin((hip_y + 0.03) - Pb[:, 1], 0.4 - footw_, 0.3 - wsum(list(ARMS)))
+        shoe_f2 = fmin(footw_ - 0.4, 0.11 - Pb[:, 1])
+        def pants_shape(vs, Q, P0, N0): return lap(vs, Q, 3)
+        shell(pants_f, 0.011, 'pantalon', look.get('pantsCol', 0x2a2a30), extra=pants_shape)
+        shell(shoe_f2, 0.007, 'zapatos', look.get('shoeCol', 0x1e1a18), extra=lambda vs, Q, P0, N0: lap(vs, Q, 3))
 
     if coat:   # medias y zapatos bajo el faldón de la casaca
         legw = wsum(['lowerleg01.L', 'lowerleg01.R', 'upperleg01.L', 'upperleg01.R', 'foot.L', 'foot.R'])
@@ -520,7 +565,7 @@ def main(name, out):
     belt.vertex_groups['root'].add(list(range(len(m4.vertices))), 1.0, 'REPLACE')
     belt.parent = arm; a = belt.modifiers.new('arm', 'ARMATURE'); a.object = arm
     mat(belt, 'cinto', look['robe2'])
-    if coat: bpy.data.objects.remove(belt, do_unlink=True)
+    if coat or suit: bpy.data.objects.remove(belt, do_unlink=True)
 
     # himation: banda diagonal del hombro izquierdo a la cadera derecha, sobre la túnica
     if look.get('robeStyle') == 'himation':
@@ -759,6 +804,14 @@ def main(name, out):
         rigid(V_, F_, 'cuello', 0xf4f2ec, bone='neck01', rough=0.85)
         V2_, F2_ = tube_ring(yr - 0.018, np.full(NA_, 0.012), nc[0], nc[2] + min(r0, 0.068) + 0.012, phis, 0.008, 6)
         rigid(V2_, F2_, 'corbata', look.get('cravatCol', 0x1a1a1a), bone='neck01', rough=0.7)
+    if look.get('bun'):   # moño atrás
+        V_, F_ = [], []; cB = hc + np.array([0, 0.135, -0.03]); rB = 0.05; nu, nv = 12, 8
+        for i in range(nv + 1):
+            th_ = math.pi * i / nv
+            for j in range(nu):
+                ph_ = 2 * math.pi * j / nu; V_.append(cB + rB * np.array([math.sin(th_) * math.cos(ph_) * 1.1, math.cos(th_) * 0.6, math.sin(th_) * math.sin(ph_) * 1.1]))
+        F_ = [[i * nu + j, i * nu + (j + 1) % nu, (i + 1) * nu + (j + 1) % nu, (i + 1) * nu + j] for i in range(nv) for j in range(nu)]
+        rigid(V_, F_, 'mono', look['hair'], uvf=lambda q: (math.atan2(q[0], q[2] - hc[2]) * 3.2 + 0.5, q[1] * 9), hairtex=True)
     if look.get('wigRolls'):   # rollos de la peluca sobre las orejas
         V_, F_ = [], []
         for sx in (1, -1):
@@ -784,6 +837,7 @@ def main(name, out):
     hidden = tunic_f > 0.02
     hidden |= (Pb[:, 1] > (y_bot + 0.13 if coat else 0.17)) & (Pb[:, 1] < waist_y + 0.02) & (wsum(list(ARMS)) < 0.05)
     if coat: hidden |= (stock_f > 0.01) | (shoe_f > 0.01)
+    if suit: hidden |= (pants_f > 0.01) | (shoe_f2 > 0.01)
     bm = bmesh.new(); bm.from_mesh(me)
     kill = [f for f in bm.faces if all(hidden[v.index] for v in f.verts)]
     bmesh.ops.delete(bm, geom=kill, context='FACES')
@@ -803,6 +857,44 @@ def main(name, out):
             eo.vertex_groups['head'].add(list(range(len(eo.data.vertices))), 1.0, 'REPLACE')
             eo.parent = arm; a_ = eo.modifiers.new('arm', 'ARMATURE'); a_.object = arm
             mat(eo, 'ojo%x' % colr, colr, rough=ro)
+
+    def poly_tube(pts, rad, nt=5):
+        vs_, fs_ = [], []
+        pts = [np.asarray(q, float) for q in pts]
+        for i, q in enumerate(pts):
+            d = pts[min(i + 1, len(pts) - 1)] - pts[max(i - 1, 0)]; d /= (np.linalg.norm(d) + 1e-9)
+            u = np.cross(d, [0, 1.0, 0]); u = u if np.linalg.norm(u) > 1e-3 else np.cross(d, [1.0, 0, 0]); u /= np.linalg.norm(u)
+            w = np.cross(d, u)
+            for k in range(nt):
+                b2 = 2 * math.pi * k / nt; vs_.append(q + rad * (math.cos(b2) * u + math.sin(b2) * w))
+        for i in range(len(pts) - 1):
+            for k in range(nt): fs_.append([i * nt + k, i * nt + (k + 1) % nt, (i + 1) * nt + (k + 1) % nt, (i + 1) * nt + k])
+        return vs_, fs_
+    if look.get('glasses'):
+        V_, F_ = [], []
+        def add(vf):
+            F_.extend([[a_ + len(V_) for a_ in f] for f in vf[1]]); V_.extend(vf[0])
+        eyc = []
+        for g in ('helper-l-eye', 'helper-r-eye'):
+            ev = sorted({v for i, gg in enumerate(r['G']) if gg == g for v in r['F'][i]})
+            E = V[ev]; c = E.mean(0); re_ = np.linalg.norm(E - c, axis=1).mean(); eyc.append((c, re_))
+        sq = look['glasses'] == 'square'
+        rims = []
+        for c, re_ in eyc:
+            z0 = c[2] + re_ * 1.9; rx, ry = re_ * 1.65, re_ * (1.25 if sq else 1.55)
+            ring = []
+            for k in range(25):
+                t = 2 * math.pi * k / 24; ct, st = math.cos(t), math.sin(t)
+                if sq: ct, st = np.sign(ct) * abs(ct) ** 0.45, np.sign(st) * abs(st) ** 0.45
+                ring.append([c[0] + rx * ct, c[1] + ry * st, z0])
+            add(poly_tube(ring, 0.0016)); rims.append((c, rx, z0))
+        (cl, rxl, zl), (cr, rxr, zr) = rims
+        sgn = 1 if cl[0] > cr[0] else -1
+        add(poly_tube([[cl[0] - sgn * rxl, cl[1] + 0.002, zl], [(cl[0] + cr[0]) / 2, cl[1] + 0.005, zl + 0.002], [cr[0] + sgn * rxr, cr[1] + 0.002, zr]], 0.0015))
+        for c, rx, z0 in rims:
+            sd = 1 if c[0] > (cl[0] + cr[0]) / 2 else -1
+            add(poly_tube([[c[0] + sd * rx, c[1] + 0.003, z0], [c[0] + sd * (rx + 0.012), c[1] + 0.004, z0 - 0.02], [sd * 0.074, ear_y - 0.008, hc[2] - 0.02]], 0.0014))
+        rigid(V_, F_, 'gafas', look.get('glassesCol', 0x1a1612), rough=0.4)
 
     # ---- unir todo en una sola malla (menos llamadas de dibujo) y exportar
     objs = [o for o in bpy.context.scene.objects if o.type == 'MESH']
@@ -869,13 +961,15 @@ def paint_skin(me, Pb, Nb, look, K, T=1024):
     bc = hexc(look.get('brows', look['hair'])) * 0.85
     for e in eyes:
         dx = x - e[0]; yb = e[1] + 0.02 + 0.006 * (1 - (dx * np.sign(e[0]) / 0.03) ** 2).clip(-1, 1)
-        band = (1 - sm(0.0025, 0.006, np.abs(y - yb))) * (1 - sm(0.022, 0.03, np.abs(dx + np.sign(e[0]) * 0.004))) * front
+        band = (1 - sm(0.0015 if look.get('makeup') else 0.0025, 0.004 if look.get('makeup') else 0.006, np.abs(y - yb))) * (1 - sm(0.022, 0.03, np.abs(dx + np.sign(e[0]) * 0.004))) * front
         hairs = 0.6 + 0.4 * np.sin(x * 2200 + y * 900)
         col = mix(col, bc, np.clip(band * hairs, 0, 1) * 0.9)
     # labios
     my = K['mouth_y']
     lipd = np.maximum(np.abs(x) / 0.024, np.abs(y - my + 0.002) / 0.011)
     col = mix(col, np.array([0.66, 0.36, 0.34]) if look.get('fem') else np.array([0.62, 0.34, 0.31]), 0.75 * (1 - sm(0.8, 1.05, lipd)) * front)
+    if look.get('makeup'):   # carmín y raya del ojo
+        col = mix(col, np.array([0.64, 0.27, 0.29]), 0.45 * (1 - sm(0.75, 1.0, lipd)) * front)
     # arrugas de la frente y del entrecejo
     fh = sm(K['eye_y'] + 0.04, K['eye_y'] + 0.05, y) * (1 - sm(K['eye_y'] + 0.09, K['eye_y'] + 0.1, y)) * (1 - sm(0.04, 0.06, np.abs(x))) * front
     col *= (1 - 0.09 * sm(0.55, 0.8, look['macro'].get('age', 0.5)) * fh * (0.5 + 0.5 * np.sin(y * 520 + np.sin(x * 60) * 2)) ** 6)[..., None]
