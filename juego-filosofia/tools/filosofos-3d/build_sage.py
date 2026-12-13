@@ -589,6 +589,554 @@ LOOKS = {
         macro=dict(age=0.75, weight=0.4, height=0.48, muscle=0.42, race=('asian', 1.0)),
         targets={},
         skin=0xe0c098, hair=0x8a8a8a, beard=0x7a7a7a, robe=0x2a2a3a, robe2=0x5a5a6a, beardLen=0.1, beardStyle='mustache', hairStyle='short', glasses='round', robeStyle='himation'),
+    # ---- Vikingos
+    'volva': dict(  # vidente: capucha azul
+        macro=dict(gender=0.0, age=0.75, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xe8d0b8, hair=0xb8b8b8, beard=None, robe=0x2a3a5a, robe2=0x8a8a9a, beardLen=0, hairStyle=None, hat='hood', hoodCol=0x2a3a5a, fem=True, robeStyle='himation'),
+    'egill': dict(  # poeta guerrero: barba castaña, cabeza grande
+        macro=dict(age=0.6, weight=0.6, height=0.6, muscle=0.75),
+        targets={'head/head-scale-horiz-incr': 0.3},
+        skin=0xe0c0a0, hair=0x2a1a10, beard=0x2a1a10, robe=0x4a3a2a, robe2=0x7a2a2a, beardLen=1.1, hairStyle='full', longHair=True, hairLen=0.1, robeStyle='himation'),
+    'aud': dict(  # colona: capucha parda
+        macro=dict(gender=0.0, age=0.72, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xe8d0b8, hair=0x8a8a8a, beard=None, robe=0x5a6a4a, robe2=0xc8a050, beardLen=0, hairStyle=None, hat='hood', hoodCol=0x5a6a4a, fem=True, robeStyle='himation'),
+    'thorgeir': dict(  # legislador: pelo y barba blancos
+        macro=dict(age=0.8, weight=0.48, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xe0c0a0, hair=0xe8e8e8, beard=0xe8e8e8, robe=0x5a5a5a, robe2=0x2a4a6a, beardLen=1.2, hairStyle='full', longHair=True, hairLen=0.1, robeStyle='himation'),
+    'snorri': dict(  # cronista: barba castaña
+        macro=dict(age=0.6, weight=0.48, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xe0c0a0, hair=0x6a4a2a, beard=0x6a4a2a, robe=0x3a5a3a, robe2=0xc8a050, beardLen=0.9, hairStyle='full', longHair=True, hairLen=0.06, robeStyle='himation'),
+    # ---- Persia
+    'zaratustra': dict(  # profeta: turbante, barba negra
+        macro=dict(age=0.65, weight=0.48, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xd0a07a, hair=0x3a2a1a, beard=0x3a2a1a, robe=0xf2ece0, robe2=0xc8a050, beardLen=1.1, hairStyle=None, hat='turban', robeStyle='himation'),
+    'ciro': dict(  # rey: corona dorada, barba negra
+        macro=dict(age=0.55, weight=0.55, height=0.55, muscle=0.6),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xc8946a, hair=0x2a1a10, beard=0x2a1a10, robe=0x5a2a6a, robe2=0xc8a050, beardLen=1.0, hairStyle='full', curls=True, hat='band', bandUp=0.06, bandW=0.012, bandShell=True, bandCol=0xd8b048, robeStyle='himation'),
+    'mani': dict(  # profeta: barba negra, pelo largo
+        macro=dict(age=0.55, weight=0.48, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xd0a07a, hair=0x1a1410, beard=0x1a1410, robe=0x2a4a8a, robe2=0xe8c040, beardLen=0.8, hairStyle='full', longHair=True, hairLen=0.1, robeStyle='himation'),
+    'burzoe': dict(  # médico: turbante, barba
+        macro=dict(age=0.6, weight=0.48, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xc8946a, hair=0x4a3a2a, beard=0x4a3a2a, robe=0x3a6a5a, robe2=0xd8c8a0, beardLen=0.8, hairStyle=None, hat='turban', robeStyle='himation'),
+    'ferdousi': dict(  # poeta: turbante, barba blanca
+        macro=dict(age=0.82, weight=0.48, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xc8946a, hair=0xd8d8d8, beard=0xd8d8d8, robe=0x2a5a3a, robe2=0xc8a050, beardLen=1.1, hairStyle=None, hat='turban', robeStyle='himation'),
+    # ---- Ateos
+    'ajita': dict(  # asceta: pelo largo, manto de pelo
+        macro=dict(age=0.65, weight=0.38, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xa0704a, hair=0x2a1a10, beard=0x2a1a10, robe=0x6a5a4a, robe2=0x3a2a1a, beardLen=0.9, hairStyle='full', longHair=True, hairLen=0.16, robeStyle='himation'),
+    'lucrecio': dict(  # poeta romano: sin barba
+        macro=dict(age=0.5, weight=0.48, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xd0a07a, hair=0x2a1a10, beard=None, robe=0xf0ece0, robe2=0x6a3a6a, beardLen=0, hairStyle='short', curls=True, robeStyle='himation'),
+    'diderot': dict(  # enciclopedista: levita, pelo suelto
+        macro=dict(age=0.6, weight=0.52, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xe0c0a0, hair=0x6a4a3a, beard=None, robe=0x8a6a4a, robe2=0x4a2a1a, beardLen=0, hairStyle='full', curls=True, cravat=True, stockCol=0xe6e2d8, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'feuerbach': dict(  # barba larga, levita
+        macro=dict(age=0.6, weight=0.48, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xe0c0a0, hair=0x3a2a1a, beard=0x3a2a1a, robe=0x3a3a4a, robe2=0x1a1a2a, beardLen=1.1, hairStyle='full', pantsCol=0x2a2a30, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'ernestinerose': dict(  # activista: pelo largo oscuro
+        macro=dict(gender=0.0, age=0.55, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf0d0b0, hair=0x2a1a10, beard=None, robe=0x2a2a3a, robe2=0x8a2a3a, beardLen=0, hairStyle='full', longHair=True, hairLen=0.1, makeup=True, fem=True, stockCol=0xd8c0a8, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'sagan': dict(  # astrónomo: traje
+        macro=dict(age=0.55, weight=0.45, height=0.55, muscle=0.45),
+        targets={'eyebrows/eyebrows-trans-down': 0.2},
+        skin=0xe0c0a0, hair=0x3a2a1a, beard=None, robe=0x8a5a3a, robe2=0x4a3a2a, beardLen=0, hairStyle='full', cravat=True, pantsCol=0x4a4038, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'russell': dict(  # pelo blanco, traje
+        macro=dict(age=0.85, weight=0.35, height=0.52, muscle=0.45),
+        targets={'nose/nose-scale-vert-incr': 0.3},
+        skin=0xf0d0b0, hair=0xe8e8e8, beard=None, robe=0x6a6a5a, robe2=0x3a3a2a, beardLen=0, hairStyle='full', cravat=True, pantsCol=0x3a3a40, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    # ---- Teístas
+    'anselmo': dict(  # monje: tonsura, hábito
+        macro=dict(age=0.7, weight=0.42, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xe0c0a0, hair=0x9a9a9a, beard=None, robe=0x1a1a1a, robe2=0x3a3a3a, beardLen=0, hairStyle='fringe', hat='hood', hoodCol=0x3a3a3a, sleeves='long', collar=True, robeStyle=None),
+    'maimonides': dict(  # turbante, barba negra
+        macro=dict(age=0.62, weight=0.48, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xd0a07a, hair=0x2a1a10, beard=0x2a1a10, robe=0xe8e0d0, robe2=0x3a4a6a, beardLen=1.0, hairStyle=None, hat='turban', robeStyle='himation'),
+    'algazali': dict(  # turbante, barba gris
+        macro=dict(age=0.7, weight=0.48, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xc49372, hair=0x9a9a9a, beard=0x9a9a9a, robe=0xe8e0d0, robe2=0x5a4a3a, beardLen=1.0, hairStyle=None, hat='turban', robeStyle='himation'),
+    'teresa': dict(  # carmelita: velo negro, toca blanca
+        macro=dict(gender=0.0, age=0.62, weight=0.5, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf0d0b0, hair=0x1a1410, beard=None, robe=0x6a4a2a, robe2=0x2a1a10, beardLen=0, hairStyle=None, hat='veil', veilCol=0x1c1c22, wimpleCol=0xf6f4ee, fem=True, sleeves='long', collar=True, robeStyle=None),
+    'leibniz': dict(  # peluca negra larga, levita
+        macro=dict(age=0.62, weight=0.5, height=0.5, muscle=0.45),
+        targets={'nose/nose-scale-vert-incr': 0.3},
+        skin=0xf0d0b0, hair=0x2a1a10, beard=None, robe=0x3a2a4a, robe2=0x1a1a2a, beardLen=0, hairStyle='full', hairVol=0.016, curls=True, longHair=True, hairLen=0.07, wigRolls=True, cravat=True, stockCol=0xe6e2d8, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'weil': dict(  # filósofa: gafas redondas, pelo corto
+        macro=dict(gender=0.0, age=0.5, weight=0.35, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf0d0b0, hair=0x2a1a10, beard=None, robe=0x6a6a6a, robe2=0x3a3a3a, beardLen=0, hairStyle='full', hairVol=0.012, longHair=True, hairLen=0.035, glasses='round', fem=True, stockCol=0x4a4a4a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'pascal': dict(  # pelo largo, bigote fino
+        macro=dict(age=0.5, weight=0.38, height=0.5, muscle=0.45),
+        targets={'nose/nose-scale-vert-incr': 0.3},
+        skin=0xf0d0b0, hair=0x3a2a1a, beard=0x3a2a1a, robe=0x1a1a1a, robe2=0x3a3a3a, beardLen=0.08, beardStyle='mustache', hairStyle='full', longHair=True, hairLen=0.1, cravat=True, stockCol=0x2a2a2a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    # ---- Pensadoras
+    'chatelet': dict(  # física: moño empolvado
+        macro=dict(gender=0.0, age=0.5, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf4dcc8, hair=0xc8c0b8, beard=None, robe=0x4a6a9a, robe2=0x2a3a5a, beardLen=0, hairStyle='full', hairVol=0.014, bun=True, bunR=0.045, makeup=True, fem=True, stockCol=0xe0c8b0, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'wollstonecraft': dict(  # pelo largo castaño rojizo
+        macro=dict(gender=0.0, age=0.5, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf4dcc8, hair=0xa0603a, beard=None, robe=0x8a5a6a, robe2=0x4a2a3a, beardLen=0, hairStyle='full', longHair=True, hairLen=0.12, makeup=True, fem=True, stockCol=0xe0c8b0, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'gouges': dict(  # peluca blanca
+        macro=dict(gender=0.0, age=0.55, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf4dcc8, hair=0xe8e0d8, beard=None, robe=0xe8e0e8, robe2=0x6a3a5a, beardLen=0, hairStyle='full', hairVol=0.016, curls=True, longHair=True, hairLen=0.07, wigRolls=True, makeup=True, fem=True, stockCol=0xe0c8b0, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'truth': dict(  # turbante blanco, gafas
+        macro=dict(gender=0.0, age=0.8, weight=0.45, height=0.58, muscle=0.45, race=('african', 1.0)),
+        targets={},
+        skin=0x6a4a3a, hair=0xe8e8e8, beard=None, robe=0xe8e0d0, robe2=0x3a3a3a, beardLen=0, hairStyle=None, hat='turban', glasses='round', fem=True, stockCol=0x3a3a3a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'tristan': dict(  # pelo largo negro
+        macro=dict(gender=0.0, age=0.5, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf0d0b0, hair=0x1a1410, beard=None, robe=0x3a5a4a, robe2=0x1a2a20, beardLen=0, hairStyle='full', longHair=True, hairLen=0.14, makeup=True, fem=True, stockCol=0xd8c0a8, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'stein': dict(  # carmelita: velo negro
+        macro=dict(gender=0.0, age=0.5, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf4dcc8, hair=0x2a1a10, beard=None, robe=0x3a2a1a, robe2=0xe8e8e8, beardLen=0, hairStyle=None, hat='veil', veilCol=0x1c1c22, wimpleCol=0xf6f4ee, fem=True, sleeves='long', collar=True, robeStyle=None),
+    'zambrano': dict(  # pelo corto gris
+        macro=dict(gender=0.0, age=0.75, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf0d0b0, hair=0x8a8a8a, beard=None, robe=0x2a2a3a, robe2=0x6a5a7a, beardLen=0, hairStyle='full', hairVol=0.012, longHair=True, hairLen=0.035, makeup=True, fem=True, stockCol=0xc8a888, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    # ---- Justicia
+    'solon': dict(  # legislador: cinta, barba blanca
+        macro=dict(age=0.78, weight=0.48, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xd0a07a, hair=0xe8e8e8, beard=0xe8e8e8, robe=0xf0ece0, robe2=0x3a5a8a, beardLen=1.0, hairStyle='full', hat='band', bandCol=0x4a6e2a, bandUp=0.06, bandW=0.0075, bandShell=True, robeStyle='himation'),
+    'ciceron': dict(  # orador: sin barba, toga
+        macro=dict(age=0.65, weight=0.5, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xe0b08a, hair=0x8a8a8a, beard=None, robe=0xf0ece0, robe2=0x8a2a2a, beardLen=0, hairStyle='short', robeStyle='himation'),
+    'lascasas': dict(  # fraile: tonsura, hábito
+        macro=dict(age=0.75, weight=0.42, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xe0c0a0, hair=0x6a6a6a, beard=None, robe=0xf0ece0, robe2=0x1a1a1a, beardLen=0, hairStyle='fringe', sleeves='long', collar=True, robeStyle=None),
+    'montesquieu': dict(  # peluca blanca, levita
+        macro=dict(age=0.65, weight=0.45, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.5},
+        skin=0xf0d0b0, hair=0xe8e8e8, beard=None, robe=0x6a2a3a, robe2=0x2a1a20, beardLen=0, hairStyle='full', hairVol=0.016, curls=True, longHair=True, hairLen=0.07, wigRolls=True, cravat=True, stockCol=0xe6e2d8, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'gandhi': dict(  # calvo, gafas redondas, manto blanco
+        macro=dict(age=0.8, weight=0.3, height=0.5, muscle=0.35),
+        targets={'ears/l-ear-scale-incr': 0.4, 'ears/r-ear-scale-incr': 0.4},
+        skin=0x8a5a3a, hair=0xd8d8d8, beard=None, robe=0xf4f0e8, robe2=0xe8e0d0, beardLen=0.08, beardStyle='mustache', hairStyle='fringe', glasses='round', robeStyle='himation'),
+    'king': dict(  # bigote, traje
+        macro=dict(age=0.5, weight=0.55, height=0.55, muscle=0.5, race=('african', 1.0)),
+        targets={},
+        skin=0x5a3a2a, hair=0x1a1410, beard=0x1a1410, robe=0x2a2a3a, robe2=0x1a1a2a, beardLen=0.08, beardStyle='mustache', hairStyle='short', cravat=True, pantsCol=0x2a2a30, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'rawls': dict(  # traje, pelo gris
+        macro=dict(age=0.7, weight=0.45, height=0.55, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0x8a8a8a, beard=None, robe=0x4a4a5a, robe2=0x2a2a3a, beardLen=0, hairStyle='short', cravat=True, pantsCol=0x3a3a40, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    # ---- Místicos
+    'bodhidharma': dict(  # monje: calvo, barba negra, aros
+        macro=dict(age=0.7, weight=0.5, height=0.5, muscle=0.5),
+        targets={'eyebrows/eyebrows-trans-down': 0.4},
+        skin=0xa07050, hair=0x1a1410, beard=0x1a1410, robe=0xc85a2a, robe2=0x8a3a1a, brows=0x1a1410, beardLen=1.0, hairStyle=None, earrings=True, robeStyle='himation'),
+    'huineng': dict(  # monje chan: rapado
+        macro=dict(age=0.5, weight=0.38, height=0.48, muscle=0.42, race=('asian', 1.0)),
+        targets={},
+        skin=0xc49372, hair=0x1a1410, beard=None, robe=0x8a6a3a, robe2=0x5a4a2a, beardLen=0, hairStyle=None, robeStyle='himation'),
+    'milarepa': dict(  # yogui: pelo largo
+        macro=dict(age=0.6, weight=0.35, height=0.5, muscle=0.42, race=('asian', 1.0)),
+        targets={},
+        skin=0xa8a07a, hair=0x1a1410, beard=None, robe=0xe8e8e0, robe2=0xc8c8c0, beardLen=0, hairStyle='full', longHair=True, hairLen=0.18, robeStyle='himation'),
+    'kabir': dict(  # poeta: turbante, barba blanca
+        macro=dict(age=0.75, weight=0.48, height=0.5, muscle=0.45),
+        targets={},
+        skin=0x8a5a3a, hair=0xe8e8e8, beard=0xe8e8e8, robe=0xe8e0c8, robe2=0x6a5a3a, beardLen=1.0, hairStyle=None, hat='turban', robeStyle='himation'),
+    'mirabai': dict(  # poeta: pelo largo, collar
+        macro=dict(gender=0.0, age=0.5, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xa07050, hair=0x1a1410, beard=None, robe=0xc82a5a, robe2=0xe8b048, beardLen=0, hairStyle='full', longHair=True, hairLen=0.24, makeup=True, fem=True, robeStyle='himation'),
+    'ramana': dict(  # sabio: rapado, barba corta blanca
+        macro=dict(age=0.7, weight=0.35, height=0.5, muscle=0.45),
+        targets={},
+        skin=0x7a5030, hair=0xe8e8e8, beard=0xe8e8e8, robe=0xf4f0e8, robe2=0xe8e0d0, beardLen=0.4, hairStyle='fringe', robeStyle='himation'),
+    'shankara': dict(  # monje joven: rapado
+        macro=dict(age=0.5, weight=0.38, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xa07050, hair=0x1a1410, beard=None, robe=0xe87a2a, robe2=0xc85a1a, beardLen=0, hairStyle=None, robeStyle='himation'),
+    # ---- Mente
+    'comenio': dict(  # gorro negro, barba blanca
+        macro=dict(age=0.75, weight=0.48, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xe0c0a0, hair=0xe8e8e8, beard=0xe8e8e8, robe=0x2a2a3a, robe2=0x4a3a2a, beardLen=1.1, hairStyle='full', bun=True, bunCol=0x141416, bunHair=False, bunUp=0.15, bunBack=-0.02, bunR=0.05, bunFlat=0.85, stockCol=0x2a2a2a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'pestalozzi': dict(  # pelo revuelto gris
+        macro=dict(age=0.75, weight=0.4, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xe8c8a8, hair=0x9a9a9a, beard=None, robe=0x4a3a2a, robe2=0x2a2a2a, beardLen=0, hairStyle='full', hairVol=0.022, curls=True, cravat=True, stockCol=0xe6e2d8, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'montessori': dict(  # moño, vestido oscuro
+        macro=dict(gender=0.0, age=0.65, weight=0.55, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf0d0b0, hair=0x5a4a3a, beard=None, robe=0x3a3a4a, robe2=0xe8e8e8, beardLen=0, hairStyle='full', hairVol=0.014, bun=True, bunR=0.045, makeup=True, fem=True, stockCol=0x3a3a3a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'freud': dict(  # barba gris, gafas redondas, traje
+        macro=dict(age=0.78, weight=0.45, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0xc8c8c8, beard=0xb8b8b8, robe=0x3a3a3a, robe2=0x1a1a1a, beardLen=0.5, hairStyle='short', glasses='round', cravat=True, pantsCol=0x3a3a40, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'piaget': dict(  # boina, gafas redondas, pelo blanco
+        macro=dict(age=0.8, weight=0.45, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0xe8e8e8, beard=None, robe=0x6a5a4a, robe2=0x3a3a3a, beardLen=0, hairStyle='full', longHair=True, hairLen=0.04, glasses='round', cravat=True, pantsCol=0x3a3a40, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'vygotsky': dict(  # traje, pelo oscuro
+        macro=dict(age=0.5, weight=0.4, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0x2a1a10, beard=None, robe=0x3a4a5a, robe2=0x1a2a3a, beardLen=0, hairStyle='short', glasses='round', cravat=True, pantsCol=0x2a2a30, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'wjames': dict(  # barba, traje
+        macro=dict(age=0.65, weight=0.45, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0x8a7a6a, beard=0x8a7a6a, robe=0x5a4a3a, robe2=0x2a2a2a, beardLen=0.6, hairStyle='short', cravat=True, pantsCol=0x4a4038, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    # ---- Tierra
+    'humboldt': dict(  # naturalista: levita, sin barba
+        macro=dict(age=0.55, weight=0.42, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0x8a6a4a, beard=None, robe=0x4a5a3a, robe2=0x2a3a2a, beardLen=0, hairStyle='full', curls=True, cravat=True, stockCol=0xe6e2d8, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'leopold': dict(  # guardabosques: traje, pelo corto
+        macro=dict(age=0.55, weight=0.42, height=0.55, muscle=0.45),
+        targets={},
+        skin=0xe8c8a8, hair=0x4a3a2a, beard=None, robe=0x6a5a3a, robe2=0x3a3a2a, beardLen=0, hairStyle='short', pantsCol=0x4a4430, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'carson': dict(  # bióloga: pelo corto castaño
+        macro=dict(gender=0.0, age=0.55, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf4dcc8, hair=0x8a5a3a, beard=None, robe=0x5a6a7a, robe2=0x2a3a4a, beardLen=0, hairStyle='full', hairVol=0.012, longHair=True, hairLen=0.035, makeup=True, fem=True, stockCol=0x6a5a48, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'mendes': dict(  # seringueiro: bigote, pelo rizado
+        macro=dict(age=0.45, weight=0.5, height=0.5, muscle=0.55),
+        targets={},
+        skin=0xa07050, hair=0x1a1410, beard=0x1a1410, robe=0xe8e0d0, robe2=0x3a5a3a, beardLen=0.08, beardStyle='mustache', hairStyle='full', curls=True, pantsCol=0x3a3a40, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'naess': dict(  # montañista: calvo, pelo blanco
+        macro=dict(age=0.8, weight=0.38, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf4dcc8, hair=0xe8e8e8, beard=None, robe=0xc83a2a, robe2=0x3a3a4a, beardLen=0, hairStyle='fringe', pantsCol=0x3a3a40, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'caceres': dict(  # lenca: pelo largo negro
+        macro=dict(gender=0.0, age=0.42, weight=0.45, height=0.48, muscle=0.4, race=('asian', 1.0)),
+        targets={},
+        skin=0xa07050, hair=0x1a1410, beard=None, robe=0xc83a5a, robe2=0x2a2a3a, beardLen=0, hairStyle='full', longHair=True, hairLen=0.12, makeup=True, fem=True, stockCol=0x3a3a3a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'lovelock': dict(  # pelo blanco, gafas
+        macro=dict(age=0.85, weight=0.4, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0xe8e8e8, beard=None, robe=0x4a5a6a, robe2=0x2a2a3a, beardLen=0, hairStyle='short', glasses='round', pantsCol=0x3a3a40, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    # ---- Números
+    'euclides': dict(  # geómetra: barba
+        macro=dict(age=0.65, weight=0.48, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xd0a07a, hair=0x8a8a8a, beard=0x8a8a8a, robe=0xf0ece0, robe2=0x3a6a8a, beardLen=0.9, hairStyle='full', robeStyle='himation'),
+    'fibonacci': dict(  # mercader: gorro, sin barba
+        macro=dict(age=0.5, weight=0.48, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xe0c0a0, hair=0x4a3a2a, beard=None, robe=0x8a3a2a, robe2=0x3a2a1a, beardLen=0, hairStyle='short', bun=True, bunCol=0x7a2a2a, bunHair=False, bunUp=0.12, bunBack=-0.01, bunR=0.085, bunFlat=0.45, sleeves='long', collar=True, robeStyle=None),
+    'boole': dict(  # levita, patillas
+        macro=dict(age=0.45, weight=0.45, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0x3a2a1a, beard=0x5a4030, robe=0x2a2a3a, robe2=0x1a1a1a, beardLen=0.25, hairStyle='full', cravat=True, stockCol=0xe6e2d8, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'ramanujan': dict(  # pelo negro corto, chaqueta
+        macro=dict(age=0.35, weight=0.55, height=0.48, muscle=0.4, race=('asian', 1.0)),
+        targets={},
+        skin=0x8a5a3a, hair=0x1a1410, beard=None, robe=0xf4f0e8, robe2=0x3a3a4a, beardLen=0, hairStyle='short', cravat=True, pantsCol=0x2a2a30, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'noether': dict(  # matemática: moño, gafas
+        macro=dict(gender=0.0, age=0.55, weight=0.55, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf4dcc8, hair=0x3a2a1a, beard=None, robe=0x2a2a3a, robe2=0x4a4a5a, beardLen=0, hairStyle='full', hairVol=0.014, bun=True, bunR=0.045, glasses='round', fem=True, stockCol=0x3a3a3a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'godel': dict(  # gafas redondas, traje
+        macro=dict(age=0.55, weight=0.35, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0x2a1a10, beard=None, robe=0x3a3a4a, robe2=0x2a2a2a, beardLen=0, hairStyle='short', glasses='round', cravat=True, pantsCol=0x2a2a30, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'turing': dict(  # pelo oscuro, chaqueta
+        macro=dict(age=0.4, weight=0.42, height=0.52, muscle=0.5),
+        targets={},
+        skin=0xf0d0b0, hair=0x2a1a10, beard=None, robe=0x6a5a4a, robe2=0x3a3a3a, beardLen=0, hairStyle='full', cravat=True, pantsCol=0x3a3a40, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    # ---- Belleza
+    'vitruvio': dict(  # arquitecto romano: sin barba
+        macro=dict(age=0.6, weight=0.48, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xd0a07a, hair=0x6a6a6a, beard=None, robe=0xf0ece0, robe2=0x8a5a3a, beardLen=0, hairStyle='short', robeStyle='himation'),
+    'hokusai': dict(  # pintor anciano: calvo, bata
+        macro=dict(age=0.88, weight=0.35, height=0.45, muscle=0.3, race=('asian', 1.0)),
+        targets={},
+        skin=0xd8b088, hair=0xc8c8c8, beard=None, robe=0x3a4a6a, robe2=0x2a2a3a, beardLen=0.3, beardStyle='chevron', hairStyle='fringe', sleeves='long', collar=True, robeStyle=None),
+    'beethoven': dict(  # pelo revuelto, levita
+        macro=dict(age=0.55, weight=0.5, height=0.47, muscle=0.5),
+        targets={},
+        skin=0xe8c8a8, hair=0x4a3a2a, beard=None, robe=0x3a2a2a, robe2=0x8a2a2a, brows=0x2a1a10, beardLen=0, hairStyle='full', hairVol=0.024, curls=True, cravat=True, stockCol=0xe6e2d8, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'tolstoi': dict(  # barba blanca larga, blusa campesina
+        macro=dict(age=0.85, weight=0.42, height=0.5, muscle=0.45),
+        targets={'nose/nose-scale-horiz-incr': 0.4},
+        skin=0xe8c8a8, hair=0xe8e8e8, beard=0xe8e8e8, robe=0xe8e0d0, robe2=0x6a5a4a, beardLen=1.3, hairStyle='full', sleeves='long', collar=True, robeStyle=None),
+    'kandinsky': dict(  # gafas, traje
+        macro=dict(age=0.6, weight=0.45, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0x8a8a8a, beard=0x6a5a4a, robe=0x3a3a5a, robe2=0x2a2a2a, beardLen=0.15, beardStyle='chevron', hairStyle='short', glasses='round', cravat=True, pantsCol=0x2a2a30, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'frida': dict(  # pintora: corona de flores, trenzas
+        macro=dict(gender=0.0, age=0.4, weight=0.42, height=0.45, muscle=0.4),
+        targets={'eyebrows/eyebrows-trans-down': 0.2},
+        skin=0xc8906a, hair=0x1a1410, beard=None, robe=0xc82a3a, robe2=0x2a6a3a, brows=0xa0806, beardLen=0, hairStyle='full', bun=True, bunR=0.05, hat='band', bandCol=0xc83a4a, bandUp=0.08, bandW=0.014, bandShell=True, earrings=True, makeup=True, fem=True, stockCol=0x2a6a5a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'schiller': dict(  # pelo largo rojizo, levita
+        macro=dict(age=0.4, weight=0.38, height=0.55, muscle=0.45),
+        targets={'nose/nose-scale-vert-incr': 0.4},
+        skin=0xf0d0b0, hair=0xc88a5a, beard=None, robe=0x4a3a5a, robe2=0xe8e0d0, beardLen=0, hairStyle='full', longHair=True, hairLen=0.08, cravat=True, stockCol=0xe6e2d8, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    # ---- Pueblos
+    'torosentado': dict(  # lakota: trenzas largas, pluma
+        macro=dict(age=0.6, weight=0.55, height=0.5, muscle=0.55, race=('asian', 1.0)),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0x9a6a4a, hair=0x1a1410, beard=None, robe=0x8a6a4a, robe2=0x5a3a2a, beardLen=0, hairStyle='full', longHair=True, hairLen=0.14, hat='band', bandCol=0xd84a2a, bandUp=0.06, bandW=0.01, bandShell=True, robeStyle='himation'),
+    'joseph': dict(  # nez percé: pelo largo
+        macro=dict(age=0.6, weight=0.5, height=0.52, muscle=0.5, race=('asian', 1.0)),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0x9a6a4a, hair=0x1a1410, beard=None, robe=0x8a6a4a, robe2=0x3a5a7a, beardLen=0, hairStyle='full', longHair=True, hairLen=0.14, robeStyle='himation'),
+    'alcenegro': dict(  # lakota: pelo largo, anciano
+        macro=dict(age=0.8, weight=0.45, height=0.5, muscle=0.4, race=('asian', 1.0)),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0x9a6a4a, hair=0xc8c8c8, beard=None, robe=0x6a5a4a, robe2=0x3a2a1a, beardLen=0, hairStyle='full', longHair=True, hairLen=0.12, robeStyle='himation'),
+    'tewhiti': dict(  # maorí: barba blanca
+        macro=dict(age=0.75, weight=0.5, height=0.5, muscle=0.45),
+        targets={'nose/nose-scale-horiz-incr': 0.4},
+        skin=0x9a6a4a, hair=0xe8e8e8, beard=0xe8e8e8, robe=0xe8e0d0, robe2=0x2a2a2a, beardLen=1.0, hairStyle='full', robeStyle='himation'),
+    'liliuokalani': dict(  # reina: moño, vestido oscuro
+        macro=dict(gender=0.0, age=0.65, weight=0.58, height=0.5, muscle=0.4),
+        targets={'nose/nose-scale-horiz-incr': 0.3},
+        skin=0xa07050, hair=0x2a1a10, beard=None, robe=0x2a2a3a, robe2=0xe8b048, beardLen=0, hairStyle='full', hairVol=0.014, bun=True, bunR=0.045, earrings=True, makeup=True, fem=True, stockCol=0x1a1a22, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'unaipon': dict(  # inventor: bigote, traje
+        macro=dict(age=0.55, weight=0.42, height=0.5, muscle=0.45, race=('african', 1.0)),
+        targets={},
+        skin=0x6a4a3a, hair=0xc8c8c8, beard=0x1a1410, robe=0x2a2a3a, robe2=0x1a1a2a, beardLen=0.08, beardStyle='mustache', hairStyle='full', curls=True, cravat=True, pantsCol=0x2a2a30, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'pacificador': dict(  # haudenosaunee: pelo largo, banda
+        macro=dict(age=0.5, weight=0.48, height=0.55, muscle=0.55, race=('asian', 1.0)),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0x9a6a4a, hair=0x1a1410, beard=None, robe=0xe8e0d0, robe2=0x5a7a5a, beardLen=0, hairStyle='full', longHair=True, hairLen=0.12, hat='band', bandCol=0x8a5a2a, bandUp=0.06, bandW=0.01, bandShell=True, robeStyle='himation'),
+    # ---- Cuidado
+    'galeno': dict(  # médico griego: barba
+        macro=dict(age=0.6, weight=0.48, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xd0a07a, hair=0x6a6a6a, beard=0x6a6a6a, robe=0xf0ece0, robe2=0x3a6a5a, beardLen=0.8, hairStyle='full', curls=True, robeStyle='himation'),
+    'vesalio': dict(  # anatomista: barba corta
+        macro=dict(age=0.4, weight=0.45, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0x2a1a10, beard=0x2a1a10, robe=0x2a2a2a, robe2=0x6a2a2a, beardLen=0.5, hairStyle='short', sleeves='long', collar=True, robeStyle=None),
+    'semmelweis': dict(  # calvo, bigote, levita
+        macro=dict(age=0.45, weight=0.55, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0x6a4a3a, beard=0x6a4a3a, robe=0xf0f0f0, robe2=0x2a2a2a, beardLen=0.08, beardStyle='mustache', hairStyle='fringe', cravat=True, stockCol=0xe6e2d8, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'nightingale': dict(  # enfermera: cofia blanca
+        macro=dict(gender=0.0, age=0.4, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf4dcc8, hair=0x6a4a3a, beard=None, robe=0x3a3a4a, robe2=0xe8e8e8, beardLen=0, hairStyle='full', hat='veil', veilCol=0xf2efe8, wimpleCol=0xf6f4ee, fem=True, sleeves='long', collar=True, robeStyle=None),
+    'pasteur': dict(  # barba, traje
+        macro=dict(age=0.6, weight=0.5, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0x8a8a8a, beard=0x8a8a8a, robe=0x2a2a2a, robe2=0x1a1a1a, beardLen=0.6, hairStyle='short', cravat=True, pantsCol=0x2a2a30, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'cajal': dict(  # barba, traje
+        macro=dict(age=0.7, weight=0.45, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xe8c8a8, hair=0x8a8a8a, beard=0x8a8a8a, robe=0x3a3a3a, robe2=0x2a2a2a, beardLen=0.7, hairStyle='short', cravat=True, pantsCol=0x3a3a40, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'schweitzer': dict(  # bigote grande, pelo blanco
+        macro=dict(age=0.8, weight=0.45, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0xc8c8c8, beard=0xc8c8c8, robe=0xf0ece0, robe2=0x4a4a4a, beardLen=0.1, beardStyle='mustache', hairStyle='full', hairVol=0.02, curls=True, pantsCol=0xd8d2c4, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    # ---- Falacias
+    'gorgias': dict(  # orador: barba
+        macro=dict(age=0.7, weight=0.48, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xd0a07a, hair=0xe8e8e8, beard=0xe8e8e8, robe=0x8a2a6a, robe2=0xd8a838, beardLen=0.9, hairStyle='full', curls=True, robeStyle='himation'),
+    'trasimaco': dict(  # sofista: barba negra
+        macro=dict(age=0.5, weight=0.5, height=0.52, muscle=0.6),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xc49372, hair=0x2a1a10, beard=0x2a1a10, robe=0x6a2a1a, robe2=0x2a2a2a, beardLen=0.7, hairStyle='full', robeStyle='himation'),
+    'eutidemo': dict(  # sofista: barba corta
+        macro=dict(age=0.55, weight=0.48, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xd0a07a, hair=0x5a3a2a, beard=0x5a3a2a, robe=0x2a6a5a, robe2=0xe8c040, beardLen=0.5, hairStyle='short', curls=True, robeStyle='himation'),
+    'pedrohispano': dict(  # clérigo: tonsura, capucha
+        macro=dict(age=0.6, weight=0.45, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xe0c0a0, hair=0x6a6a6a, beard=None, robe=0x3a2a5a, robe2=0xe8e0d0, beardLen=0, hairStyle='fringe', hat='hood', hoodCol=0x6a2a2a, sleeves='long', collar=True, robeStyle=None),
+    'barnum': dict(  # empresario: pelo rizado, traje
+        macro=dict(age=0.6, weight=0.6, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0x5a3a2a, beard=None, robe=0x2a2a2a, robe2=0xa82a2a, beardLen=0, hairStyle='full', curls=True, cravat=True, pantsCol=0x2a2a30, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'bernays': dict(  # publicista: bigote, traje
+        macro=dict(age=0.5, weight=0.42, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0x3a2a1a, beard=0x3a2a1a, robe=0x3a3a4a, robe2=0x8a8a9a, beardLen=0.08, beardStyle='mustache', hairStyle='short', cravat=True, pantsCol=0x2a2a30, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'stebbing': dict(  # lógica: pelo corto
+        macro=dict(gender=0.0, age=0.6, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf0d8c0, hair=0x8a8a8a, beard=None, robe=0x3a4a5a, robe2=0x8a6a4a, beardLen=0, hairStyle='full', hairVol=0.012, longHair=True, hairLen=0.035, makeup=True, fem=True, stockCol=0x3a3a3a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    # ---- Cosmos
+    'kepler': dict(  # astrónomo: barba en punta, gorguera
+        macro=dict(age=0.5, weight=0.42, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xe8c8a8, hair=0x3a2a1a, beard=0x3a2a1a, robe=0x2a2a2a, robe2=0xe8e0d0, beardLen=0.3, beardStyle='chevron', hairStyle='short', ruff=True, sleeves='long', collar=True, robeStyle=None),
+    'cherschel': dict(  # astrónoma: cofia blanca
+        macro=dict(gender=0.0, age=0.7, weight=0.4, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf0d0b0, hair=0x3a2a1a, beard=None, robe=0x2a2a3a, robe2=0xe8e0d0, beardLen=0, hairStyle='full', hat='veil', veilCol=0xf2efe8, wimpleCol=0xf6f4ee, fem=True, sleeves='long', collar=True, robeStyle=None),
+    'leavitt': dict(  # moño, vestido
+        macro=dict(gender=0.0, age=0.45, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf0d8c0, hair=0x4a3a2a, beard=None, robe=0xe8e8e8, robe2=0x2a2a3a, beardLen=0, hairStyle='full', hairVol=0.014, bun=True, bunR=0.045, makeup=True, fem=True, stockCol=0x3a3a3a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'payne': dict(  # pelo corto, vestido
+        macro=dict(gender=0.0, age=0.45, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf0d8c0, hair=0x3a2a1a, beard=None, robe=0x3a2a4a, robe2=0x8a7a6a, beardLen=0, hairStyle='full', hairVol=0.012, longHair=True, hairLen=0.035, makeup=True, fem=True, stockCol=0x4a4a5a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'chandrasekhar': dict(  # traje, pelo negro
+        macro=dict(age=0.55, weight=0.42, height=0.5, muscle=0.4, race=('asian', 1.0)),
+        targets={},
+        skin=0x9a6a4a, hair=0x2a2a2a, beard=None, robe=0x2a2a3a, robe2=0xe8e8e8, beardLen=0, hairStyle='short', cravat=True, pantsCol=0x2a2a30, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'rubin': dict(  # pelo corto, gafas
+        macro=dict(gender=0.0, age=0.6, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf0d8c0, hair=0x3a2a1a, beard=None, robe=0x6a3a3a, robe2=0x2a2a3a, beardLen=0, hairStyle='full', hairVol=0.012, longHair=True, hairLen=0.035, glasses='square', makeup=True, fem=True, stockCol=0x3a3a3a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'hawking': dict(  # gafas, traje
+        macro=dict(age=0.55, weight=0.3, height=0.5, muscle=0.25),
+        targets={},
+        skin=0xf0d8c0, hair=0x6a5a4a, beard=None, robe=0x2a3a5a, robe2=0x6a8ab0, beardLen=0, hairStyle='full', glasses='square', cravat=True, pantsCol=0x2a2a30, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    # ---- Biblia
+    'moises': dict(  # profeta: barba blanca larga
+        macro=dict(age=0.85, weight=0.48, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xc49372, hair=0xe8e8e8, beard=0xe8e8e8, robe=0xd8c8a8, robe2=0x8a5a3a, beardLen=1.3, hairStyle='full', longHair=True, hairLen=0.1, robeStyle='himation'),
+    'david': dict(  # rey: corona dorada, barba
+        macro=dict(age=0.5, weight=0.5, height=0.52, muscle=0.6),
+        targets={},
+        skin=0xd0a07a, hair=0x6a3a1a, beard=0x6a3a1a, robe=0x6a2a5a, robe2=0xd8a838, beardLen=0.6, hairStyle='full', curls=True, hat='band', bandUp=0.06, bandW=0.012, bandShell=True, bandCol=0xd8b048, robeStyle='himation'),
+    'jesus': dict(  # pelo largo, barba
+        macro=dict(age=0.4, weight=0.42, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xb8865a, hair=0x3a2a1a, beard=0x3a2a1a, robe=0xe8e0cc, robe2=0x3a5a8a, beardLen=0.6, hairStyle='full', longHair=True, hairLen=0.12, robeStyle='himation'),
+    'mateo': dict(  # evangelista: barba
+        macro=dict(age=0.6, weight=0.48, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xd0a07a, hair=0x4a3a2a, beard=0x4a3a2a, robe=0x3a6a3a, robe2=0xa83a2a, beardLen=0.8, hairStyle='full', robeStyle='himation'),
+    'marcos': dict(  # evangelista: barba negra
+        macro=dict(age=0.45, weight=0.48, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xd0a07a, hair=0x2a1a10, beard=0x2a1a10, robe=0x2a4a8a, robe2=0xa83a2a, beardLen=0.6, hairStyle='full', curls=True, robeStyle='himation'),
+    'lucas': dict(  # médico evangelista: barba
+        macro=dict(age=0.55, weight=0.48, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xd0a07a, hair=0x5a3a2a, beard=0x5a3a2a, robe=0x8a5a3a, robe2=0x3a5a8a, beardLen=0.6, hairStyle='short', robeStyle='himation'),
+    'juan': dict(  # joven, pelo largo, sin barba
+        macro=dict(age=0.3, weight=0.42, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xe0c0a0, hair=0x6a4a2a, beard=None, robe=0xa83a2a, robe2=0x3a6a3a, beardLen=0, hairStyle='full', longHair=True, hairLen=0.1, robeStyle='himation'),
+    'pablo': dict(  # calvo, barba oscura
+        macro=dict(age=0.6, weight=0.42, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xd0a07a, hair=0x2a1a10, beard=0x2a1a10, robe=0xa83a2a, robe2=0x3a5a3a, beardLen=0.9, hairStyle='fringe', robeStyle='himation'),
+    # ---- Psicología
+    'wundt': dict(  # barba blanca, traje
+        macro=dict(age=0.8, weight=0.42, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0xe8e8e8, beard=0xf0f0f0, robe=0x2a2a2a, robe2=0xe8e0d0, beardLen=0.7, hairStyle='fringe', glasses='round', cravat=True, pantsCol=0x2a2a30, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'pavlov': dict(  # barba blanca
+        macro=dict(age=0.8, weight=0.45, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0xe0e0e0, beard=0xf0f0f0, robe=0x3a3a3a, robe2=0xe8e0d0, beardLen=0.8, hairStyle='short', cravat=True, pantsCol=0x3a3a40, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'horney': dict(  # psicoanalista: pelo recogido
+        macro=dict(gender=0.0, age=0.55, weight=0.5, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf0d8c0, hair=0x5a4a3a, beard=None, robe=0x3a4a5a, robe2=0xe8e0d0, beardLen=0, hairStyle='full', hairVol=0.014, bun=True, bunR=0.045, makeup=True, fem=True, stockCol=0x3a3a3a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'skinner': dict(  # traje, pelo corto
+        macro=dict(age=0.6, weight=0.4, height=0.55, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0xc8c0b0, beard=None, robe=0x4a4a4a, robe2=0xe8e8e8, beardLen=0, hairStyle='fringe', cravat=True, pantsCol=0x3a3a40, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'maslow': dict(  # bigote, traje
+        macro=dict(age=0.6, weight=0.45, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0x6a6a6a, beard=0x2a2420, robe=0x4a3a2a, robe2=0xe8e0d0, beardLen=0.08, beardStyle='mustache', hairStyle='fringe', cravat=True, pantsCol=0x2a2a30, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'ainsworth': dict(  # psicóloga: pelo corto
+        macro=dict(gender=0.0, age=0.55, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf0d8c0, hair=0x8a8a8a, beard=None, robe=0x4a5a7a, robe2=0xe8e0d0, beardLen=0, hairStyle='full', hairVol=0.012, longHair=True, hairLen=0.035, glasses='square', makeup=True, fem=True, stockCol=0x4a5a6a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'jung': dict(  # gafas redondas, bigote, traje
+        macro=dict(age=0.7, weight=0.55, height=0.55, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0xe0e0e0, beard=0x6a6460, robe=0x3a3a3a, robe2=0xe8e0d0, beardLen=0.08, beardStyle='mustache', hairStyle='short', glasses='round', cravat=True, pantsCol=0x3a3a40, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    # ---- Ética
+    'bentham': dict(  # pelo blanco largo, levita
+        macro=dict(age=0.8, weight=0.5, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0xf0ece4, beard=None, robe=0x3a2a1a, robe2=0x8a6a3a, beardLen=0, hairStyle='full', longHair=True, hairLen=0.07, cravat=True, stockCol=0xe6e2d8, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'anscombe': dict(  # pelo corto, sin maquillaje
+        macro=dict(gender=0.0, age=0.55, weight=0.5, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf0d8c0, hair=0x2a2018, beard=None, robe=0x2a2a3a, robe2=0x5a5a6a, beardLen=0, hairStyle='full', hairVol=0.012, longHair=True, hairLen=0.035, fem=True, stockCol=0x3a3a3a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'foot': dict(  # pelo corto gris
+        macro=dict(gender=0.0, age=0.7, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf0d8c0, hair=0xd8d4cc, beard=None, robe=0x4a5a3a, robe2=0x8a9a6a, beardLen=0, hairStyle='full', hairVol=0.012, longHair=True, hairLen=0.035, makeup=True, fem=True, stockCol=0x5a6a7a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'thomson': dict(  # pelo corto, gafas
+        macro=dict(gender=0.0, age=0.65, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf0d8c0, hair=0x6a6a6a, beard=None, robe=0x6a2a2a, robe2=0xb87060, beardLen=0, hairStyle='full', hairVol=0.012, longHair=True, hairLen=0.035, glasses='square', makeup=True, fem=True, stockCol=0x6a4a5a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'noddings': dict(  # maestra: pelo corto canoso
+        macro=dict(gender=0.0, age=0.75, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf0d8c0, hair=0xe8e4dc, beard=None, robe=0x5a3a5a, robe2=0xc8a0c0, beardLen=0, hairStyle='full', hairVol=0.012, longHair=True, hairLen=0.035, glasses='round', makeup=True, fem=True, stockCol=0x8a6a5a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'levinas': dict(  # bigote, traje
+        macro=dict(age=0.7, weight=0.45, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0xa8a8a8, beard=0x8a8a8a, robe=0x2a2a2a, robe2=0x4a4a5a, beardLen=0.08, beardStyle='mustache', hairStyle='fringe', glasses='square', cravat=True, pantsCol=0x2a2a30, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'rand': dict(  # melena corta oscura
+        macro=dict(gender=0.0, age=0.55, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf0d8c0, hair=0x1a1410, beard=None, robe=0x15151c, robe2=0xc9a24a, beardLen=0, hairStyle='full', longHair=True, hairLen=0.05, makeup=True, fem=True, stockCol=0x1a1a1a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'jonas': dict(  # pelo blanco, traje
+        macro=dict(age=0.8, weight=0.45, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0xf0f0f0, beard=None, robe=0x2a3a2a, robe2=0x5a7a4a, beardLen=0, hairStyle='full', curls=True, cravat=True, pantsCol=0x3a3a40, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    # ---- Conceptos
+    'plotino': dict(  # filósofo: barba
+        macro=dict(age=0.65, weight=0.38, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xd8b08a, hair=0x5a4a3a, beard=0x5a4a3a, robe=0xe8e0d0, robe2=0x8a6a4a, beardLen=0.9, hairStyle='full', robeStyle='himation'),
+    'cavendish': dict(  # duquesa: rizos, vestido
+        macro=dict(gender=0.0, age=0.45, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf4dcc8, hair=0x6a3a1a, beard=None, robe=0x6a2a3a, robe2=0xe8d8b0, beardLen=0, hairStyle='full', curls=True, longHair=True, hairLen=0.09, earrings=True, makeup=True, fem=True, stockCol=0xe0c8b0, sleeves='long', collar=True, robeStyle=None),
+    'elisabeth': dict(  # princesa: rizos, vestido
+        macro=dict(gender=0.0, age=0.35, weight=0.45, height=0.5, muscle=0.4),
+        targets={},
+        skin=0xf0d8c0, hair=0x2a1a10, beard=None, robe=0x1a1a22, robe2=0xf2efe6, beardLen=0, hairStyle='full', curls=True, longHair=True, hairLen=0.08, necklace=False, makeup=True, fem=True, stockCol=0xe0c8b0, sleeves='long', collar=True, robeStyle=None),
+    'berkeley': dict(  # peluca blanca, levita
+        macro=dict(age=0.55, weight=0.45, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0xe8e4dc, beard=None, robe=0x1a1a1a, robe2=0xf2efe6, beardLen=0, hairStyle='full', hairVol=0.016, curls=True, longHair=True, hairLen=0.07, wigRolls=True, cravat=True, stockCol=0xe6e2d8, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'husserl': dict(  # barba blanca, gafas, traje
+        macro=dict(age=0.75, weight=0.42, height=0.5, muscle=0.45),
+        targets={},
+        skin=0xf0d0b0, hair=0x8a8a8a, beard=0xb0aca4, robe=0x2a2a30, robe2=0x4a4a52, beardLen=0.7, hairStyle='fringe', glasses='round', cravat=True, pantsCol=0x2a2a30, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'popper': dict(  # calvo, traje
+        macro=dict(age=0.75, weight=0.4, height=0.5, muscle=0.45),
+        targets={'ears/l-ear-scale-incr': 0.3, 'ears/r-ear-scale-incr': 0.3},
+        skin=0xf0d0b0, hair=0xe8e8e8, beard=None, robe=0x3a3a42, robe2=0x6a6a72, beardLen=0, hairStyle='fringe', cravat=True, pantsCol=0x3a3a40, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'suarez': dict(  # jesuita: sotana negra
+        macro=dict(age=0.6, weight=0.4, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xe8c8a8, hair=0x3a2a1a, beard=None, robe=0x16141a, robe2=0x2a2a30, beardLen=0, hairStyle='short', sleeves='long', collar=True, robeStyle=None),
+    # ---- Las cinco vías
+    'vias-damasceno': dict(  # monje sirio: capucha, barba
+        macro=dict(age=0.7, weight=0.48, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.3, 'nose/nose-scale-vert-incr': 0.2},
+        skin=0xc89870, hair=0x3a3a3a, beard=0x6a6a6a, robe=0x2a2228, robe2=0x6a4a2a, beardLen=1.0, hairStyle=None, hat='hood', hoodCol=0x3a2a2a, robeStyle='himation'),
 }
 
 S = 0.1  # MakeHuman trabaja en decímetros

@@ -19,7 +19,8 @@ const FIG3D_IDS = ['socrates', 'protagoras', 'hipocrates', 'platon', 'aristotele
   'gargi', 'mahavira', 'nagarjuna', 'aryabhata', 'buda',
   'ptahhotep', 'ibnjaldun', 'zerayacob', 'mandela', 'maathai', 'tutu',
   'enheduanna', 'shuruppak', 'hammurabi', 'gilgamesh',
-  'alkindi', 'rabia', 'aljuarismi', 'alfarabi', 'alhacen', 'avicena', 'safo', 'libai', 'rumi', 'dickinson', 'tagore', 'mistral', 'neruda', 'arquimedes', 'galileo', 'newton', 'darwin', 'lovelace', 'curie', 'einstein', 'murasaki', 'dogen', 'rikyu', 'basho', 'nishida'];
+  'alkindi', 'rabia', 'aljuarismi', 'alfarabi', 'alhacen', 'avicena', 'safo', 'libai', 'rumi', 'dickinson', 'tagore', 'mistral', 'neruda', 'arquimedes', 'galileo', 'newton', 'darwin', 'lovelace', 'curie', 'einstein', 'murasaki', 'dogen', 'rikyu', 'basho', 'nishida',
+  'volva', 'egill', 'aud', 'thorgeir', 'snorri', 'zaratustra', 'ciro', 'mani', 'burzoe', 'ferdousi', 'ajita', 'lucrecio', 'diderot', 'feuerbach', 'ernestinerose', 'sagan', 'russell', 'anselmo', 'maimonides', 'algazali', 'teresa', 'leibniz', 'weil', 'pascal'];
 const FIG3D = Object.fromEntries(FIG3D_IDS.map((id) => [id, 'modelos/' + id + '.glb']));
 const FIG3D_SCALE = 1.24; // el modelo mide 1,62 m; el muñeco del juego, unos 1,95
 const Fig3D = { loader: null, cache: new Map(), off: false };
