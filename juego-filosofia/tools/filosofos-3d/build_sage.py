@@ -375,6 +375,116 @@ LOOKS = {
         targets={'nose/nose-scale-horiz-incr': 0.3, 'nose/nose-hump-incr': 0.3, 'cheek/l-cheek-bones-incr': 0.4, 'cheek/r-cheek-bones-incr': 0.4},
         skin=0xb98863, hair=0x1a1410, beard=None, robe=0x2a2a2a, robe2=0xc8492a,
         beardLen=0, hairStyle='full', longHair=True, hairLen=0.08, hat='band', bandUp=0.06, bandW=0.0075, bandShell=True, bandCol=0xc8492a, robeStyle='himation'),
+    # ---- China
+    'laozi': dict(        # anciano calvo, barba y cejas blancas larguísimas
+        macro=dict(age=0.92, weight=0.42, height=0.48, muscle=0.38, race=('asian', 1.0)),
+        targets={'forehead/forehead-scale-vert-incr': 0.5},
+        skin=0xd2a684, hair=0xeeeae2, beard=0xeeeae2, brows=0xeeeae2, robe=0xe8e2dc, robe2=0x3a5a4a,
+        beardLen=1.3, hairStyle='fringe', robeStyle='himation'),
+    'mozi': dict(         # artesano: gorro negro, barba negra, ropa parda
+        macro=dict(age=0.6, weight=0.4, height=0.5, muscle=0.5, race=('asian', 1.0)),
+        targets={},
+        skin=0xe0c090, hair=0x1a1a1a, beard=0x1a1a1a, robe=0x6a5a4a, robe2=0x3a3a2a,
+        beardLen=0.12, beardStyle='chevron', hairStyle='short', bun=True, bunCol=0x141416, bunHair=False, bunUp=0.15, bunBack=-0.02, bunR=0.05, bunFlat=0.85, robeStyle='himation'),
+    'mencio': dict(       # sabio confuciano: gorro negro, túnica roja
+        macro=dict(age=0.68, weight=0.48, height=0.5, muscle=0.45, race=('asian', 1.0)),
+        targets={},
+        skin=0xe0c090, hair=0x2a2a2a, beard=0x4a4a4a, robe=0x8a3a2a, robe2=0x4a1a1a,
+        beardLen=0.14, beardStyle='chevron', hairStyle='short', bun=True, bunCol=0x141416, bunHair=False, bunUp=0.15, bunBack=-0.02, bunR=0.05, bunFlat=0.85, robeStyle='himation'),
+    'banzhao': dict(      # historiadora: moño negro, túnica roja y dorada
+        macro=dict(gender=0.0, age=0.55, weight=0.42, height=0.48, muscle=0.4, race=('asian', 1.0)),
+        targets={},
+        skin=0xe8c8a0, hair=0x1a1410, beard=None, robe=0xc8495a, robe2=0xd8b048, fem=True,
+        beardLen=0, hairStyle='full', hairVol=0.012, bun=True, bunR=0.045, makeup=True, sleeves='long', robeStyle='himation'),
+    'zhuangzi': dict(     # soñador: pelo suelto, barba, túnica clara
+        macro=dict(age=0.6, weight=0.4, height=0.5, muscle=0.42, race=('asian', 1.0)),
+        targets={},
+        skin=0xd2a684, hair=0x2a2018, beard=0x2a2018, robe=0xd8c0b8, robe2=0x6a8a4a,
+        beardLen=0.14, beardStyle='chevron', hairStyle='full', longHair=True, hairLen=0.12, robeStyle='himation'),
+    'confucio': dict(     # maestro: moño alto, barba gris larga, túnica azul y oro
+        macro=dict(age=0.8, weight=0.52, height=0.52, muscle=0.42, race=('asian', 1.0)),
+        targets={'forehead/forehead-scale-vert-incr': 0.3},
+        skin=0xd2a684, hair=0x9a948c, beard=0x9a948c, robe=0x2a3a5a, robe2=0xd8b048,
+        beardLen=1.3, hairStyle='full', bun=True, bunR=0.045, bunUp=0.15, bunBack=-0.01, sleeves='long', robeStyle='himation'),
+    # ---- India
+    'gargi': dict(        # filósofa védica: pelo largo, sari naranja
+        macro=dict(gender=0.0, age=0.55, weight=0.42, height=0.48, muscle=0.4),
+        targets={'nose/nose-scale-vert-incr': 0.2},
+        skin=0xa87650, hair=0x1a1410, beard=None, robe=0xf0a040, robe2=0xc8495a, fem=True,
+        beardLen=0, hairStyle='full', longHair=True, hairLen=0.24, makeup=True, robeStyle='himation'),
+    'mahavira': dict(     # asceta jainista: pelo rizado, túnica blanca
+        macro=dict(age=0.55, weight=0.38, height=0.52, muscle=0.45),
+        targets={'nose/nose-scale-vert-incr': 0.2},
+        skin=0xa87650, hair=0x1a1410, beard=None, robe=0xf4f0e8, robe2=0xf0a040,
+        beardLen=0, hairStyle='full', curls=True, robeStyle='himation'),
+    'nagarjuna': dict(    # monje budista: cabeza rapada, hábito granate
+        macro=dict(age=0.6, weight=0.4, height=0.5, muscle=0.42),
+        targets={},
+        skin=0xa87650, hair=0x1a1410, beard=None, robe=0xb04a2a, robe2=0xf0a040,
+        beardLen=0, hairStyle=None, robeStyle='himation'),
+    'aryabhata': dict(    # astrónomo: barba negra, túnica dorada
+        macro=dict(age=0.6, weight=0.45, height=0.5, muscle=0.45),
+        targets={'nose/nose-scale-vert-incr': 0.3},
+        skin=0xa0704a, hair=0x1a1410, beard=0x1a1410, robe=0xe8a040, robe2=0xb86a2a,
+        beardLen=0.6, hairStyle='full', robeStyle='himation'),
+    'buda': dict(         # el Buda: moño en lo alto, hábito naranja
+        macro=dict(age=0.5, weight=0.45, height=0.52, muscle=0.42),
+        targets={'ears/l-ear-scale-vert-incr': 0.6, 'ears/r-ear-scale-vert-incr': 0.6},
+        skin=0xc49a72, hair=0x1a1410, beard=None, robe=0xf0a040, robe2=0xc86a1a,
+        beardLen=0, hairStyle='short', curls=True, bun=True, bunR=0.042, bunUp=0.15, bunBack=-0.01, robeStyle='himation'),
+    # ---- África
+    'ptahhotep': dict(    # visir egipcio: peluca negra recta, lino blanco, collar de oro
+        macro=dict(age=0.75, weight=0.45, height=0.5, muscle=0.42),
+        targets={},
+        skin=0x8f6446, hair=0x141210, beard=None, robe=0xf4f0e2, robe2=0xd8b048,
+        beardLen=0, hairStyle='full', hairVol=0.016, longHair=True, hairLen=0.06, robeStyle='himation'),
+    'ibnjaldun': dict(    # historiador tunecino: turbante, barba gris
+        macro=dict(age=0.7, weight=0.5, height=0.5, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.3},
+        skin=0xa0704a, hair=0x3a3a3a, beard=0x5a5a5a, robe=0xe8dcd0, robe2=0x3a5a5a,
+        beardLen=0.8, hairStyle=None, hat='turban', robeStyle='himation'),
+    'zerayacob': dict(    # filósofo etíope: barba negra, túnica blanca
+        macro=dict(age=0.6, weight=0.42, height=0.52, muscle=0.45, race=('african', 1.0)),
+        targets={},
+        skin=0x6a4a32, hair=0x1a1410, beard=0x1a1410, robe=0xf2eee6, robe2=0x2a6a4a,
+        beardLen=0.5, hairStyle='short', curls=True, robeStyle='himation'),
+    'mandela': dict(      # Madiba: pelo blanco corto, camisa dorada
+        macro=dict(age=0.85, weight=0.45, height=0.6, muscle=0.45, race=('african', 1.0)),
+        targets={'cheek/l-cheek-bones-incr': 0.3, 'cheek/r-cheek-bones-incr': 0.3},
+        skin=0x5a3a20, hair=0xd8d4cc, beard=None, robe=0xd8a040, robe2=0x8a5a1a, pantsCol=0x2a2a30,
+        beardLen=0, hairStyle='short', curls=True, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'maathai': dict(      # activista: pelo corto, kanga naranja y verde
+        macro=dict(gender=0.0, age=0.6, weight=0.5, height=0.5, muscle=0.42, race=('african', 1.0)),
+        targets={},
+        skin=0x5a3a28, hair=0x1a1410, beard=None, robe=0xf0a040, robe2=0x2a6a3a, fem=True,
+        beardLen=0, hairStyle='short', curls=True, makeup=True, robeStyle='himation'),
+    'tutu': dict(         # arzobispo: sotana morada, pelo blanco, cruz
+        macro=dict(age=0.82, weight=0.45, height=0.42, muscle=0.4, race=('african', 1.0)),
+        targets={},
+        skin=0x4a3022, hair=0xd8d4cc, beard=None, robe=0x7a2a6a, robe2=0xf2eee6,
+        beardLen=0, hairStyle='short', curls=True, badge=True, badgeDown=0.11, badgeR=0.022, badgeCol=0xd0d4d8,
+        sleeves='long', collar=True, robeStyle=None),
+    # ---- Sumer
+    'enheduanna': dict(   # sacerdotisa: pelo largo, cinta de oro, túnica blanca
+        macro=dict(gender=0.0, age=0.5, weight=0.45, height=0.5, muscle=0.4),
+        targets={'nose/nose-scale-vert-incr': 0.3},
+        skin=0xb88a5f, hair=0x1a1410, beard=None, robe=0xf4eee2, robe2=0x2a4a8a, fem=True,
+        beardLen=0, hairStyle='full', longHair=True, hairLen=0.22, hat='band', bandUp=0.06, bandW=0.0075, bandShell=True, bandCol=0xd8b048, robeStyle='himation'),
+    'shuruppak': dict(    # anciano sabio: barba blanca
+        macro=dict(age=0.9, weight=0.45, height=0.48, muscle=0.4),
+        targets={'nose/nose-scale-vert-incr': 0.3},
+        skin=0xb88a5f, hair=0xd8d4cc, beard=0xd8d4cc, robe=0xe8dcc4, robe2=0x8a5a2a,
+        beardLen=1.0, hairStyle='fringe', robeStyle='himation'),
+    'hammurabi': dict(    # rey legislador: gorro redondo, barba negra larga
+        macro=dict(age=0.65, weight=0.55, height=0.52, muscle=0.55),
+        targets={'nose/nose-hump-incr': 0.4, 'nose/nose-scale-vert-incr': 0.3},
+        skin=0xb88a5f, hair=0x1a1410, beard=0x1a1410, robe=0xd8c4a8, robe2=0x6a2a2a,
+        beardLen=1.3, hairStyle='short', bun=True, bunCol=0xd8c4a8, bunHair=False, bunUp=0.115, bunBack=0.01, bunR=0.088, bunFlat=0.55, robeStyle='himation'),
+    'gilgamesh': dict(    # rey héroe: rizos y barba larga, musculoso
+        macro=dict(age=0.5, weight=0.55, height=0.62, muscle=0.85),
+        targets={'nose/nose-hump-incr': 0.3},
+        skin=0xa87650, hair=0x1a1410, beard=0x1a1410, robe=0xc8a050, robe2=0x2a2a6a,
+        beardLen=1.4, hairStyle='full', curls=True, longHair=True, hairLen=0.1, robeStyle='himation'),
 }
 
 S = 0.1  # MakeHuman trabaja en decímetros
@@ -930,13 +1040,13 @@ def main(name, out):
         V_, F_ = tube_ring(yr, np.full(NA_, min(r0, 0.075) + 0.016), nc[0], nc[2], phis, 0.005, 6, tilt=0.03)
         rigid(V_, F_, 'collar', look.get('neckCol', 0xd0d4d8), bone='neck01', rough=0.3)
     if look.get('bun'):   # moño atrás
-        V_, F_ = [], []; cB = hc + np.array([0, 0.135, -0.03]); rB = 0.05; nu, nv = 12, 8
+        V_, F_ = [], []; cB = hc + np.array([0, look.get('bunUp', 0.135), look.get('bunBack', -0.03)]); rB = look.get('bunR', 0.05); fl_ = look.get('bunFlat', 0.6); nu, nv = 12, 8
         for i in range(nv + 1):
             th_ = math.pi * i / nv
             for j in range(nu):
-                ph_ = 2 * math.pi * j / nu; V_.append(cB + rB * np.array([math.sin(th_) * math.cos(ph_) * 1.1, math.cos(th_) * 0.6, math.sin(th_) * math.sin(ph_) * 1.1]))
+                ph_ = 2 * math.pi * j / nu; V_.append(cB + rB * np.array([math.sin(th_) * math.cos(ph_) * 1.1, math.cos(th_) * fl_, math.sin(th_) * math.sin(ph_) * 1.1]))
         F_ = [[i * nu + j, i * nu + (j + 1) % nu, (i + 1) * nu + (j + 1) % nu, (i + 1) * nu + j] for i in range(nv) for j in range(nu)]
-        rigid(V_, F_, 'mono', look['hair'], uvf=lambda q: (math.atan2(q[0], q[2] - hc[2]) * 3.2 + 0.5, q[1] * 9), hairtex=True)
+        rigid(V_, F_, 'mono', look.get('bunCol', look['hair']), uvf=lambda q: (math.atan2(q[0], q[2] - hc[2]) * 3.2 + 0.5, q[1] * 9), hairtex=look.get('bunHair', True), rough=look.get('bunRough'))
     if look.get('wigRolls'):   # rollos de la peluca sobre las orejas
         V_, F_ = [], []
         for sx in (1, -1):

@@ -14,7 +14,11 @@ const FIG3D_IDS = ['socrates', 'protagoras', 'hipocrates', 'platon', 'aristotele
   'wittgenstein', 'frankl', 'sartre', 'beauvoir', 'camus', 'arendt', 'heidegger',
   'nezahualcoyotl', 'sorjuana', 'marti', 'paz', 'castellanos', 'freire',
   'tochihuitzin', 'macuilxochitzin', 'tecayehuatzin', 'tlacaelel',
-  'incaroca', 'garcilaso', 'guamanpoma', 'pachacutec', 'machi', 'kimche', 'janequeo', 'lautaro'];
+  'incaroca', 'garcilaso', 'guamanpoma', 'pachacutec', 'machi', 'kimche', 'janequeo', 'lautaro',
+  'laozi', 'mozi', 'mencio', 'banzhao', 'zhuangzi', 'confucio',
+  'gargi', 'mahavira', 'nagarjuna', 'aryabhata', 'buda',
+  'ptahhotep', 'ibnjaldun', 'zerayacob', 'mandela', 'maathai', 'tutu',
+  'enheduanna', 'shuruppak', 'hammurabi', 'gilgamesh'];
 const FIG3D = Object.fromEntries(FIG3D_IDS.map((id) => [id, 'modelos/' + id + '.glb']));
 const FIG3D_SCALE = 1.24; // el modelo mide 1,62 m; el muñeco del juego, unos 1,95
 const Fig3D = { loader: null, cache: new Map(), off: false };
