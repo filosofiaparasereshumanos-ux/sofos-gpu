@@ -37,6 +37,37 @@ LOOKS = {
         targets={'nose/nose-scale-vert-incr': 0.2, 'nose/nose-hump-incr': 0.3, 'chin/chin-prominent-incr': 0.2},
         skin=0xc49372, hair=0x5a4a3a, beard=0x5a4a3a, robe=0xf0ebe0, robe2=0x9c3d2e,
         beardLen=0.4, hairStyle='short', robeStyle='himation'),
+    # ---- Presocráticos
+    'tales': dict(        # el primero: anciano, pelo y barba blancos
+        macro=dict(age=0.88, weight=0.45, height=0.45, muscle=0.4),
+        targets={'nose/nose-scale-vert-incr': 0.3, 'nose/nose-point-down': 0.3, 'cheek/l-cheek-bones-incr': 0.4, 'cheek/r-cheek-bones-incr': 0.4},
+        skin=0xc99b78, hair=0xd8d4cc, beard=0xd8d4cc, robe=0xe8e0cf, robe2=0x3e6d8f,
+        beardLen=1.05, hairStyle='full', robeStyle='himation'),
+    'pitagoras': dict(    # maestro de una comunidad, turbante, barba larga castaña con canas
+        macro=dict(age=0.75, weight=0.5, height=0.6, muscle=0.5),
+        targets={'nose/nose-hump-incr': 0.6, 'nose/nose-scale-vert-incr': 0.4, 'eyebrows/eyebrows-trans-down': 0.2},
+        skin=0xc49372, hair=0x7a6a5a, beard=0x7a6a5a, robe=0xf2efe6, robe2=0xb08a3c,
+        beardLen=1.15, hairStyle=None, hat='turban', robeStyle='himation'),
+    'teano': dict(        # matemática pitagórica: mujer, pelo largo oscuro
+        macro=dict(gender=0.0, age=0.58, weight=0.45, height=0.5, muscle=0.4),
+        targets={'nose/nose-scale-horiz-decr': 0.3, 'eyebrows/eyebrows-angle-up': 0.2},
+        skin=0xd8ad8a, hair=0x3a2418, beard=None, robe=0xf2ece0, robe2=0x3e6d8f, fem=True,
+        beardLen=0, hairStyle='full', longHair=True, hairLen=0.2, robeStyle='himation'),
+    'heraclito': dict(    # el oscuro: ceño, pelo y barba negros
+        macro=dict(age=0.7, weight=0.42, height=0.55, muscle=0.5),
+        targets={'eyebrows/eyebrows-trans-down': 0.6, 'eyebrows/eyebrows-angle-down': 0.5, 'nose/nose-hump-incr': 0.4, 'cheek/l-cheek-volume-decr': 0.5, 'cheek/r-cheek-volume-decr': 0.5},
+        skin=0xb98563, hair=0x2b211b, beard=0x2b211b, robe=0x6b2f2a, robe2=0xd9a441,
+        beardLen=0.9, hairStyle='full', curls=True, robeStyle='himation'),
+    'democrito': dict(    # el que ríe: cara redonda, pelo y barba rubio canoso
+        macro=dict(age=0.8, weight=0.62, height=0.45, muscle=0.45),
+        targets={'cheek/l-cheek-volume-incr': 0.5, 'cheek/r-cheek-volume-incr': 0.5, 'head/head-round': 0.4, 'nose/nose-scale-horiz-incr': 0.3},
+        skin=0xd0a07a, hair=0xb8b0a0, beard=0xb8b0a0, robe=0xd8c8a0, robe2=0x6a5a3a,
+        beardLen=0.85, hairStyle='fringe', robeStyle='himation'),
+    'parmenides': dict(   # anciano solemne con corona de laurel
+        macro=dict(age=0.86, weight=0.5, height=0.55, muscle=0.45),
+        targets={'nose/nose-scale-vert-incr': 0.4, 'forehead/forehead-scale-vert-incr': 0.3, 'head/head-oval': 0.4},
+        skin=0xc8a07e, hair=0xe9e6df, beard=0xe9e6df, robe=0xf4f1ea, robe2=0x2c3e7a,
+        beardLen=1.1, hairStyle='full', hat='band', robeStyle='himation'),
 }
 
 S = 0.1  # MakeHuman trabaja en decímetros
@@ -227,7 +258,18 @@ def main(name, out):
         return o, vs
 
     # túnica (chiton) ajustada al torso y mangas cortas
-    tunic, tunic_vs = shell(tunic_f, 0.014, 'tunica', look['robe'])
+    def lap(vs, Q, it=10, zone=None):
+        """tela que cae: suaviza la cáscara (en mujeres, para no marcar el pecho)"""
+        loc = {v: i for i, v in enumerate(vs)}
+        nb = [[loc[u] for u in edges.get(v, ()) if u in loc] for v in vs]
+        w = np.ones(len(vs)) if zone is None else zone[np.array(vs)]
+        for _ in range(it):
+            avg = np.array([Q[n].mean(0) if n else Q[i] for i, n in enumerate(nb)])
+            Q = Q + (avg - Q) * (0.6 * w)[:, None]
+        return Q
+    chest = sm(waist_y + 0.05, waist_y + 0.12, Pb[:, 1]) * (1 - sm(neck_y - 0.09, neck_y - 0.05, Pb[:, 1])) * sm(bh('root')[2] - 0.01, bh('root')[2] + 0.06, Pb[:, 2]) * (1 - sm(0.09, 0.13, np.abs(Pb[:, 0]))) if look.get('fem') else None
+    fem_x = (lambda vs, Q, P0, N0: lap(vs, Q + N0 * (0.012 * chest[np.array(vs)])[:, None], 14, chest)) if look.get('fem') else None
+    tunic, tunic_vs = shell(tunic_f, 0.014, 'tunica', look['robe'], extra=fem_x)
 
     # falda colgante (de la cintura a los tobillos): radio por ángulo, que nunca se estrecha hacia abajo
     cx, cz = bh('root')[0], bh('root')[2] + 0.01
@@ -296,7 +338,8 @@ def main(name, out):
         w = 0.11 + 0.05 * np.clip(along / Lb, 0, 1)
         him_f = fmin(tunic_f + 0.05, w - np.hypot(perp[:, 0], perp[:, 1]), along + 0.2, Pb[:, 1] - (waist_y + 0.045))
         def fold(vs, Q, P0, N0):
-            al = (P0 - A) @ u; return Q + N0 * (0.006 * np.sin(al * 55) + 0.004 * np.sin(al * 23 + 1))[:, None]
+            al = (P0 - A) @ u; Q = Q + N0 * (0.006 * np.sin(al * 55) + 0.004 * np.sin(al * 23 + 1))[:, None]
+            return fem_x(vs, Q, P0, N0) if fem_x else Q
         shell(him_f, 0.03, 'himation', look['robe2'], extra=fold)
 
     # ---- cabeza: barba y pelo como cáscaras sobre la piel
@@ -330,14 +373,14 @@ def main(name, out):
         shell(hair_f, 0.012, 'pelo', look['hair'], extra=hair_shape, strands=hc)
     elif look.get('hairStyle') in ('full', 'short'):
         full = look['hairStyle'] == 'full'
-        hl = eye_y + (0.07 if full else 0.075)          # línea del pelo en la frente
+        hl = eye_y + (0.07 if full else 0.075) - (0.012 if look.get('fem') else 0)   # línea del pelo en la frente
         back = hc[1] - (0.045 if full else 0.02)         # hasta dónde baja por la nuca
         fz = (w_head > 0.5) & (np.abs(Pb[:, 0]) < 0.02) & (Pb[:, 1] > eye_y + 0.03) & (Pb[:, 1] < eye_y + 0.08)
         zfr = Pb[fz, 2].max() - 0.01                     # frente de la frente: más atrás, la línea del pelo baja hacia la sien
         behind_ear = (ear_y + 0.03) - Pb[:, 1] + 1.2 * np.clip(hc[2] - 0.012 - Pb[:, 2], 0, 1)  # sobre la oreja, no delante
         hair_f = fmin(w_head - 0.4, Pb[:, 1] - back,
                       Pb[:, 1] - (hl + 0.3 * np.abs(Pb[:, 0]) - 0.85 * np.clip(zfr - Pb[:, 2], 0, 0.15)) + 0.003 * np.sin(Pb[:, 0] * 160 + Pb[:, 2] * 90),
-                      fmax(Pb[:, 1] - (ear_y + 0.04), (hc[2] - 0.035) - Pb[:, 2]))
+                      fmax(Pb[:, 1] - (ear_y + (0.0 if look.get('longHair') else 0.04)), (hc[2] - 0.035) - Pb[:, 2]))
         vol = look.get('hairVol', 0.008 if full else 0.004)
         def hair_shape(vs, Q, P0, N0):
             p = P0; up = np.clip((p[:, 1] - hc[1]) / 0.1, 0, 1)
@@ -345,6 +388,107 @@ def main(name, out):
             taper = np.clip(hair_f[vs] / 0.045, 0, 1)   # más delgado en los bordes: sin casco
             return Q + N0 * (wave * taper + vol * taper * (0.5 + 0.5 * up))[:, None]
         shell(hair_f, 0.004, 'pelo', look['hair'], extra=hair_shape, strands=hc)
+
+    # ---- piezas rígidas pegadas a la cabeza (corona de laurel, turbante, melena larga)
+    headpts = w_head > 0.45
+    def head_r(y, phis, extra=0.0, band=0.012):
+        """radio de la cabeza (desde el eje de la cabeza) a la altura y, para cada ángulo (0 = de frente)."""
+        sel = headpts & (np.abs(Pb[:, 1] - y) < band)
+        if sel.sum() < 8: sel = headpts & (np.abs(Pb[:, 1] - y) < band * 3)
+        cx_, cz_ = hc[0], hc[2] - 0.01
+        a = np.arctan2(Pb[sel, 0] - cx_, Pb[sel, 2] - cz_); r = np.hypot(Pb[sel, 0] - cx_, Pb[sel, 2] - cz_)
+        out = np.full(len(phis), r.max() if len(r) else 0.08)
+        for j, ph in enumerate(phis):
+            d = np.abs((a - ph + np.pi) % (2 * np.pi) - np.pi); m = d < 0.3
+            if m.any(): out[j] = r[m].max()
+        out = np.maximum(out, np.convolve(np.r_[out[-2:], out, out[:2]], np.ones(5) / 5, 'valid'))
+        return out + extra, cx_, cz_
+    def rigid(verts, faces, name, color, bone='head', uvf=None, hairtex=False, rough=None):
+        m_ = bpy.data.meshes.new(name); m_.from_pydata([bl(v) for v in verts], [], faces)
+        if uvf is not None:
+            uvs = m_.uv_layers.new(name='UVMap')
+            for p in m_.polygons:
+                for k, lv in enumerate(p.vertices): uvs.data[p.loop_start + k].uv = uvf(np.asarray(verts[lv]))
+        for p in m_.polygons: p.use_smooth = True
+        o = bpy.data.objects.new(name, m_); bpy.context.scene.collection.objects.link(o)
+        for vg in body.vertex_groups: o.vertex_groups.new(name=vg.name)
+        o.vertex_groups[bone].add(list(range(len(verts))), 1.0, 'REPLACE')
+        o.parent = arm; a_ = o.modifiers.new('arm', 'ARMATURE'); a_.object = arm
+        mat(o, name, color, hairtex=hairtex, rough=rough)
+        return o
+    def tube_ring(y, R, cx_, cz_, phis, tube, nt=7, tilt=0.0):
+        vs_, fs_ = [], []
+        NA_ = len(phis)
+        for j, ph in enumerate(phis):
+            c = np.array([cx_ + R[j] * math.sin(ph), y + tilt * math.cos(ph), cz_ + R[j] * math.cos(ph)])
+            out_ = np.array([math.sin(ph), 0, math.cos(ph)])
+            for k in range(nt):
+                b2 = 2 * math.pi * k / nt
+                vs_.append(c + out_ * tube * math.cos(b2) + np.array([0, tube * math.sin(b2), 0]))
+        for j in range(NA_):
+            for k in range(nt):
+                fs_.append([j * nt + k, j * nt + (k + 1) % nt, ((j + 1) % NA_) * nt + (k + 1) % nt, ((j + 1) % NA_) * nt + k])
+        return vs_, fs_
+    hair_vol = {'full': 0.014, 'short': 0.008}.get(look.get('hairStyle'), 0.004)
+    hat = look.get('hat')
+    if hat == 'band':
+        NA_ = 40; phis = np.linspace(0, 2 * np.pi, NA_, endpoint=False)
+        yl = eye_y + 0.045
+        R, cx_, cz_ = head_r(yl, phis, 0.0045)
+        V_, F_ = tube_ring(yl, R, cx_, cz_, phis, 0.0045, 6, tilt=0.010)
+        rigid(V_, F_, 'cinta', look.get('bandCol', 0x8a2a22), rough=0.8)
+    elif hat == 'laurel':
+        NA_ = 34; phis = np.linspace(0, 2 * np.pi, NA_, endpoint=False)
+        yl = eye_y + 0.05
+        R, cx_, cz_ = head_r(yl, phis, hair_vol + 0.004)
+        V_, F_ = [], []
+        rng_ = np.random.default_rng(5)
+        for j, ph in enumerate(phis):
+            if abs(((ph + np.pi) % (2 * np.pi)) - np.pi) < 0.25: continue   # se abre sobre la frente
+            for side in (1, -1):
+                c = np.array([cx_ + (R[j] + 0.003) * math.sin(ph), yl + 0.012 * math.cos(ph) + side * 0.003, cz_ + (R[j] + 0.003) * math.cos(ph)])
+                t = np.array([math.cos(ph), 0.0, -math.sin(ph)])        # tangente
+                up = np.array([0, 1.0, 0]) * side; out_ = np.array([math.sin(ph), 0, math.cos(ph)])
+                d_ = t * (1.0 if math.sin(ph) > 0 else -1.0) * 0.8 + up * 0.5 + out_ * 0.12; d_ /= np.linalg.norm(d_)
+                L, W = 0.028 + rng_.uniform(-0.003, 0.003), 0.0105
+                w_ = np.cross(d_, out_); w_ /= np.linalg.norm(w_)
+                b0 = len(V_)
+                V_ += [c, c + d_ * L * 0.5 + w_ * W, c + d_ * L, c + d_ * L * 0.5 - w_ * W, c + d_ * L * 0.5 + out_ * 0.002]
+                F_ += [[b0, b0 + 1, b0 + 4], [b0 + 1, b0 + 2, b0 + 4], [b0 + 2, b0 + 3, b0 + 4], [b0 + 3, b0, b0 + 4]]
+        rigid(V_, F_, 'laurel', look.get('laurelCol', 0x4a7a2a), rough=0.6)
+    elif hat == 'turban':
+        tcol = look.get('turbanCol', 0xf4efe2)
+        tur_f = fmin(w_head - 0.4, Pb[:, 1] - (eye_y + 0.028 - 0.02 * np.clip((hc[2] + 0.02) - Pb[:, 2], 0, 1) * 4))
+        def tur_shape(vs, Q, P0, N0):
+            p = P0; up = np.clip((p[:, 1] - eye_y) / 0.14, 0, 1)
+            fold_ = 0.004 * np.sin((p[:, 1] - p[:, 0] * 0.6) * 160) + 0.003 * np.sin((p[:, 1] + p[:, 0] * 0.8) * 110)
+            return Q + N0 * (0.012 + 0.022 * up + fold_)[:, None]
+        shell(tur_f, 0.0, 'turbante', tcol, extra=tur_shape)
+        NA_ = 36; phis = np.linspace(0, 2 * np.pi, NA_, endpoint=False)
+        V_, F_ = [], []
+        for k_, (dy, tb) in enumerate(((0.032, 0.012), (0.054, 0.012), (0.076, 0.011))):
+            yk = eye_y + dy
+            R, cx_, cz_ = head_r(yk, phis, 0.007 + 0.005 * k_)
+            vs_, fs_ = tube_ring(yk, R, cx_, cz_, phis, tb, 7, tilt=(-0.012 if k_ % 2 else 0.012))
+            F_ += [[a + len(V_) for a in f] for f in fs_]; V_ += vs_
+        rigid(V_, F_, 'turbante2', tcol)
+    if look.get('longHair'):
+        # melena que cae por detrás de la cabeza hasta los hombros (lados más cortos para no cruzar los hombros)
+        NA_, NR_ = 26, 16
+        phis = np.linspace(math.radians(78), math.radians(282), NA_)
+        y_top = ear_y + 0.035
+        V_ = []
+        for j, ph in enumerate(phis):
+            back_ = (1 + math.cos(ph - math.pi)) / 2            # 1 atrás, 0 al lado
+            y_bot = (neck_y + 0.01) - (look.get('hairLen', 0.16)) * back_ ** 0.9
+            prevR = 0
+            for i in range(NR_):
+                t = i / (NR_ - 1); y = y_top + (y_bot - y_top) * t
+                R, cx_, cz_ = head_r(min(y, hc[1] + 0.06), np.array([ph]), hair_vol + 0.006)
+                r_ = max(R[0], prevR) + 0.012 * t ** 1.5; prevR = r_
+                V_.append(np.array([cx_ + r_ * math.sin(ph), y + 0.004 * math.sin(ph * 9 + t * 3), cz_ + r_ * math.cos(ph)]))
+        F_ = [[j * NR_ + i, j * NR_ + i + 1, (j + 1) * NR_ + i + 1, (j + 1) * NR_ + i] for j in range(NA_ - 1) for i in range(NR_ - 1)]
+        rigid(V_, F_, 'melena', look['hair'], uvf=lambda q: (math.atan2(q[0], q[2] - hc[2]) * 3.2 + 0.5, q[1] * 9), hairtex=True)
 
     # ---- textura de piel pintada (cejas, labios, rubor, arrugas, manchas) en el mapa UV de MakeHuman
     eyes = [V[sorted({v for i, gg in enumerate(r['G']) if gg == g for v in r['F'][i]})].mean(0) for g in ('helper-l-eye', 'helper-r-eye')]
@@ -445,10 +589,10 @@ def paint_skin(me, Pb, Nb, look, K, T=1024):
     # labios
     my = K['mouth_y']
     lipd = np.maximum(np.abs(x) / 0.024, np.abs(y - my + 0.002) / 0.011)
-    col = mix(col, np.array([0.62, 0.34, 0.31]), 0.75 * (1 - sm(0.8, 1.05, lipd)) * front)
+    col = mix(col, np.array([0.66, 0.36, 0.34]) if look.get('fem') else np.array([0.62, 0.34, 0.31]), 0.75 * (1 - sm(0.8, 1.05, lipd)) * front)
     # arrugas de la frente y del entrecejo
     fh = sm(K['eye_y'] + 0.04, K['eye_y'] + 0.05, y) * (1 - sm(K['eye_y'] + 0.09, K['eye_y'] + 0.1, y)) * (1 - sm(0.04, 0.06, np.abs(x))) * front
-    col *= (1 - 0.09 * fh * (0.5 + 0.5 * np.sin(y * 520 + np.sin(x * 60) * 2)) ** 6)[..., None]
+    col *= (1 - 0.09 * sm(0.55, 0.8, look['macro'].get('age', 0.5)) * fh * (0.5 + 0.5 * np.sin(y * 520 + np.sin(x * 60) * 2)) ** 6)[..., None]
     # manchas de la edad en la calva
     if look['macro'].get('age', 0.5) > 0.75:
         rng = np.random.default_rng(3)
