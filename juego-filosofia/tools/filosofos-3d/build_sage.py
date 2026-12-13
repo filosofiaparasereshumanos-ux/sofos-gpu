@@ -332,6 +332,49 @@ LOOKS = {
         targets={'nose/nose-scale-horiz-incr': 0.3, 'nose/nose-hump-incr': 0.3, 'cheek/l-cheek-bones-incr': 0.4, 'cheek/r-cheek-bones-incr': 0.4},
         skin=0x9a6a46, hair=0x1a1410, beard=None, robe=0x1a1a1e, robe2=0xd8b048,
         beardLen=0, hairStyle='full', longHair=True, hairLen=0.06, robeStyle='himation'),
+    # ---- Incas
+    'incaroca': dict(     # inca: llautu rojo, orejeras de oro, unku dorado
+        macro=dict(age=0.6, weight=0.5, height=0.48, muscle=0.55),
+        targets={'nose/nose-scale-horiz-incr': 0.3, 'nose/nose-hump-incr': 0.3, 'cheek/l-cheek-bones-incr': 0.4, 'cheek/r-cheek-bones-incr': 0.4},
+        skin=0x9a6a46, hair=0x1a1410, beard=None, robe=0xd8b048, robe2=0xc8492a,
+        beardLen=0, hairStyle='short', hat='band', bandUp=0.06, bandW=0.0075, bandShell=True, bandCol=0xb82a22, earrings=True, earR=0.016, robeStyle='himation'),
+    'garcilaso': dict(    # cronista mestizo: traje español, barba en punta
+        macro=dict(age=0.6, weight=0.45, height=0.5, muscle=0.45),
+        targets={'nose/nose-scale-vert-incr': 0.3, 'cheek/l-cheek-bones-incr': 0.3, 'cheek/r-cheek-bones-incr': 0.3},
+        skin=0xc49a72, hair=0x2a2018, beard=0x2a2018, robe=0x1a1a22, robe2=0xf2eee6, stockCol=0x1a1a1e,
+        beardLen=0.12, beardStyle='chevron', hairStyle='short', ruff=True, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'guamanpoma': dict(   # cronista anciano: pelo blanco, manto pardo
+        macro=dict(age=0.85, weight=0.42, height=0.45, muscle=0.4),
+        targets={'nose/nose-scale-horiz-incr': 0.3, 'nose/nose-hump-incr': 0.3, 'cheek/l-cheek-bones-incr': 0.4, 'cheek/r-cheek-bones-incr': 0.4},
+        skin=0x8f6446, hair=0xd8d4cc, beard=None, robe=0x6a4a2a, robe2=0xd8b048,
+        beardLen=0, hairStyle='short', robeStyle='himation'),
+    'pachacutec': dict(   # gran inca: llautu rojo, orejeras grandes, unku dorado
+        macro=dict(age=0.66, weight=0.55, height=0.52, muscle=0.6),
+        targets={'nose/nose-scale-horiz-incr': 0.3, 'nose/nose-hump-incr': 0.3, 'cheek/l-cheek-bones-incr': 0.4, 'cheek/r-cheek-bones-incr': 0.4},
+        skin=0x9a6a46, hair=0x1a1410, beard=None, robe=0xd8a020, robe2=0xc8492a,
+        beardLen=0, hairStyle='short', hat='band', bandUp=0.06, bandW=0.0075, bandShell=True, bandCol=0xb82a22, earrings=True, earR=0.019, robeStyle='himation'),
+    # ---- Mapuche
+    'machi': dict(        # machi: trarilonko y trapelakucha de plata, chamal negro
+        macro=dict(gender=0.0, age=0.65, weight=0.5, height=0.45, muscle=0.4),
+        targets={'nose/nose-scale-horiz-incr': 0.3, 'cheek/l-cheek-bones-incr': 0.3, 'cheek/r-cheek-bones-incr': 0.3},
+        skin=0xb98863, hair=0x1a1410, beard=None, robe=0x1a1a2a, robe2=0x2a5aa8, fem=True,
+        beardLen=0, hairStyle='full', longHair=True, hairLen=0.2, hat='band', bandUp=0.06, bandW=0.0075, bandShell=True, bandCol=0xd0d4d8,
+        necklace=True, badge=True, badgeDown=0.1, badgeR=0.03, badgeCol=0xd0d4d8, robeStyle='himation'),
+    'kimche': dict(       # sabio anciano: pelo blanco, trarilonko, manta
+        macro=dict(age=0.85, weight=0.45, height=0.45, muscle=0.42),
+        targets={'nose/nose-scale-horiz-incr': 0.3, 'nose/nose-hump-incr': 0.3, 'cheek/l-cheek-bones-incr': 0.4, 'cheek/r-cheek-bones-incr': 0.4},
+        skin=0xb98863, hair=0xd8d4cc, beard=None, robe=0x3a2a20, robe2=0xc8492a,
+        beardLen=0, hairStyle='full', longHair=True, hairLen=0.06, hat='band', bandUp=0.06, bandW=0.0075, bandShell=True, bandCol=0xc8492a, robeStyle='himation'),
+    'janequeo': dict(     # guerrera: pelo largo, manta azul
+        macro=dict(gender=0.0, age=0.5, weight=0.42, height=0.5, muscle=0.5),
+        targets={'nose/nose-scale-horiz-incr': 0.3, 'cheek/l-cheek-bones-incr': 0.3, 'cheek/r-cheek-bones-incr': 0.3},
+        skin=0xb98863, hair=0x1a1410, beard=None, robe=0x3a2a2a, robe2=0x2a5aa8, fem=True,
+        beardLen=0, hairStyle='full', longHair=True, hairLen=0.22, hat='band', bandUp=0.06, bandW=0.0075, bandShell=True, bandCol=0x2a5aa8, robeStyle='himation'),
+    'lautaro': dict(      # toqui joven: trarilonko rojo, manta roja
+        macro=dict(age=0.5, weight=0.42, height=0.55, muscle=0.65),
+        targets={'nose/nose-scale-horiz-incr': 0.3, 'nose/nose-hump-incr': 0.3, 'cheek/l-cheek-bones-incr': 0.4, 'cheek/r-cheek-bones-incr': 0.4},
+        skin=0xb98863, hair=0x1a1410, beard=None, robe=0x2a2a2a, robe2=0xc8492a,
+        beardLen=0, hairStyle='full', longHair=True, hairLen=0.08, hat='band', bandUp=0.06, bandW=0.0075, bandShell=True, bandCol=0xc8492a, robeStyle='himation'),
 }
 
 S = 0.1  # MakeHuman trabaja en decímetros
@@ -862,14 +905,30 @@ def main(name, out):
         V2_, F2_ = tube_ring(yr - 0.018, np.full(NA_, 0.012), nc[0], nc[2] + min(r0, 0.068) + 0.012, phis, 0.008, 6)
         rigid(V2_, F2_, 'corbata', look.get('cravatCol', 0x1a1a1a), bone='neck01', rough=0.7)
     if look.get('badge'):   # escudo redondo en el pecho (monja)
-        yb_ = neck_y - 0.12
+        yb_ = neck_y - look.get('badgeDown', 0.12)
         selb = (np.abs(Pb[:, 0]) < 0.04) & (np.abs(Pb[:, 1] - yb_) < 0.025) & (wsum(list(ARMS)) < 0.1)
         vi_ = np.where(selb)[0][np.argmax(Pb[selb, 2])]
         bone_ = max(['spine01', 'spine03', 'spine05'], key=lambda b_: wsum([b_])[vi_])
-        c_ = Pb[vi_] + np.array([0, 0, 0.022]); rr = 0.045; nb = 24
+        c_ = Pb[vi_] + np.array([0, 0, 0.022]); rr = look.get('badgeR', 0.045); nb = 24
         V_ = [list(c_ + np.array([0, 0, 0.004]))] + [list(c_ + np.array([rr * math.cos(2 * math.pi * k / nb), rr * math.sin(2 * math.pi * k / nb), 0])) for k in range(nb)]
         F_ = [[0, 1 + k, 1 + (k + 1) % nb] for k in range(nb)]
         rigid(V_, F_, 'escudo', look.get('badgeCol', 0xc8a24a), bone=bone_, rough=0.5)
+    if look.get('earrings'):   # orejeras / aros de oro
+        for sd in (1, -1):
+            sel_ = headpts & (np.abs(Pb[:, 1] - (ear_y - 0.025)) < 0.012) & (Pb[:, 0] * sd > 0)
+            if not sel_.any(): continue
+            vi_ = np.where(sel_)[0][np.argmax(Pb[sel_, 0] * sd)]
+            c_ = Pb[vi_] + np.array([sd * 0.006, 0, 0]); rr = look.get('earR', 0.013); nb = 16
+            V_ = [list(c_ + np.array([sd * 0.004, 0, 0]))] + [list(c_ + np.array([0, rr * math.cos(2 * math.pi * k / nb), rr * math.sin(2 * math.pi * k / nb)])) for k in range(nb)]
+            F_ = [[0, 1 + k, 1 + (k + 1) % nb] if sd > 0 else [0, 1 + (k + 1) % nb, 1 + k] for k in range(nb)]
+            rigid(V_, F_, 'aro', look.get('earCol', 0xd8b048), rough=0.35)
+    if look.get('necklace'):   # collar de plata
+        NA_ = 48; phis = np.linspace(0, 2 * np.pi, NA_, endpoint=False)
+        yr = neck_y - 0.045
+        selr = (np.abs(Pb[:, 1] - yr) < 0.012) & (wsum(['neck01', 'spine01', 'clavicle.L', 'clavicle.R', 'head']) > 0.3)
+        r0 = np.percentile(rneck[selr], 70) if selr.any() else 0.06
+        V_, F_ = tube_ring(yr, np.full(NA_, min(r0, 0.075) + 0.016), nc[0], nc[2], phis, 0.005, 6, tilt=0.03)
+        rigid(V_, F_, 'collar', look.get('neckCol', 0xd0d4d8), bone='neck01', rough=0.3)
     if look.get('bun'):   # moño atrás
         V_, F_ = [], []; cB = hc + np.array([0, 0.135, -0.03]); rB = 0.05; nu, nv = 12, 8
         for i in range(nv + 1):

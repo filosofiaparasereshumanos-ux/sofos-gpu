@@ -13,7 +13,8 @@ import { clone as skClone } from 'three/addons/utils/SkeletonUtils.js';
 const FIG3D_IDS = ['socrates', 'protagoras', 'hipocrates', 'platon', 'aristoteles', 'tales', 'pitagoras', 'teano', 'heraclito', 'democrito', 'parmenides', 'diogenes', 'epicuro', 'pirron', 'seneca', 'epicteto', 'hipatia', 'marcoaurelio', 'agustin', 'hildegarda', 'averroes', 'dante', 'ockham', 'tomas', 'pizan', 'leonardo', 'pico', 'copernico', 'maquiavelo', 'montaigne', 'bacon', 'hobbes', 'descartes', 'spinoza', 'locke', 'hume', 'rousseau', 'kant', 'hegel', 'schopenhauer', 'kierkegaard', 'thoreau', 'marx', 'mill', 'nietzsche',
   'wittgenstein', 'frankl', 'sartre', 'beauvoir', 'camus', 'arendt', 'heidegger',
   'nezahualcoyotl', 'sorjuana', 'marti', 'paz', 'castellanos', 'freire',
-  'tochihuitzin', 'macuilxochitzin', 'tecayehuatzin', 'tlacaelel'];
+  'tochihuitzin', 'macuilxochitzin', 'tecayehuatzin', 'tlacaelel',
+  'incaroca', 'garcilaso', 'guamanpoma', 'pachacutec', 'machi', 'kimche', 'janequeo', 'lautaro'];
 const FIG3D = Object.fromEntries(FIG3D_IDS.map((id) => [id, 'modelos/' + id + '.glb']));
 const FIG3D_SCALE = 1.24; // el modelo mide 1,62 m; el muñeco del juego, unos 1,95
 const Fig3D = { loader: null, cache: new Map(), off: false };
