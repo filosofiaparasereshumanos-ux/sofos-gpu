@@ -279,6 +279,59 @@ LOOKS = {
         targets={'eyebrows/eyebrows-trans-down': 0.3, 'nose/nose-scale-vert-incr': 0.3, 'forehead/forehead-scale-vert-incr': 0.2},
         skin=0xd2a888, hair=0x2a2420, beard=0x2a2420, robe=0x3a3a2a, robe2=0x6a6a5a, pantsCol=0x3a3a2a,
         beardLen=0.1, beardStyle='mustache', hairStyle='short', sleeves='long', collar=True, outfit='suit', cravat=True, robeStyle=None),
+    # ---- América Latina
+    'nezahualcoyotl': dict( # poeta rey de Texcoco: cinta en la frente, manto azul
+        macro=dict(age=0.62, weight=0.48, height=0.52, muscle=0.55),
+        targets={'nose/nose-scale-horiz-incr': 0.3, 'nose/nose-hump-incr': 0.3, 'cheek/l-cheek-bones-incr': 0.4, 'cheek/r-cheek-bones-incr': 0.4},
+        skin=0x9a6a46, hair=0x1a1410, beard=None, robe=0xe8dcb8, robe2=0x1f8a6a,
+        beardLen=0, hairStyle='full', longHair=True, hairLen=0.07, hat='band', bandCol=0x1f8a6a, bandUp=0.06, bandW=0.0075, bandShell=True, robeStyle='himation'),
+    'sorjuana': dict(     # monja jerónima: hábito blanco, velo negro, escudo en el pecho
+        macro=dict(gender=0.0, age=0.5, weight=0.42, height=0.52, muscle=0.4),
+        targets={'nose/nose-scale-vert-incr': 0.2, 'eyebrows/eyebrows-angle-up': 0.2},
+        skin=0xe0b896, hair=0x1a1a1e, beard=None, robe=0xf2eee6, robe2=0x1c1c22, fem=True,
+        beardLen=0, hairStyle=None, hat='veil', veilCol=0x1c1c22, wimpleCol=0xf6f4ee, badge=True, sleeves='long', collar=True, robeStyle=None),
+    'marti': dict(        # bigote grande, frente amplia, traje negro y corbatín
+        macro=dict(age=0.55, weight=0.4, height=0.48, muscle=0.42),
+        targets={'forehead/forehead-scale-vert-incr': 0.5, 'eyebrows/eyebrows-trans-down': 0.2, 'cheek/l-cheek-volume-decr': 0.4, 'cheek/r-cheek-volume-decr': 0.4},
+        skin=0xe0b896, hair=0x2a2018, beard=0x2a2018, robe=0x1a1a22, robe2=0xf2eee6, pantsCol=0x1a1a22,
+        beardLen=0.1, beardStyle='mustache', hairStyle='short', cravat=True, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'paz': dict(          # poeta mexicano: pelo blanco ondulado, sin barba
+        macro=dict(age=0.8, weight=0.5, height=0.5, muscle=0.42),
+        targets={'nose/nose-scale-vert-incr': 0.3, 'mouth/mouth-scale-horiz-incr': 0.2, 'eyebrows/eyebrows-trans-down': 0.3},
+        skin=0xd8b08a, hair=0xd8d4cc, beard=None, robe=0x3a4a5a, robe2=0x1a2a3a, pantsCol=0x3a3a40,
+        beardLen=0, hairStyle='full', curls=True, cravat=True, sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    'castellanos': dict(  # escritora: pelo corto oscuro, gafas
+        macro=dict(gender=0.0, age=0.55, weight=0.48, height=0.5, muscle=0.4),
+        targets={'nose/nose-scale-horiz-incr': 0.2, 'cheek/l-cheek-volume-incr': 0.2, 'cheek/r-cheek-volume-incr': 0.2},
+        skin=0xd2a684, hair=0x1a1410, beard=None, robe=0x5a2a4a, robe2=0xd8d0b8, fem=True, stockCol=0xb88c70,
+        beardLen=0, hairStyle='full', hairVol=0.012, longHair=True, hairLen=0.035, makeup=True, glasses='square',
+        sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'freire': dict(       # pedagogo: calvo, barba blanca, gafas
+        macro=dict(age=0.82, weight=0.45, height=0.48, muscle=0.4),
+        targets={'nose/nose-scale-vert-incr': 0.3, 'forehead/forehead-scale-vert-incr': 0.3},
+        skin=0xc49a72, hair=0xd8d4cc, beard=0xd8d4cc, robe=0xe8dcc4, robe2=0x5a8a3a, pantsCol=0x5a5048,
+        beardLen=1.0, hairStyle='fringe', glasses='square', sleeves='long', collar=True, outfit='suit', robeStyle=None),
+    # ---- Mexicas
+    'tochihuitzin': dict( # poeta: manto blanco y rojo
+        macro=dict(age=0.55, weight=0.45, height=0.5, muscle=0.5),
+        targets={'nose/nose-scale-horiz-incr': 0.3, 'nose/nose-hump-incr': 0.3, 'cheek/l-cheek-bones-incr': 0.4, 'cheek/r-cheek-bones-incr': 0.4},
+        skin=0x9a6a46, hair=0x1a1410, beard=None, robe=0xf2e8c8, robe2=0xa83a2a,
+        beardLen=0, hairStyle='full', longHair=True, hairLen=0.06, robeStyle='himation'),
+    'macuilxochitzin': dict( # poeta: pelo largo negro
+        macro=dict(gender=0.0, age=0.5, weight=0.45, height=0.48, muscle=0.4),
+        targets={'nose/nose-scale-horiz-incr': 0.3, 'cheek/l-cheek-bones-incr': 0.3, 'cheek/r-cheek-bones-incr': 0.3},
+        skin=0x9a6a46, hair=0x1a1410, beard=None, robe=0xf4ecd8, robe2=0xc8492a, fem=True,
+        beardLen=0, hairStyle='full', longHair=True, hairLen=0.24, robeStyle='himation'),
+    'tecayehuatzin': dict( # señor de Huexotzinco: manto verde
+        macro=dict(age=0.6, weight=0.5, height=0.52, muscle=0.52),
+        targets={'nose/nose-scale-horiz-incr': 0.3, 'nose/nose-hump-incr': 0.3, 'cheek/l-cheek-bones-incr': 0.4, 'cheek/r-cheek-bones-incr': 0.4},
+        skin=0x9a6a46, hair=0x1a1410, beard=None, robe=0xe8dcb8, robe2=0x6a3a8a,
+        beardLen=0, hairStyle='full', longHair=True, hairLen=0.06, hat='band', bandCol=0x2a7a4a, bandUp=0.06, bandW=0.0075, bandShell=True, robeStyle='himation'),
+    'tlacaelel': dict(    # consejero: manto negro con borde dorado
+        macro=dict(age=0.72, weight=0.5, height=0.55, muscle=0.55),
+        targets={'nose/nose-scale-horiz-incr': 0.3, 'nose/nose-hump-incr': 0.3, 'cheek/l-cheek-bones-incr': 0.4, 'cheek/r-cheek-bones-incr': 0.4},
+        skin=0x9a6a46, hair=0x1a1410, beard=None, robe=0x1a1a1e, robe2=0xd8b048,
+        beardLen=0, hairStyle='full', longHair=True, hairLen=0.06, robeStyle='himation'),
 }
 
 S = 0.1  # MakeHuman trabaja en decímetros
@@ -673,11 +726,15 @@ def main(name, out):
         return vs_, fs_
     hair_vol = {'full': 0.014, 'short': 0.008}.get(look.get('hairStyle'), 0.004)
     hat = look.get('hat')
-    if hat == 'band':
+    if hat == 'band' and look.get('bandShell'):   # cinta ceñida a la cabeza (sobre el pelo)
+        yl = eye_y + look.get('bandUp', 0.045)
+        band_f = fmin(look.get('bandW', 0.0065) - np.abs(Pb[:, 1] - yl), wsum(['head']) - 0.5)
+        shell(band_f, hair_vol + 0.006, 'cinta', look.get('bandCol', 0x8a2a22), extra=lambda vs, Q, P0, N0: lap(vs, Q, 4))
+    elif hat == 'band':
         NA_ = 40; phis = np.linspace(0, 2 * np.pi, NA_, endpoint=False)
-        yl = eye_y + 0.045
-        R, cx_, cz_ = head_r(yl, phis, 0.0045)
-        V_, F_ = tube_ring(yl, R, cx_, cz_, phis, 0.0045, 6, tilt=0.010)
+        yl = eye_y + look.get('bandUp', 0.045); bw_ = look.get('bandW', 0.0045)
+        R, cx_, cz_ = head_r(yl, phis, bw_ + look.get('bandOut', 0.0))
+        V_, F_ = tube_ring(yl, R, cx_, cz_, phis, bw_, 6, tilt=0.010)
         rigid(V_, F_, 'cinta', look.get('bandCol', 0x8a2a22), rough=0.8)
     elif hat == 'laurel':
         NA_ = 34; phis = np.linspace(0, 2 * np.pi, NA_, endpoint=False)
@@ -804,6 +861,15 @@ def main(name, out):
         rigid(V_, F_, 'cuello', 0xf4f2ec, bone='neck01', rough=0.85)
         V2_, F2_ = tube_ring(yr - 0.018, np.full(NA_, 0.012), nc[0], nc[2] + min(r0, 0.068) + 0.012, phis, 0.008, 6)
         rigid(V2_, F2_, 'corbata', look.get('cravatCol', 0x1a1a1a), bone='neck01', rough=0.7)
+    if look.get('badge'):   # escudo redondo en el pecho (monja)
+        yb_ = neck_y - 0.12
+        selb = (np.abs(Pb[:, 0]) < 0.04) & (np.abs(Pb[:, 1] - yb_) < 0.025) & (wsum(list(ARMS)) < 0.1)
+        vi_ = np.where(selb)[0][np.argmax(Pb[selb, 2])]
+        bone_ = max(['spine01', 'spine03', 'spine05'], key=lambda b_: wsum([b_])[vi_])
+        c_ = Pb[vi_] + np.array([0, 0, 0.022]); rr = 0.045; nb = 24
+        V_ = [list(c_ + np.array([0, 0, 0.004]))] + [list(c_ + np.array([rr * math.cos(2 * math.pi * k / nb), rr * math.sin(2 * math.pi * k / nb), 0])) for k in range(nb)]
+        F_ = [[0, 1 + k, 1 + (k + 1) % nb] for k in range(nb)]
+        rigid(V_, F_, 'escudo', look.get('badgeCol', 0xc8a24a), bone=bone_, rough=0.5)
     if look.get('bun'):   # moño atrás
         V_, F_ = [], []; cB = hc + np.array([0, 0.135, -0.03]); rB = 0.05; nu, nv = 12, 8
         for i in range(nv + 1):
