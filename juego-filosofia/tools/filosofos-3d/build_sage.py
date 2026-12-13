@@ -207,6 +207,42 @@ LOOKS = {
         targets={'nose/nose-scale-vert-incr': 0.4, 'nose/nose-hump-incr': 0.3, 'forehead/forehead-scale-vert-incr': 0.4, 'cheek/l-cheek-volume-decr': 0.4, 'cheek/r-cheek-volume-decr': 0.4},
         skin=0xd2a888, hair=0xeeeae2, beard=None, robe=0x2a3a5a, robe2=0xf2eee6,
         beardLen=0, hairStyle='full', hairVol=0.014, curls=True, longHair=True, hairLen=0.06, wigRolls=True, stockCol=0xe8e4da, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    # ---- Siglo XIX
+    'hegel': dict(        # profesor: entradas, pelo corto canoso, afeitado
+        macro=dict(age=0.76, weight=0.5, height=0.5, muscle=0.42),
+        targets={'nose/nose-scale-vert-incr': 0.3, 'eyebrows/eyebrows-trans-down': 0.2, 'cheek/l-cheek-volume-incr': 0.2, 'cheek/r-cheek-volume-incr': 0.2},
+        skin=0xd2a888, hair=0x8c8478, beard=None, robe=0x2a2a38, robe2=0xe8e4d4,
+        beardLen=0, hairStyle='short', stockCol=0x2a2a30, sleeves='long', collar=True, outfit='coat', cravat=True, robeStyle=None),
+    'schopenhauer': dict( # calvo con mechones blancos a los lados
+        macro=dict(age=0.88, weight=0.45, height=0.5, muscle=0.4),
+        targets={'nose/nose-scale-horiz-incr': 0.3, 'mouth/mouth-scale-horiz-incr': 0.3, 'eyebrows/eyebrows-angle-down': 0.3, 'cheek/l-cheek-volume-decr': 0.3, 'cheek/r-cheek-volume-decr': 0.3},
+        skin=0xd8b090, hair=0xeeeae4, beard=None, robe=0x2a2a3a, robe2=0xf0ece0,
+        beardLen=0, hairStyle='fringe', stockCol=0x2a2a30, sleeves='long', collar=True, outfit='coat', cravat=True, robeStyle=None),
+    'kierkegaard': dict(  # joven delgado, pelo alto, afeitado
+        macro=dict(age=0.5, weight=0.32, height=0.5, muscle=0.38),
+        targets={'nose/nose-scale-vert-incr': 0.4, 'head/head-oval': 0.3, 'cheek/l-cheek-volume-decr': 0.5, 'cheek/r-cheek-volume-decr': 0.5},
+        skin=0xe0b896, hair=0x6b4a2a, beard=None, robe=0x1c1c22, robe2=0x5a4a3a,
+        beardLen=0, hairStyle='full', hairVol=0.014, stockCol=0x1c1c22, sleeves='long', collar=True, outfit='coat', cravat=True, robeStyle=None),
+    'thoreau': dict(      # barba bajo el mentón, pelo castaño revuelto
+        macro=dict(age=0.6, weight=0.42, height=0.5, muscle=0.5),
+        targets={'nose/nose-hump-incr': 0.6, 'nose/nose-scale-vert-incr': 0.4, 'eyebrows/eyebrows-trans-down': 0.3},
+        skin=0xc89c78, hair=0x4a3a2a, beard=0x4a3a2a, robe=0x5a6a3a, robe2=0x3a4a2a,
+        beardLen=0.5, hairStyle='full', curls=True, stockCol=0x3a3a2a, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'marx': dict(         # melena y barba enormes, canosas
+        macro=dict(age=0.72, weight=0.6, height=0.5, muscle=0.5),
+        targets={'nose/nose-scale-horiz-incr': 0.3, 'eyebrows/eyebrows-trans-down': 0.3, 'head/head-round': 0.2},
+        skin=0xd0a684, hair=0xcfc8c0, beard=0xbab4aa, brows=0x4a4440, robe=0x2a2620, robe2=0x8c1d2c,
+        beardLen=1.3, hairStyle='full', hairVol=0.022, curls=True, stockCol=0x2a2620, sleeves='long', collar=True, outfit='coat', robeStyle=None),
+    'mill': dict(         # calvo, frente alta, afeitado
+        macro=dict(age=0.72, weight=0.4, height=0.55, muscle=0.4),
+        targets={'forehead/forehead-scale-vert-incr': 0.6, 'nose/nose-scale-vert-incr': 0.4, 'cheek/l-cheek-volume-decr': 0.3, 'cheek/r-cheek-volume-decr': 0.3},
+        skin=0xe0b896, hair=0x7a6a5a, beard=None, robe=0x2f3440, robe2=0xf2eee6,
+        beardLen=0, hairStyle='fringe', stockCol=0x2a2a30, sleeves='long', collar=True, outfit='coat', cravat=True, robeStyle=None),
+    'nietzsche': dict(    # bigotón de morsa, cejas pobladas, mirada intensa
+        macro=dict(age=0.6, weight=0.48, height=0.5, muscle=0.5),
+        targets={'eyebrows/eyebrows-trans-down': 0.6, 'eyebrows/eyebrows-angle-down': 0.3, 'forehead/forehead-scale-vert-incr': 0.3, 'nose/nose-scale-vert-incr': 0.3},
+        skin=0xd2a684, hair=0x4a3a2a, beard=0x4a3a2a, brows=0x3a2a1e, robe=0x1a1a1e, robe2=0x5a2a2a,
+        beardLen=0.1, beardStyle='walrus', hairStyle='full', stockCol=0x1a1a1e, sleeves='long', collar=True, outfit='coat', cravat=True, robeStyle=None),
 }
 
 S = 0.1  # MakeHuman trabaja en decímetros
@@ -520,11 +556,11 @@ def main(name, out):
         q += N0 * (0.002 * np.sin(p[:, 0] * 150 + p[:, 1] * 40) * np.sin(p[:, 1] * 110) + 0.002)[:, None]
         return q
     bst = look.get('beardStyle')
-    if bst in ('mustache', 'chevron'):
-        must_ = fmin(Pb[:, 1] - (mouth_y + 0.004), 0.031 - np.abs(Pb[:, 0]))
+    if bst in ('mustache', 'chevron', 'walrus'):
+        must_ = fmin(Pb[:, 1] - (mouth_y + 0.004), 0.031 - np.abs(Pb[:, 0])) if bst != 'walrus' else fmin(Pb[:, 1] - (mouth_y - 0.012 + 0.25 * np.maximum(0, 0.03 - np.abs(Pb[:, 0]))), 0.042 - np.abs(Pb[:, 0]))
         tuft_ = fmin(0.017 - np.abs(Pb[:, 0]), (mouth_y - 0.016) - Pb[:, 1]) if bst == 'chevron' else -np.ones(len(Pb))
         beard_f = fmin(beard_f, fmax(must_, tuft_))
-    if look.get('beard') is not None: shell(beard_f, 0.009 if look['beardLen'] > 0.4 else (0.0025 if bst else 0.006), 'barba', look['beard'], extra=beard_shape, strands=hc)
+    if look.get('beard') is not None: shell(beard_f, 0.009 if look['beardLen'] > 0.4 else (0.009 if bst == 'walrus' else 0.0025 if bst else 0.006), 'barba', look['beard'], extra=beard_shape, strands=hc)
     ear_y = hc[1] + 0.035
     if look.get('hairStyle') == 'fringe':
         hair_f = fmin(w_head - 0.4, Pb[:, 1] - (hc[1] - 0.005), (ear_y + 0.045 + np.clip(hc[2] - Pb[:, 2], 0, 0.1) * 0.5) - Pb[:, 1],
@@ -713,6 +749,16 @@ def main(name, out):
         R = np.full(NA_, min(r0, 0.07) + 0.022) + 0.006 * np.sin(phis * 24)
         V_, F_ = tube_ring(yr, R, nc[0], nc[2], phis, 0.017, 8)
         rigid(V_, F_, 'gola', look.get('ruffCol', 0xf4f2ec), bone='neck01', rough=0.85)
+    if look.get('cravat'):   # cuello de camisa blanco y corbatín
+        NA_ = 48; phis = np.linspace(0, 2 * np.pi, NA_, endpoint=False)
+        yr = neck_y - 0.03
+        selr = (np.abs(Pb[:, 1] - yr) < 0.012) & (wsum(['neck01', 'spine05', 'clavicle.L', 'clavicle.R', 'head']) > 0.3)
+        r0 = np.percentile(rneck[selr], 70) if selr.any() else 0.06
+        R = np.full(NA_, min(r0, 0.068) + 0.006)
+        V_, F_ = tube_ring(yr, R, nc[0], nc[2], phis, 0.012, 8)
+        rigid(V_, F_, 'cuello', 0xf4f2ec, bone='neck01', rough=0.85)
+        V2_, F2_ = tube_ring(yr - 0.018, np.full(NA_, 0.012), nc[0], nc[2] + min(r0, 0.068) + 0.012, phis, 0.008, 6)
+        rigid(V2_, F2_, 'corbata', look.get('cravatCol', 0x1a1a1a), bone='neck01', rough=0.7)
     if look.get('wigRolls'):   # rollos de la peluca sobre las orejas
         V_, F_ = [], []
         for sx in (1, -1):
