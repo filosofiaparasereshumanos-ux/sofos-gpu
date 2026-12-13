@@ -104,6 +104,37 @@ LOOKS = {
         targets={'nose/nose-scale-vert-incr': 0.3, 'eyebrows/eyebrows-trans-down': 0.2, 'head/head-oval': 0.2},
         skin=0xc49372, hair=0x7a5c40, beard=0x7a5c40, robe=0x7d2020, robe2=0xd9b44a,
         beardLen=0.85, hairStyle='full', curls=True, hat='band', bandCol=0x4a6e2a, robeStyle='himation'),
+    # ---- Edad Media
+    'agustin': dict(      # obispo de Hipona: piel morena, barba oscura, mitra
+        macro=dict(age=0.7, weight=0.48, height=0.52, muscle=0.45),
+        targets={'nose/nose-scale-horiz-incr': 0.3, 'eyebrows/eyebrows-trans-down': 0.2},
+        skin=0x8f6446, hair=0x2a2420, beard=0x2a2420, robe=0x2c2a33, robe2=0xc9a227,
+        beardLen=0.6, hairStyle='short', hat='mitre', robeStyle='himation'),
+    'hildegarda': dict(   # abadesa: toca blanca y velo negro
+        macro=dict(gender=0.0, age=0.72, weight=0.48, height=0.5, muscle=0.4),
+        targets={'nose/nose-scale-vert-incr': 0.2, 'eyebrows/eyebrows-angle-up': 0.2},
+        skin=0xe0b896, hair=0x6a5040, beard=None, robe=0xf2eee6, robe2=0x1c1c22, fem=True,
+        beardLen=0, hairStyle=None, hat='veil', robeStyle='himation'),
+    'averroes': dict(     # cordobés: turbante, barba negra
+        macro=dict(age=0.7, weight=0.5, height=0.52, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.5, 'nose/nose-scale-vert-incr': 0.3, 'eyebrows/eyebrows-trans-down': 0.2},
+        skin=0x9a6c4a, hair=0x2a2420, beard=0x3a302a, robe=0x1f5a5a, robe2=0xe7dcc0,
+        beardLen=0.9, hairStyle=None, hat='turban', robeStyle='himation'),
+    'dante': dict(        # perfil aguileño, sin barba, capucha roja
+        macro=dict(age=0.6, weight=0.42, height=0.52, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.9, 'nose/nose-scale-vert-incr': 0.5, 'nose/nose-point-down': 0.4, 'chin/chin-prominent-incr': 0.6, 'cheek/l-cheek-volume-decr': 0.4, 'cheek/r-cheek-volume-decr': 0.4},
+        skin=0xd8b08a, hair=0x2a1a12, beard=None, robe=0xb83a3a, robe2=0x6a1a1a, hoodCol=0xb83a3a,
+        beardLen=0, hairStyle=None, hat='hood', robeStyle='himation'),
+    'ockham': dict(       # franciscano: hábito pardo con capucha, afeitado
+        macro=dict(age=0.55, weight=0.42, height=0.5, muscle=0.45),
+        targets={'nose/nose-scale-vert-incr': 0.3, 'eyebrows/eyebrows-trans-down': 0.3, 'cheek/l-cheek-bones-incr': 0.3, 'cheek/r-cheek-bones-incr': 0.3},
+        skin=0xc49372, hair=0x6b5240, beard=None, robe=0x6d5b45, robe2=0xd8cfb8, hoodCol=0x6d5b45,
+        beardLen=0, hairStyle=None, hat='hood', robeStyle=None),
+    'tomas': dict(        # dominico corpulento, tonsura, afeitado
+        macro=dict(age=0.58, weight=0.85, height=0.55, muscle=0.4),
+        targets={'cheek/l-cheek-volume-incr': 0.6, 'cheek/r-cheek-volume-incr': 0.6, 'head/head-round': 0.4, 'chin/chin-prominent-decr': 0.2},
+        skin=0xd0a07a, hair=0x4a3a2a, beard=None, robe=0xf1ede4, robe2=0x1e1b22,
+        beardLen=0, hairStyle='fringe', robeStyle='himation'),
 }
 
 S = 0.1  # MakeHuman trabaja en decímetros
@@ -508,23 +539,76 @@ def main(name, out):
             vs_, fs_ = tube_ring(yk, R, cx_, cz_, phis, tb, 7, tilt=(-0.012 if k_ % 2 else 0.012))
             F_ += [[a + len(V_) for a in f] for f in fs_]; V_ += vs_
         rigid(V_, F_, 'turbante2', tcol)
-    if look.get('longHair'):
-        # melena que cae por detrás de la cabeza hasta los hombros (lados más cortos para no cruzar los hombros)
+    def curtain(name, color, a0, a1, y_top, length, extra, flare=0.012, side_len=0.0, hairtex=True):
+        # tela o pelo que cae por detrás de la cabeza (lados más cortos para no cruzar los hombros)
         NA_, NR_ = 26, 16
-        phis = np.linspace(math.radians(78), math.radians(282), NA_)
-        y_top = ear_y + 0.035
+        phis = np.linspace(math.radians(a0), math.radians(a1), NA_)
         V_ = []
         for j, ph in enumerate(phis):
             back_ = (1 + math.cos(ph - math.pi)) / 2            # 1 atrás, 0 al lado
-            y_bot = (neck_y + 0.01) - (look.get('hairLen', 0.16)) * back_ ** 0.9
+            y_bot = (neck_y + 0.01) - length * back_ ** 0.9 - side_len * (1 - back_)
             prevR = 0
             for i in range(NR_):
                 t = i / (NR_ - 1); y = y_top + (y_bot - y_top) * t
-                R, cx_, cz_ = head_r(min(y, hc[1] + 0.06), np.array([ph]), hair_vol + 0.006)
-                r_ = max(R[0], prevR) + 0.012 * t ** 1.5; prevR = r_
+                R, cx_, cz_ = head_r(min(y, hc[1] + 0.06), np.array([ph]), extra)
+                r_ = max(R[0], prevR) + flare * t ** 1.5; prevR = r_
                 V_.append(np.array([cx_ + r_ * math.sin(ph), y + 0.004 * math.sin(ph * 9 + t * 3), cz_ + r_ * math.cos(ph)]))
         F_ = [[j * NR_ + i, j * NR_ + i + 1, (j + 1) * NR_ + i + 1, (j + 1) * NR_ + i] for j in range(NA_ - 1) for i in range(NR_ - 1)]
-        rigid(V_, F_, 'melena', look['hair'], uvf=lambda q: (math.atan2(q[0], q[2] - hc[2]) * 3.2 + 0.5, q[1] * 9), hairtex=True)
+        rigid(V_, F_, name, color, uvf=(lambda q: (math.atan2(q[0], q[2] - hc[2]) * 3.2 + 0.5, q[1] * 9)) if hairtex else None, hairtex=hairtex, rough=None if hairtex else 0.9)
+    if look.get('longHair'):
+        curtain('melena', look['hair'], 78, 282, ear_y + 0.035, look.get('hairLen', 0.16), hair_vol + 0.006)
+    if hat in ('hood', 'veil'):
+        # capucha (o toca de monja): cubre cabeza, cuello y hombros y deja la cara abierta
+        w_neck = wsum(['neck01'])
+        f_top, f_bot = eye_y + (0.055 if hat == 'hood' else 0.045), chin[1] - 0.012
+        fc_y = (f_top + f_bot) / 2
+        oval = (Pb[:, 0] / 0.066) ** 2 + ((Pb[:, 1] - fc_y) / ((f_top - f_bot) / 2)) ** 2 - 1
+        out_face = fmax(oval, (hc[2] - 0.0) - Pb[:, 2])
+        torso_v = np.isin(dom, list(TORSO))
+        cape = fmin(np.where(torso_v, 1.0, -1.0), Pb[:, 1] - (neck_y - (0.10 if hat == 'hood' else 0.06)), 0.19 - np.abs(Pb[:, 0]))
+        hood_f = fmin(fmax(w_head + w_neck - 0.3, cape), out_face)
+        top_y = hc[1] + 0.09
+        def hood_shape(vs, Q, P0, N0):
+            up = np.clip((P0[:, 1] - eye_y) / 0.1, 0, 1); bk = np.clip((hc[2] - P0[:, 2]) / 0.1, 0, 1)
+            nk = 1 - np.clip((P0[:, 1] - (neck_y - 0.04)) / 0.06, 0, 1)
+            edge = np.clip(oval[vs] / 0.8, 0, 1) if True else 1
+            edge = np.where(P0[:, 2] > hc[2], edge, 1.0)
+            base = (0.016 + 0.02 * up + 0.012 * bk) if hat == 'hood' else (0.011 + 0.008 * up)
+            ear_ = sm(0.05, 0.068, np.abs(P0[:, 0])) * (1 - sm(0.02, 0.05, np.abs(P0[:, 1] - ear_y)))
+            Q = Q + N0 * ((0.006 + (base - 0.006) * edge) + 0.012 * nk * (hat == 'hood') + 0.014 * ear_)[:, None]
+            return lap(vs, Q, 8)
+        hcol = look.get('hoodCol', look['robe'])
+        shell(hood_f, 0.0, 'capucha', hcol if hat == 'hood' else look.get('wimpleCol', 0xf2efe8), extra=hood_shape)
+        if hat == 'veil':
+            vtop_f = fmin(w_head - 0.4, Pb[:, 1] - (eye_y + 0.04) + 0.5 * np.clip(hc[2] - Pb[:, 2], 0, 0.2))
+            def vtop_shape(vs, Q, P0, N0):
+                return lap(vs, Q + N0 * (0.024 + 0.01 * np.clip((P0[:, 1] - eye_y) / 0.1, 0, 1))[:, None], 6)
+            shell(vtop_f, 0.0, 'velo2', look.get('veilCol', look['robe2']), extra=vtop_shape)
+            curtain('velo', look.get('veilCol', look['robe2']), 62, 298, hc[1] + 0.1, 0.24, 0.02, flare=0.016, side_len=0.05, hairtex=False)
+    if hat == 'mitre':
+        NA_, NT_ = 40, 14; phis = np.linspace(0, 2 * np.pi, NA_, endpoint=False)
+        yb = eye_y + 0.045
+        R, cx_, cz_ = head_r(yb, phis, 0.008)
+        Hm = 0.2; V_ = []
+        for i in range(NT_):
+            t = i / (NT_ - 1)
+            for j, ph in enumerate(phis):
+                sx = math.sin(ph); cz = math.cos(ph)
+                x = cx_ + R[j] * sx * (1 + 0.12 * t)
+                z = cz_ + R[j] * cz * (1 - t ** 1.7)
+                y = yb + Hm * t * (1 - 0.5 * abs(sx) * t)
+                V_.append(np.array([x, y, z]))
+        F_ = [[i * NA_ + j, i * NA_ + (j + 1) % NA_, (i + 1) * NA_ + (j + 1) % NA_, (i + 1) * NA_ + j] for i in range(NT_ - 1) for j in range(NA_)]
+        rigid(V_, F_, 'mitra', look.get('mitreCol', 0xefe6cf), rough=0.7)
+        V2_, F2_ = tube_ring(yb + 0.008, R + 0.002, cx_, cz_, phis, 0.008, 6)
+        rigid(V2_, F2_, 'mitra2', look.get('mitreBand', 0xc9a23a), rough=0.5)
+        # franja vertical dorada al frente
+        V3_ = []
+        for i in range(NT_):
+            t = i / (NT_ - 1); y = yb + Hm * t * 0.98; z = cz_ + R[0] * (1 - t ** 1.7) + 0.003
+            V3_ += [np.array([cx_ - 0.011, y, z]), np.array([cx_ + 0.011, y, z])]
+        F3_ = [[2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2] for i in range(NT_ - 1)]
+        rigid(V3_, F3_, 'mitra3', look.get('mitreBand', 0xc9a23a), rough=0.5)
 
     # ---- textura de piel pintada (cejas, labios, rubor, arrugas, manchas) en el mapa UV de MakeHuman
     eyes = [V[sorted({v for i, gg in enumerate(r['G']) if gg == g for v in r['F'][i]})].mean(0) for g in ('helper-l-eye', 'helper-r-eye')]
