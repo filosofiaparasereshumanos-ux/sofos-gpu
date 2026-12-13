@@ -34,13 +34,13 @@ const Jesus = {
     if (this.npc || !d || d.id !== Jesus.ID) return op0.call(this);
     this.mode = 'main'; $('#tk-quest').hidden = true; const s = this.sage, L = LESSONS[Jesus.ID] || [], F = FRASES[Jesus.ID] || [];
     const ops = []; const q = this.quest();
-    if (s.state === 'idle' && q && !questDone(d.id)) ops.push([Jesus.T.quest, () => this.showQuest(), 'quest']);
-    if (s.state === 'idle') ops.push([SACRED_TXT.test, () => { this.close(true); Duel.start(s); }, 'duel']);
-    ops.push([Jesus.T.words, () => { this.close(true); Lesson.open(d, s); }]);
-    if (L[1]) ops.push([Jesus.T.beat, () => this.say(L[1])]);
-    if (L[4]) ops.push([Jesus.T.samar, () => this.say(L[4])]);
-    if (F.length) ops.push([Jesus.T.quote, () => { this.fq = ((this.fq ?? -1) + 1) % F.length; const f = F[this.fq]; this.say(f[0], { silent: true }); Voice.say(f[0], s); $('#tk-text').textContent = `«${f[0]}» (${f[1]})`; }]);
-    ops.push([Jesus.T.bye, () => this.close(), 'bye']);
+    if (s.state === 'idle' && q && !questDone(d.id)) ops.push([Jesus.T.quest, () => this.showQuest(), 'quest', 'encargo']);
+    if (s.state === 'idle') ops.push([SACRED_TXT.test, () => { this.close(true); Duel.start(s); }, 'duel', 'debate']);
+    ops.push([Jesus.T.words, () => { this.close(true); Lesson.open(d, s); }, '', 'leccion']);
+    if (L[1]) ops.push([Jesus.T.beat, () => this.say(L[1]), '', 'mas']);
+    if (L[4]) ops.push([Jesus.T.samar, () => this.say(L[4]), '', 'parabola']);
+    if (F.length) ops.push([Jesus.T.quote, () => { this.fq = ((this.fq ?? -1) + 1) % F.length; const f = F[this.fq]; this.say(f[0], { silent: true }); Voice.say(f[0], s); $('#tk-text').textContent = `«${f[0]}» (${f[1]})`; }, '', 'frase']);
+    ops.push([Jesus.T.bye, () => this.close(), 'bye', 'bye']);
     this.renderOps(ops);
   };
 }

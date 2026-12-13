@@ -82,7 +82,7 @@ const Talk = {
   },
   renderOps(ops) {
     const box = $('#tk-ops'); box.innerHTML = '';
-    for (const [label, fn, cls] of ops) { const b = document.createElement('button'); b.className = 'tk-op' + (cls ? ' ' + cls : ''); b.textContent = label; b.addEventListener('click', () => { Audio.click(); fn(); }); box.appendChild(b); }
+    for (const [label, fn, cls, k] of ops) { const b = document.createElement('button'); b.className = 'tk-op' + (cls ? ' ' + cls : ''); b.textContent = label; if (k) b.dataset.k = k; b.addEventListener('click', () => { Audio.click(); fn(); }); box.appendChild(b); }
   },
   quest() { const d = this.data; return d && !this.sage.boss && QUESTS[d.id]; },
   options() {
@@ -91,20 +91,20 @@ const Talk = {
     const s = this.sage, d = this.data; const parts = LESSONS[d.id] || []; const an = ANECDOTES[d.id] || [];
     const ops = [];
     const q = this.quest(); const qDone = !q || questDone(d.id);
-    if (s.state === 'idle' && q && !qDone) ops.push(['Tu encargo', () => this.showQuest(), 'quest']);
+    if (s.state === 'idle' && q && !qDone) ops.push(['Tu encargo', () => this.showQuest(), 'quest', 'encargo']);
     // el debate está siempre a mano: es el corazón del juego (el encargo es opcional y da puntos)
-    if (this.hasDialogo && this.hasDialogo() && s.state !== 'sealed') ops.push([s.state === 'idle' ? 'Dialoguemos: ¿qué piensas tú?' : 'Volvamos a dialogar', () => this.dialogo(), 'duel']);
-    if (s.state === 'idle') ops.push([s.boss ? 'Te desafío: soy digno de ti' : 'Te desafío a un debate', () => { this.close(true); Duel.start(s); }, 'duel']);
-    else if (s.state === 'sealed') ops.push(['Te desafío a un debate', () => this.say(`Aún no, viajero. Debate primero con los demás pensadores de esta época; cuando los hayas convencido a todos, te estaré esperando.`), 'duel']);
-    ops.push(['¿Quién eres?', () => this.say(parts[0] || d.intro)]);
-    ops.push(['¿Cuál es tu gran idea?', () => this.say(sageConceptLine(d))]);
-    ops.push([this.part < parts.length ? 'Cuéntame más' : 'Vuelve a empezar', () => { if (this.part >= parts.length) this.part = 1; this.say(parts[this.part++] || ''); this.options(); }]);
-    if (an.length) ops.push(['Una anécdota', () => { this.say(an[this.anec++ % an.length]); }]);
-    ops.push(['Escuchar tu lección completa', () => { this.close(true); Lesson.open(d, s); }]);
-    if (typeof Versus !== 'undefined') { const v = Versus.of(d.id); if (v) { const o = ERAS.flatMap((e) => e.sages).find((x) => x.id === (v.a === d.id ? v.b : v.a)); ops.push([`⚔ Verte debatir con ${o.short}`, () => { this.close(); Versus.play(v); }]); } }
-    if (typeof Cuaderno !== 'undefined') ops.push(['📓 Escribir en mi cuaderno', () => Cuaderno.open(d)]);
-    if (AI.fn !== null && AI.ok) ops.push(['Preguntarte lo que quiera', () => this.openAsk(), 'ai']);
-    ops.push(['Adiós', () => this.close(), 'bye']);
+    if (this.hasDialogo && this.hasDialogo() && s.state !== 'sealed') ops.push([s.state === 'idle' ? 'Dialoguemos: ¿qué piensas tú?' : 'Volvamos a dialogar', () => this.dialogo(), 'duel', 'dialogo']);
+    if (s.state === 'idle') ops.push([s.boss ? 'Te desafío: soy digno de ti' : 'Te desafío a un debate', () => { this.close(true); Duel.start(s); }, 'duel', 'debate']);
+    else if (s.state === 'sealed') ops.push(['Te desafío a un debate', () => this.say(`Aún no, viajero. Debate primero con los demás pensadores de esta época; cuando los hayas convencido a todos, te estaré esperando.`), 'duel', 'debate']);
+    ops.push(['¿Quién eres?', () => this.say(parts[0] || d.intro), '', 'quien']);
+    ops.push(['¿Cuál es tu gran idea?', () => this.say(sageConceptLine(d)), '', 'idea']);
+    ops.push([this.part < parts.length ? 'Cuéntame más' : 'Vuelve a empezar', () => { if (this.part >= parts.length) this.part = 1; this.say(parts[this.part++] || ''); this.options(); }, '', 'mas']);
+    if (an.length) ops.push(['Una anécdota', () => { this.say(an[this.anec++ % an.length]); }, '', 'anec']);
+    ops.push(['Escuchar tu lección completa', () => { this.close(true); Lesson.open(d, s); }, '', 'leccion']);
+    if (typeof Versus !== 'undefined') { const v = Versus.of(d.id); if (v) { const o = ERAS.flatMap((e) => e.sages).find((x) => x.id === (v.a === d.id ? v.b : v.a)); ops.push([`⚔ Verte debatir con ${o.short}`, () => { this.close(); Versus.play(v); }, '', 'versus']); } }
+    if (typeof Cuaderno !== 'undefined') ops.push(['📓 Escribir en mi cuaderno', () => Cuaderno.open(d), '', 'cuaderno']);
+    if (AI.fn !== null && AI.ok) ops.push(['Preguntarte lo que quiera', () => this.openAsk(), 'ai', 'ai']);
+    ops.push(['Adiós', () => this.close(), 'bye', 'bye']);
     this.renderOps(ops);
   },
   // ---------- encargos

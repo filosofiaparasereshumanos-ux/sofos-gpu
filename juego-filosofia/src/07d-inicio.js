@@ -11,7 +11,7 @@ const Guia = {
     s: [
       ['Camina', 'Mueve el joystick de la izquierda o toca el suelo donde quieras ir.', 'Camina con W A S D y mira con el ratón.'],
       ['Busca a un pensador', 'Toca el botón dorado «Ir a…»: te lleva caminando hasta el primero.', 'Pulsa E para caminar solo hasta el primero, o sigue la luz dorada.'],
-      ['Habla y desafíalo', 'Cuando estés cerca, toca «Hablar» y elige «Te desafío a un debate».', 'Cuando estés cerca, pulsa E y elige «Te desafío a un debate».'],
+      ['Habla y desafíalo', 'Cuando estés cerca, toca «Hablar», ve al paso «3 · Desafía» y elige «Te desafío a un debate».', 'Cuando estés cerca, pulsa E, ve al paso «3 · Desafía» y elige «Te desafío a un debate».'],
       ['Gana el debate', 'Elige la respuesta correcta para convencerlo. ¡Tú puedes!', 'Elige la respuesta correcta para convencerlo. ¡Tú puedes!'],
     ],
   },

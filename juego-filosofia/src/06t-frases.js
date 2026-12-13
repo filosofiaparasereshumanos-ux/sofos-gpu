@@ -73,7 +73,7 @@ const Frases = {
   Talk.options = function () {
     o0.call(this);
     if (this.npc || !this.data || !FRASES[this.data.id]) return;
-    const box = $('#tk-ops'); const b = document.createElement('button'); b.className = 'tk-op'; b.textContent = '❝ Una frase célebre';
+    const box = $('#tk-ops'); const b = document.createElement('button'); b.className = 'tk-op'; b.dataset.k = 'frase'; b.textContent = '❝ Una frase célebre';
     b.addEventListener('click', () => { Audio.click(); Frases.say(this.data); });
     const ref = [...box.children].find((x) => /Escuchar tu lección/.test(x.textContent)); box.insertBefore(b, ref || null);
   };

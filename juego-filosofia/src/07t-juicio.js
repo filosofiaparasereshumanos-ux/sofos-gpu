@@ -113,9 +113,9 @@ const Juicio = {
       const d = this.data, bye = ops.findIndex((o) => o[2] === 'bye' && o[0] === 'Adiós');
       if (this.mode === 'main' && d && this.sage && bye >= 0) {
         const extra = [];
-        if (d.id === 'socrates') extra.push([Juicio.T.talk, () => { this.close(); Juicio.open(); }, 'quest']);
+        if (d.id === 'socrates') extra.push([Juicio.T.talk, () => { this.close(); Juicio.open(); }, 'quest', 'juicio']);
         const P = (typeof POSTURAS !== 'undefined') && POSTURAS.find((x) => x.id === d.id);
-        if (P) extra.push([Postura.T.talk, () => { this.close(); Postura.open(P); }, 'quest']);
+        if (P) extra.push([Postura.T.talk, () => { this.close(); Postura.open(P); }, 'quest', 'postura']);
         if (extra.length) ops = [...ops.slice(0, bye), ...extra, ...ops.slice(bye)];
       }
     } catch (e) { console.warn('talk', e); }
