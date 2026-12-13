@@ -68,6 +68,42 @@ LOOKS = {
         targets={'nose/nose-scale-vert-incr': 0.4, 'forehead/forehead-scale-vert-incr': 0.3, 'head/head-oval': 0.4},
         skin=0xc8a07e, hair=0xe9e6df, beard=0xe9e6df, robe=0xf4f1ea, robe2=0x2c3e7a,
         beardLen=1.1, hairStyle='full', hat='band', robeStyle='himation'),
+    # ---- Helenismo
+    'diogenes': dict(     # el cínico: flaco, curtido, pelo y barba oscuros sin arreglar
+        macro=dict(age=0.66, weight=0.32, height=0.5, muscle=0.55),
+        targets={'nose/nose-hump-incr': 0.5, 'cheek/l-cheek-volume-decr': 0.6, 'cheek/r-cheek-volume-decr': 0.6, 'eyebrows/eyebrows-trans-down': 0.3},
+        skin=0xa87a58, hair=0x3b3128, beard=0x3b3128, robe=0x7a6a50, robe2=0x4e4436,
+        beardLen=1.1, hairStyle='full', curls=True, robeStyle='himation'),
+    'epicuro': dict(      # jardín: rostro sereno, barba larga castaña
+        macro=dict(age=0.7, weight=0.48, height=0.52, muscle=0.45),
+        targets={'nose/nose-scale-vert-incr': 0.3, 'eyebrows/eyebrows-angle-up': 0.2, 'forehead/forehead-scale-vert-incr': 0.2},
+        skin=0xc49372, hair=0x6b5a48, beard=0x6b5a48, robe=0xe6dcc9, robe2=0x5a7d3a,
+        beardLen=1.3, hairStyle='full', curls=True, robeStyle='himation'),
+    'pirron': dict(       # escéptico: mayor, canoso, barba media
+        macro=dict(age=0.82, weight=0.45, height=0.5, muscle=0.42),
+        targets={'nose/nose-scale-vert-incr': 0.3, 'nose/nose-point-down': 0.3, 'cheek/l-cheek-bones-incr': 0.3, 'cheek/r-cheek-bones-incr': 0.3},
+        skin=0xbf9070, hair=0xb4b0a8, beard=0xb4b0a8, robe=0x8e9a66, robe2=0x3b4652,
+        beardLen=0.8, hairStyle='short', robeStyle='himation'),
+    'seneca': dict(       # romano: calvo, afeitado, mejillas marcadas
+        macro=dict(age=0.76, weight=0.52, height=0.5, muscle=0.45),
+        targets={'nose/nose-scale-vert-incr': 0.4, 'nose/nose-hump-incr': 0.3, 'cheek/l-cheek-volume-decr': 0.3, 'cheek/r-cheek-volume-decr': 0.3, 'forehead/forehead-scale-vert-incr': 0.3},
+        skin=0xd0a07a, hair=0x9a9a9a, beard=None, robe=0xf0ece0, robe2=0x8a2a2a,
+        beardLen=0, hairStyle='fringe', robeStyle='himation'),
+    'epicteto': dict(     # antiguo esclavo, cojo, con bastón: barba corta oscura
+        macro=dict(age=0.72, weight=0.4, height=0.48, muscle=0.45),
+        targets={'nose/nose-scale-horiz-incr': 0.3, 'eyebrows/eyebrows-trans-down': 0.3, 'chin/chin-prominent-incr': 0.2},
+        skin=0xb98563, hair=0x6a5a4a, beard=0x6a5a4a, robe=0xb8a888, robe2=0x5a4a3a,
+        beardLen=0.6, hairStyle='short', robeStyle='himation'),
+    'hipatia': dict(      # matemática de Alejandría: mujer, pelo largo oscuro
+        macro=dict(gender=0.0, age=0.52, weight=0.42, height=0.55, muscle=0.4),
+        targets={'nose/nose-scale-vert-incr': 0.2, 'eyebrows/eyebrows-angle-up': 0.2, 'chin/chin-prominent-incr': 0.1},
+        skin=0xc89c7c, hair=0x2a1a12, beard=None, robe=0xf4ece2, robe2=0x2a5a8a, fem=True,
+        beardLen=0, hairStyle='full', longHair=True, hairLen=0.24, robeStyle='himation'),
+    'marcoaurelio': dict( # emperador: pelo rizado, barba plena, cinta verde de laurel
+        macro=dict(age=0.66, weight=0.52, height=0.56, muscle=0.6),
+        targets={'nose/nose-scale-vert-incr': 0.3, 'eyebrows/eyebrows-trans-down': 0.2, 'head/head-oval': 0.2},
+        skin=0xc49372, hair=0x7a5c40, beard=0x7a5c40, robe=0x7d2020, robe2=0xd9b44a,
+        beardLen=0.85, hairStyle='full', curls=True, hat='band', bandCol=0x4a6e2a, robeStyle='himation'),
 }
 
 S = 0.1  # MakeHuman trabaja en decímetros
