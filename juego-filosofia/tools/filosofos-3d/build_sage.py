@@ -135,6 +135,42 @@ LOOKS = {
         targets={'cheek/l-cheek-volume-incr': 0.6, 'cheek/r-cheek-volume-incr': 0.6, 'head/head-round': 0.4, 'chin/chin-prominent-decr': 0.2},
         skin=0xd0a07a, hair=0x4a3a2a, beard=None, robe=0xf1ede4, robe2=0x1e1b22,
         beardLen=0, hairStyle='fringe', robeStyle='himation'),
+    # ---- Renacimiento
+    'pizan': dict(        # escritora: vestido azul de mangas largas y toca blanca
+        macro=dict(gender=0.0, age=0.5, weight=0.45, height=0.5, muscle=0.4),
+        targets={'nose/nose-scale-vert-incr': 0.2, 'eyebrows/eyebrows-angle-up': 0.2},
+        skin=0xe0b896, hair=0x8a6a40, beard=None, robe=0x2a4a8a, robe2=0xf2eee6, fem=True,
+        beardLen=0, hairStyle=None, hat='veil', veilCol=0xf2efe8, wimpleCol=0xf6f4ee, sleeves='long', collar=True, robeStyle=None),
+    'leonardo': dict(     # anciano de pelo y barba larguísimos y blancos
+        macro=dict(age=0.92, weight=0.48, height=0.55, muscle=0.45),
+        targets={'nose/nose-hump-incr': 0.4, 'nose/nose-scale-vert-incr': 0.4, 'eyebrows/eyebrows-trans-down': 0.4, 'forehead/forehead-scale-vert-incr': 0.2},
+        skin=0xd8b08a, hair=0xd8d4cc, beard=0xd0ccc4, robe=0x8a5a3a, robe2=0x4a2a1a,
+        beardLen=1.6, hairStyle='full', curls=True, longHair=True, hairLen=0.2, sleeves='long', robeStyle='himation'),
+    'pico': dict(         # joven de melena rubia, sin barba
+        macro=dict(age=0.3, weight=0.42, height=0.55, muscle=0.5),
+        targets={'nose/nose-scale-horiz-decr': 0.2, 'chin/chin-prominent-incr': 0.2, 'eyebrows/eyebrows-angle-up': 0.2},
+        skin=0xe0b896, hair=0xc7a24a, beard=None, robe=0x8c1d2c, robe2=0xe0c84d,
+        beardLen=0, hairStyle='full', curls=True, longHair=True, hairLen=0.14, sleeves='long', collar=True, robeStyle=None),
+    'copernico': dict(    # astrónomo: melena oscura a los hombros, afeitado
+        macro=dict(age=0.45, weight=0.45, height=0.52, muscle=0.45),
+        targets={'nose/nose-scale-vert-incr': 0.3, 'nose/nose-hump-incr': 0.3, 'cheek/l-cheek-bones-incr': 0.3, 'cheek/r-cheek-bones-incr': 0.3},
+        skin=0xd8b08a, hair=0x4a2a1a, beard=None, robe=0x3a3a5a, robe2=0x1a1a2a,
+        beardLen=0, hairStyle='full', longHair=True, hairLen=0.1, sleeves='long', collar=True, robeStyle=None),
+    'maquiavelo': dict(   # flaco, pelo corto oscuro, afeitado, sonrisa leve
+        macro=dict(age=0.55, weight=0.38, height=0.5, muscle=0.42),
+        targets={'nose/nose-scale-vert-incr': 0.3, 'cheek/l-cheek-volume-decr': 0.6, 'cheek/r-cheek-volume-decr': 0.6, 'mouth/mouth-scale-horiz-incr': 0.2},
+        skin=0xd2a684, hair=0x1e1a18, beard=None, robe=0x161418, robe2=0x8c1d2c,
+        beardLen=0, hairStyle='short', sleeves='long', collar=True, robeStyle='himation'),
+    'montaigne': dict(    # calvo, bigote y perilla, gola blanca, jubón y medias
+        macro=dict(age=0.6, weight=0.48, height=0.5, muscle=0.45),
+        targets={'nose/nose-scale-vert-incr': 0.3, 'forehead/forehead-scale-vert-incr': 0.4, 'eyebrows/eyebrows-angle-up': 0.2},
+        skin=0xd2a684, hair=0x5a4636, beard=0x5a4636, robe=0x2b2b3a, robe2=0xf2eee6,
+        beardLen=0.12, beardStyle='chevron', hairStyle='fringe', ruff=True, sleeves='long', collar=True, outfit='coat', stockCol=0x2b2b3a, robeStyle=None),
+    'bacon': dict(        # canciller: pelo corto, bigote y perilla, gola, medias oscuras
+        macro=dict(age=0.62, weight=0.5, height=0.52, muscle=0.45),
+        targets={'nose/nose-scale-vert-incr': 0.3, 'eyebrows/eyebrows-angle-down': 0.2, 'chin/chin-prominent-incr': 0.2},
+        skin=0xd2a684, hair=0x6b5240, beard=0x6b5240, robe=0x1d2a20, robe2=0xf2eee6,
+        beardLen=0.12, beardStyle='chevron', hairStyle='short', ruff=True, sleeves='long', collar=True, outfit='coat', stockCol=0x1d1d1d, robeStyle=None),
 }
 
 S = 0.1  # MakeHuman trabaja en decímetros
@@ -270,10 +306,17 @@ def main(name, out):
     fmin = lambda *f: np.minimum.reduce(f); fmax = lambda *f: np.maximum.reduce(f)
     sm = lambda e0, e1, v: np.clip((v - e0) / (e1 - e0), 0, 1) ** 2 * (3 - 2 * np.clip((v - e0) / (e1 - e0), 0, 1))
     # campo de la túnica (> 0 dentro): torso y brazo superior, sin cuello, con escote
-    f_cov = wsum(list(TORSO) + ['upperarm01.L', 'upperarm01.R']) - 0.5
-    f_sleeve = wsum(['upperarm01.L', 'upperarm01.R', 'clavicle.L', 'clavicle.R']) - wsum(['lowerarm01.L', 'lowerarm01.R', 'wrist.L', 'wrist.R']) * 3 + 0.2
+    long_sl = look.get('sleeves') == 'long'
+    if long_sl:
+        f_cov = wsum(list(TORSO) + ['upperarm01.L', 'upperarm01.R', 'lowerarm01.L', 'lowerarm01.R']) - 0.5
+        f_sleeve = 0.6 - wsum(['wrist.L', 'wrist.R']) * 1.6
+    else:
+        f_cov = wsum(list(TORSO) + ['upperarm01.L', 'upperarm01.R']) - 0.5
+        f_sleeve = wsum(['upperarm01.L', 'upperarm01.R', 'clavicle.L', 'clavicle.R']) - wsum(['lowerarm01.L', 'lowerarm01.R', 'wrist.L', 'wrist.R']) * 3 + 0.2
     f_neck = fmax(rneck - 0.09, (neck_y - 0.075) - Pb[:, 1])
     f_v = fmax(np.abs(Pb[:, 0]) - (0.075 - (neck_y - Pb[:, 1]) * 0.45), nc[2] + 0.02 - Pb[:, 2], (neck_y - 0.13) - Pb[:, 1])
+    if look.get('collar'):   # cuello cerrado (sin escote en V), ropa de los siglos XV en adelante
+        f_neck = fmax(rneck - 0.075, (neck_y - 0.05) - Pb[:, 1]); f_v = np.ones(len(Pb))
     tunic_f = fmin(f_cov, f_sleeve, f_neck, f_v, Pb[:, 1] - (hip_y - 0.03))
     shell_v = tunic_f > 0
     nose_tip = Pb[np.argmax(np.where(Pb[:, 1] > hc[1] - 0.05, Pb[:, 2], -9))]
@@ -342,7 +385,9 @@ def main(name, out):
     cx, cz = bh('root')[0], bh('root')[2] + 0.01
     leg_v = np.isin(dom, list(TORSO | {'lowerleg01.L', 'lowerleg01.R', 'foot.L', 'foot.R'}))
     NA, NR = 40, 30
-    y_top, y_bot = waist_y + 0.05, 0.045
+    knee_y = bh('lowerleg01.L')[1]
+    coat = look.get('outfit') == 'coat'
+    y_top, y_bot = waist_y + 0.05, (knee_y - 0.03 if coat else 0.045)
     ys = np.linspace(y_top, y_bot, NR); th = np.linspace(0, 2 * np.pi, NA, endpoint=False)
     ang = np.arctan2(Pb[:, 2] - cz, Pb[:, 0] - cx); rad = np.hypot(Pb[:, 0] - cx, Pb[:, 2] - cz)
     R = np.zeros((NR, NA)); prev = None
@@ -374,6 +419,13 @@ def main(name, out):
     skirt.parent = arm; a = skirt.modifiers.new('arm', 'ARMATURE'); a.object = arm
     mat(skirt, 'falda', look['robe'])
 
+    if coat:   # medias y zapatos bajo el faldón de la casaca
+        legw = wsum(['lowerleg01.L', 'lowerleg01.R', 'upperleg01.L', 'upperleg01.R', 'foot.L', 'foot.R'])
+        footw = wsum(['foot.L', 'foot.R'])
+        stock_f = fmin(legw - 0.5, (y_bot + 0.06) - Pb[:, 1], 0.4 - footw)
+        shoe_f = fmin(footw - 0.4, 0.075 - Pb[:, 1])
+        shell(stock_f, 0.003, 'medias', look.get('stockCol', 0xe6e2d8))
+        shell(shoe_f, 0.005, 'zapatos', look.get('shoeCol', 0x1e1a18))
     # cinturón
     yb = waist_y + 0.035; i0 = int(np.argmin(np.abs(ys - yb)))
     bmb = bmesh.new()
@@ -396,6 +448,7 @@ def main(name, out):
     belt.vertex_groups['root'].add(list(range(len(m4.vertices))), 1.0, 'REPLACE')
     belt.parent = arm; a = belt.modifiers.new('arm', 'ARMATURE'); a.object = arm
     mat(belt, 'cinto', look['robe2'])
+    if coat: bpy.data.objects.remove(belt, do_unlink=True)
 
     # himation: banda diagonal del hombro izquierdo a la cadera derecha, sobre la túnica
     if look.get('robeStyle') == 'himation':
@@ -430,7 +483,12 @@ def main(name, out):
         q[:, 2] = np.maximum(q[:, 2], zc - 0.55 * np.maximum(0, chin[1] - q[:, 1]) - (1 - front) * 0.06)
         q += N0 * (0.002 * np.sin(p[:, 0] * 150 + p[:, 1] * 40) * np.sin(p[:, 1] * 110) + 0.002)[:, None]
         return q
-    if look.get('beard') is not None: shell(beard_f, 0.009 if look['beardLen'] > 0.4 else 0.006, 'barba', look['beard'], extra=beard_shape, strands=hc)
+    bst = look.get('beardStyle')
+    if bst in ('mustache', 'chevron'):
+        must_ = fmin(Pb[:, 1] - (mouth_y - 0.003), 0.034 - np.abs(Pb[:, 0]))
+        tuft_ = fmin(0.017 - np.abs(Pb[:, 0]), (mouth_y - 0.016) - Pb[:, 1]) if bst == 'chevron' else -np.ones(len(Pb))
+        beard_f = fmin(beard_f, fmax(must_, tuft_))
+    if look.get('beard') is not None: shell(beard_f, 0.009 if look['beardLen'] > 0.4 else (0.0035 if bst else 0.006), 'barba', look['beard'], extra=beard_shape, strands=hc)
     ear_y = hc[1] + 0.035
     if look.get('hairStyle') == 'fringe':
         hair_f = fmin(w_head - 0.4, Pb[:, 1] - (hc[1] - 0.005), (ear_y + 0.045 + np.clip(hc[2] - Pb[:, 2], 0, 0.1) * 0.5) - Pb[:, 1],
@@ -610,6 +668,30 @@ def main(name, out):
         F3_ = [[2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2] for i in range(NT_ - 1)]
         rigid(V3_, F3_, 'mitra3', look.get('mitreBand', 0xc9a23a), rough=0.5)
 
+    if look.get('ruff'):   # gola blanca plisada
+        NA_ = 72; phis = np.linspace(0, 2 * np.pi, NA_, endpoint=False)
+        yr = neck_y - 0.022
+        selr = (np.abs(Pb[:, 1] - yr) < 0.012) & (wsum(['neck01', 'spine05', 'clavicle.L', 'clavicle.R', 'head']) > 0.3)
+        r0 = np.percentile(rneck[selr], 70) if selr.any() else 0.06
+        R = np.full(NA_, min(r0, 0.07) + 0.022) + 0.006 * np.sin(phis * 24)
+        V_, F_ = tube_ring(yr, R, nc[0], nc[2], phis, 0.017, 8)
+        rigid(V_, F_, 'gola', look.get('ruffCol', 0xf4f2ec), bone='neck01', rough=0.85)
+    if look.get('wigRolls'):   # rollos de la peluca sobre las orejas
+        V_, F_ = [], []
+        for sx in (1, -1):
+            for k_, dy in enumerate((-0.012, 0.016)):
+                yk = ear_y + dy
+                R, cx_, cz_ = head_r(yk, np.array([sx * math.pi / 2]), hair_vol + 0.008)
+                x0 = cx_ + sx * R[0]
+                for i in range(10):
+                    zt = hc[2] + 0.025 - 0.085 * i / 9
+                    for k in range(8):
+                        b2 = 2 * math.pi * k / 8
+                        V_.append(np.array([x0 + sx * 0.012 * (1 + math.cos(b2)) * 0.9, yk + 0.012 * math.sin(b2), zt]))
+                base_ = len(V_) - 80
+                F_ += [[base_ + i * 8 + k, base_ + i * 8 + (k + 1) % 8, base_ + (i + 1) * 8 + (k + 1) % 8, base_ + (i + 1) * 8 + k] for i in range(9) for k in range(8)]
+        rigid(V_, F_, 'rulos', look['hair'], uvf=lambda q: (q[2] * 9, q[1] * 9), hairtex=True)
+
     # ---- textura de piel pintada (cejas, labios, rubor, arrugas, manchas) en el mapa UV de MakeHuman
     eyes = [V[sorted({v for i, gg in enumerate(r['G']) if gg == g for v in r['F'][i]})].mean(0) for g in ('helper-l-eye', 'helper-r-eye')]
     img = paint_skin(me, Pb, Nb, look, dict(hc=hc, nose=nose_tip, mouth_y=mouth_y, eye_y=eye_y, chin=chin, eyes=eyes))
@@ -617,7 +699,8 @@ def main(name, out):
 
     # ---- quitar la piel tapada (bajo la túnica y en las piernas bajo la falda)
     hidden = tunic_f > 0.02
-    hidden |= (Pb[:, 1] > 0.17) & (Pb[:, 1] < waist_y + 0.02) & (wsum(list(ARMS)) < 0.05)
+    hidden |= (Pb[:, 1] > (y_bot + 0.13 if coat else 0.17)) & (Pb[:, 1] < waist_y + 0.02) & (wsum(list(ARMS)) < 0.05)
+    if coat: hidden |= (stock_f > 0.01) | (shoe_f > 0.01)
     bm = bmesh.new(); bm.from_mesh(me)
     kill = [f for f in bm.faces if all(hidden[v.index] for v in f.verts)]
     bmesh.ops.delete(bm, geom=kill, context='FACES')
