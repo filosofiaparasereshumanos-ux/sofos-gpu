@@ -1,0 +1,43 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s4-04.jpg", "move": "in" },
+    { "at": "1.3", "img": "esc-agustin.jpg", "move": "r" },
+    { "at": "2.1", "img": "e-37.jpg", "move": "zoom" },
+    { "at": "3.1", "img": "e-29.jpg", "move": "l" },
+    { "at": "3.3", "img": "esc-platon.jpg", "move": "up" },
+    { "at": "4.1", "img": "academia/sem-4.jpg", "move": "in" },
+    { "at": "4.4", "img": "esc-tomas.jpg", "move": "r" },
+    { "at": "5.1", "img": "e-23.jpg", "move": "out" },
+    { "at": "6.1", "img": "e-2.jpg", "move": "l" },
+    { "at": "7.1", "img": "e-3.jpg", "move": "up" },
+    { "at": "7.3", "img": "e-22.jpg", "move": "in" },
+    { "at": "8.1", "img": "e-39.jpg", "move": "out" },
+    { "at": "8.3", "img": "esc-arendt.jpg", "move": "r" }
+  ],
+  "beats": [
+    { "at": "1.2", "type": "chips", "kicker": "Agustín, hoy", "items": [ "el conocimiento", "la Trinidad", "la historia" ], "small": "un hilo las une" },
+    { "at": "1.3", "type": "quote", "src": "Agustín · <i>La verdadera religión</i>", "text": "No salgas fuera, vuelve a ti mismo; en el hombre interior habita la verdad.", "tag": "el camino hacia la verdad pasa por dentro" },
+    { "at": "1.5", "type": "big", "kicker": "Lo que suele olvidarse", "h": "Trasciéndete también a ti mismo", "small": "si encuentras que tu naturaleza es mudable" },
+    { "at": "2.1", "type": "chain", "kicker": "De fuera hacia dentro, de dentro hacia arriba", "nodes": [ { "h": "Las cosas", "small": "exteriores" }, { "h": "El alma", "small": "se descubre cambiante" }, { "h": "La verdad", "small": "inmutable, por encima" } ], "arrows": [ "→ dentro →", "↗ arriba" ] },
+    { "at": "2.3", "type": "quote", "src": "Agustín · <i>Confesiones</i>", "text": "Dios es más interior que lo más íntimo de mí y más alto que lo más alto de mí.", "tag": "la interioridad no es encierro: es apertura a la trascendencia" },
+    { "at": "3.1", "type": "words", "kicker": "¿Cómo conocemos verdades necesarias?", "items": [ "7 + 3 = 10", "lo eterno es preferible a lo temporal" ], "small": "no vienen de los sentidos, que solo muestran cosas cambiantes" },
+    { "at": "3.3", "type": "vs", "kicker": "En <i>La Trinidad</i>, Agustín rechaza a Platón", "no": { "h": "Reminiscencia", "d": "Platón: el recuerdo de una vida anterior" }, "yes": { "h": "Iluminación", "d": "una luz inteligible que procede de Dios" } },
+    { "at": "4.1", "type": "big", "kicker": "<i>El maestro</i> · diálogo con su hijo Adeodato", "h": "Las palabras no enseñan nada por sí mismas", "small": "solo nos invitan a mirar" },
+    { "at": "4.2", "type": "term", "term": "Maestro interior", "def": "La Verdad que habita en la mente, que Agustín identifica con Cristo." },
+    { "at": "4.3", "type": "compare", "sym": true, "kicker": "¿Cómo entender la iluminación?", "a": { "h": "Contenidos", "small": "¿Dios nos los da?" }, "b": { "h": "Luz", "small": "¿o solo la luz para juzgarlos?" }, "small": "una de las cuestiones más discutidas por sus intérpretes" },
+    { "at": "4.4", "type": "sage", "id": "tomas", "h2": "La luz está en el intelecto agente de cada persona", "tag": "participación de la luz divina que abstrae lo inteligible de lo sensible" },
+    { "at": "5.1", "type": "big", "kicker": "<i>La Trinidad</i> · quince libros, unos veinte años", "h": "Huellas del Dios trino en el alma", "small": "hechos a imagen de Dios, dice el Génesis" },
+    { "at": "5.2", "type": "words", "kicker": "Sobre todo, una tríada", "items": [ "memoria", "inteligencia", "voluntad" ], "small": "también: la mente, el conocimiento de sí y el amor con que se ama" },
+    { "at": "5.3", "type": "thesis", "left": "tres", "op": "=", "right": "uno", "small": "una sola vida, una sola mente, una sola esencia", "tag": "recuerdo que entiendo y quiero · entiendo que recuerdo y quiero" },
+    { "at": "6.1", "type": "big", "kicker": "410 · los godos de Alarico saquean Roma", "h": "¿Culpa de los cristianos?", "small": "los paganos: Roma cae por haber abandonado a sus dioses" },
+    { "at": "6.3", "type": "list", "kicker": "<i>La ciudad de Dios</i> · 22 libros · 413–426", "items": [ "<b>Libros 1–10</b> · refutan la acusación", "discuten con la religión y la filosofía paganas", "gran estima por los platónicos", "<b>Libros 11–22</b> · origen, curso y fin de dos ciudades" ] },
+    { "at": "7.1", "type": "compare", "sym": true, "kicker": "Dos amores hicieron dos ciudades", "a": { "h": "TERRENA", "small": "amor de sí hasta el desprecio de Dios" }, "b": { "h": "CELESTIAL", "small": "amor de Dios hasta el desprecio de sí" } },
+    { "at": "7.2", "type": "vs", "no": { "h": "Iglesia y Estado", "d": "no son sin más eso" }, "yes": { "h": "Mezcladas en la historia", "d": "solo se separarán al final" } },
+    { "at": "7.3", "type": "quote", "src": "Agustín desmitifica el poder", "text": "Si se quita la justicia, ¿qué son los reinos sino grandes bandas de ladrones?" },
+    { "at": "7.4", "type": "mega", "kicker": "La paz", "word": "tranquillitas ordinis", "h2": "la tranquilidad del orden" },
+    { "at": "7.5", "type": "compare", "kicker": "La historia", "a": { "h": "CICLO", "small": "para muchos griegos" }, "b": { "h": "LÍNEA", "small": "con sentido" } },
+    { "at": "8.1", "type": "chain", "kicker": "800 años de autoridad en el Occidente latino", "nodes": [ { "h": "Anselmo", "small": "su seguidor" }, { "h": "Buenaventura", "small": "lo sigue de cerca" }, { "h": "Tomás", "small": "lo cita sin cesar" } ] },
+    { "at": "8.3", "type": "sage", "id": "arendt", "h2": "tesis doctoral: el concepto de amor en Agustín", "tag": "también lo leerán Lutero, Descartes y Pascal" },
+    { "at": "8.4", "type": "pills", "h2": "la manera occidental de pensar…", "pills": [ "el yo", "la voluntad", "la historia" ] }
+  ]
+}

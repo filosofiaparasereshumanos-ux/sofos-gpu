@@ -1,0 +1,281 @@
+{
+  "bg": [
+    {
+      "at": "1.1",
+      "img": "esc-platon.jpg",
+      "move": "in"
+    },
+    {
+      "at": "1.3",
+      "img": "esc-aristoteles.jpg",
+      "move": "l"
+    },
+    {
+      "at": "1.4",
+      "img": "academia/s5-06.jpg",
+      "move": "r"
+    },
+    {
+      "at": "2.1",
+      "img": "esc-tomas.jpg",
+      "move": "up"
+    },
+    {
+      "at": "3.1",
+      "img": "academia/sem-5.jpg",
+      "move": "in"
+    },
+    {
+      "at": "4.1",
+      "img": "e-3.jpg",
+      "move": "l"
+    },
+    {
+      "at": "5.1",
+      "img": "academia/s5-06.jpg",
+      "move": "out"
+    },
+    {
+      "at": "6.1",
+      "img": "e-34.jpg",
+      "move": "up"
+    },
+    {
+      "at": "7.1",
+      "img": "esc-averroes.jpg",
+      "move": "r"
+    },
+    {
+      "at": "7.3",
+      "img": "e-3.jpg",
+      "move": "l"
+    },
+    {
+      "at": "8.1",
+      "img": "academia/s5-06.jpg",
+      "move": "out"
+    },
+    {
+      "at": "8.5",
+      "img": "esc-dante.jpg",
+      "move": "in"
+    }
+  ],
+  "beats": [
+    {
+      "at": "1.1",
+      "type": "sage",
+      "id": "platon",
+      "h2": "el alma es la verdadera persona",
+      "tag": "el cuerpo: casi un instrumento o una cárcel"
+    },
+    {
+      "at": "1.3",
+      "type": "sage",
+      "id": "aristoteles",
+      "h2": "el alma es la forma del cuerpo, su acto primero",
+      "tag": "¿cómo podría sobrevivirle?"
+    },
+    {
+      "at": "1.4",
+      "type": "eq",
+      "kicker": "Tomás quiere las dos · <i>Suma Teológica</i> I, q. 75–89",
+      "terms": [
+        {
+          "gr": "unidad",
+          "me": "aristotélica del ser humano"
+        },
+        {
+          "gr": "inmortalidad",
+          "me": "del alma"
+        }
+      ]
+    },
+    {
+      "at": "2.1",
+      "type": "pills",
+      "kicker": "El alma humana, principio de la operación intelectual",
+      "pills": [
+        "incorpórea",
+        "subsistente"
+      ]
+    },
+    {
+      "at": "2.2",
+      "type": "big",
+      "kicker": "El ejemplo del propio Tomás",
+      "h": "La lengua amarga del enfermo no percibe nada dulce",
+      "small": "un órgano corporal impediría al intelecto conocer todos los cuerpos"
+    },
+    {
+      "at": "2.3",
+      "type": "chain",
+      "nodes": [
+        {
+          "h": "Obra por sí"
+        },
+        {
+          "h": "Subsiste por sí"
+        },
+        {
+          "h": "Incorruptible",
+          "small": "no tiene materia"
+        }
+      ],
+      "small": "el alma intelectual"
+    },
+    {
+      "at": "3.1",
+      "type": "checks",
+      "h2": "Pero ese intelecto es <em>forma del cuerpo</em>",
+      "items": [
+        "el mismo que siente es el que entiende",
+        "cada uno experimenta que él mismo entiende",
+        "luego es forma de <em>este</em> hombre"
+      ]
+    },
+    {
+      "at": "3.4",
+      "type": "compare",
+      "kicker": "En el horizonte y la frontera",
+      "a": {
+        "h": "lo corpóreo"
+      },
+      "b": {
+        "h": "lo incorpóreo"
+      },
+      "arrow": "el alma",
+      "small": "da el ser al cuerpo y, sin embargo, lo excede · <i>Suma contra los gentiles</i>"
+    },
+    {
+      "at": "4.1",
+      "type": "mega",
+      "kicker": "Una tesis que causó escándalo",
+      "word": "una sola forma",
+      "h2": "el alma intelectiva",
+      "small": "da a la vez el ser, la vida, la sensibilidad y el entendimiento"
+    },
+    {
+      "at": "4.2",
+      "type": "list",
+      "kicker": "La reacción",
+      "items": [
+        "muchos maestros, sobre todo franciscanos: varias formas",
+        "1277 · en Oxford, condena del arzobispo Roberto Kilwardby"
+      ]
+    },
+    {
+      "at": "4.4",
+      "type": "quote",
+      "src": "Tomás · comentario a la primera carta a los Corintios",
+      "text": "Mi alma no es yo.",
+      "tag": "el alma separada no es la persona"
+    },
+    {
+      "at": "5.1",
+      "type": "term",
+      "kicker": "El conocimiento empieza por los sentidos",
+      "term": "<i>phántasma</i>",
+      "def": "la imagen sensible: de ella parte el intelecto para conocer la esencia de las cosas materiales"
+    },
+    {
+      "at": "5.3",
+      "type": "big",
+      "h": "Volverse hacia las imágenes",
+      "small": "mientras vivimos en el cuerpo, incluso para pensar lo que ya sabemos"
+    },
+    {
+      "at": "5.4",
+      "type": "quote",
+      "src": "Axioma de las escuelas, de raíz aristotélica",
+      "text": "Nada hay en el intelecto que no haya estado antes en los sentidos."
+    },
+    {
+      "at": "6.1",
+      "type": "compare",
+      "kicker": "Hace falta una fuerza activa",
+      "a": {
+        "h": "EN POTENCIA",
+        "small": "las imágenes sensibles"
+      },
+      "b": {
+        "h": "EN ACTO",
+        "small": "la especie inteligible"
+      },
+      "arrow": "intelecto agente",
+      "small": "como la luz hace visibles los colores · el intelecto posible la recibe y entiende"
+    },
+    {
+      "at": "6.4",
+      "type": "duo",
+      "a": "avicena",
+      "b": "averroes",
+      "small": "potencias de cada alma",
+      "big": "contra"
+    },
+    {
+      "at": "7.1",
+      "type": "sage",
+      "id": "averroes",
+      "h2": "un solo intelecto posible para todos los seres humanos",
+      "tag": "así leía a Aristóteles Siger de Brabante"
+    },
+    {
+      "at": "7.3",
+      "type": "big",
+      "kicker": "1270 · <i>La unidad del intelecto contra los averroístas</i>",
+      "h": "Si el intelecto fuera uno y separado…",
+      "small": "no podría decirse que <em>este</em> hombre entiende"
+    },
+    {
+      "at": "7.4",
+      "type": "vs",
+      "kicker": "El desafío final",
+      "no": {
+        "h": "En los rincones",
+        "d": "ante muchachos"
+      },
+      "yes": {
+        "h": "Por escrito",
+        "d": "contra su tratado"
+      },
+      "soft": true
+    },
+    {
+      "at": "7.5",
+      "type": "mega",
+      "kicker": "Ese mismo diciembre · el obispo Esteban Tempier",
+      "word": "13",
+      "h2": "proposiciones condenadas",
+      "small": "entre ellas, la unidad del intelecto"
+    },
+    {
+      "at": "8.1",
+      "type": "pills",
+      "kicker": "Un matiz historiográfico",
+      "strike": [
+        "averroísmo latino"
+      ],
+      "h2": "etiqueta del siglo XIX · Van Steenberghen prefería",
+      "pills": [
+        "aristotelismo radical"
+      ]
+    },
+    {
+      "at": "8.3",
+      "type": "list",
+      "kicker": "Además",
+      "items": [
+        "nadie defendió una «doble verdad»: fue una acusación",
+        "Siger modificó después sus posiciones"
+      ]
+    },
+    {
+      "at": "8.5",
+      "type": "sage",
+      "id": "dante",
+      "h2": "pone a Siger en el cielo de los sabios",
+      "tag": "<i>Paraíso</i>, canto X · lo presenta el propio Tomás"
+    }
+  ]
+}

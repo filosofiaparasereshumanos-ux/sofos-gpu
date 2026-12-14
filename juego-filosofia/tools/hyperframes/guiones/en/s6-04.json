@@ -1,0 +1,39 @@
+{
+  "bg": [
+    {"at": "1.1", "img": "academia/s6-04.jpg", "move": "in"},
+    {"at": "2.1", "img": "e-3.jpg", "move": "up"},
+    {"at": "3.1", "img": "e-39.jpg", "move": "r"},
+    {"at": "4.1", "img": "e-28.jpg", "move": "l"},
+    {"at": "5.1", "img": "e-27.jpg", "move": "in"},
+    {"at": "6.1", "img": "e-37.jpg", "move": "up"},
+    {"at": "7.1", "img": "academia/sem-6.jpg", "move": "out"},
+    {"at": "7.3", "img": "esc-descartes.jpg", "move": "r"},
+    {"at": "7.5", "img": "esc-heidegger.jpg", "move": "l"},
+    {"at": "8.1", "img": "e-25.jpg", "move": "in"},
+    {"at": "8.4", "img": "academia/s6-04.jpg", "move": "out"}
+  ],
+  "beats": [
+    {"at": "1.1", "type": "mega", "kicker": "A bridge between Scholasticism and modern philosophy", "word": "Disputations", "h2": "Metaphysical · Francisco Suárez", "small": "Salamanca, 1597"},
+    {"at": "1.2", "type": "chips", "kicker": "Jesuit · Granada, 1548 – Lisbon, 1617", "items": ["Segovia", "Valladolid", "Rome", "Alcalá", "Salamanca", "Coimbra"], "hl": [5], "small": "his contemporaries called him the <b>Doctor Eximius</b>"},
+    {"at": "2.1", "type": "compare", "kicker": "The novelty of the book: its form", "a": {"h": "Commentary", "small": "Aristotle’s books in their own order"}, "b": {"h": "Treatise", "small": "according to a plan of his own"}},
+    {"at": "2.3", "type": "list", "kicker": "Fifty-four disputations", "items": ["the object of metaphysics and the concept of being", "its properties: unity, truth, and goodness", "the causes", "infinite being and finite beings", "substance and accidents"]},
+    {"at": "2.4", "type": "big", "h": "The most influential systematic treatise", "small": "not the only attempt, but the one that carried the most weight"},
+    {"at": "3.1", "type": "term", "kicker": "The adequate object of metaphysics", "term": "Being as real being", "def": "What all real things have in common: not only God, not only substance."},
+    {"at": "3.3", "type": "mega", "kicker": "Between Scotus and Thomas", "word": "analogy", "h2": "of intrinsic attribution", "small": "a single objective concept of being, said of God and of creatures"},
+    {"at": "4.1", "type": "big", "h": "What does “real being” mean?", "small": "two senses of the word “being”"},
+    {"at": "4.3", "type": "compare", "a": {"h": "Participle", "small": "what exists in act"}, "b": {"h": "Noun", "small": "what has a real essence,<br>apt to exist"}, "small": "neither a fiction nor a contradiction"},
+    {"at": "4.5", "type": "vs", "no": {"h": "A chimera", "d": "half lion, half goat: only a being of reason"}, "yes": {"h": "A rose in winter", "d": "it does not exist today, but it is a being as a noun"}},
+    {"at": "5.1", "type": "thesis", "left": "essence", "op": "?", "right": "existence", "small": "the central problem of Scholastic metaphysics", "tag": "their relation in creatures"},
+    {"at": "5.2", "type": "chain", "kicker": "Many Thomists, such as Báñez: a real distinction", "nodes": [{"h": "Essence", "small": "like a potency"}, {"h": "Act of being"}], "arrows": ["receives"]},
+    {"at": "5.3", "type": "thesis", "left": "existence", "right": "actual essence", "small": "in reality they are the same", "tag": "Suárez denies the real distinction"},
+    {"at": "5.5", "type": "term", "kicker": "A distinction of reason with a foundation in things", "term": "Only with the mind", "def": "We distinguish essence and existence because the creature might not exist."},
+    {"at": "6.1", "type": "chain", "kicker": "Still debated · Étienne Gilson", "nodes": [{"h": "Act of being"}, {"h": "Essences"}, {"h": "Rationalism", "small": "being as the thinkable"}]},
+    {"at": "6.3", "type": "big", "kicker": "Others: that reading oversimplifies Suárez", "h": "It is up to you to read and judge.", "small": "his ontology is richer than the scheme"},
+    {"at": "7.1", "type": "chips", "kicker": "Indisputable influence: a textbook", "items": ["Catholic universities", "Protestant universities", "Germany", "the Netherlands"], "hl": [2, 3]},
+    {"at": "7.3", "type": "sage", "id": "descartes", "h2": "Educated by the Jesuits at La Flèche", "tag": "he cites Suárez in his replies to the objections"},
+    {"at": "7.4", "type": "chain", "nodes": [{"h": "Wolff", "small": "18th century: meditated “with the greatest penetration”"}, {"h": "Heidegger", "small": "the path from medieval to modern metaphysics"}]},
+    {"at": "8.1", "type": "list", "kicker": "Philosopher of law · <i>On Laws</i>, 1612", "items": ["natural law", "Vitoria’s law of nations", "political power resides in the community…", "…which transfers it to the ruler"]},
+    {"at": "8.3", "type": "vs", "kicker": "<i>Defense of the Faith</i> · 1613 · burned in London", "no": {"h": "Divine right", "d": "of kings · James of England"}, "yes": {"h": "Power of the community", "d": "transferred to the ruler"}},
+    {"at": "8.4", "type": "big", "kicker": "With Suárez the great Scholastic cycle culminates", "h": "Next week: building everything from scratch"}
+  ]
+}

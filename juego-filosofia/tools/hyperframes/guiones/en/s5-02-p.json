@@ -1,0 +1,798 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s5-02.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.6",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "academia/sem-5.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.6",
+   "img": "e-18.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.1",
+   "img": "e-39.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.5",
+   "img": "e-32.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.1",
+   "img": "e-34.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.5",
+   "img": "esc-aristoteles.jpg",
+   "move": "out"
+  },
+  {
+   "at": "7.1",
+   "img": "e-35.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.5",
+   "img": "e-38.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-platon.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.6",
+   "img": "e-30.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.1",
+   "img": "e-16.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.10",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "10.1",
+   "img": "esc-averroes.jpg",
+   "move": "l"
+  },
+  {
+   "at": "10.5",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.1",
+   "img": "e-22.jpg",
+   "move": "out"
+  },
+  {
+   "at": "12.1",
+   "img": "e-26.jpg",
+   "move": "up"
+  },
+  {
+   "at": "13.1",
+   "img": "obras/escuela-atenas.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "14.3",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.1",
+   "img": "academia/sem-5.jpg",
+   "move": "r"
+  },
+  {
+   "at": "15.3",
+   "img": "esc-b-suma.jpg",
+   "move": "up"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "Let us begin with the man",
+   "h": "Lauingen,<br>on the banks of the Danube",
+   "small": "a family of Swabian knights · c. 1200, though some place it earlier"
+  },
+  {
+   "at": "1.3",
+   "type": "chips",
+   "kicker": "Padua, c. 1223: he enters the Dominicans",
+   "items": [
+    "Hildesheim",
+    "Freiburg",
+    "Regensburg",
+    "Strasbourg"
+   ],
+   "small": "drawn, by tradition, by Jordan of Saxony · lector in German convents"
+  },
+  {
+   "at": "1.5",
+   "type": "mega",
+   "kicker": "Paris · c. 1245",
+   "word": "1st",
+   "h2": "the first German with a chair of theology in Paris"
+  },
+  {
+   "at": "1.6",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "1248 · Cologne: a young Italian goes with Albert",
+   "tag": "to found a general house of studies"
+  },
+  {
+   "at": "1.7",
+   "type": "pills",
+   "kicker": "He died in Cologne in 1280",
+   "h2": "Scholar, ruler, and pastor",
+   "pills": [
+    "provincial",
+    "bishop of Regensburg, 1260–1262",
+    "preacher of the crusade",
+    "mediator"
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "timeline",
+   "kicker": "An immense output",
+   "points": [
+    {
+     "y": "19th c.",
+     "t": "Borgnet: 38 vols."
+    },
+    {
+     "y": "1951",
+     "t": "Cologne edition"
+    },
+    {
+     "y": "today",
+     "t": "still in progress"
+    }
+   ]
+  },
+  {
+   "at": "2.3",
+   "type": "chips",
+   "kicker": "What he wrote",
+   "items": [
+    "paraphrases of Aristotle",
+    "the Bible",
+    "Pseudo-Dionysius",
+    "the Sentences",
+    "theological works"
+   ],
+   "hl": [
+    0
+   ]
+  },
+  {
+   "at": "2.4",
+   "type": "vs",
+   "soft": true,
+   "kicker": "The method of the paraphrases",
+   "no": {
+    "h": "Sentence by sentence",
+    "d": "as Thomas will"
+   },
+   "yes": {
+    "h": "Rewriting",
+    "d": "in Aristotle’s order, with marked digressions"
+   }
+  },
+  {
+   "at": "2.6",
+   "type": "quote",
+   "src": "Albert · commentary on the <i>Physics</i>, c. 1251",
+   "text": "A complete book of natural science that would also enable them to understand Aristotle’s books.",
+   "tag": "what his brothers asked of him"
+  },
+  {
+   "at": "3.1",
+   "type": "steps",
+   "src": "Real philosophy · Aristotle and Boethius",
+   "items": [
+    "natural: matter and motion",
+    "mathematics: abstracted quantity",
+    "metaphysics: what is separate"
+   ]
+  },
+  {
+   "at": "3.3",
+   "type": "compare",
+   "kicker": "He promised to cover it all",
+   "a": {
+    "h": "Aristotle is silent",
+    "small": "or did not reach the Latins"
+   },
+   "b": {
+    "h": "Albert supplies it",
+    "small": "minerals, plants"
+   },
+   "arrow": "complete"
+  },
+  {
+   "at": "3.5",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "A storehouse?",
+    "d": "of materials rather than a synthesis"
+   },
+   "yes": {
+    "h": "Universal Doctor",
+    "d": "his title"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "The text in front of him: the <i>Physics</i>",
+   "h": "To know is to know<br>the causes",
+   "small": "its causes, its principles, and its elements"
+  },
+  {
+   "at": "4.3",
+   "type": "compare",
+   "a": {
+    "h": "gnorimóteron hemín",
+    "small": "more known to us"
+   },
+   "b": {
+    "h": "gnorimóteron phýsei",
+    "small": "more known by nature"
+   },
+   "arrow": "the natural path"
+  },
+  {
+   "at": "4.5",
+   "type": "big",
+   "kicker": "A charming example",
+   "h": "“Daddy” to all men,<br>“mommy” to all women",
+   "small": "first comes the confused whole; only later do we tell things apart"
+  },
+  {
+   "at": "4.7",
+   "type": "chain",
+   "kicker": "Albert’s program",
+   "nodes": [
+    {
+     "h": "a confused whole",
+     "small": "given by the senses"
+    },
+    {
+     "h": "the intellect",
+     "small": "gradually sorts it out"
+    },
+    {
+     "h": "the principles"
+    }
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "list",
+   "kicker": "That is why Albert observes",
+   "h2": "Animals (26 books) · plants (7) · minerals (5)",
+   "items": [
+    "what he takes from Aristotle, Avicenna, Pliny",
+    "his own observations",
+    "testimony of miners, hunters, and fishermen",
+    "corrections of legends"
+   ]
+  },
+  {
+   "at": "5.3",
+   "type": "quote",
+   "src": "Albert · treatise on minerals",
+   "text": "Natural science does not consist in simply accepting what is reported, but in investigating the causes in natural things."
+  },
+  {
+   "at": "5.5",
+   "type": "big",
+   "kicker": "In the treatise on plants",
+   "h": "Only experience<br>gives certainty",
+   "small": "no syllogism can be made about such particular natures"
+  },
+  {
+   "at": "5.6",
+   "type": "vs",
+   "kicker": "Pay attention to the term",
+   "no": {
+    "h": "Laboratory",
+    "d": "Galileo’s experiment"
+   },
+   "yes": {
+    "h": "experimentum",
+    "d": "repeated, careful experience that prepares the causes"
+   }
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "A distinction of methods",
+   "h": "“God could<br>change everything”",
+   "small": "<i>On Generation and Corruption</i> · the duration of the world"
+  },
+  {
+   "at": "6.3",
+   "type": "quote",
+   "src": "Albert · <i>On Generation and Corruption</i>",
+   "text": "When I deal with natural things, God’s miracles do not concern me at all.",
+   "tag": "he does not deny miracles: natural science explains what nature can do through its causes"
+  },
+  {
+   "at": "6.5",
+   "type": "quote",
+   "src": "Albert · <i>Physics</i>, book VIII",
+   "text": "Whoever believes Aristotle was a god must believe he never erred; if he believes he was a man, he could err, just as we do."
+  },
+  {
+   "at": "6.7",
+   "type": "thesis",
+   "left": "eternal world",
+   "op": "→ ?",
+   "right": "not conclusive",
+   "small": "Aristotle’s arguments are not enough, says Albert"
+  },
+  {
+   "at": "7.1",
+   "type": "checks",
+   "no": true,
+   "h2": "Dominican constitutions of 1228",
+   "items": [
+    "not to study the books of pagans and philosophers",
+    "nor the secular sciences",
+    "nor the liberal arts, except by dispensation"
+   ]
+  },
+  {
+   "at": "7.3",
+   "type": "big",
+   "h": "Albert fought against<br>the narrowness of that rule",
+   "small": "study was to serve preaching"
+  },
+  {
+   "at": "7.5",
+   "type": "quote",
+   "src": "Albert · commentary on the letters of Pseudo-Dionysius",
+   "text": "Certain people who, knowing nothing, want to attack the use of philosophy by every means… like brute animals blaspheming what they do not understand."
+  },
+  {
+   "at": "7.6",
+   "type": "chain",
+   "kicker": "Valenciennes · 1259",
+   "nodes": [
+    {
+     "h": "general chapter"
+    },
+    {
+     "h": "Albert and Thomas",
+     "small": "on the commission"
+    },
+    {
+     "h": "program of studies",
+     "small": "with room for philosophy"
+    }
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "duo",
+   "a": "aristoteles",
+   "b": "platon",
+   "small": "no one reaches perfection in philosophy without knowing",
+   "big": "both philosophies"
+  },
+  {
+   "at": "8.3",
+   "type": "term",
+   "kicker": "Commented on in full by Albert",
+   "term": "Pseudo-Dionysius",
+   "def": "an anonymous author c. 500 claiming to be Saint Paul’s disciple; a Neoplatonic theology close to Proclus"
+  },
+  {
+   "at": "8.4",
+   "type": "big",
+   "kicker": "National Library in Naples",
+   "h": "The autograph<br>of the young Thomas",
+   "small": "he copied Albert’s lectures on the <i>Divine Names</i>"
+  },
+  {
+   "at": "8.5",
+   "type": "mega",
+   "kicker": "Based on the <i>Book of Causes</i>",
+   "word": "De causis",
+   "h2": "the causes and the procession of the universe from the first cause"
+  },
+  {
+   "at": "8.6",
+   "type": "chain",
+   "kicker": "His favorite image",
+   "nodes": [
+    {
+     "h": "the First",
+     "small": "like the source of light"
+    },
+    {
+     "h": "intelligences",
+     "small": "receive and pass it on"
+    },
+    {
+     "h": "in a lesser degree"
+    }
+   ],
+   "arrows": [
+    "being flows",
+    "→"
+   ]
+  },
+  {
+   "at": "9.1",
+   "type": "pills",
+   "kicker": "A book that will also mark Thomas",
+   "h2": "The <i>Book of Causes</i>",
+   "pills": [
+    "31 or 32 propositions",
+    "each with its commentary"
+   ]
+  },
+  {
+   "at": "9.3",
+   "type": "timeline",
+   "kicker": "Its journey",
+   "points": [
+    {
+     "y": "9th c.",
+     "t": "Baghdad, in Arabic"
+    },
+    {
+     "y": "12th c.",
+     "t": "Toledo, into Latin"
+    },
+    {
+     "y": "The West",
+     "t": "as a work of Aristotle"
+    }
+   ]
+  },
+  {
+   "at": "9.5",
+   "type": "list",
+   "kicker": "Dense theses",
+   "items": [
+    "the first cause has more influence than the second",
+    "the first of created things is being",
+    "the first cause is above all description",
+    "whoever knows his essence returns upon it"
+   ]
+  },
+  {
+   "at": "9.10",
+   "type": "chain",
+   "kicker": "Thomas’s discovery · c. 1272",
+   "nodes": [
+    {
+     "h": "Proclus",
+     "small": "<i>Elements of Theology</i>"
+    },
+    {
+     "h": "Arabic extract"
+    },
+    {
+     "h": "<i>Book of Causes</i>"
+    }
+   ],
+   "small": "he realized it reading Moerbeke’s translation"
+  },
+  {
+   "at": "10.1",
+   "type": "sage",
+   "id": "averroes",
+   "h2": "The possible intellect: one for all human beings",
+   "tag": "separate from individuals"
+  },
+  {
+   "at": "10.3",
+   "type": "big",
+   "h": "At death nothing personal<br>would remain"
+  },
+  {
+   "at": "10.4",
+   "type": "compare",
+   "kicker": "Anagni, 1256 · at Alexander IV’s request",
+   "a": {
+    "h": "Disputation",
+    "small": "at the papal curia"
+   },
+   "b": {
+    "h": "Treatise",
+    "small": "<i>On the Unity of the Intellect against Averroes</i>"
+   }
+  },
+  {
+   "at": "10.5",
+   "type": "chain",
+   "kicker": "The fundamental argument",
+   "nodes": [
+    {
+     "h": "intellect",
+     "small": "a power of the soul"
+    },
+    {
+     "h": "soul",
+     "small": "the form of this body"
+    },
+    {
+     "h": "each man",
+     "small": "understands for himself"
+    }
+   ]
+  },
+  {
+   "at": "10.6",
+   "type": "duo",
+   "a": "tomas",
+   "b": "averroes",
+   "small": "a decade later, against the Averroists:",
+   "big": "the master prepared the ground,<br>the disciple fought the battle"
+  },
+  {
+   "at": "11.1",
+   "type": "big",
+   "kicker": "Not everyone admired him",
+   "h": "“A living man<br>who knew no Greek”",
+   "small": "Roger Bacon, the English Franciscan, complained he was cited as an authority"
+  },
+  {
+   "at": "11.3",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Self-interested criticism",
+    "d": "but it points to something real"
+   },
+   "yes": {
+    "h": "What is real",
+    "d": "he depended on translations and piled up more than he ordered"
+   }
+  },
+  {
+   "at": "11.4",
+   "type": "compare",
+   "kicker": "Pierre Mandonnet",
+   "a": {
+    "h": "Compiler",
+    "small": "a great accumulator"
+   },
+   "b": {
+    "h": "Preliminary step",
+    "small": "toward Thomas"
+   }
+  },
+  {
+   "at": "11.5",
+   "type": "checks",
+   "h2": "What the 20th century showed, with the Cologne edition",
+   "items": [
+    "his own doctrines on the intellect",
+    "on nature and the method of the sciences",
+    "the universe as the unfolding of the first light"
+   ]
+  },
+  {
+   "at": "12.1",
+   "type": "chain",
+   "kicker": "A divided legacy · Germany",
+   "nodes": [
+    {
+     "h": "Ulrich of Strasbourg"
+    },
+    {
+     "h": "Dietrich of Freiberg",
+     "small": "the intellect · the rainbow"
+    },
+    {
+     "h": "Meister Eckhart",
+     "small": "speculative mystic"
+    }
+   ]
+  },
+  {
+   "at": "12.3",
+   "type": "chips",
+   "kicker": "Cologne · 15th century",
+   "items": [
+    "Albertists",
+    "Heymeric de Campo",
+    "against the Thomists",
+    "Nicholas of Cusa"
+   ],
+   "hl": [
+    0
+   ]
+  },
+  {
+   "at": "12.4",
+   "type": "timeline",
+   "kicker": "In the Church",
+   "points": [
+    {
+     "y": "1622",
+     "t": "beatified"
+    },
+    {
+     "y": "1931",
+     "t": "saint and Doctor"
+    },
+    {
+     "y": "1941",
+     "t": "patron of the sciences"
+    }
+   ],
+   "small": "his tomb: Saint Andrew’s, Cologne"
+  },
+  {
+   "at": "13.1",
+   "type": "big",
+   "kicker": "The assessment from realism",
+   "h": "Knowledge begins<br>with the senses",
+   "small": "and with experience"
+  },
+  {
+   "at": "13.3",
+   "type": "steps",
+   "src": "Aristotle · <i>Metaphysics</i> I",
+   "items": [
+    "memory",
+    "experience",
+    "art and science"
+   ],
+   "small": "all human beings by nature desire to know"
+  },
+  {
+   "at": "13.4",
+   "type": "big",
+   "kicker": "<i>Posterior Analytics</i>",
+   "h": "An army in rout<br>that rallies",
+   "small": "out of many retained perceptions the universal is formed in the soul"
+  },
+  {
+   "at": "13.5",
+   "type": "sage",
+   "id": "tomas",
+   "quote": "Our intellectual knowledge takes its beginning from the senses."
+  },
+  {
+   "at": "13.6",
+   "type": "vs",
+   "no": {
+    "h": "A concession to modernity",
+    "d": "ahead of its time"
+   },
+   "yes": {
+    "h": "Fidelity to the intellect",
+    "d": "which understands by abstracting from the sensible"
+   }
+  },
+  {
+   "at": "14.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Distinguishing methods",
+   "a": {
+    "h": "Natural causes",
+    "small": "what physics explains"
+   },
+   "b": {
+    "h": "The Creator",
+    "small": "not one more cause: he gives all their being and acting"
+   },
+   "small": "that is why physics does not offend the faith"
+  },
+  {
+   "at": "14.3",
+   "type": "quote",
+   "src": "Thomas Aquinas · <i>Summa contra Gentiles</i> III, 70",
+   "text": "One and the same effect is not attributed partly to God and partly to the natural cause, but wholly to both, in different ways.",
+   "tag": "as to the instrument and the principal agent"
+  },
+  {
+   "at": "14.4",
+   "type": "vs",
+   "kicker": "To distinguish is not to separate",
+   "no": {
+    "h": "Naturalism",
+    "d": "no longer asks about the cause of being"
+   },
+   "yes": {
+    "h": "Autonomy of the sciences",
+    "d": "rightly understood"
+   }
+  },
+  {
+   "at": "14.6",
+   "type": "big",
+   "kicker": "A good antidote",
+   "h": "In everything, the light<br>of the first cause",
+   "small": "the Albertine tradition"
+  },
+  {
+   "at": "15.1",
+   "type": "big",
+   "kicker": "Thomistic realism corrects Albert",
+   "h": "A necessary<br>emanation?",
+   "small": "being flowing step by step, though Albert himself affirmed creation"
+  },
+  {
+   "at": "15.3",
+   "type": "list",
+   "kicker": "Thomas purifies the metaphor of light",
+   "h2": "<i>Summa Theologiae</i>, first part",
+   "items": [
+    "God does not act by necessity of nature (q. 19)",
+    "but through intellect and will",
+    "creating is the proper work of God alone (q. 45)",
+    "not delegated to intermediaries"
+   ]
+  },
+  {
+   "at": "15.4",
+   "type": "compare",
+   "a": {
+    "h": "Stages",
+    "small": "being that pours down"
+   },
+   "b": {
+    "h": "Proper act",
+    "small": "received immediately from the Creator"
+   },
+   "arrow": "Thomas"
+  },
+  {
+   "at": "15.5",
+   "type": "words",
+   "kicker": "The master’s luminous universe, grounded in",
+   "items": [
+    "God’s freedom",
+    "the solidity of creatures"
+   ]
+  }
+ ],
+ "fin": "Now read Albert the Great with your own eyes: the Physics and the minerals."
+}

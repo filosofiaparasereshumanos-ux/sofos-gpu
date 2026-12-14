@@ -1,0 +1,316 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s2-08.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.4",
+   "img": "esc-parmenides.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "e-32.jpg",
+   "move": "up"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "academia/sem-2.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "obras/david.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "e-3.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.1",
+   "img": "e-29.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "A word that is not Aristotle’s",
+   "h": "Metaphysics",
+   "small": "fourteen books, probably written at different times"
+  },
+  {
+   "at": "1.3",
+   "type": "mega",
+   "word": "τὰ μετὰ τὰ φυσικά",
+   "h2": "ta metà ta physiká",
+   "small": "“the books that come after the physical ones”<br>their place in the ancient edition, after the treatises on physics?"
+  },
+  {
+   "at": "1.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "After physics",
+    "small": "the order of the books"
+   },
+   "b": {
+    "h": "Beyond nature",
+    "small": "the reading that soon prevailed"
+   }
+  },
+  {
+   "at": "1.5",
+   "type": "chips",
+   "kicker": "Aristotle spoke of…",
+   "items": [
+    "first philosophy",
+    "wisdom",
+    "theological science"
+   ],
+   "hl": [
+    0
+   ]
+  },
+  {
+   "at": "1.6",
+   "type": "words",
+   "kicker": "The books are cited by Greek letters",
+   "items": [
+    "Α<br><i>Alpha</i>",
+    "Γ<br><i>Gamma</i>",
+    "Ζ<br><i>Zeta</i>",
+    "Λ<br><i>Lambda</i>"
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "term",
+   "kicker": "Book Gamma · a bold claim",
+   "term": "being qua being",
+   "def": "and what belongs to it in its own right: the object of a science"
+  },
+  {
+   "at": "2.2",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "The other sciences",
+    "small": "one part: number, the living"
+   },
+   "b": {
+    "h": "This science",
+    "small": "everything, but only insofar as it is"
+   }
+  },
+  {
+   "at": "2.4",
+   "type": "sage",
+   "id": "parmenides",
+   "h2": "the question he had opened"
+  },
+  {
+   "at": "2.5",
+   "type": "big",
+   "kicker": "The difficulty",
+   "h": "Being is not a genus",
+   "small": "a single science of something said in so many ways?"
+  },
+  {
+   "at": "3.1",
+   "type": "thesis",
+   "left": "being",
+   "op": "→",
+   "right": "one single nature",
+   "small": "is said in many ways, but always in relation to one",
+   "tag": "one of his most fruitful ideas"
+  },
+  {
+   "at": "3.3",
+   "type": "list",
+   "kicker": "Like the healthy",
+   "h2": "all point to <em>health</em>",
+   "items": [
+    "food · preserves it",
+    "urine · is a sign of it",
+    "a remedy · produces it",
+    "the body · receives it"
+   ]
+  },
+  {
+   "at": "3.5",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Quantity, quality, relation",
+     "small": "… of a substance"
+    },
+    {
+     "h": "Substance",
+     "small": "the primary sense of being"
+    }
+   ]
+  },
+  {
+   "at": "4.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "will make the analogy of being a central piece",
+   "tag": "the medievals: analogy of attribution · semester five"
+  },
+  {
+   "at": "4.2",
+   "type": "vs",
+   "soft": true,
+   "kicker": "We should be precise",
+   "no": {
+    "h": "Analogy",
+    "d": "for Aristotle, a proportion among four terms"
+   },
+   "yes": {
+    "h": "πρὸς ἕν · pros hen",
+    "d": "“in relation to one” · today, “focal meaning”"
+   }
+  },
+  {
+   "at": "4.4",
+   "type": "pills",
+   "strike": [
+    "univocal",
+    "simply equivocal"
+   ],
+   "h2": "being is said in many ways",
+   "pills": [
+    "in relation to <b>one</b>"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "mega",
+   "kicker": "The question of being is the question of…",
+   "word": "οὐσία",
+   "h2": "ousía · substance"
+  },
+  {
+   "at": "5.2",
+   "type": "quote",
+   "src": "<i>Metaphysics</i> Zeta",
+   "text": "What has been sought of old, now, and always, and has always been a matter of doubt: what being is.",
+   "tag": "amounts to asking what substance is"
+  },
+  {
+   "at": "5.4",
+   "type": "chips",
+   "kicker": "Candidates for substance",
+   "items": [
+    "the ultimate subject",
+    "the essence",
+    "the universal",
+    "the genus"
+   ],
+   "hl": [
+    1
+   ]
+  },
+  {
+   "at": "6.1",
+   "type": "checks",
+   "no": true,
+   "h2": "What is primary cannot be…",
+   "items": [
+    "a matter without any quality: neither separable nor a “this”",
+    "the universal: it is common to many"
+   ]
+  },
+  {
+   "at": "6.4",
+   "type": "term",
+   "kicker": "Zeta’s answer",
+   "term": "the form, the essence",
+   "def": "makes this flesh and these bones a human being"
+  },
+  {
+   "at": "6.5",
+   "type": "eq",
+   "kicker": "The concrete substance is a composite",
+   "terms": [
+    {
+     "gr": "ὕλη",
+     "tr": "hýle",
+     "me": "matter"
+    },
+    {
+     "gr": "μορφή",
+     "tr": "morphé",
+     "me": "form"
+    }
+   ],
+   "result": {
+    "gr": "hylomorphism",
+    "me": "matter and form"
+   }
+  },
+  {
+   "at": "7.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A debate that lasts to this day: the form that is substance…",
+   "a": {
+    "h": "Universal?",
+    "small": "clashes with the critique of the Ideas"
+   },
+   "b": {
+    "h": "Particular?",
+    "small": "how can there be knowledge of it?"
+   }
+  },
+  {
+   "at": "7.4",
+   "type": "big",
+   "kicker": "Interpreters do not agree",
+   "h": "The dispute over universals",
+   "small": "the problem will return forcefully in the Middle Ages"
+  },
+  {
+   "at": "8.1",
+   "type": "quote",
+   "src": "<i>Metaphysics</i> Gamma · the firmest principle",
+   "text": "It is impossible for the same thing to belong and not belong at the same time to the same thing and in the same respect.",
+   "tag": "the principle of non-contradiction"
+  },
+  {
+   "at": "8.3",
+   "type": "vs",
+   "no": {
+    "h": "Demonstrating it",
+    "d": "every demonstration presupposes it"
+   },
+   "yes": {
+    "h": "Refuting whoever denies it",
+    "d": "provided he says something meaningful"
+   }
+  },
+  {
+   "at": "8.4",
+   "type": "big",
+   "kicker": "If he says nothing…",
+   "h": "he is like a plant",
+   "small": "in speaking, the denier has already used the principle"
+  }
+ ]
+}

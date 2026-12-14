@@ -1,0 +1,868 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-7.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "e-22.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-platon.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.9",
+   "img": "esc-ockham.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.4",
+   "img": "e-18.jpg",
+   "move": "up"
+  },
+  {
+   "at": "4.1",
+   "img": "e-29.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.4",
+   "img": "academia/s8-07.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-wittgenstein.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.7",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "e-35.jpg",
+   "move": "out"
+  },
+  {
+   "at": "7.8",
+   "img": "e-1.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.7",
+   "img": "e-31.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.8",
+   "img": "esc-mill.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.2",
+   "img": "esc-kant.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.4",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "10.1",
+   "img": "e-37.jpg",
+   "move": "out"
+  },
+  {
+   "at": "11.1",
+   "img": "e-39.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.8",
+   "img": "e-29.jpg",
+   "move": "up"
+  },
+  {
+   "at": "12.4",
+   "img": "e-25.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.6",
+   "img": "academia/sem-8.jpg",
+   "move": "up"
+  },
+  {
+   "at": "13.5",
+   "img": "esc-socrates.jpg",
+   "move": "r"
+  },
+  {
+   "at": "13.8",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-tomas.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.2",
+   "img": "e-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.11",
+   "img": "esc-aristoteles.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "compare",
+   "a": {
+    "h": "Vienna",
+    "small": "tried to bury metaphysics"
+   },
+   "b": {
+    "h": "Its heirs",
+    "small": "dig it up again"
+   },
+   "arrow": "almost without meaning to"
+  },
+  {
+   "at": "1.3",
+   "type": "timeline",
+   "kicker": "Willard Van Orman Quine",
+   "points": [
+    {
+     "y": "1908",
+     "t": "Akron, Ohio"
+    },
+    {
+     "y": "Harvard",
+     "t": "with Whitehead"
+    },
+    {
+     "y": "1932",
+     "t": "travels to Europe"
+    },
+    {
+     "y": "2000",
+     "t": "dies"
+    }
+   ]
+  },
+  {
+   "at": "1.5",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Vienna",
+     "small": "meetings of the Circle"
+    },
+    {
+     "h": "Prague",
+     "small": "Carnap reads him, page by page, <i>The Logical Syntax of Language</i>"
+    }
+   ],
+   "small": "his teacher: friends all their lives, and in disagreement all their lives"
+  },
+  {
+   "at": "1.8",
+   "type": "pills",
+   "kicker": "Half a century at Harvard",
+   "h2": "His program: an ontology of <em>desert landscape</em>",
+   "pills": [
+    "short sentences",
+    "wordplay",
+    "unexpected examples"
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "big",
+   "kicker": "<i>On What There Is</i> · 1948",
+   "h": "“Pegasus does not exist”:<br>what am I talking about?",
+   "small": "an old puzzle: “Plato’s beard”"
+  },
+  {
+   "at": "2.4",
+   "type": "sage",
+   "id": "platon",
+   "h2": "He already stumbled on it in the <i>Sophist</i>",
+   "tag": "saying what is not seems impossible: saying it already treats it as something"
+  },
+  {
+   "at": "2.5",
+   "type": "words",
+   "kicker": "McX and Wyman invent entities",
+   "big": "Pegasus would be…",
+   "items": [
+    "an idea in the mind",
+    "an unactualized possible"
+   ]
+  },
+  {
+   "at": "2.7",
+   "type": "chain",
+   "kicker": "Quine answers with Russell",
+   "nodes": [
+    {
+     "h": "name"
+    },
+    {
+     "h": "description"
+    },
+    {
+     "h": "quantifiers"
+    }
+   ],
+   "arrows": [
+    "rewritten",
+    "analyzed"
+   ],
+   "small": "there is nothing that is winged, a horse and born of Medusa"
+  },
+  {
+   "at": "2.9",
+   "type": "sage",
+   "id": "ockham",
+   "h2": "His razor shaves Plato’s beard",
+   "tag": "no ghostly Pegasus is needed"
+  },
+  {
+   "at": "3.1",
+   "type": "vs",
+   "soft": true,
+   "kicker": "The criterion of ontological commitment",
+   "no": {
+    "h": "What there is",
+    "d": "for that, Quine refers us to science"
+   },
+   "yes": {
+    "h": "What a theory says there is",
+    "d": "what its variables must range over for it to be true"
+   }
+  },
+  {
+   "at": "3.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>Two Dogmas of Empiricism</i> · 1951",
+   "a": {
+    "h": "Analytic",
+    "small": "true by virtue of meaning"
+   },
+   "b": {
+    "h": "Synthetic",
+    "small": "true by virtue of the facts"
+   },
+   "small": "all definitions of analyticity are circular"
+  },
+  {
+   "at": "3.5",
+   "type": "vs",
+   "kicker": "Against reductionism",
+   "no": {
+    "h": "One by one",
+    "d": "statements facing experience"
+   },
+   "yes": {
+    "h": "As a body",
+    "d": "a web: any part can be revised, even logic"
+   }
+  },
+  {
+   "at": "3.7",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "holism"
+    },
+    {
+     "h": "naturalism"
+    },
+    {
+     "h": "philosophy",
+     "small": "a continuation of science"
+    }
+   ],
+   "small": "metaphysics returns, as the most abstract corner of physics"
+  },
+  {
+   "at": "4.1",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Quine distrusted necessity",
+   "no": {
+    "h": "Of things",
+    "d": "meaningless"
+   },
+   "yes": {
+    "h": "Of statements",
+    "d": "only there does “necessarily true” make sense"
+   }
+  },
+  {
+   "at": "4.3",
+   "type": "term",
+   "kicker": "1946 Barcan Marcus · 1953 Quine, with disdain",
+   "term": "“Aristotelian essentialism”",
+   "def": "a thing has some properties necessarily and others contingently, regardless of how it is named"
+  },
+  {
+   "at": "4.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>Word and Object</i> · 1960 · a mocking example",
+   "a": {
+    "h": "Mathematicians",
+    "small": "necessarily rational, not necessarily two-legged"
+   },
+   "b": {
+    "h": "Cyclists",
+    "small": "necessarily two-legged, not necessarily rational"
+   }
+  },
+  {
+   "at": "4.6",
+   "type": "big",
+   "kicker": "Kripke will turn it around",
+   "h": "And a cyclist<br>who is a mathematician?",
+   "small": "for Quine, necessity depends on how we describe the individual"
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "Oxford · ordinary language: Austin, Ryle",
+   "h": "Strawson,<br><i>On Referring</i> (1950)",
+   "small": "born in London in 1919: a critique of Russell’s theory of descriptions"
+  },
+  {
+   "at": "5.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "“The King of France is wise”",
+   "a": {
+    "h": "Louis XIV",
+    "small": "a true use"
+   },
+   "b": {
+    "h": "Louis XV",
+    "small": "a false use"
+   },
+   "small": "distinguish the sentence from the use we make of it"
+  },
+  {
+   "at": "5.5",
+   "type": "vs",
+   "kicker": "Today, neither true nor false: a presupposition fails",
+   "no": {
+    "h": "Asserts",
+    "d": "that the object exists"
+   },
+   "yes": {
+    "h": "Presupposes",
+    "d": "the question of its truth does not arise"
+   }
+  },
+  {
+   "at": "5.7",
+   "type": "sage",
+   "id": "russell",
+   "h2": "Replied with irritation: Strawson was confusing logic with everyday usage",
+   "tag": "the debate about presuppositions is still alive in linguistics"
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "Nine years later · <i>Individuals</i>",
+   "h": "What must we be able<br>to identify and reidentify?",
+   "small": "the structure of our thought about the world"
+  },
+  {
+   "at": "6.3",
+   "type": "chain",
+   "kicker": "The basic particulars",
+   "nodes": [
+    {
+     "h": "material bodies",
+     "small": "a single spatio-temporal system"
+    },
+    {
+     "h": "events, mental states, sounds",
+     "small": "depend on them"
+    }
+   ],
+   "arrows": [
+    "allow us to identify"
+   ]
+  },
+  {
+   "at": "6.5",
+   "type": "pills",
+   "kicker": "Person: a primitive concept",
+   "strike": [
+    "a soul stuck onto a body"
+   ],
+   "h2": "an entity to which we ascribe predicates…",
+   "pills": [
+    "bodily: weighing seventy kilos",
+    "mental: remembering, suffering"
+   ]
+  },
+  {
+   "at": "6.7",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "<i>Categories</i>: primary substance, “this man,” “this horse”",
+   "tag": "Strawson called his metaphysics descriptive"
+  },
+  {
+   "at": "7.1",
+   "type": "timeline",
+   "kicker": "Saul Kripke · son of a rabbi",
+   "points": [
+    {
+     "y": "1940",
+     "t": "Omaha"
+    },
+    {
+     "y": "Age 18",
+     "t": "modal logic"
+    },
+    {
+     "y": "1970",
+     "t": "Princeton"
+    },
+    {
+     "y": "2022",
+     "t": "dies"
+    }
+   ],
+   "small": "a prodigy: possible-worlds semantics bears his name"
+  },
+  {
+   "at": "7.4",
+   "type": "chain",
+   "kicker": "<i>Naming and Necessity</i>",
+   "nodes": [
+    {
+     "h": "January 1970",
+     "small": "three lectures with no text"
+    },
+    {
+     "h": "1972",
+     "small": "recorded and published"
+    },
+    {
+     "h": "1980",
+     "small": "the book"
+    }
+   ],
+   "small": "rarely have spoken lectures changed a discipline so much"
+  },
+  {
+   "at": "7.8",
+   "type": "thesis",
+   "left": "proper name",
+   "op": "=",
+   "right": "description",
+   "small": "“Aristotle”: “the pupil of Plato and teacher of Alexander”",
+   "tag": "the descriptive theory, which Kripke attributes to Frege and Russell"
+  },
+  {
+   "at": "8.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The modal argument",
+   "a": {
+    "h": "Not teaching Alexander",
+    "small": "could have happened"
+   },
+   "b": {
+    "h": "Not being Aristotle",
+    "small": "impossible"
+   },
+   "small": "“Aristotle” does not mean “the teacher of Alexander”"
+  },
+  {
+   "at": "8.3",
+   "type": "list",
+   "kicker": "Two more arguments",
+   "items": [
+    "epistemic: “Aristotle taught Alexander” is not a priori",
+    "semantic: a name is used well without a description",
+    "“a physicist” is enough to refer to Feynman"
+   ]
+  },
+  {
+   "at": "8.7",
+   "type": "chain",
+   "kicker": "A picture, not a complete theory",
+   "nodes": [
+    {
+     "h": "initial baptism",
+     "small": "by pointing or describing"
+    },
+    {
+     "h": "causal chain",
+     "small": "from speaker to speaker"
+    }
+   ]
+  },
+  {
+   "at": "8.8",
+   "type": "sage",
+   "id": "mill",
+   "h2": "Proper names denote without connoting",
+   "tag": "hence the rigid designator: the same individual in every possible world in which it exists"
+  },
+  {
+   "at": "9.2",
+   "type": "list",
+   "kicker": "Kant fused them; Kripke pulls them apart",
+   "items": [
+    "necessary / contingent · metaphysical",
+    "a priori / a posteriori · epistemological",
+    "analytic / synthetic · semantic"
+   ]
+  },
+  {
+   "at": "9.4",
+   "type": "thesis",
+   "left": "Hesperus",
+   "op": "=",
+   "right": "Phosphorus",
+   "small": "a necessary identity, though discovered by looking at the sky",
+   "tag": "necessary a posteriori"
+  },
+  {
+   "at": "9.6",
+   "type": "words",
+   "kicker": "Natural kinds too",
+   "items": [
+    "water · H₂O",
+    "gold · atomic number 79"
+   ],
+   "small": "rigid designators of substances that chemistry discovers"
+  },
+  {
+   "at": "9.7",
+   "type": "big",
+   "kicker": "The reverse: contingent a priori",
+   "h": "The bar in Paris<br>is one meter long",
+   "small": "known a priori, though it might have measured something else"
+  },
+  {
+   "at": "9.8",
+   "type": "sage",
+   "id": "descartes",
+   "h2": "An argument of Cartesian flavor",
+   "tag": "Kripke, against the identity of mind and brain"
+  },
+  {
+   "at": "10.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Essentiality of origin",
+   "a": {
+    "h": "This table",
+    "small": "made from a certain block of wood"
+   },
+   "b": {
+    "h": "A table of ice",
+    "small": "identical, but it would not be this one"
+   }
+  },
+  {
+   "at": "10.3",
+   "type": "vs",
+   "kicker": "Elizabeth II could not have been born of other parents",
+   "no": {
+    "h": "The description",
+    "d": "Quine’s mathematical cyclist"
+   },
+   "yes": {
+    "h": "The individual",
+    "d": "rigidly designated: necessity depends on it"
+   }
+  },
+  {
+   "at": "10.5",
+   "type": "big",
+   "kicker": "Transworld identity",
+   "h": "We do not look for Nixon<br>with a telescope",
+   "small": "we talk about Nixon and stipulate: Nixon losing the election"
+  },
+  {
+   "at": "10.8",
+   "type": "vs",
+   "kicker": "The individual is given from the start",
+   "no": {
+    "h": "Places",
+    "d": "other worlds to observe"
+   },
+   "yes": {
+    "h": "Possible states of this world",
+    "d": "ways of thinking how things could have been"
+   }
+  },
+  {
+   "at": "11.1",
+   "type": "timeline",
+   "kicker": "David Lewis: the opposite path",
+   "points": [
+    {
+     "y": "1941",
+     "t": "Oberlin, Ohio"
+    },
+    {
+     "y": "Harvard",
+     "t": "Quine’s student"
+    },
+    {
+     "y": "Princeton",
+     "t": "professor"
+    },
+    {
+     "y": "2001",
+     "t": "dies"
+    }
+   ],
+   "small": "convention, causation, counterfactuals, mind, probability"
+  },
+  {
+   "at": "11.4",
+   "type": "thesis",
+   "left": "possible worlds",
+   "op": "=",
+   "right": "just as concrete as ours",
+   "small": "spatially and causally isolated from it",
+   "tag": "<i>On the Plurality of Worlds</i> · 1986"
+  },
+  {
+   "at": "11.5",
+   "type": "big",
+   "kicker": "“Actual” works like “here”",
+   "h": "Each world is actual<br>for its inhabitants",
+   "small": "why believe something so strange? Because of its theoretical usefulness"
+  },
+  {
+   "at": "11.8",
+   "type": "list",
+   "kicker": "A paradise for philosophers",
+   "h2": "Like sets in mathematics, worlds make it possible to analyze…",
+   "items": [
+    "necessity",
+    "counterfactuals",
+    "properties",
+    "the content of thoughts"
+   ]
+  },
+  {
+   "at": "12.1",
+   "type": "compare",
+   "kicker": "No individual is in two worlds",
+   "a": {
+    "h": "Humphrey",
+    "small": "loses in 1968"
+   },
+   "b": {
+    "h": "His counterpart",
+    "small": "very similar to him, wins"
+   },
+   "arrow": "in another world",
+   "small": "Kripke, with humor: Humphrey could not care less"
+  },
+  {
+   "at": "12.4",
+   "type": "list",
+   "kicker": "More objections",
+   "items": [
+    "the “incredulous stare”",
+    "how can we know worlds without causal contact?",
+    "every possible atrocity would really happen"
+   ]
+  },
+  {
+   "at": "12.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Moderate versions",
+   "a": {
+    "h": "Plantinga",
+    "small": "1974: abstract, maximal states of affairs"
+   },
+   "b": {
+    "h": "Armstrong",
+    "small": "recombinations of real elements"
+   },
+   "small": "almost no one followed Lewis; almost everyone argued with him"
+  },
+  {
+   "at": "13.1",
+   "type": "chips",
+   "kicker": "Analytic metaphysics takes up again",
+   "items": [
+    "universals",
+    "causation",
+    "personal identity",
+    "time",
+    "properties"
+   ],
+   "small": "an enormous reception in the last decades of the century"
+  },
+  {
+   "at": "13.4",
+   "type": "big",
+   "kicker": "Kit Fine · <i>Essence and Modality</i> · 1994",
+   "h": "Essence cannot be reduced<br>to necessity"
+  },
+  {
+   "at": "13.5",
+   "type": "sage",
+   "id": "socrates",
+   "h2": "Necessarily belongs to the set whose only member is Socrates…",
+   "tag": "…but that is no part of what Socrates is"
+  },
+  {
+   "at": "13.7",
+   "type": "thesis",
+   "left": "essence",
+   "op": "=",
+   "right": "real definition",
+   "small": "much closer to Aristotle"
+  },
+  {
+   "at": "13.8",
+   "type": "chips",
+   "kicker": "The neo-Aristotelian current",
+   "items": [
+    "Jonathan Lowe",
+    "David Oderberg",
+    "causal powers",
+    "substantial forms",
+    "hylomorphism"
+   ],
+   "hl": [
+    2,
+    3,
+    4
+   ],
+   "small": "with analytic tools"
+  },
+  {
+   "at": "14.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "The assessment: there is much to celebrate",
+   "tag": "Quine restored the dignity of “what is there?”, Aristotle’s question about being"
+  },
+  {
+   "at": "14.5",
+   "type": "quote",
+   "src": "Aristotle · <i>Categories</i>",
+   "text": "If primary substances did not exist, it would be impossible for anything else to exist.",
+   "tag": "Strawson recovered the primacy of the individual substance"
+  },
+  {
+   "at": "14.6",
+   "type": "checks",
+   "h2": "Kripke showed that…",
+   "items": [
+    "science discovers real natures",
+    "natural kinds are not conventions",
+    "names hook onto things themselves"
+   ]
+  },
+  {
+   "at": "14.7",
+   "type": "chain",
+   "kicker": "Thomas would have approved",
+   "nodes": [
+    {
+     "h": "words"
+    },
+    {
+     "h": "concepts"
+    },
+    {
+     "h": "things"
+    }
+   ],
+   "arrows": [
+    "signify by way of",
+    "are of"
+   ]
+  },
+  {
+   "at": "14.8",
+   "type": "term",
+   "kicker": "<i>On Being and Essence</i>",
+   "term": "Designated matter",
+   "def": "determined by quantity, it is what individuates: the essence of composite things includes matter"
+  },
+  {
+   "at": "15.2",
+   "type": "quote",
+   "src": "Thomas · <i>Commentary on the Metaphysics</i> XII, lecture 1",
+   "text": "A being is so called as having being.",
+   "tag": "ens dicitur quasi esse habens · being is act, not a place in a variable"
+  },
+  {
+   "at": "15.4",
+   "type": "vs",
+   "kicker": "God knows the possibles: “knowledge of simple understanding”",
+   "no": {
+    "h": "Lewis",
+    "d": "concrete worlds without cause and without unity"
+   },
+   "yes": {
+    "h": "Thomas",
+    "d": "possible: the predicate is not repugnant to the subject"
+   }
+  },
+  {
+   "at": "15.10",
+   "type": "steps",
+   "src": "Where are the possibles?",
+   "items": [
+    "not in other universes",
+    "in the powers of creatures",
+    "in the intellect and power of God"
+   ]
+  },
+  {
+   "at": "15.11",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Kripke stops at necessity",
+   "a": {
+    "h": "Necessity",
+    "small": "what is inseparable from the thing"
+   },
+   "b": {
+    "h": "Substantial form",
+    "small": "what makes it what it is"
+   }
+  }
+ ],
+ "fin": "Now, read Quine, Kripke, and Lewis, and the ancient texts they are in dialogue with."
+}

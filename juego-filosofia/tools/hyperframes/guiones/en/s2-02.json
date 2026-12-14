@@ -1,0 +1,39 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s2-02.jpg", "move": "in" },
+    { "at": "1.3", "img": "e-1.jpg", "move": "up" },
+    { "at": "2.3", "img": "e-0.jpg", "move": "r" },
+    { "at": "3.1", "img": "obras/escuela-atenas.jpg", "move": "zoom" },
+    { "at": "4.1", "img": "esc-platon.jpg", "move": "l" },
+    { "at": "5.1", "img": "e-29.jpg", "move": "in" },
+    { "at": "6.1", "img": "esc-socrates.jpg", "move": "r" },
+    { "at": "7.1", "img": "esc-platon.jpg", "move": "out" },
+    { "at": "8.3", "img": "academia/sem-2.jpg", "move": "up" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "sage", "id": "platon", "h2": "an aristocratic family, related to Solon on his mother’s side", "tag": "Athens, around 428 or 427 BC" },
+    { "at": "1.2", "type": "big", "kicker": "A late tradition · Diogenes Laertius", "h": "Aristocles, nicknamed “the broad”?", "small": "Plato suggests broadness; this is not certain" },
+    { "at": "1.3", "type": "chain", "kicker": "As a young man he wanted to go into politics", "nodes": [ { "h": "The Thirty", "small": "a violent rule" }, { "h": "The restored democracy", "small": "condemns Socrates" } ], "arrows": [ "then" ], "small": "two experiences that disillusioned him" },
+    { "at": "2.1", "type": "quote", "src": "Plato · <i>Seventh Letter</i>", "text": "The ills of humanity will not cease until philosophers rule or rulers philosophize.", "tag": "authenticity disputed · many consider it authentic or well informed" },
+    { "at": "2.3", "type": "chips", "kicker": "Travels", "items": [ "Southern Italy · the Pythagoreans", "Archytas of Tarentum", "Syracuse · Dionysius I", "Dionysius II" ], "hl": [2, 3], "small": "three attempts to influence the tyrants, with disastrous results" },
+    { "at": "3.1", "type": "term", "kicker": "Around 387 BC", "term": "Academy", "def": "beside the grove sacred to the hero Academus, on the outskirts of Athens" },
+    { "at": "3.2", "type": "vs", "no": { "h": "A modern university" }, "yes": { "h": "A research community", "d": "mathematics · astronomy · dialectic · politics" } },
+    { "at": "3.3", "type": "big", "kicker": "A very late tradition: over its entrance…", "h": "“Let no one ignorant of geometry enter”" },
+    { "at": "3.4", "type": "timeline", "points": [ { "y": "c. 387 BC", "t": "founds the Academy" }, { "y": "c. 348/347", "t": "Plato dies" }, { "y": "today", "t": "our academies" } ] },
+    { "at": "4.1", "type": "pills", "strike": [ "treatises" ], "h2": "<em>dialogues</em>, almost always with Socrates as protagonist", "pills": [ "we have <b>all</b> the works attributed to him", "some of <b>doubtful</b> authenticity" ] },
+    { "at": "4.3", "type": "mega", "kicker": "Early dialogues · <i>Euthyphro</i>, <i>Laches</i>", "word": "ἀπορία", "h2": "aporia · “no way out”", "small": "they seek definitions and end without an answer<br>(the <i>Crito</i>, in the same group, does not end in aporia)" },
+    { "at": "4.5", "type": "list", "kicker": "Three groups of dialogues", "items": [ "<b>Early</b> · <i>Euthyphro</i>, <i>Laches</i>, <i>Crito</i>", "<b>Middle</b> · <i>Phaedo</i>, <i>Symposium</i>, <i>Republic</i>, <i>Phaedrus</i>: the Ideas", "<b>Middle to late</b> · the <i>Parmenides</i> examines them", "<b>Late</b> · <i>Sophist</i>, <i>Timaeus</i>, <i>Laws</i>" ] },
+    { "at": "5.1", "type": "pills", "kicker": "The chronology rests on…", "pills": [ "<b>stylometry</b> · the study of style", "<b>internal evidence</b>" ], "h2": "but it is not beyond dispute" },
+    { "at": "5.2", "type": "term", "kicker": "Stephanus pagination", "term": "514a", "def": "page + letter from a to e · edition of Henri Estienne, Geneva, 1578" },
+    { "at": "5.3", "type": "thesis", "left": "<i>Republic</i> 514a", "op": "=", "right": "the cave", "small": "in any edition in the world" },
+    { "at": "6.1", "type": "quote", "src": "Why dialogues? · <i>Phaedrus</i>", "text": "Texts seem to speak intelligently, but if you ask them something, they always answer the same thing.", "tag": "and cannot defend themselves" },
+    { "at": "6.3", "type": "big", "kicker": "<i>Seventh Letter</i>", "h": "On the gravest matters, no writing by Plato exists or ever will" },
+    { "at": "6.4", "type": "chain", "kicker": "Tübingen school · unwritten doctrines", "nodes": [ { "h": "The Academy", "small": "oral teaching" }, { "h": "Aristotle", "small": "gives some report of them" } ], "small": "an open debate" },
+    { "at": "7.1", "type": "eq", "kicker": "Plato’s method", "terms": [ { "gr": "διαλέγεσθαι", "tr": "dialégesthai", "me": "to converse" } ], "result": { "gr": "διαλεκτική", "tr": "dialectic", "me": "the method" } },
+    { "at": "7.2", "type": "steps", "src": "Plato · <i>Republic</i>", "small": "the summit of knowledge: without sensible images, it ascends…", "items": [ "from hypothesis", "to hypothesis", "up to a non-hypothetical principle" ] },
+    { "at": "7.3", "type": "compare", "kicker": "<i>Phaedrus</i> · a double movement", "a": { "h": "Collection", "small": "gathers what is scattered into one idea" }, "b": { "h": "Division", "small": "cuts along the natural joints" }, "small": "like a good butcher" },
+    { "at": "8.1", "type": "big", "kicker": "The dialectician", "h": "Giving and receiving an account", "small": "answering for what he asserts: the Socratic legacy turned into a method" },
+    { "at": "8.3", "type": "quote", "src": "Alfred North Whitehead · 20th century", "text": "The whole European philosophical tradition can be described as a series of footnotes to Plato.", "tag": "he exaggerates, but not by much" },
+    { "at": "8.5", "type": "big", "kicker": "Next week", "h": "The theory of Ideas" }
+  ]
+}

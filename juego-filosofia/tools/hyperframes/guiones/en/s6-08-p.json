@@ -1,0 +1,878 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-5.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "e-28.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-leibniz.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.6",
+   "img": "e-39.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-descartes.jpg",
+   "move": "out"
+  },
+  {
+   "at": "3.4",
+   "img": "e-18.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "e-29.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "academia/s6-08.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.6",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.6",
+   "img": "obras/gran-ola.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "e-37.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.1",
+   "img": "e-31.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.7",
+   "img": "e-23.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.1",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "10.5",
+   "img": "obras/nenufares.jpg",
+   "move": "r"
+  },
+  {
+   "at": "11.1",
+   "img": "e-38.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.1",
+   "img": "e-29.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.1",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "13.4",
+   "img": "esc-newton.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.7",
+   "img": "esc-locke.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-tomas.jpg",
+   "move": "up"
+  },
+  {
+   "at": "16.1",
+   "img": "e-3.jpg",
+   "move": "r"
+  },
+  {
+   "at": "16.6",
+   "img": "academia/sem-6.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "timeline",
+   "kicker": "Leipzig, a ruined Germany",
+   "points": [
+    {
+     "y": "1646",
+     "t": "born"
+    },
+    {
+     "y": "age 6",
+     "t": "his father dies"
+    }
+   ],
+   "small": "at the end of the Thirty Years’ War; a library is left to him"
+  },
+  {
+   "at": "1.3",
+   "type": "pills",
+   "kicker": "Latin almost by himself",
+   "h2": "and reading on his own",
+   "pills": [
+    "the classics",
+    "the Church Fathers",
+    "the scholastics"
+   ]
+  },
+  {
+   "at": "1.5",
+   "type": "compare",
+   "kicker": "The Rosental, at fifteen · letter to Remond, 1714",
+   "a": {
+    "h": "Substantial forms",
+    "small": "Aristotle’s"
+   },
+   "b": {
+    "h": "Mechanism",
+    "small": "everything by shape and motion"
+   },
+   "arrow": "wins"
+  },
+  {
+   "at": "1.7",
+   "type": "chain",
+   "kicker": "Later, going deeper into mechanics",
+   "nodes": [
+    {
+     "h": "modern science"
+    },
+    {
+     "h": "forms and forces"
+    },
+    {
+     "h": "the best of the tradition"
+    }
+   ],
+   "arrows": [
+    "returns to",
+    "reconciles with"
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "timeline",
+   "kicker": "An adviser to princes",
+   "points": [
+    {
+     "y": "1666",
+     "t": "doctorate in law"
+    },
+    {
+     "y": "1672",
+     "t": "to Paris"
+    },
+    {
+     "y": "1675",
+     "t": "calculus"
+    }
+   ],
+   "small": "a diplomatic plan that failed"
+  },
+  {
+   "at": "2.3",
+   "type": "chips",
+   "kicker": "Four decisive years in Paris",
+   "items": [
+    "Huygens",
+    "Arnauld",
+    "Malebranche",
+    "infinitesimal calculus"
+   ],
+   "hl": [
+    3
+   ],
+   "small": "Huygens taught him higher mathematics"
+  },
+  {
+   "at": "2.4",
+   "type": "big",
+   "kicker": "The Hague, 1676",
+   "h": "Several conversations<br>with Spinoza",
+   "small": "then librarian and adviser in Hanover until 1716"
+  },
+  {
+   "at": "2.6",
+   "type": "timeline",
+   "kicker": "Short works, published late",
+   "points": [
+    {
+     "y": "1686",
+     "t": "Discourse"
+    },
+    {
+     "y": "1695",
+     "t": "New System"
+    },
+    {
+     "y": "1704",
+     "t": "New Essays"
+    },
+    {
+     "y": "1710",
+     "t": "Theodicy"
+    },
+    {
+     "y": "1714",
+     "t": "Monadology"
+    }
+   ]
+  },
+  {
+   "at": "3.1",
+   "type": "thesis",
+   "id": "descartes",
+   "left": "body",
+   "op": "=",
+   "right": "extension",
+   "small": "and the quantity of motion is conserved: mass times velocity",
+   "tag": "the starting point is physics"
+  },
+  {
+   "at": "3.3",
+   "type": "compare",
+   "kicker": "1686 · Descartes’s mistake",
+   "a": {
+    "h": "m · v",
+    "small": "quantity of motion"
+   },
+   "b": {
+    "h": "m · v²",
+    "small": "living force"
+   },
+   "arrow": "what is conserved"
+  },
+  {
+   "at": "3.4",
+   "type": "big",
+   "kicker": "The philosophical consequence",
+   "h": "In bodies there is<br>something active, not geometric",
+   "small": "if there is force, there is more than extension"
+  },
+  {
+   "at": "3.6",
+   "type": "vs",
+   "soft": true,
+   "kicker": "<i>New System</i>",
+   "no": {
+    "h": "Descartes",
+    "d": "scorns substantial forms"
+   },
+   "yes": {
+    "h": "Leibniz",
+    "d": "a modern rehabilitates them, in a new way"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "quote",
+   "src": "Leibniz · letter to Arnauld, 1687",
+   "text": "What is not truly one being is not truly a being either.",
+   "tag": "the second motive: unity"
+  },
+  {
+   "at": "4.3",
+   "type": "eq",
+   "kicker": "Two senses of the word",
+   "terms": [
+    {
+     "gr": "not one",
+     "me": "not truly one"
+    }
+   ],
+   "result": {
+    "gr": "not a being",
+    "me": "not truly a being"
+   }
+  },
+  {
+   "at": "4.4",
+   "type": "chips",
+   "kicker": "Aggregates",
+   "items": [
+    "a flock",
+    "a heap of stones",
+    "an army"
+   ],
+   "small": "our mind gives them their unity when it counts them"
+  },
+  {
+   "at": "4.6",
+   "type": "chain",
+   "kicker": "If bodies were pure extension",
+   "nodes": [
+    {
+     "h": "aggregates",
+     "small": "of aggregates, without end"
+    },
+    {
+     "h": "unities",
+     "small": "true"
+    },
+    {
+     "h": "monads",
+     "small": "monás: unit"
+    }
+   ],
+   "arrows": [
+    "require",
+    "→"
+   ]
+  },
+  {
+   "at": "4.9",
+   "type": "vs",
+   "no": {
+    "h": "An atom",
+    "d": "with extension, shape and parts"
+   },
+   "yes": {
+    "h": "A metaphysical point",
+    "d": "a unit of force"
+   }
+  },
+  {
+   "at": "5.1",
+   "type": "list",
+   "kicker": "<i>Monadology</i> · what is simple",
+   "items": [
+    "does not perish by division",
+    "is not formed by composition",
+    "begins only by creation",
+    "ends only by annihilation"
+   ]
+  },
+  {
+   "at": "5.3",
+   "type": "quote",
+   "src": "<i>Monadology</i> § 7",
+   "text": "Monads have no windows.",
+   "tag": "nothing can enter from outside: there are no parts to move"
+  },
+  {
+   "at": "5.5",
+   "type": "pills",
+   "kicker": "A dart aimed at the schools",
+   "strike": [
+    "sensible species"
+   ],
+   "h2": "Accidents do not wander about outside substances",
+   "pills": [
+    "each substance, closed"
+   ]
+  },
+  {
+   "at": "5.6",
+   "type": "compare",
+   "kicker": "Knowing",
+   "a": {
+    "h": "Aristotle and Thomas",
+    "small": "receiving the form without the matter"
+   },
+   "b": {
+    "h": "Leibniz",
+    "small": "each monad draws it from its own depths"
+   },
+   "arrow": "denies reception"
+  },
+  {
+   "at": "5.9",
+   "type": "big",
+   "kicker": "Keep it in mind all week",
+   "h": "Here he parts<br>most clearly from realism"
+  },
+  {
+   "at": "6.1",
+   "type": "term",
+   "kicker": "Without parts, they differ by their perceptions",
+   "term": "Identity of indiscernibles",
+   "def": "no two monads can be exactly alike"
+  },
+  {
+   "at": "6.4",
+   "type": "big",
+   "kicker": "Herrenhausen · fourth letter to Clarke",
+   "h": "Two perfectly<br>identical leaves",
+   "small": "the Electress Sophia’s challenge: he looked for them in vain"
+  },
+  {
+   "at": "6.6",
+   "type": "chain",
+   "kicker": "Not a botanical curiosity",
+   "nodes": [
+    {
+     "h": "two identical things"
+    },
+    {
+     "h": "God without a reason",
+     "small": "to put them here or there"
+    },
+    {
+     "h": "violates sufficient reason"
+    }
+   ],
+   "small": "objection since Kant: two drops of water could differ only by place"
+  },
+  {
+   "at": "7.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The inner life of a monad",
+   "a": {
+    "h": "Perception",
+    "small": "a multitude in unity"
+   },
+   "b": {
+    "h": "Appetition",
+    "small": "from one perception to another"
+   }
+  },
+  {
+   "at": "7.4",
+   "type": "vs",
+   "kicker": "A discovery ahead of its time",
+   "no": {
+    "h": "The Cartesians",
+    "d": "count as nothing what we do not notice"
+   },
+   "yes": {
+    "h": "Leibniz",
+    "d": "not every perception is conscious"
+   }
+  },
+  {
+   "at": "7.6",
+   "type": "big",
+   "kicker": "<i>New Essays</i> · preface",
+   "h": "To hear the sea,<br>you hear each wave",
+   "small": "though none stands out separately"
+  },
+  {
+   "at": "7.8",
+   "type": "pills",
+   "kicker": "Small perceptions explain",
+   "h2": "and, when reflective, perception is <em>apperception</em>",
+   "pills": [
+    "habit",
+    "taste",
+    "presentiments",
+    "sleep"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "steps",
+   "src": "§ 17 · the mill argument",
+   "items": [
+    "a machine that thinks",
+    "enlarged like a mill",
+    "inside, only parts pushing one another"
+   ],
+   "small": "never anything that explains a perception"
+  },
+  {
+   "at": "8.4",
+   "type": "thesis",
+   "left": "perception",
+   "op": "≠",
+   "right": "shapes and motions",
+   "small": "it must be sought in what is simple"
+  },
+  {
+   "at": "8.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Does it prove anything or show ignorance?",
+   "a": {
+    "h": "Debated today",
+    "small": "its scope"
+   },
+   "b": {
+    "h": "Realism shares",
+    "small": "knowing is not a displacement of parts"
+   }
+  },
+  {
+   "at": "8.9",
+   "type": "term",
+   "kicker": "With Aristotle’s word",
+   "term": "entelechy",
+   "def": "a perfection in itself that makes the monad the source of its actions: incorporeal automata"
+  },
+  {
+   "at": "9.1",
+   "type": "steps",
+   "src": "Grades of monads",
+   "items": [
+    "bare: confused perception",
+    "souls: feeling and memory",
+    "spirits: eternal truths"
+   ],
+   "small": "they raise us to science, to the I and to God"
+  },
+  {
+   "at": "9.5",
+   "type": "compare",
+   "kicker": "§ 30 · through reflection we think of the I",
+   "a": {
+    "h": "Leibniz",
+    "small": "bare monads, souls, spirits"
+   },
+   "b": {
+    "h": "Aristotle",
+    "small": "vegetative, sensitive, intellective"
+   },
+   "arrow": "recalls",
+   "sym": true
+  },
+  {
+   "at": "9.7",
+   "type": "words",
+   "kicker": "Spirits, at the end of the <i>Monadology</i>",
+   "big": "city of God",
+   "items": [
+    "mirrors of the universe",
+    "images of God",
+    "God as architect, monarch and father"
+   ],
+   "small": "the moral kingdom within the natural kingdom"
+  },
+  {
+   "at": "10.1",
+   "type": "quote",
+   "src": "<i>Monadology</i> § 56",
+   "text": "Each monad is a living and perpetual mirror of the universe."
+  },
+  {
+   "at": "10.2",
+   "type": "big",
+   "kicker": "The same city seen from different sides",
+   "h": "As many universes<br>as monads",
+   "small": "perspectives on a single one"
+  },
+  {
+   "at": "10.3",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "What they represent",
+    "d": "all represent everything"
+   },
+   "yes": {
+    "h": "How clearly",
+    "d": "distinct: its region, the body; the rest confused"
+   }
+  },
+  {
+   "at": "10.5",
+   "type": "words",
+   "kicker": "Each portion of matter",
+   "items": [
+    "a garden full of plants",
+    "a pond full of fish",
+    "and each drop, another garden"
+   ]
+  },
+  {
+   "at": "11.1",
+   "type": "big",
+   "kicker": "Pre-established harmony · explanation of 1696",
+   "h": "Two clocks that always<br>show the same time",
+   "small": "there are three ways of explaining it"
+  },
+  {
+   "at": "11.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Real influence",
+    "small": "one moves the other: Descartes and the schools"
+   },
+   "b": {
+    "h": "Assistance",
+    "small": "the craftsman adjusts them: occasionalists"
+   }
+  },
+  {
+   "at": "11.6",
+   "type": "thesis",
+   "id": "leibniz",
+   "left": "agreement",
+   "op": "=",
+   "right": "initial precision",
+   "small": "each clock follows its own laws",
+   "tag": "the third way: Leibniz’s"
+  },
+  {
+   "at": "11.8",
+   "type": "list",
+   "kicker": "A surprising formula",
+   "items": [
+    "bodies, as if there were no souls",
+    "souls, as if there were no bodies",
+    "both, as if they influenced each other"
+   ]
+  },
+  {
+   "at": "12.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Everything rests on two principles",
+   "a": {
+    "h": "Contradiction",
+    "small": "necessary truths"
+   },
+   "b": {
+    "h": "Sufficient reason",
+    "small": "nothing happens without a reason, though we almost never know it"
+   }
+  },
+  {
+   "at": "12.4",
+   "type": "quote",
+   "src": "<i>Principles of Nature and Grace</i>",
+   "text": "Why is there something rather than nothing?",
+   "tag": "a great principle seldom used"
+  },
+  {
+   "at": "12.5",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "nothing",
+     "small": "simpler and easier"
+    },
+    {
+     "h": "the world",
+     "small": "calls for a reason"
+    },
+    {
+     "h": "not in the series",
+     "small": "of contingent things"
+    }
+   ]
+  },
+  {
+   "at": "12.8",
+   "type": "big",
+   "kicker": "§ 36 · the cause of my writing now",
+   "h": "Lengthening the series<br>does not explain it",
+   "small": "infinite shapes, motions and inclinations of the soul"
+  },
+  {
+   "at": "13.1",
+   "type": "thesis",
+   "left": "ultimate reason",
+   "op": "=",
+   "right": "necessary substance",
+   "small": "outside the series: God, only one, and he is enough",
+   "tag": "it carries with it the reason for its existence"
+  },
+  {
+   "at": "13.3",
+   "type": "term",
+   "kicker": "§ 47 · how monads arise",
+   "term": "fulgurations",
+   "def": "continual, of the divinity, limited by the receptivity of the creature"
+  },
+  {
+   "at": "13.4",
+   "type": "duo",
+   "a": "leibniz",
+   "b": "newton",
+   "small": "Samuel Clarke, Newton’s spokesman:",
+   "big": "space, time and providence"
+  },
+  {
+   "at": "13.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Clumsy clockmaker",
+    "small": "Leibniz on the Newtonian God"
+   },
+   "b": {
+    "h": "Absent God",
+    "small": "Clarke on Leibniz’s God"
+   },
+   "small": "Leibniz’s death cut the discussion short"
+  },
+  {
+   "at": "14.1",
+   "type": "checks",
+   "h2": "The realist’s gratitude",
+   "items": [
+    "unity and activity in bodies",
+    "substantial forms recovered",
+    "the language of entelechy"
+   ]
+  },
+  {
+   "at": "14.4",
+   "type": "thesis",
+   "id": "aristoteles",
+   "left": "being",
+   "op": "=",
+   "right": "one",
+   "small": "<i>Metaphysics</i> IV; Thomas, on the transcendentals",
+   "tag": "pure tradition"
+  },
+  {
+   "at": "14.5",
+   "type": "list",
+   "kicker": "Also worth keeping",
+   "items": [
+    "the mill: thought is not mechanism",
+    "small perceptions",
+    "compatible with the soul’s habitual knowledge of itself"
+   ]
+  },
+  {
+   "at": "14.7",
+   "type": "quote",
+   "src": "Leibniz against Locke",
+   "text": "There is nothing in the intellect that was not first in the senses, except the intellect itself.",
+   "tag": "a Thomist accepts it: the light of the agent intellect"
+  },
+  {
+   "at": "15.1",
+   "type": "sage",
+   "id": "aristoteles",
+   "quote": "The soul is in a certain way all things.",
+   "tag": "<i>On the Soul</i> III · in knowing it becomes intentionally what it knows"
+  },
+  {
+   "at": "15.3",
+   "type": "vs",
+   "kicker": "The knower also has the form of another",
+   "no": {
+    "h": "Closed mirror",
+    "d": "the windowless monad"
+   },
+   "yes": {
+    "h": "Openness",
+    "d": "that is what knowledge is"
+   }
+  },
+  {
+   "at": "15.4",
+   "type": "big",
+   "kicker": "If nothing enters the monad",
+   "h": "Truth depends<br>on a programmed agreement",
+   "small": "it represents the world only because God so arranged it"
+  },
+  {
+   "at": "15.5",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "God works in every agent without taking away its own operation",
+   "tag": "<i>Summa Theologiae</i> I, q. 105, a. 5 · true causes, though secondary"
+  },
+  {
+   "at": "15.8",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Real dealings",
+    "small": "between things"
+   },
+   "b": {
+    "h": "Choreography",
+    "small": "pre-established harmony"
+   },
+   "small": "however ingenious, it replaces them"
+  },
+  {
+   "at": "16.1",
+   "type": "checks",
+   "h2": "Sufficient reason: the realist accepts",
+   "items": [
+    "every being is intelligible",
+    "what begins to be has a cause"
+   ]
+  },
+  {
+   "at": "16.3",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Leibniz asks for something more",
+   "no": {
+    "h": "Like a theorem",
+    "d": "everything deducible, even free choices"
+   },
+   "yes": {
+    "h": "Next week",
+    "d": "how he tries to avoid it"
+   }
+  },
+  {
+   "at": "16.6",
+   "type": "thesis",
+   "left": "being",
+   "op": "=",
+   "right": "act",
+   "small": "not deduced from concepts but encountered, first in sensible things",
+   "tag": "Thomas"
+  },
+  {
+   "at": "16.7",
+   "type": "compare",
+   "kicker": "Why is there something rather than nothing? God",
+   "a": {
+    "h": "A concept",
+    "small": "that binds God"
+   },
+   "b": {
+    "h": "A freedom",
+    "small": "that gives being out of love"
+   },
+   "arrow": "not this, but",
+   "small": "realism answers without shutting creatures up in themselves"
+  }
+ ],
+ "fin": "Now read the Monadology and the Principles of Nature and Grace with your own eyes."
+}

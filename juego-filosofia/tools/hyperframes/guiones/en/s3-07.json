@@ -1,0 +1,319 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s3-07.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "academia/sem-3.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-platon.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.3",
+   "img": "e-35.jpg",
+   "move": "up"
+  },
+  {
+   "at": "4.1",
+   "img": "e-23.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.4",
+   "img": "esc-maimonides.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "e-35.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-platon.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.5",
+   "img": "e-23.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.1",
+   "img": "academia/s3-07.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.3",
+   "img": "academia/s3-08.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "Alexandria, founded by Alexander in 331 BC",
+   "h": "A large Jewish community<br>that spoke Greek",
+   "small": "there the Hebrew Bible was translated into Greek: the Septuagint"
+  },
+  {
+   "at": "1.3",
+   "type": "timeline",
+   "kicker": "Philo of Alexandria",
+   "points": [
+    {
+     "y": "c. 20 BC",
+     "t": "born to a wealthy and influential family"
+    },
+    {
+     "y": "c. AD 40",
+     "t": "embassy to the emperor Caligula"
+    }
+   ],
+   "small": "to defend the Jews of his city · he recounted it in a treatise"
+  },
+  {
+   "at": "2.1",
+   "type": "duo",
+   "a": "moises",
+   "b": "platon",
+   "small": "for Philo, the Law of Moses<br>and the best of Greek philosophy say",
+   "big": "the same truth"
+  },
+  {
+   "at": "2.3",
+   "type": "compare",
+   "kicker": "How can they be reconciled?",
+   "a": {
+    "h": "the god of Genesis",
+    "small": "walks in the garden"
+   },
+   "b": {
+    "h": "the god of the philosophers",
+    "small": "immaterial"
+   },
+   "sym": true
+  },
+  {
+   "at": "2.4",
+   "type": "words",
+   "kicker": "Allegory: beneath the letter, a spiritual sense",
+   "items": [
+    "paradise · virtue",
+    "Adam · the mind",
+    "Eve · sense perception"
+   ]
+  },
+  {
+   "at": "3.1",
+   "type": "chain",
+   "kicker": "The Stoics already applied it to Homer",
+   "nodes": [
+    {
+     "h": "Philo",
+     "small": "biblical reading"
+    },
+    {
+     "h": "Clement",
+     "small": "and Origen of Alexandria"
+    },
+    {
+     "h": "Middle Ages",
+     "small": "Christian exegesis"
+    }
+   ]
+  },
+  {
+   "at": "3.2",
+   "type": "eq",
+   "kicker": "Without abandoning the literal sense: care for both",
+   "terms": [
+    {
+     "gr": "the symbol",
+     "me": "like the soul"
+    },
+    {
+     "gr": "the letter",
+     "me": "like the body"
+    }
+   ]
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "God, absolutely transcendent",
+   "h": "We know that he exists,<br>but not what he is"
+  },
+  {
+   "at": "4.3",
+   "type": "quote",
+   "src": "God to Moses at the burning bush, in the Greek version",
+   "text": "I am he who is.",
+   "tag": "Philo: true being, of whom no proper name can be spoken"
+  },
+  {
+   "at": "4.4",
+   "type": "chips",
+   "kicker": "A negative theology that will reappear in",
+   "items": [
+    "Plotinus",
+    "Pseudo-Dionysius",
+    "Maimonides"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "mega",
+   "kicker": "Between the inaccessible God and the world",
+   "word": "λόγος",
+   "h2": "God’s reason and image · instrument of creation",
+   "small": "the place of the ideas · “God’s firstborn,” even a “second god”"
+  },
+  {
+   "at": "5.4",
+   "type": "thesis",
+   "left": "Ideas",
+   "right": "thoughts of God",
+   "small": "like an architect who first designs the city in his mind",
+   "tag": "the intelligible world: the Logos already engaged in creating"
+  },
+  {
+   "at": "6.1",
+   "type": "sage",
+   "id": "juan",
+   "quote": "In the beginning was the Logos.",
+   "h2": "for John, the Logos became flesh: unthinkable for Philo",
+   "tag": "did John know Philo? A disputed question"
+  },
+  {
+   "at": "6.3",
+   "type": "compare",
+   "kicker": "What is certain",
+   "a": {
+    "h": "Church Fathers",
+    "small": "read him and preserved his works"
+   },
+   "b": {
+    "h": "rabbinic Judaism",
+    "small": "paid him little attention"
+   },
+   "sym": true
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "A broader movement",
+   "h": "Middle Platonism",
+   "small": "from the 1st century BC to the 3rd century AD"
+  },
+  {
+   "at": "7.2",
+   "type": "chips",
+   "kicker": "After the Academy’s skepticism, back to Plato",
+   "items": [
+    "Plutarch of Chaeronea",
+    "Alcinous · a handbook",
+    "Numenius of Apamea"
+   ],
+   "small": "Plato read as a system, with Aristotelian, Stoic and Pythagorean elements"
+  },
+  {
+   "at": "7.3",
+   "type": "checks",
+   "h2": "They affirm…",
+   "items": [
+    "a transcendent supreme god, often the Good",
+    "the Ideas as thoughts of that god"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "the Ideas: the model of the world in the divine mind",
+   "tag": "<i>Summa Theologiae</i> · “I am he who is,” the most proper name of God"
+  },
+  {
+   "at": "8.3",
+   "type": "chain",
+   "kicker": "Two corrections · 1 · the intermediary",
+   "nodes": [
+    {
+     "h": "supreme God"
+    },
+    {
+     "h": "the Logos",
+     "small": "almost a second god"
+    },
+    {
+     "h": "material things"
+    }
+   ],
+   "small": "Philo thinks God cannot touch material things directly"
+  },
+  {
+   "at": "8.5",
+   "type": "vs",
+   "kicker": "Christian realism",
+   "no": {
+    "h": "A subordinate god",
+    "d": "a lower intermediary"
+   },
+   "yes": {
+    "h": "God creates from nothing",
+    "d": "the Word is God himself, as Nicaea will affirm"
+   }
+  },
+  {
+   "at": "8.6",
+   "type": "compare",
+   "kicker": "2 · We know more than that God exists",
+   "a": {
+    "h": "THAT HE EXISTS"
+   },
+   "b": {
+    "h": "SOMETHING OF WHAT HE IS",
+    "small": "through analogy, from his works"
+   },
+   "arrow": "and also"
+  },
+  {
+   "at": "8.8",
+   "type": "big",
+   "h": "Allegory is valid if it respects the text",
+   "small": "not if it replaces it"
+  },
+  {
+   "at": "9.1",
+   "type": "quote",
+   "src": "Numenius",
+   "text": "What is Plato but Moses speaking Attic Greek?",
+   "tag": "Athens and Jerusalem begin to seek each other out and to argue"
+  },
+  {
+   "at": "9.3",
+   "type": "mega",
+   "kicker": "Next week: Plotinus",
+   "word": "the One",
+   "h2": "the last great philosopher of pagan antiquity"
+  }
+ ]
+}

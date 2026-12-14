@@ -1,0 +1,47 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "esc-epicuro.jpg", "move": "in" },
+    { "at": "1.3", "img": "academia/s3-02.jpg", "move": "r" },
+    { "at": "2.1", "img": "esc-democrito.jpg", "move": "l" },
+    { "at": "3.1", "img": "e-34.jpg", "move": "up" },
+    { "at": "4.1", "img": "esc-b-meneceo.jpg", "move": "r" },
+    { "at": "5.1", "img": "esc-epicuro.jpg", "move": "out" },
+    { "at": "6.1", "img": "academia/sem-3.jpg", "move": "in" },
+    { "at": "7.1", "img": "esc-lucrecio.jpg", "move": "l" },
+    { "at": "7.2", "img": "esc-b-rerum-natura.jpg", "move": "up" },
+    { "at": "8.1", "img": "esc-aristoteles.jpg", "move": "in" },
+    { "at": "8.4", "img": "esc-tomas.jpg", "move": "r" },
+    { "at": "8.6", "img": "e-1.jpg", "move": "l" },
+    { "at": "9.1", "img": "esc-epicuro.jpg", "move": "out" },
+    { "at": "9.4", "img": "e-2.jpg", "move": "in" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "sage", "id": "epicuro", "h2": "nacido en Samos, de padres atenienses", "tag": "hacia el 306 compra en Atenas una casa con huerto: el Jardín" },
+    { "at": "1.3", "type": "pills", "kicker": "El Jardín", "h2": "una comunidad de amigos que vivían con sencillez", "pills": [ "se admitían <b>mujeres</b>", "y <b>esclavos</b>", "Leontion", "Temista" ] },
+    { "at": "1.4", "type": "list", "kicker": "De sus numerosísimas obras nos quedan", "items": [ "tres cartas", "dos colecciones de máximas", "fragmentos" ] },
+    { "at": "2.1", "type": "thesis", "id": "democrito", "left": "todo", "right": "átomos + vacío", "small": "nada nace de la nada ni se reduce a la nada", "tag": "Epicuro retoma el atomismo para liberar del miedo" },
+    { "at": "2.4", "type": "pills", "kicker": "También compuestos de átomos", "pills": [ "el <b>alma</b>: átomos finos que se dispersan al morir", "los <b>dioses</b>: felices entre los mundos, sin ocuparse de nosotros" ] },
+    { "at": "3.1", "type": "mega", "kicker": "Una corrección a Demócrito", "word": "clinamen", "h2": "la desviación" },
+    { "at": "3.2", "type": "chain", "nodes": [ { "h": "caída", "small": "por su peso" }, { "h": "desvío mínimo", "small": "momento y lugar indeterminados" }, { "h": "choques", "small": "se forman los cuerpos" } ], "small": "sin ella, según Lucrecio: una cadena infinita de causas, sin libre voluntad" },
+    { "at": "3.4", "type": "duo", "a": "lucrecio", "b": "ciceron", "small": "no está en los textos de Epicuro:<br>la conocemos por", "big": "otros testimonios" },
+    { "at": "4.1", "type": "thesis", "left": "placer", "right": "principio y fin", "small": "de la vida feliz", "tag": "Epicuro es hedonista" },
+    { "at": "4.3", "type": "vs", "kicker": "Cuidado con la caricatura · <i>Carta a Meneceo</i>", "no": { "h": "El goce de los disolutos", "d": "la excitación del momento" }, "yes": { "h": "No sufrir", "d": "ni dolor en el cuerpo ni turbación en el alma" } },
+    { "at": "4.5", "type": "eq", "terms": [ { "gr": "ἀπονία", "tr": "aponía", "me": "sin dolor en el cuerpo" }, { "gr": "ἀταραξία", "tr": "ataraxia", "me": "sin turbación en el alma" } ], "result": { "gr": "placer", "me": "el estado sereno de quien no carece de nada" } },
+    { "at": "5.1", "type": "list", "kicker": "Epicuro clasifica los deseos", "items": [ "<b>naturales y necesarios</b> · comer con hambre", "<b>naturales, no necesarios</b> · manjares refinados", "<b>vanos</b> · riqueza ilimitada, poder, fama" ] },
+    { "at": "5.5", "type": "checks", "h2": "El sabio…", "items": [ "satisface los primeros", "disfruta con moderación de los segundos", "elimina los terceros" ] },
+    { "at": "5.6", "type": "quote", "src": "Epicuro", "text": "Pan y agua dan el placer más alto a quien los necesita.", "tag": "la prudencia, que calcula placeres y dolores, vale más que la filosofía" },
+    { "at": "6.1", "type": "chain", "kicker": "Contra el miedo más grande", "nodes": [ { "h": "bien y mal", "small": "residen en la sensación" }, { "h": "la muerte", "small": "privación de sensación" } ], "arrows": [ "pero" ] },
+    { "at": "6.3", "type": "big", "kicker": "La muerte no es nada para nosotros", "h": "Mientras somos, ella no está;<br>cuando está, ya no somos.", "small": "Lucrecio: la eternidad posterior a la muerte es espejo de la anterior al nacimiento" },
+    { "at": "7.1", "type": "list", "kicker": "Tetrafármaco · el cuádruple remedio (Filodemo de Gádara)", "items": [ "no hay que temer a los dioses", "no hay que temer a la muerte", "el bien es fácil de conseguir", "el mal es fácil de soportar" ] },
+    { "at": "7.2", "type": "timeline", "kicker": "Tito Lucrecio Caro · <i>Sobre la naturaleza de las cosas</i>", "points": [
+      { "y": "s. I a.C.", "t": "todo el sistema en un gran poema latino" }, { "y": "1417", "t": "lo redescubre Poggio Bracciolini" }, { "y": "Renacimiento", "t": "se difunde el atomismo" } ], "small": "¿cuánto influyó en la ciencia moderna? Una cuestión discutida" },
+    { "at": "8.1", "type": "checks", "h2": "El realismo respeta su <em>honestidad</em>", "items": [ "quiso librar al ser humano del miedo", "su crítica de los deseos vanos sigue siendo sabia" ] },
+    { "at": "8.2", "type": "big", "kicker": "Pero su física no puede sostener su ética", "h": "¿Un choque de partículas puede ser verdadero?" },
+    { "at": "8.4", "type": "sage", "id": "tomas", "h2": "el intelecto capta lo universal y lo necesario", "tag": "el alma no es átomos que se dispersan: es la forma del cuerpo, capaz de subsistir" },
+    { "at": "8.5", "type": "vs", "kicker": "El azar no salva la libertad", "no": { "h": "Un desvío sin causa", "d": "otro accidente" }, "yes": { "h": "Una elección", "d": "eso es la libertad" } },
+    { "at": "8.6", "type": "sage", "id": "aristoteles", "quote": "El placer corona el obrar bien como la lozanía corona la juventud.", "h2": "<i>Ética a Nicómaco</i>", "tag": "lo que hace feliz es el bien verdadero; el placer viene con él" },
+    { "at": "9.1", "type": "chips", "kicker": "Muy atacado", "items": [ "estoicos", "platónicos", "cristianos" ], "small": "veían en él la negación de la providencia y de la inmortalidad" },
+    { "at": "9.2", "type": "mega", "kicker": "Una vida retirada entre amigos, sin miedos inútiles", "word": "«vive oculto»", "h2": "su lema" },
+    { "at": "9.4", "type": "compare", "kicker": "La próxima semana: los estoicos", "a": { "h": "AZAR", "small": "de átomos" }, "b": { "h": "SER VIVO", "small": "gobernado por la razón" }, "arrow": "el cosmos" }
+  ]
+}

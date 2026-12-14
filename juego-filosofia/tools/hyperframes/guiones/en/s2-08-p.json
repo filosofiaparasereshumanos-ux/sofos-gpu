@@ -1,0 +1,710 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s2-08.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "e-39.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "e-34.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.5",
+   "img": "e-17.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.6",
+   "img": "e-29.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "academia/sem-2.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.7",
+   "img": "esc-avicena.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "e-27.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "e-28.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "e-37.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.3",
+   "img": "esc-heraclito.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-socrates.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.1",
+   "img": "e-1.jpg",
+   "move": "r"
+  },
+  {
+   "at": "10.4",
+   "img": "esc-protagoras.jpg",
+   "move": "up"
+  },
+  {
+   "at": "11.1",
+   "img": "e-2.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.1",
+   "img": "e-31.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.1",
+   "img": "obras/creacion-adan.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.1",
+   "img": "e-16.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.3",
+   "img": "esc-averroes.jpg",
+   "move": "l"
+  },
+  {
+   "at": "14.6",
+   "img": "e-7.jpg",
+   "move": "up"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.5",
+   "img": "esc-b-suma.jpg",
+   "move": "r"
+  },
+  {
+   "at": "16.1",
+   "img": "e-23.jpg",
+   "move": "out"
+  },
+  {
+   "at": "16.5",
+   "img": "e-26.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "Before the arguments, a map",
+   "h": "Not a book, but<br>a collection of treatises"
+  },
+  {
+   "at": "1.2",
+   "type": "list",
+   "kicker": "The first books",
+   "items": [
+    "Alpha: the first causes and the predecessors",
+    "Little Alpha: the knowledge of truth",
+    "Beta: fourteen aporiai"
+   ]
+  },
+  {
+   "at": "1.5",
+   "type": "chips",
+   "kicker": "And then…",
+   "items": [
+    "Gamma: being and non-contradiction",
+    "Delta: a dictionary",
+    "Epsilon: the theoretical sciences",
+    "Zeta · Eta · Theta: the core"
+   ],
+   "hl": [
+    3
+   ],
+   "small": "substance, matter and form, act and potency"
+  },
+  {
+   "at": "1.9",
+   "type": "words",
+   "kicker": "The last books",
+   "items": [
+    "Iota<br><i>the one</i>",
+    "Kappa<br><i>repeats</i>",
+    "Lambda<br><i>the first mover</i>",
+    "Mu and Nu<br><i>numbers and Ideas</i>"
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "quote",
+   "src": "Aristotle · <i>Metaphysics</i> I, 1",
+   "text": "All human beings by nature desire to know.",
+   "tag": "the proof: we love our senses, above all sight"
+  },
+  {
+   "at": "2.3",
+   "type": "chain",
+   "kicker": "A ladder",
+   "nodes": [
+    {
+     "h": "animals",
+     "small": "sensation, some memory"
+    },
+    {
+     "h": "experience",
+     "small": "empeiría"
+    },
+    {
+     "h": "art and science"
+    }
+   ]
+  },
+  {
+   "at": "2.5",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Wiser: the one who knows the why",
+   "no": {
+    "h": "Experience",
+    "d": "this remedy cured Callias and Socrates"
+   },
+   "yes": {
+    "h": "Art",
+    "d": "knows why it cures everyone, like the master builder"
+   }
+  },
+  {
+   "at": "3.1",
+   "type": "pills",
+   "kicker": "The wisdom being sought",
+   "pills": [
+    "of everything, not of each thing",
+    "difficult and exact",
+    "teaches the causes",
+    "sought for its own sake",
+    "governing"
+   ]
+  },
+  {
+   "at": "3.3",
+   "type": "mega",
+   "kicker": "The origin of philosophizing",
+   "word": "θαυμάζειν",
+   "h2": "thaumázein · wonder",
+   "small": "first what is close at hand; then the moon, the sun, the stars, the origin of the whole"
+  },
+  {
+   "at": "3.5",
+   "type": "big",
+   "kicker": "He says with a smile",
+   "h": "Myth is made<br>of marvels",
+   "small": "whoever wonders knows himself ignorant"
+  },
+  {
+   "at": "3.6",
+   "type": "vs",
+   "no": {
+    "h": "For its usefulness"
+   },
+   "yes": {
+    "h": "For its own sake",
+    "d": "the only free science, like the man who exists for himself"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "A more than human knowledge?",
+   "h": "Poets tell<br>many lies",
+   "small": "against Simonides: the divine is not jealous"
+  },
+  {
+   "at": "4.4",
+   "type": "checks",
+   "h2": "Divine in two senses",
+   "items": [
+    "the one most fitting for God to have",
+    "it deals with the divine, cause and principle of all"
+   ]
+  },
+  {
+   "at": "4.6",
+   "type": "list",
+   "kicker": "Epsilon · three theoretical philosophies",
+   "items": [
+    "physics: what moves",
+    "mathematics: the motionless, not separate",
+    "first philosophy: the motionless and separate"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A centuries-old tension",
+   "a": {
+    "h": "Gamma",
+    "small": "universal science of being as being"
+   },
+   "b": {
+    "h": "Epsilon",
+    "small": "science of one kind of being: the divine"
+   },
+   "small": "ontology or theology?"
+  },
+  {
+   "at": "5.5",
+   "type": "quote",
+   "src": "Aristotle · <i>Metaphysics</i> Epsilon",
+   "text": "If there is a motionless substance, its science will be prior, it will be first philosophy, and it will be universal precisely because it is first.",
+   "tag": "what is first sheds light on all, as health on the healthy"
+  },
+  {
+   "at": "5.7",
+   "type": "duo",
+   "a": "avicena",
+   "b": "averroes",
+   "small": "The medievals take sides:",
+   "big": "being, or God and the separate substances"
+  },
+  {
+   "at": "6.1",
+   "type": "list",
+   "kicker": "Epsilon · four senses of being",
+   "items": [
+    "incidentally: the musician is just",
+    "as the true",
+    "according to the categories",
+    "in potency and in act"
+   ]
+  },
+  {
+   "at": "6.4",
+   "type": "vs",
+   "kicker": "The true and the false",
+   "no": {
+    "h": "In things"
+   },
+   "yes": {
+    "h": "In thought",
+    "d": "which combines and separates"
+   }
+  },
+  {
+   "at": "6.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Categories",
+    "small": "substance, quality, quantity…"
+   },
+   "b": {
+    "h": "Potency and act",
+    "small": "he sees who is seeing and who is able to see"
+   },
+   "small": "first philosophy: the senses of being outside the mind"
+  },
+  {
+   "at": "7.1",
+   "type": "thesis",
+   "left": "being",
+   "op": "=",
+   "right": "one",
+   "small": "“one man,” “a man who is” and “man” say the same thing",
+   "tag": "Gamma: they always go together"
+  },
+  {
+   "at": "7.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Heap of stones",
+    "small": "less one, less a being"
+   },
+   "b": {
+    "h": "Tree",
+    "small": "more one, more a being"
+   },
+   "small": "what loses its unity loses its being"
+  },
+  {
+   "at": "7.5",
+   "type": "words",
+   "kicker": "In the Middle Ages · the transcendentals",
+   "items": [
+    "one",
+    "true",
+    "good"
+   ],
+   "small": "they accompany being in all the categories"
+  },
+  {
+   "at": "7.6",
+   "type": "pills",
+   "kicker": "The philosopher also studies",
+   "h2": "and, among the axioms, the firmest",
+   "pills": [
+    "the same and the other",
+    "contraries",
+    "the whole and the part",
+    "the axioms"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "checks",
+   "h2": "Gamma 3 · three features of the principle",
+   "items": [
+    "impossible to be mistaken about",
+    "the best known of all",
+    "not hypothetical"
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "sage",
+   "id": "heraclito",
+   "h2": "No one can believe the same thing is and is not, though some think Heraclitus said so",
+   "tag": "a person need not believe everything he says"
+  },
+  {
+   "at": "8.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two formulations",
+   "a": {
+    "h": "Ontological",
+    "small": "about things"
+   },
+   "b": {
+    "h": "Psychological",
+    "small": "about beliefs"
+   },
+   "small": "the first grounds the second: reality does not admit contradiction"
+  },
+  {
+   "at": "9.1",
+   "type": "term",
+   "kicker": "Gamma 4 · the defense",
+   "term": "élenkhos",
+   "def": "demonstration by refutation: showing that whoever denies it uses it"
+  },
+  {
+   "at": "9.3",
+   "type": "big",
+   "kicker": "The condition is minimal",
+   "h": "Enough that he says something<br>that signifies something",
+   "small": "“man”: two-footed animal, and not at the same time “not man”"
+  },
+  {
+   "at": "9.5",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "not signifying one thing"
+    },
+    {
+     "h": "signifying nothing"
+    },
+    {
+     "h": "neither conversation nor thought"
+    }
+   ],
+   "small": "one cannot think anything without thinking one thing"
+  },
+  {
+   "at": "9.6",
+   "type": "quote",
+   "src": "Aristotle · <i>Metaphysics</i> IV, 4",
+   "text": "Whoever denies it, in destroying reason, submits to reason.",
+   "tag": "the radical skeptic pays tribute to the principle he denies"
+  },
+  {
+   "at": "10.1",
+   "type": "list",
+   "kicker": "A practical refutation, almost a comedy",
+   "items": [
+    "why does he walk to Megara?",
+    "why not throw himself into the well?",
+    "he takes care: he does not think falling is good and not good"
+   ]
+  },
+  {
+   "at": "10.4",
+   "type": "sage",
+   "id": "protagoras",
+   "h2": "If everything that seems so to each is true, the same thing will be both true and false",
+   "tag": "Gamma 5 · against relativism"
+  },
+  {
+   "at": "10.5",
+   "type": "big",
+   "kicker": "Dreaming and waking",
+   "h": "No one dreaming in Libya<br>sets off for the Odeon",
+   "small": "the starting point of demonstration is not demonstration"
+  },
+  {
+   "at": "11.1",
+   "type": "eq",
+   "kicker": "Zeta · essence",
+   "terms": [
+    {
+     "gr": "τὸ τί ἦν εἶναι",
+     "tr": "to ti ên eînai",
+     "me": "“the what-it-was-to-be”"
+    }
+   ],
+   "result": {
+    "gr": "quod quid erat esse",
+    "tr": "quiditas · essentia",
+    "me": "what a thing is by itself"
+   }
+  },
+  {
+   "at": "11.4",
+   "type": "vs",
+   "soft": true,
+   "kicker": "What is this?",
+   "no": {
+    "h": "Being musical",
+    "d": "Socrates might not be musical and still be Socrates"
+   },
+   "yes": {
+    "h": "Being a rational animal",
+    "d": "belongs to his essence"
+   }
+  },
+  {
+   "at": "11.7",
+   "type": "thesis",
+   "left": "the primary thing",
+   "op": "=",
+   "right": "its essence",
+   "small": "if the essence of man were outside man, man would not be what he is",
+   "tag": "definition proper is only of substances"
+  },
+  {
+   "at": "12.1",
+   "type": "big",
+   "kicker": "Zeta 17 · starting over",
+   "h": "Not which candidates,<br>but what substance does",
+   "small": "it is a principle and a cause"
+  },
+  {
+   "at": "12.3",
+   "type": "list",
+   "kicker": "We are looking for a cause",
+   "h2": "Why are…",
+   "items": [
+    "these bricks and stones a house?",
+    "this flesh and these bones a man?"
+   ]
+  },
+  {
+   "at": "12.8",
+   "type": "eq",
+   "kicker": "A grammarian’s example",
+   "terms": [
+    {
+     "gr": "b",
+     "me": "letter"
+    },
+    {
+     "gr": "a",
+     "me": "letter"
+    }
+   ],
+   "result": {
+    "gr": "“ba”",
+    "me": "the letters and something more, which is not another letter"
+   }
+  },
+  {
+   "at": "12.10",
+   "type": "term",
+   "kicker": "That something more",
+   "term": "form",
+   "def": "not an element but a principle: the first cause of each thing’s being"
+  },
+  {
+   "at": "13.2",
+   "type": "vs",
+   "kicker": "Eta",
+   "no": {
+    "h": "A bond",
+    "d": "no participation to unite them"
+   },
+   "yes": {
+    "h": "One thing",
+    "d": "matter in potency, form in act"
+   }
+  },
+  {
+   "at": "13.3",
+   "type": "checks",
+   "h2": "Theta · act is prior to potency",
+   "items": [
+    "in definition: the possible is defined by what it can become",
+    "in substance: the adult before the child"
+   ]
+  },
+  {
+   "at": "13.4",
+   "type": "big",
+   "kicker": "The end is the act",
+   "h": "They do not see to have sight:<br>they have sight to see",
+   "small": "preparing Lambda: a substance that is act without any potency"
+  },
+  {
+   "at": "14.1",
+   "type": "sage",
+   "id": "avicena",
+   "h2": "He read it forty times without understanding it, until a short treatise by al-Farabi",
+   "tag": "as he tells in his autobiography"
+  },
+  {
+   "at": "14.3",
+   "type": "timeline",
+   "kicker": "A rich and eventful reception",
+   "points": [
+    {
+     "y": "Averroes",
+     "t": "the Commentator"
+    },
+    {
+     "y": "Thomas",
+     "t": "twelve books"
+    },
+    {
+     "y": "1597",
+     "t": "Suárez"
+    }
+   ],
+   "small": "the <i>Metaphysical Disputations</i> reorganize it"
+  },
+  {
+   "at": "14.6",
+   "type": "big",
+   "kicker": "Franz Brentano · 1862",
+   "h": "The manifold senses<br>of being in Aristotle",
+   "small": "given to a young German student, it awakened the question of being"
+  },
+  {
+   "at": "15.1",
+   "type": "checks",
+   "h2": "The bedrock of realist thought",
+   "items": [
+    "the principle of non-contradiction",
+    "the primacy of substance",
+    "the analogical unity of being"
+   ]
+  },
+  {
+   "at": "15.3",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "What the intellect first conceives, and into which it resolves all its concepts, is being",
+   "tag": "<i>Disputed Questions on Truth</i>, q. 1, a. 1"
+  },
+  {
+   "at": "15.5",
+   "type": "thesis",
+   "left": "non-contradiction",
+   "op": "←",
+   "right": "the notion of being",
+   "small": "one cannot affirm and deny at the same time",
+   "tag": "<i>Summa</i> I-II, q. 94, a. 2"
+  },
+  {
+   "at": "15.6",
+   "type": "big",
+   "kicker": "Against any relativism",
+   "h": "“Nothing is true”:<br>and he wants that to be true?"
+  },
+  {
+   "at": "16.1",
+   "type": "chain",
+   "kicker": "Thomas did not merely repeat",
+   "nodes": [
+    {
+     "h": "being"
+    },
+    {
+     "h": "substance"
+    },
+    {
+     "h": "form"
+    }
+   ],
+   "small": "that far Aristotle carried the question"
+  },
+  {
+   "at": "16.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A deeper composition",
+   "a": {
+    "h": "essence",
+    "small": "what a phoenix is"
+   },
+   "b": {
+    "h": "esse",
+    "small": "whether it exists"
+   },
+   "small": "<i>On Being and Essence</i>, ch. 4"
+  },
+  {
+   "at": "16.5",
+   "type": "quote",
+   "src": "Thomas Aquinas · <i>On the Power of God</i>, q. 7, a. 2, ad 9",
+   "text": "The actuality of all acts, and therefore the perfection of all perfections.",
+   "tag": "being"
+  },
+  {
+   "at": "16.6",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "God",
+   "op": "=",
+   "right": "subsistent being itself",
+   "small": "every creature has being by participation",
+   "tag": "Aristotle opened the door; Thomas walked through it"
+  }
+ ],
+ "fin": "Now, read Aristotle’s Metaphysics, especially books Gamma and Zeta."
+}

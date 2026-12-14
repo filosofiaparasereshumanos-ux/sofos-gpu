@@ -1,0 +1,330 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s7-03.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.4",
+   "img": "e-5.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.2",
+   "img": "esc-locke.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "e-29.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "academia/sem-7.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "e-27.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.5",
+   "img": "e-23.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "academia/s7-03.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.5",
+   "img": "esc-hume.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.1",
+   "img": "e-5.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.7",
+   "img": "e-28.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.9",
+   "img": "e-23.jpg",
+   "move": "up"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "timeline",
+   "kicker": "George Berkeley · 1685–1753 · Trinity College Dublin",
+   "points": [
+    {
+     "y": "1709",
+     "t": "New Theory of Vision"
+    },
+    {
+     "y": "1710",
+     "t": "Treatise Concerning the Principles"
+    },
+    {
+     "y": "1713",
+     "t": "Three Dialogues between Hylas and Philonous"
+    }
+   ],
+   "small": "he read Locke and Malebranche"
+  },
+  {
+   "at": "1.3",
+   "type": "chips",
+   "kicker": "A life between two shores",
+   "items": [
+    "Ireland",
+    "Bermuda",
+    "Rhode Island",
+    "Cloyne"
+   ],
+   "hl": [
+    3
+   ],
+   "small": "he ended up as the Anglican bishop of Cloyne"
+  },
+  {
+   "at": "1.4",
+   "type": "mega",
+   "kicker": "His philosophy",
+   "word": "immaterialism",
+   "small": "in defense of common sense, against skeptics and atheists"
+  },
+  {
+   "at": "2.2",
+   "type": "big",
+   "kicker": "From Locke: if we know only ideas…",
+   "h": "By what right do we claim an unperceived matter?"
+  },
+  {
+   "at": "2.3",
+   "type": "compare",
+   "a": {
+    "h": "Locke",
+    "small": "material substance: a “something I know not what”"
+   },
+   "b": {
+    "h": "Berkeley",
+    "small": "it is nothing: its notion is contradictory"
+   },
+   "arrow": "the next step"
+  },
+  {
+   "at": "3.1",
+   "type": "vs",
+   "kicker": "Against abstract ideas",
+   "no": {
+    "h": "A triangle in general",
+    "d": "neither right-angled nor oblique,<br>neither equilateral nor scalene"
+   },
+   "yes": {
+    "h": "Every idea is particular",
+    "d": "general only as a sign<br>of others like it"
+   }
+  },
+  {
+   "at": "3.4",
+   "type": "big",
+   "kicker": "The emptiest abstraction of all",
+   "h": "matter",
+   "small": "extension without color or hardness, existing with no one perceiving it"
+  },
+  {
+   "at": "4.1",
+   "type": "mega",
+   "kicker": "His central thesis",
+   "word": "esse est percipi",
+   "h2": "the being of sensible things is to be perceived"
+  },
+  {
+   "at": "4.2",
+   "type": "pills",
+   "kicker": "“The table I am writing on exists”",
+   "strike": [
+    "absolute existence of unthought things"
+   ],
+   "pills": [
+    "I see it and touch it",
+    "if I came back, I could perceive it",
+    "another spirit perceives it"
+   ]
+  },
+  {
+   "at": "4.4",
+   "type": "thesis",
+   "left": "esse",
+   "right": "percipi · percipere",
+   "small": "to exist is to be perceived or to perceive: spirits exist too"
+  },
+  {
+   "at": "5.1",
+   "type": "compare",
+   "kicker": "Second blow",
+   "a": {
+    "h": "Primary",
+    "small": "extension · figure"
+   },
+   "b": {
+    "h": "Secondary",
+    "small": "color · resistance"
+   },
+   "arrow": "inseparable",
+   "note": "no figure without color",
+   "small": "if colors are only in the mind, so is figure"
+  },
+  {
+   "at": "5.3",
+   "type": "words",
+   "kicker": "Relativity applies also to…",
+   "items": [
+    "heat",
+    "size",
+    "speed"
+   ],
+   "small": "they change with the observer"
+  },
+  {
+   "at": "5.4",
+   "type": "quote",
+   "src": "Berkeley",
+   "text": "An idea can only resemble another idea.",
+   "tag": "no copy of something that, by definition, is never perceived"
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "Berkeley says no",
+   "h": "Does the tree disappear<br>when no one is looking?"
+  },
+  {
+   "at": "6.3",
+   "type": "checks",
+   "h2": "The ideas of the senses…",
+   "items": [
+    "do not depend on my will",
+    "are stronger, livelier and more orderly",
+    "their cause is not inert matter, but a spirit"
+   ]
+  },
+  {
+   "at": "6.5",
+   "type": "term",
+   "kicker": "The laws of nature",
+   "term": "the language of God",
+   "def": "fixed rules; things persist because an infinite mind perceives them"
+  },
+  {
+   "at": "7.1",
+   "type": "quote",
+   "src": "Samuel Johnson, as Boswell tells it",
+   "text": "I refute it thus.",
+   "tag": "and he kicked a stone"
+  },
+  {
+   "at": "7.3",
+   "type": "vs",
+   "kicker": "But that refutes nothing",
+   "no": {
+    "h": "Imperceptible matter",
+    "d": "the only thing Berkeley denies"
+   },
+   "yes": {
+    "h": "Stone, hardness, pain",
+    "d": "all of that he accepts"
+   }
+  },
+  {
+   "at": "7.4",
+   "type": "chain",
+   "kicker": "Critique of physical causality",
+   "nodes": [
+    {
+     "h": "Body"
+    },
+    {
+     "h": "Body"
+    }
+   ],
+   "arrows": [
+    "regular sign of"
+   ],
+   "small": "bodies cause nothing"
+  },
+  {
+   "at": "7.5",
+   "type": "sage",
+   "id": "hume",
+   "h2": "he will apply the critique to spiritual substance too",
+   "tag": "the one Berkeley had left standing"
+  },
+  {
+   "at": "8.1",
+   "type": "list",
+   "kicker": "What a realist is grateful for",
+   "items": [
+    "<b>consistency</b>: if we know only ideas, Locke’s matter is idle",
+    "<b>insight</b>: a bare matter is an abstraction"
+   ]
+  },
+  {
+   "at": "8.4",
+   "type": "vs",
+   "kicker": "The realist disputes the premise, not the conclusion",
+   "no": {
+    "h": "Perceptions",
+    "d": "as the first thing known"
+   },
+   "yes": {
+    "h": "Things perceived",
+    "d": "the stone, the tree,<br>the foot that hurts"
+   }
+  },
+  {
+   "at": "8.7",
+   "type": "thesis",
+   "left": "esse",
+   "op": "≠",
+   "right": "percipi",
+   "small": "the being of the stone is to be: it exists and acts upon us",
+   "tag": "to perceive is always to perceive something that is not the perceiving itself"
+  },
+  {
+   "at": "8.8",
+   "type": "quote",
+   "src": "Étienne Gilson · <i>Methodical Realism</i>",
+   "text": "Whoever begins locked inside thought never gets out of it; whoever begins with things does not need to prove that they exist."
+  },
+  {
+   "at": "8.9",
+   "type": "compare",
+   "kicker": "God as cause",
+   "a": {
+    "h": "Berkeley",
+    "small": "God, the only agent"
+   },
+   "b": {
+    "h": "Thomas",
+    "small": "creatures, true causes"
+   }
+  }
+ ]
+}

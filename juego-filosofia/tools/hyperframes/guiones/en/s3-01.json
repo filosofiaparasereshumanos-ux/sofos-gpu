@@ -1,0 +1,344 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s3-01.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "e-2.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "academia/sem-3.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-socrates.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-diogenes.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.4",
+   "img": "e-2.jpg",
+   "move": "out"
+  },
+  {
+   "at": "7.2",
+   "img": "e-24.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-diogenes.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.6",
+   "img": "e-1.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.7",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "duo",
+   "a": "platon",
+   "b": "aristoteles",
+   "small": "last semester:",
+   "big": "the two great metaphysical systems"
+  },
+  {
+   "at": "1.3",
+   "type": "timeline",
+   "kicker": "Now we take a leap: the Hellenistic age",
+   "points": [
+    {
+     "y": "323 BC",
+     "t": "Alexander the Great dies in Babylon"
+    },
+    {
+     "y": "322 BC",
+     "t": "Aristotle dies"
+    },
+    {
+     "y": "31 BC",
+     "t": "battle of Actium"
+    }
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "compare",
+   "kicker": "The world changes scale",
+   "a": {
+    "h": "POLIS",
+    "small": "the independent city"
+   },
+   "b": {
+    "h": "KINGDOMS",
+    "small": "Alexander’s successors · later Rome"
+   },
+   "arrow": "absorbed into",
+   "small": "Greek, common language from Egypt to India · Alexandria rivals Athens"
+  },
+  {
+   "at": "2.5",
+   "type": "big",
+   "kicker": "Subjects of distant empires",
+   "h": "How can we live well, serenely,<br>in a world we do not control?"
+  },
+  {
+   "at": "3.1",
+   "type": "chain",
+   "kicker": "“Above all ethics”: a half-truth",
+   "nodes": [
+    {
+     "h": "physics"
+    },
+    {
+     "h": "logic"
+    },
+    {
+     "h": "the good life",
+     "small": "medicine for the soul · art of living"
+    }
+   ],
+   "arrows": [
+    "+",
+    "in the service of"
+   ]
+  },
+  {
+   "at": "3.5",
+   "type": "chips",
+   "kicker": "This semester",
+   "items": [
+    "Cynics",
+    "Epicureans",
+    "Stoics",
+    "Skeptics",
+    "Rome",
+    "Alexandria",
+    "Plotinus"
+   ],
+   "hl": [
+    6
+   ],
+   "small": "Neoplatonism, the great bridge to the Middle Ages"
+  },
+  {
+   "at": "4.1",
+   "type": "chain",
+   "kicker": "Let us begin with the most provocative",
+   "nodes": [
+    {
+     "h": "Socrates"
+    },
+    {
+     "h": "Antisthenes",
+     "small": "of Athens"
+    }
+   ],
+   "arrows": [
+    "disciple"
+   ],
+   "small": "present at his death, according to Plato’s <i>Phaedo</i>"
+  },
+  {
+   "at": "4.3",
+   "type": "thesis",
+   "left": "virtue",
+   "op": "is enough for",
+   "right": "happiness",
+   "small": "nothing more than the strength of a Socrates",
+   "tag": "Antisthenes admired Socratic strength of character"
+  },
+  {
+   "at": "4.4",
+   "type": "quote",
+   "src": "Attributed to Antisthenes",
+   "text": "I would rather go mad than feel pleasure.",
+   "tag": "founder of Cynicism? Many scholars doubt a direct link with Diogenes"
+  },
+  {
+   "at": "5.1",
+   "type": "sage",
+   "id": "diogenes",
+   "h2": "the Cynic par excellence",
+   "tag": "he came to Athens as an exile"
+  },
+  {
+   "at": "5.2",
+   "type": "mega",
+   "kicker": "An earthenware jar · eating and sleeping in public",
+   "word": "κύων",
+   "h2": "kyon · “dog”",
+   "small": "hence the name <b>Cynics</b>"
+  },
+  {
+   "at": "5.3",
+   "type": "big",
+   "kicker": "His motto, according to Diogenes Laertius",
+   "h": "Deface the currency",
+   "small": "discredit conventions to return to nature"
+  },
+  {
+   "at": "5.4",
+   "type": "term",
+   "kicker": "Virtue is reached with the bare minimum",
+   "term": "ἄσκησις · áskesis",
+   "def": "training of body and soul"
+  },
+  {
+   "at": "6.1",
+   "type": "list",
+   "kicker": "Famous anecdotes, not all historical",
+   "items": [
+    "in daylight, with a lamp: “looking for a human being”",
+    "to Alexander the Great: step aside, you are blocking the sun"
+   ]
+  },
+  {
+   "at": "6.4",
+   "type": "mega",
+   "kicker": "Where do you come from?",
+   "word": "κοσμοπολίτης",
+   "h2": "kosmopolítes · citizen of the world",
+   "small": "via Diogenes Laertius (3rd c. AD) · the Stoics will make it an ideal"
+  },
+  {
+   "at": "7.1",
+   "type": "term",
+   "kicker": "Even before the powerful",
+   "term": "παρρησία · parrhesía",
+   "def": "the frankness to say everything"
+  },
+  {
+   "at": "7.2",
+   "type": "compare",
+   "a": {
+    "h": "Crates of Thebes",
+    "small": "gave away his fortune"
+   },
+   "b": {
+    "h": "Hipparchia of Maroneia",
+    "small": "against her family’s wishes"
+   },
+   "arrow": "the same life",
+   "sym": true,
+   "small": "Crates, disciple of Diogenes · Hipparchia married him"
+  },
+  {
+   "at": "7.3",
+   "type": "quote",
+   "src": "Hipparchia, to a rival who faulted her for leaving the loom",
+   "text": "I have not wasted my time: I have devoted it to my education.",
+   "tag": "one of the few ancient women philosophers whose words have reached us"
+  },
+  {
+   "at": "8.1",
+   "type": "chain",
+   "kicker": "Less a theory than a way of life",
+   "nodes": [
+    {
+     "h": "Diogenes"
+    },
+    {
+     "h": "Crates"
+    },
+    {
+     "h": "Zeno of Citium",
+     "small": "founder of Stoicism"
+    }
+   ],
+   "arrows": [
+    "→",
+    "student →"
+   ]
+  },
+  {
+   "at": "8.2",
+   "type": "pills",
+   "kicker": "An enormous legacy",
+   "h2": "in Stoics, Christian monks and social critics",
+   "pills": [
+    "critique of <b>convention</b>",
+    "contempt for <b>wealth</b>",
+    "<b>autárkeia</b> · self-sufficiency"
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "big",
+   "kicker": "The Cynic question of the semester",
+   "h": "How much do we really need to live well?"
+  },
+  {
+   "at": "9.1",
+   "type": "checks",
+   "h2": "A realist: Cynicism <em>gets</em> something serious right",
+   "items": [
+    "happiness does not depend on wealth or fame",
+    "virtue demands training",
+    "and inner freedom"
+   ]
+  },
+  {
+   "at": "9.3",
+   "type": "vs",
+   "kicker": "But it confuses nature with instinct",
+   "no": {
+    "h": "Arbitrary conventions",
+    "d": "customs, modesty, law and city, to be torn down"
+   },
+   "yes": {
+    "h": "Works of reason",
+    "d": "they perfect a rational and social nature"
+   }
+  },
+  {
+   "at": "9.6",
+   "type": "sage",
+   "id": "aristoteles",
+   "quote": "The human being is by nature a political animal; whoever does not need to live in a city is either a beast or a god.",
+   "tag": "<i>Politics</i>"
+  },
+  {
+   "at": "9.7",
+   "type": "pills",
+   "strike": [
+    "needing the bare minimum"
+   ],
+   "h2": "virtue: <em>using goods well</em> according to reason",
+   "pills": [
+    "friendship",
+    "family",
+    "external goods"
+   ]
+  },
+  {
+   "at": "9.8",
+   "type": "big",
+   "kicker": "A risk",
+   "h": "From contempt to pride"
+  }
+ ]
+}

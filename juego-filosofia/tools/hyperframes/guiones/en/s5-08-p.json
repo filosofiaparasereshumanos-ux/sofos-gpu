@@ -1,0 +1,814 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s5-08.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.7",
+   "img": "e-23.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "academia/sem-5.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.5",
+   "img": "e-3.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "e-35.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.8",
+   "img": "e-30.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "e-39.jpg",
+   "move": "up"
+  },
+  {
+   "at": "5.1",
+   "img": "e-28.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.6",
+   "img": "obras/creacion-adan.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "6.1",
+   "img": "e-27.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.6",
+   "img": "esc-anselmo.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "e-34.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.5",
+   "img": "cos-campo-profundo.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.1",
+   "img": "e-26.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-agustin.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.6",
+   "img": "cos-sol.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.3",
+   "img": "obras/escuela-atenas.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "11.1",
+   "img": "esc-pedrohispano.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.5",
+   "img": "e-25.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.1",
+   "img": "e-22.jpg",
+   "move": "r"
+  },
+  {
+   "at": "13.1",
+   "img": "e-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.5",
+   "img": "e-23.jpg",
+   "move": "l"
+  },
+  {
+   "at": "14.4",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.1",
+   "img": "e-38.jpg",
+   "move": "up"
+  },
+  {
+   "at": "15.6",
+   "img": "esc-tomas.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "Around 1243 · the Friars Minor",
+   "h": "From a handful of brothers<br>to thousands of friars",
+   "small": "Francis of Assisi dead for less than twenty years"
+  },
+  {
+   "at": "1.3",
+   "type": "big",
+   "kicker": "Growth brings tensions",
+   "h": "Friaries, libraries<br>and masters in Paris?",
+   "small": "for an order born of absolute poverty"
+  },
+  {
+   "at": "1.5",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Spirituals",
+    "small": "the strict poverty of the founder"
+   },
+   "b": {
+    "h": "Others",
+    "small": "the mission requires studies and houses"
+   }
+  },
+  {
+   "at": "1.7",
+   "type": "chain",
+   "kicker": "1254 · Gerard of Borgo San Donnino",
+   "nodes": [
+    {
+     "h": "Joachim of Fiore",
+     "small": "the abbot"
+    },
+    {
+     "h": "age of the Spirit",
+     "small": "a new age"
+    },
+    {
+     "h": "The Gospel surpassed?"
+    }
+   ],
+   "arrows": [
+    "announces",
+    "→"
+   ]
+  },
+  {
+   "at": "1.8",
+   "type": "timeline",
+   "kicker": "The scandal",
+   "points": [
+    {
+     "y": "1254",
+     "t": "the introduction"
+    },
+    {
+     "y": "1257",
+     "t": "John of Parma resigns"
+    },
+    {
+     "y": "successor",
+     "t": "Bonaventure"
+    }
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "list",
+   "kicker": "Seventeen years of government",
+   "h2": "firmness and spirit",
+   "items": [
+    "1260 · Narbonne: the constitutions",
+    "the <i>Major Legend</i> of Francis"
+   ]
+  },
+  {
+   "at": "2.3",
+   "type": "mega",
+   "kicker": "1266 · earlier biographies destroyed",
+   "word": "second founder",
+   "h2": "as he has sometimes been called"
+  },
+  {
+   "at": "2.5",
+   "type": "chain",
+   "kicker": "Training in Paris",
+   "nodes": [
+    {
+     "h": "Alexander of Hales",
+     "small": "first Franciscan to hold a chair"
+    },
+    {
+     "h": "Bonaventure",
+     "small": "comments on the <i>Sentences</i>"
+    }
+   ],
+   "arrows": [
+    "teacher of"
+   ],
+   "small": "of Peter Lombard, around 1250"
+  },
+  {
+   "at": "2.6",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "William of Saint-Amour",
+    "d": "secular master, attacks"
+   },
+   "yes": {
+    "h": "The mendicants",
+    "d": "Bonaventure defends them"
+   }
+  },
+  {
+   "at": "2.7",
+   "type": "quote",
+   "src": "<i>On the Reduction of the Arts to Theology</i>",
+   "text": "All knowledge comes from the light and returns to it.",
+   "tag": "the Seraphic Doctor, after the seraph that inspired him"
+  },
+  {
+   "at": "3.1",
+   "type": "quote",
+   "src": "Letter of James · the best map of his thought",
+   "text": "Every perfect gift is from above, coming down from the Father of lights."
+  },
+  {
+   "at": "3.3",
+   "type": "steps",
+   "src": "The four lights",
+   "items": [
+    "outer: the mechanical arts",
+    "lower: sense knowledge",
+    "inner: philosophy",
+    "higher: Scripture"
+   ]
+  },
+  {
+   "at": "3.8",
+   "type": "big",
+   "kicker": "None despised",
+   "h": "All are ordered to the last,<br>as rivers to the sea"
+  },
+  {
+   "at": "3.10",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "The artisan",
+    "small": "works according to an inner model"
+   },
+   "b": {
+    "h": "The Word",
+    "small": "model of all creation"
+   },
+   "small": "nothing is entirely profane; everything is a path"
+  },
+  {
+   "at": "4.1",
+   "type": "pills",
+   "kicker": "<i>The Journey of the Mind into God</i> · a triad",
+   "pills": [
+    "vestiges in things",
+    "image in the mind",
+    "eternal light above the mind"
+   ]
+  },
+  {
+   "at": "4.4",
+   "type": "compare",
+   "kicker": "Two ways of looking at each",
+   "sym": true,
+   "a": {
+    "h": "Through it",
+    "small": "as in a mirror"
+   },
+   "b": {
+    "h": "In it",
+    "small": "where God is present"
+   }
+  },
+  {
+   "at": "4.5",
+   "type": "mega",
+   "kicker": "Three times two",
+   "word": "6 steps",
+   "h2": "the seraph’s wings, the days of creation",
+   "small": "and the steps of Solomon’s throne"
+  },
+  {
+   "at": "4.6",
+   "type": "list",
+   "kicker": "A power for each step",
+   "items": [
+    "sense",
+    "imagination",
+    "reason",
+    "intellect",
+    "intelligence",
+    "<i>apex mentis</i>: the spark of synderesis"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "words",
+   "kicker": "Book of Wisdom · the first two steps",
+   "big": "God arranged all things by",
+   "items": [
+    "measure",
+    "number",
+    "weight"
+   ]
+  },
+  {
+   "at": "5.3",
+   "type": "eq",
+   "kicker": "In each thing",
+   "terms": [
+    {
+     "gr": "origin",
+     "me": "power"
+    },
+    {
+     "gr": "magnitude",
+     "me": "wisdom"
+    },
+    {
+     "gr": "order",
+     "me": "goodness"
+    }
+   ],
+   "result": {
+    "gr": "God",
+    "me": "to whom they point"
+   }
+  },
+  {
+   "at": "5.5",
+   "type": "list",
+   "kicker": "A famous reproach",
+   "h2": "Whoever, before creatures…",
+   "items": [
+    "is not enlightened, is <b>blind</b>",
+    "is not awakened, is <b>deaf</b>",
+    "does not praise God, is <b>mute</b>",
+    "misses the first principle, is a <b>fool</b>"
+   ]
+  },
+  {
+   "at": "5.6",
+   "type": "big",
+   "kicker": "Not a cold argument: a call",
+   "h": "The world, a book<br>written on the outside",
+   "small": "sin made man illiterate; Scripture and grace teach us to read it again"
+  },
+  {
+   "at": "6.1",
+   "type": "checks",
+   "h2": "Third step · inside the mind",
+   "items": [
+    "memory: past, present, future, and the axioms",
+    "intellect: terms, propositions, inferences"
+   ]
+  },
+  {
+   "at": "6.4",
+   "type": "chain",
+   "kicker": "A sharp observation",
+   "nodes": [
+    {
+     "h": "understanding something"
+    },
+    {
+     "h": "defining it"
+    },
+    {
+     "h": "being"
+    }
+   ],
+   "arrows": [
+    "requires",
+    "ends in"
+   ]
+  },
+  {
+   "at": "6.6",
+   "type": "big",
+   "kicker": "Defective, incomplete, changeable beings",
+   "h": "How know it without awareness<br>of being without defect?",
+   "small": "the imperfect is known by relation to the perfect"
+  },
+  {
+   "at": "6.9",
+   "type": "duo",
+   "a": "agustin",
+   "b": "anselmo",
+   "small": "a way of arguing Descartes will take up:",
+   "big": "the finite presupposes the infinite"
+  },
+  {
+   "at": "7.1",
+   "type": "compare",
+   "kicker": "Above the mind",
+   "sym": true,
+   "a": {
+    "h": "Fifth step",
+    "small": "God as being · Old Testament"
+   },
+   "b": {
+    "h": "Sixth step",
+    "small": "God as good · New Testament"
+   }
+  },
+  {
+   "at": "7.3",
+   "type": "sage",
+   "id": "moises",
+   "quote": "I am who am.",
+   "tag": "the revealed name: the unity of God"
+  },
+  {
+   "at": "7.5",
+   "type": "mega",
+   "kicker": "The principle of Pseudo-Dionysius",
+   "word": "bonum diffusivum sui",
+   "h2": "the good is self-diffusive",
+   "small": "the highest good communicates itself in the highest way: the Son and the Spirit"
+  },
+  {
+   "at": "7.7",
+   "type": "quote",
+   "src": "Chapter five · a medieval image, from Nicholas of Cusa to Pascal",
+   "text": "God is an intelligible sphere whose center is everywhere and whose circumference is nowhere."
+  },
+  {
+   "at": "8.1",
+   "type": "term",
+   "kicker": "The seventh chapter is not a step",
+   "term": "<i>transitus</i>",
+   "def": "a passage, a Passover: from this world to the Father with Christ crucified"
+  },
+  {
+   "at": "8.3",
+   "type": "steps",
+   "src": "Mystical, most secret · affection passes into God",
+   "items": [
+    "the fire of the Spirit inflames him",
+    "he desires it",
+    "he receives it",
+    "he knows it"
+   ]
+  },
+  {
+   "at": "8.5",
+   "type": "vs",
+   "kicker": "If you ask how this happens",
+   "no": {
+    "h": "doctrine · intellect",
+    "d": "the study of reading"
+   },
+   "yes": {
+    "h": "grace · desire",
+    "d": "the groaning of prayer"
+   }
+  },
+  {
+   "at": "8.6",
+   "type": "big",
+   "kicker": "Mind you: a master of Paris wrote this",
+   "h": "Study<br>is not the end",
+   "small": "he does not despise it: he has traveled through it in six chapters"
+  },
+  {
+   "at": "9.1",
+   "type": "big",
+   "kicker": "<i>Disputed Questions on the Knowledge of Christ</i>, q. 4",
+   "h": "Illumination:<br>three positions"
+  },
+  {
+   "at": "9.3",
+   "type": "checks",
+   "no": true,
+   "h2": "The two he rejects",
+   "items": [
+    "eternal light as sole reason: creatures would do nothing",
+    "only a general influence: insufficient and contrary to Augustine"
+   ]
+  },
+  {
+   "at": "9.5",
+   "type": "compare",
+   "kicker": "A middle way · certain knowledge",
+   "sym": true,
+   "a": {
+    "h": "Object",
+    "small": "immutability"
+   },
+   "b": {
+    "h": "Knower",
+    "small": "infallibility"
+   },
+   "small": "neither is found in creatures, changeable and fallible"
+  },
+  {
+   "at": "9.8",
+   "type": "mega",
+   "kicker": "The eternal reason, rule and motive",
+   "word": "contuitio",
+   "h2": "a joint vision",
+   "small": "together with created reason, perceived in part"
+  },
+  {
+   "at": "10.1",
+   "type": "big",
+   "kicker": "1273 · the tension peaks",
+   "h": "<i>Collations on<br>the Hexaemeron</i>",
+   "small": "the six days of creation · left unfinished"
+  },
+  {
+   "at": "10.3",
+   "type": "list",
+   "kicker": "Sixth collation",
+   "h2": "Aristotle rejected the Ideas; hence…",
+   "items": [
+    "God does not know singulars",
+    "there is no providence",
+    "the world is eternal",
+    "a single intellect for all",
+    "no reward or punishment after death"
+   ]
+  },
+  {
+   "at": "10.4",
+   "type": "thesis",
+   "left": "things",
+   "op": "=",
+   "right": "copies of the divine ideas",
+   "small": "exemplarism, the center of metaphysics: the thread between creature and Creator",
+   "tag": "not against reason, but against reason shut up in itself"
+  },
+  {
+   "at": "11.1",
+   "type": "sage",
+   "id": "pedrohispano",
+   "h2": "Now Pope John XXI, he writes to the bishop of Paris on January 18, 1277",
+   "tag": "author of a widely used logic textbook"
+  },
+  {
+   "at": "11.3",
+   "type": "mega",
+   "kicker": "Tempier assembles a commission",
+   "word": "16",
+   "h2": "theologians, among them Henry of Ghent",
+   "small": "within a few weeks, the list"
+  },
+  {
+   "at": "11.5",
+   "type": "compare",
+   "kicker": "A harsh prologue",
+   "sym": true,
+   "a": {
+    "h": "According to philosophy",
+    "small": "true"
+   },
+   "b": {
+    "h": "According to faith",
+    "small": "false"
+   },
+   "small": "“as if there were two contrary truths”: the charge of double truth"
+  },
+  {
+   "at": "11.7",
+   "type": "chips",
+   "kicker": "Also condemned",
+   "items": [
+    "<i>On Love</i>, by Andreas Capellanus",
+    "geomancy",
+    "necromancy"
+   ],
+   "small": "excommunication · Siger of Brabant and Boethius of Dacia hover nearby"
+  },
+  {
+   "at": "12.1",
+   "type": "big",
+   "kicker": "Boethius of Dacia · <i>On the Supreme Good</i>",
+   "h": "The philosopher attains<br>the happiness possible here",
+   "small": "he lives according to the best part of man"
+  },
+  {
+   "at": "12.3",
+   "type": "pills",
+   "kicker": "Propositions that seem aimed at him",
+   "strike": [
+    "no state is more excellent than philosophy",
+    "the only wise men are the philosophers"
+   ],
+   "pills": [
+    "condemned"
+   ]
+  },
+  {
+   "at": "12.4",
+   "type": "list",
+   "kicker": "Other condemnations",
+   "items": [
+    "the eternity of the world",
+    "astral determinism",
+    "that God could not move the heavens in a straight line"
+   ]
+  },
+  {
+   "at": "12.5",
+   "type": "timeline",
+   "kicker": "A mixed list",
+   "points": [
+    {
+     "y": "1277",
+     "t": "errors and technical theses"
+    },
+    {
+     "y": "1908",
+     "t": "Mandonnet rearranges"
+    },
+    {
+     "y": "20th century",
+     "t": "Hissette"
+    }
+   ],
+   "small": "very few propositions clearly affect Thomas"
+  },
+  {
+   "at": "13.1",
+   "type": "list",
+   "kicker": "Eleven days later, at Oxford",
+   "items": [
+    "Kilwardby condemns thirty propositions",
+    "among them, the unity of substantial form",
+    "Peckham renews it in 1284 and 1286"
+   ]
+  },
+  {
+   "at": "13.3",
+   "type": "big",
+   "kicker": "Godfrey of Fontaines, secular master",
+   "h": "He protests the condemnation<br>of true theses",
+   "small": "in his quodlibets"
+  },
+  {
+   "at": "13.4",
+   "type": "timeline",
+   "kicker": "Thomas",
+   "points": [
+    {
+     "y": "1323",
+     "t": "canonized"
+    },
+    {
+     "y": "1325",
+     "t": "condemnation annulled"
+    }
+   ],
+   "small": "insofar as it might touch him"
+  },
+  {
+   "at": "13.5",
+   "type": "chips",
+   "kicker": "The Franciscan school",
+   "items": [
+    "Matthew of Aquasparta",
+    "Peter John Olivi",
+    "Jean Gerson"
+   ]
+  },
+  {
+   "at": "13.6",
+   "type": "timeline",
+   "kicker": "Bonaventure",
+   "points": [
+    {
+     "y": "1482",
+     "t": "canonized"
+    },
+    {
+     "y": "1588",
+     "t": "doctor of the Church"
+    },
+    {
+     "y": "20th century",
+     "t": "Gilson, Ratzinger"
+    }
+   ]
+  },
+  {
+   "at": "14.1",
+   "type": "checks",
+   "h2": "How much Bonaventure sees truly",
+   "items": [
+    "knowledge is one",
+    "philosophy without wisdom can turn into pride",
+    "intelligence without love dries up",
+    "being is the first thing the mind conceives"
+   ]
+  },
+  {
+   "at": "14.4",
+   "type": "quote",
+   "src": "Thomas · <i>On Truth</i>",
+   "text": "What the intellect first conceives as most known, and into which it resolves all its concepts, is being."
+  },
+  {
+   "at": "14.5",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "Philosophy is born of astonishment",
+   "tag": "not to inquire without wonder"
+  },
+  {
+   "at": "14.6",
+   "type": "vs",
+   "kicker": "What the realist disputes",
+   "soft": true,
+   "no": {
+    "h": "His piety",
+    "d": ""
+   },
+   "yes": {
+    "h": "His theory of knowledge",
+    "d": "no need for eternal reasons in every certain judgment"
+   }
+  },
+  {
+   "at": "15.1",
+   "type": "vs",
+   "kicker": "The participated light is enough",
+   "no": {
+    "h": "Replacing reason",
+    "d": ""
+   },
+   "yes": {
+    "h": "Giving it its own light",
+    "d": "as he gives fire the power to heat"
+   }
+  },
+  {
+   "at": "15.3",
+   "type": "big",
+   "kicker": "What Aristotle sensed: the agent intellect is light",
+   "h": "Greater glory to God:<br>creatures that are causes"
+  },
+  {
+   "at": "15.5",
+   "type": "quote",
+   "src": "Thomas, more modest · the eternity of the world",
+   "text": "That the world has not always existed is held by faith alone, and cannot be proved demonstratively."
+  },
+  {
+   "at": "15.6",
+   "type": "compare",
+   "kicker": "On 1277, a calm judgment",
+   "a": {
+    "h": "Greek necessitarianism",
+    "small": ""
+   },
+   "b": {
+    "h": "God’s freedom",
+    "small": "legitimate to affirm it"
+   },
+   "arrow": "against"
+  },
+  {
+   "at": "15.8",
+   "type": "thesis",
+   "left": "God can do",
+   "op": "=",
+   "right": "all that is not contradictory",
+   "small": "the contradictory is nothing",
+   "tag": "a faith that fears reason does not honor God, the author of both"
+  }
+ ],
+ "fin": "Now, read Bonaventure’s Journey and the condemnation of 1277 with your own eyes."
+}

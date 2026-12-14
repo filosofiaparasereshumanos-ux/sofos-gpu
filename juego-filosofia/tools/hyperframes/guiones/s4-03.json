@@ -1,0 +1,43 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s4-03.jpg", "move": "in" },
+    { "at": "1.3", "img": "esc-ciceron.jpg", "move": "r" },
+    { "at": "1.4", "img": "esc-agustin.jpg", "move": "l" },
+    { "at": "2.3", "img": "e-2.jpg", "move": "up" },
+    { "at": "3.1", "img": "e-23.jpg", "move": "in" },
+    { "at": "3.3", "img": "e-14.jpg", "move": "r" },
+    { "at": "4.1", "img": "e-21.jpg", "move": "l" },
+    { "at": "4.5", "img": "academia/sem-4.jpg", "move": "out" },
+    { "at": "5.1", "img": "e-38.jpg", "move": "up" },
+    { "at": "6.1", "img": "e-34.jpg", "move": "zoom" },
+    { "at": "7.1", "img": "e-27.jpg", "move": "in" },
+    { "at": "7.7", "img": "esc-aristoteles.jpg", "move": "r" },
+    { "at": "8.1", "img": "esc-agustin.jpg", "move": "out" },
+    { "at": "8.3", "img": "esc-descartes.jpg", "move": "l" }
+  ],
+  "beats": [
+    { "at": "1.2", "type": "sage", "id": "agustin", "h2": "nace en Tagaste, en el norte de África", "tag": "hijo de Patricio, pagano, y de Mónica, cristiana" },
+    { "at": "1.3", "type": "sage", "id": "ciceron", "h2": "<i>Hortensio</i>: un diálogo hoy perdido que exhortaba a la filosofía", "tag": "Agustín, a los 19 años: encendido por el amor a la sabiduría" },
+    { "at": "1.4", "type": "big", "kicker": "<i>Confesiones</i> · hacia el año 400", "h": "Una larga conversación con Dios" },
+    { "at": "2.1", "type": "quote", "src": "Agustín · <i>Confesiones</i>, primera frase", "text": "Nos hiciste para ti, y nuestro corazón está inquieto hasta que descanse en ti.", "tag": "el corazón inquieto" },
+    { "at": "2.3", "type": "list", "kicker": "Muchos caminos hacia el descanso", "items": [ "maniqueo durante unos nueve años", "el escepticismo de la Academia", "Milán, 384: profesor de retórica; escucha a Ambrosio", "los libros de los platónicos: ¿Plotino y Porfirio?" ] },
+    { "at": "3.1", "type": "big", "kicker": "Milán · verano del 386 · un jardín", "h": "«Toma y lee»", "small": "abre las cartas de Pablo: la carta a los Romanos" },
+    { "at": "3.3", "type": "timeline", "kicker": "De Tagaste a Hipona", "points": [ { "y": "354", "t": "nace en Tagaste" }, { "y": "384", "t": "Milán" }, { "y": "386", "t": "el jardín" }, { "y": "395", "t": "obispo de Hipona" }, { "y": "430", "t": "muere en el sitio vándalo" } ] },
+    { "at": "4.1", "type": "compare", "sym": true, "kicker": "El dualismo maniqueo: dos principios eternos", "a": { "h": "LUZ", "small": "el principio bueno" }, "b": { "h": "TINIEBLAS", "small": "el principio malo" }, "arrow": "en lucha" },
+    { "at": "4.3", "type": "thesis", "id": "agustin", "left": "ser", "op": "=", "right": "bien", "small": "todo lo que es, en cuanto es, es bueno", "tag": "porque procede de Dios, el sumo bien" },
+    { "at": "4.5", "type": "vs", "kicker": "El mal", "no": { "h": "Una sustancia", "d": "un principio que existe por sí" }, "yes": { "h": "Una privación", "d": "la falta de un bien que debería estar: la ceguera, la enfermedad" } },
+    { "at": "5.1", "type": "chain", "kicker": "¿De dónde viene el mal moral?", "nodes": [ { "h": "Voluntad libre" }, { "h": "Bienes menores", "small": "en lugar del bien mayor" } ], "arrows": [ "→ se aparta →" ], "small": "pecar no es desear algo malo en sí, sino desordenar el amor" },
+    { "at": "5.4", "type": "compare", "kicker": "El problema del mal se desplaza", "a": { "h": "COSMOLOGÍA", "small": "el mal en las cosas" }, "b": { "h": "EL QUERER", "small": "el mal en el uso que hacemos de ellas" } },
+    { "at": "5.5", "type": "big", "kicker": "Contra Pelagio", "h": "La voluntad herida necesita la gracia", "small": "para querer bien" },
+    { "at": "6.1", "type": "quote", "src": "<i>Confesiones</i>, libro once · algunos se burlaban", "text": "¿Qué hacía Dios antes de crear el cielo y la tierra?" },
+    { "at": "6.3", "type": "vs", "no": { "h": "«Preparaba el infierno»", "d": "la broma, que Agustín rechaza" }, "yes": { "h": "Creó el tiempo con el mundo", "d": "no había un «antes» en que Dios estuviera ocioso" } },
+    { "at": "6.5", "type": "quote", "src": "Agustín · ¿Qué es el tiempo?", "text": "Si nadie me lo pregunta, lo sé; si quiero explicárselo a quien me lo pregunta, no lo sé." },
+    { "at": "7.1", "type": "checks", "no": true, "h2": "¿Dónde está, entonces, el tiempo?", "items": [ "el pasado ya no es", "el futuro todavía no es", "un presente siempre presente sería eternidad" ] },
+    { "at": "7.4", "type": "words", "kicker": "En el alma · tres presentes", "items": [ "<b>memoria</b><br>de lo pasado", "<b>atención</b><br>de lo presente", "<b>espera</b><br>de lo futuro" ] },
+    { "at": "7.5", "type": "term", "term": "Distensión del alma", "def": "El espíritu se extiende entre lo que recuerda y lo que aguarda: en él medimos el tiempo." },
+    { "at": "7.7", "type": "thesis", "id": "aristoteles", "left": "tiempo", "op": "=", "right": "número del movimiento", "small": "Aristóteles y Tomás, más realistas: está en las cosas que cambian", "tag": "aunque solo un alma lo cuente" },
+    { "at": "8.1", "type": "mega", "kicker": "Contra los escépticos · <i>La ciudad de Dios</i>", "word": "Si fallor, sum", "h2": "si me engaño, existo", "small": "quien no existe no puede engañarse" },
+    { "at": "8.3", "type": "duo", "a": "agustin", "b": "descartes", "small": "doce siglos después", "big": "un argumento parecido" },
+    { "at": "8.4", "type": "checks", "h2": "No funda todo el saber: muestra que el alma sabe con certeza que…", "items": [ "es", "conoce", "ama" ] }
+  ]
+}

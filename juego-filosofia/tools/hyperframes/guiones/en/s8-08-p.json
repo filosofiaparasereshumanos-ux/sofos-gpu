@@ -1,0 +1,802 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-5.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.4",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.2",
+   "img": "e-35.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.4",
+   "img": "academia/s8-08.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.1",
+   "img": "e-23.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.3",
+   "img": "esc-agustin.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.6",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.3",
+   "img": "e-18.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.2",
+   "img": "academia/sem-8.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.7",
+   "img": "esc-wittgenstein.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "e-7.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.4",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.7",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "7.4",
+   "img": "e-25.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-descartes.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.6",
+   "img": "esc-avicena.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.2",
+   "img": "e-27.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.7",
+   "img": "esc-kierkegaard.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.1",
+   "img": "esc-kant.jpg",
+   "move": "l"
+  },
+  {
+   "at": "10.3",
+   "img": "esc-heidegger.jpg",
+   "move": "r"
+  },
+  {
+   "at": "11.1",
+   "img": "e-37.jpg",
+   "move": "up"
+  },
+  {
+   "at": "12.1",
+   "img": "e-23.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.2",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.2",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "15.4",
+   "img": "e-39.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "Around 1800",
+   "h": "What state was<br>scholasticism in?"
+  },
+  {
+   "at": "1.2",
+   "type": "pills",
+   "kicker": "After the French Revolution",
+   "h2": "In the seminaries, an <em>eclectic</em> philosophy",
+   "pills": [
+    "a little Descartes",
+    "a good deal of Wolff and Locke",
+    "a Thomas read secondhand, or ignored"
+   ]
+  },
+  {
+   "at": "1.4",
+   "type": "chips",
+   "kicker": "The revival began in small circles",
+   "items": [
+    "Buzzetti · Piacenza",
+    "Sanseverino · Naples",
+    "Taparelli and Liberatore · Rome",
+    "Kleutgen · Germany",
+    "Zeferino González · Spain"
+   ],
+   "small": "<i>La Civiltà Cattolica</i> · <i>The Philosophy of Former Times</i> · <i>Studies on the Philosophy of St. Thomas</i>"
+  },
+  {
+   "at": "1.5",
+   "type": "big",
+   "kicker": "They were scattered voices",
+   "h": "What they lacked was<br>institutional backing",
+   "small": "it came in two steps"
+  },
+  {
+   "at": "2.2",
+   "type": "sage",
+   "id": "pablo",
+   "h2": "Vatican I · <i>Dei Filius</i>, 1870: against fideism and rationalism",
+   "tag": "God can be known with certainty by the natural light of reason from created things"
+  },
+  {
+   "at": "2.4",
+   "type": "timeline",
+   "kicker": "Gioacchino Pecci",
+   "points": [
+    {
+     "y": "Perugia",
+     "t": "Thomistic academy"
+    },
+    {
+     "y": "1878",
+     "t": "Leo XIII"
+    },
+    {
+     "y": "1879",
+     "t": "August 4"
+    }
+   ],
+   "small": "bishop of Perugia, he founded the academy with his brother Giuseppe"
+  },
+  {
+   "at": "2.6",
+   "type": "quote",
+   "src": "Leo XIII · <i>Aeterni Patris</i>, 1879",
+   "text": "On the restoration of Christian philosophy in Catholic schools according to the mind of the Angelic Doctor.",
+   "tag": "an argument more historical and more subtle than is usually believed"
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "The diagnosis",
+   "h": "Bad philosophical doctrines,<br>private and public ills"
+  },
+  {
+   "at": "3.2",
+   "type": "list",
+   "kicker": "What philosophy can do for faith",
+   "items": [
+    "prepare the way",
+    "demonstrate the preambles, such as the existence of God",
+    "order theology as a science",
+    "defend it"
+   ]
+  },
+  {
+   "at": "3.3",
+   "type": "quote",
+   "src": "<i>Aeterni Patris</i> · on Thomas",
+   "text": "Because he most highly venerated the ancient doctors, in a certain way he inherited the intellect of them all.",
+   "tag": "from Justin to Augustine, and the scholastics, up to Thomas"
+  },
+  {
+   "at": "3.4",
+   "type": "big",
+   "kicker": "The program",
+   "h": "Drink again<br>from the springs of Thomas",
+   "small": "or, at least, from the streams that still run clean from them"
+  },
+  {
+   "at": "3.6",
+   "type": "mega",
+   "kicker": "First decisive qualification",
+   "word": "<i>vetera novis</i>",
+   "h2": "<i>augere et perficere</i>",
+   "small": "enlarge and perfect the old by the new; welcome with gratitude what was said wisely"
+  },
+  {
+   "at": "3.7",
+   "type": "checks",
+   "no": true,
+   "h2": "No intention of imitating what the scholastics treated…",
+   "items": [
+    "with excessive subtlety",
+    "with little reflection"
+   ]
+  },
+  {
+   "at": "4.2",
+   "type": "big",
+   "kicker": "1880 · Leonine Commission",
+   "h": "The critical edition<br>of Thomas’s works",
+   "small": "a gigantic task that has still not been completed"
+  },
+  {
+   "at": "4.3",
+   "type": "chain",
+   "kicker": "Louvain · 1882",
+   "nodes": [
+    {
+     "h": "Désiré Mercier",
+     "small": "chair of Thomistic philosophy"
+    },
+    {
+     "h": "Higher Institute of Philosophy",
+     "small": "and the <i>Revue néo-scolastique</i>"
+    }
+   ],
+   "small": "a Thomism that would converse with Wundt’s experimental psychology and the sciences"
+  },
+  {
+   "at": "4.5",
+   "type": "timeline",
+   "kicker": "But there was rigidity too",
+   "points": [
+    {
+     "y": "1907",
+     "t": "Pascendi"
+    },
+    {
+     "y": "1914",
+     "t": "24 theses"
+    }
+   ],
+   "small": "a strict reading, centered on the real distinction between essence and being"
+  },
+  {
+   "at": "4.7",
+   "type": "compare",
+   "a": {
+    "h": "Code of 1917",
+    "small": "method, doctrine and principles of the Angelic Doctor"
+   },
+   "b": {
+    "h": "Manuals",
+    "small": "solid, but sometimes a Thomism of formulas"
+   },
+   "arrow": "obligation",
+   "small": "that is why several currents should be distinguished"
+  },
+  {
+   "at": "5.2",
+   "type": "big",
+   "kicker": "The Thomism of the commentators",
+   "h": "Thomas read through Cajetan<br>and John of St. Thomas",
+   "small": "its great figure: Réginald Garrigou-Lagrange, at the Angelicum in Rome"
+  },
+  {
+   "at": "5.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Louvain",
+    "small": "dialogue with science and the theory of knowledge"
+   },
+   "b": {
+    "h": "Existential",
+    "small": "Gilson and Maritain: the act of being"
+   }
+  },
+  {
+   "at": "5.5",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Participation",
+    "small": "Fabro and Geiger: the Platonic heritage in Thomas"
+   },
+   "b": {
+    "h": "Transcendental",
+    "small": "Maréchal, Rahner, in part Lonergan: answering Kant from within"
+   }
+  },
+  {
+   "at": "5.7",
+   "type": "chips",
+   "kicker": "Later, analytical Thomism",
+   "items": [
+    "Elizabeth Anscombe",
+    "Peter Geach",
+    "Anthony Kenny"
+   ],
+   "small": "with Frege and Wittgenstein · emphases, not watertight schools: they argued fruitfully"
+  },
+  {
+   "at": "6.1",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Jacques Maritain",
+     "small": "Paris, 1882, liberal Protestant family"
+    },
+    {
+     "h": "Raïssa Oumançoff",
+     "small": "a young Russian Jewish woman studying science"
+    }
+   ],
+   "arrows": [
+    "at the Sorbonne"
+   ],
+   "small": "both suffered under a scientism that reduced truth to what can be measured"
+  },
+  {
+   "at": "6.4",
+   "type": "big",
+   "kicker": "Jardin des Plantes · 1901",
+   "h": "A terrible promise",
+   "small": "if within a year they found no meaning in life, they would take their lives together"
+  },
+  {
+   "at": "6.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two encounters saved them",
+   "a": {
+    "h": "Henri Bergson",
+    "small": "the intellect can reach the absolute"
+   },
+   "b": {
+    "h": "Léon Bloy",
+    "small": "godfather at baptism, 1906"
+   },
+   "small": "soon afterward, Raïssa begins to read the <i>Summa</i>, and Jacques follows her"
+  },
+  {
+   "at": "6.7",
+   "type": "steps",
+   "src": "<i>The Degrees of Knowledge</i> · 1932",
+   "items": [
+    "physics",
+    "mathematics",
+    "metaphysics",
+    "theological and mystical wisdom"
+   ],
+   "small": "the degrees of abstraction in Thomas’s commentary on Boethius"
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "An intellectual intuition of being",
+   "h": "Before a blade<br>of grass",
+   "small": "an eidetic perception of what it means to exist, in an instant"
+  },
+  {
+   "at": "7.2",
+   "type": "vs",
+   "kicker": "The objection of other Thomists",
+   "no": {
+    "h": "Intuition",
+    "d": "in Thomas, being is not reached that way"
+   },
+   "yes": {
+    "h": "Judgment",
+    "d": "and the <i>separatio</i>, which constitutes metaphysics"
+   }
+  },
+  {
+   "at": "7.4",
+   "type": "pills",
+   "kicker": "<i>Integral Humanism</i> · 1936",
+   "h2": "later, in exile: human rights and natural law",
+   "pills": [
+    "a pluralist society",
+    "inspired by Christianity",
+    "without being clerical"
+   ]
+  },
+  {
+   "at": "7.6",
+   "type": "big",
+   "kicker": "UNESCO · 1947",
+   "h": "Agreed<br>about the rights…",
+   "small": "…on condition that no one asked why"
+  },
+  {
+   "at": "8.1",
+   "type": "sage",
+   "id": "descartes",
+   "h2": "Gilson came to Thomas by studying Descartes",
+   "tag": "his scholastic vocabulary: modern philosophy, built with medieval materials"
+  },
+  {
+   "at": "8.3",
+   "type": "timeline",
+   "kicker": "Étienne Gilson, historian",
+   "points": [
+    {
+     "y": "1884",
+     "t": "Paris"
+    },
+    {
+     "y": "1929",
+     "t": "Toronto"
+    },
+    {
+     "y": "1931",
+     "t": "with Bréhier"
+    }
+   ],
+   "small": "in Toronto, the Institute of Mediaeval Studies"
+  },
+  {
+   "at": "8.5",
+   "type": "vs",
+   "kicker": "Is there a “Christian philosophy”?",
+   "no": {
+    "h": "Bréhier",
+    "d": "it would be like a Christian mathematics"
+   },
+   "yes": {
+    "h": "Gilson",
+    "d": "revelation opened creation and the person to reason"
+   }
+  },
+  {
+   "at": "8.6",
+   "type": "chips",
+   "kicker": "<i>Being and Essence</i> · forgetting the act of being",
+   "items": [
+    "Avicenna",
+    "Scotus",
+    "Suárez",
+    "Wolff"
+   ],
+   "small": "being thought of in terms of possible essence; existence, a mere complement"
+  },
+  {
+   "at": "8.7",
+   "type": "quote",
+   "src": "The God of Exodus",
+   "text": "I am who am.",
+   "tag": "for Gilson, at the center of Thomas’s metaphysics"
+  },
+  {
+   "at": "9.2",
+   "type": "vs",
+   "kicker": "<i>Methodical Realism</i>, 1935 · 1939",
+   "no": {
+    "h": "Mercier, Maréchal",
+    "d": "begin with thought and prove things exist"
+   },
+   "yes": {
+    "h": "Gilson",
+    "d": "whoever begins with thought never gets out of it"
+   }
+  },
+  {
+   "at": "9.4",
+   "type": "big",
+   "kicker": "The realist",
+   "h": "Does not prove the world:<br>starts from it",
+   "small": "the intellect’s first contact is with what is"
+  },
+  {
+   "at": "9.5",
+   "type": "term",
+   "kicker": "Cornelio Fabro · 1939 and 1961",
+   "term": "Participation",
+   "def": "esse, intensive act, the perfection of all perfections, participated according to the measure of each essence"
+  },
+  {
+   "at": "9.7",
+   "type": "duo",
+   "a": "kierkegaard",
+   "b": "heidegger",
+   "small": "Fabro translated one and argued at length with the other",
+   "big": "Rahner: a surrender to modernity"
+  },
+  {
+   "at": "10.1",
+   "type": "chain",
+   "kicker": "Maréchal · 1926: starting from the Kantian critique",
+   "nodes": [
+    {
+     "h": "judgment",
+     "small": "affirms something as real"
+    },
+    {
+     "h": "dynamism",
+     "small": "of the intellect"
+    },
+    {
+     "h": "infinite Being",
+     "small": "as a horizon"
+    }
+   ],
+   "small": "<i>The Starting Point of Metaphysics</i>, fifth notebook"
+  },
+  {
+   "at": "10.3",
+   "type": "term",
+   "kicker": "Karl Rahner · <i>Spirit in the World</i>, 1939",
+   "term": "Vorgriff",
+   "def": "an anticipation of being in all knowing, commenting on the turning to images"
+  },
+  {
+   "at": "10.4",
+   "type": "big",
+   "kicker": "Freiburg",
+   "h": "Thesis rejected:<br>too Heideggerian",
+   "small": "later, one of the most influential theologians of Vatican II"
+  },
+  {
+   "at": "10.6",
+   "type": "compare",
+   "kicker": "Gilson and Fabro warn",
+   "a": {
+    "h": "Being",
+    "small": "what is"
+   },
+   "b": {
+    "h": "A horizon",
+    "small": "of the subject"
+   },
+   "arrow": "the danger of reducing it"
+  },
+  {
+   "at": "11.1",
+   "type": "big",
+   "kicker": "Bernard Lonergan · Quebec, 1904",
+   "h": "Understanding<br>is not seeing",
+   "small": "<i>Verbum</i>: an insight grasps the intelligible form in the image"
+  },
+  {
+   "at": "11.3",
+   "type": "steps",
+   "src": "<i>Insight</i> · 1957",
+   "items": [
+    "experiencing",
+    "understanding",
+    "judging"
+   ],
+   "small": "denying that I know would already be a judgment"
+  },
+  {
+   "at": "11.5",
+   "type": "vs",
+   "kicker": "Does it take him away from Thomas or closer?",
+   "no": {
+    "h": "Naive realism",
+    "d": "knowing: “taking a look” at something out there"
+   },
+   "yes": {
+    "h": "Critical realism",
+    "d": "the real: what is known through a reasonable affirmation"
+   }
+  },
+  {
+   "at": "11.7",
+   "type": "big",
+   "kicker": "<i>Method in Theology</i> · 1972",
+   "h": "The level of decision<br>is added",
+   "small": "from it come the four precepts you already know"
+  },
+  {
+   "at": "12.1",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Vatican II · 1962–1965",
+   "no": {
+    "h": "Many seminaries",
+    "d": "drop manual Thomism all at once"
+   },
+   "yes": {
+    "h": "<i>Optatam totius</i>",
+    "d": "St. Thomas as master of speculative theology"
+   }
+  },
+  {
+   "at": "12.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "John Paul II · <i>Fides et ratio</i> · 1998",
+   "a": {
+    "h": "Thomas",
+    "small": "model of a reason open to faith"
+   },
+   "b": {
+    "h": "No official philosophy",
+    "small": "the Church has none"
+   }
+  },
+  {
+   "at": "12.5",
+   "type": "chips",
+   "kicker": "Today, a quiet and plural revival",
+   "items": [
+    "analytic philosophy",
+    "phenomenology",
+    "the sciences"
+   ],
+   "small": "Thomas’s questions remain open"
+  },
+  {
+   "at": "13.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "The assessment: not medieval nostalgia",
+   "tag": "the recovery of a realism that modern philosophy had lost"
+  },
+  {
+   "at": "13.3",
+   "type": "vs",
+   "kicker": "Gilson and Fabro: an answer in advance to Heidegger",
+   "no": {
+    "h": "Essence",
+    "d": "as possibility"
+   },
+   "yes": {
+    "h": "Esse",
+    "d": "as act: the heart of Thomas’s metaphysics"
+   }
+  },
+  {
+   "at": "13.5",
+   "type": "pills",
+   "kicker": "Maritain",
+   "h2": "gave back to practical philosophy…",
+   "pills": [
+    "natural law",
+    "the person"
+   ]
+  },
+  {
+   "at": "13.6",
+   "type": "quote",
+   "src": "Thomas · <i>Summa</i> I, q. 87, a. 1",
+   "text": "Our intellect knows itself not by its essence, but by its act.",
+   "tag": "what Lonergan recalled"
+  },
+  {
+   "at": "13.9",
+   "type": "big",
+   "kicker": "Enlarging and perfecting the old",
+   "h": "A rule of growth,<br>not of repetition",
+   "small": "the encyclical was more open than its critics say"
+  },
+  {
+   "at": "14.2",
+   "type": "compare",
+   "kicker": "The risk of manual Thomism",
+   "a": {
+    "h": "Living wisdom"
+   },
+   "b": {
+    "h": "List of theses",
+    "small": "to memorize"
+   },
+   "arrow": "with Wolff’s categories"
+  },
+  {
+   "at": "14.3",
+   "type": "vs",
+   "kicker": "The danger Gilson denounced",
+   "no": {
+    "h": "Being",
+    "d": "a horizon of knowing"
+   },
+   "yes": {
+    "h": "Knowing",
+    "d": "a mode of being, open to what is"
+   }
+  },
+  {
+   "at": "14.4",
+   "type": "quote",
+   "src": "<i>Disputed Questions on Truth</i>, q. 1, a. 1",
+   "text": "That which the intellect first conceives as most known, and into which it resolves all its concepts, is being."
+  },
+  {
+   "at": "14.7",
+   "type": "compare",
+   "kicker": "Maritain, completed",
+   "a": {
+    "h": "Intuition of being"
+   },
+   "b": {
+    "h": "Judgment",
+    "small": "where the esse of things is reached"
+   },
+   "arrow": "must be completed by"
+  },
+  {
+   "at": "14.8",
+   "type": "big",
+   "h": "No Thomist should make<br>an idol of Thomas",
+   "small": "Thomas himself gave the rule"
+  },
+  {
+   "at": "15.2",
+   "type": "quote",
+   "src": "Thomas · <i>Commentary on On the Heavens</i> I, lecture 22",
+   "text": "The study of philosophy does not aim at knowing what men have thought, but how the truth of things stands."
+  },
+  {
+   "at": "15.3",
+   "type": "vs",
+   "soft": true,
+   "kicker": "The measure of all Thomisms",
+   "no": {
+    "h": "Repeating an author"
+   },
+   "yes": {
+    "h": "Seeing the real"
+   }
+  },
+  {
+   "at": "15.4",
+   "type": "chain",
+   "kicker": "Drinking from the springs",
+   "nodes": [
+    {
+     "h": "clean water"
+    },
+    {
+     "h": "new problems"
+    }
+   ],
+   "arrows": [
+    "to think through"
+   ],
+   "small": "its best fruits: thinking for themselves with Thomas, arguing with one another"
+  },
+  {
+   "at": "15.6",
+   "type": "checks",
+   "h2": "Read them as they did",
+   "items": [
+    "slowly",
+    "always asking whether what they say is true"
+   ]
+  }
+ ],
+ "fin": "Now, read Aeterni Patris and the texts of Thomas that these authors commented on."
+}

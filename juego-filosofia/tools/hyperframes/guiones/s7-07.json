@@ -1,0 +1,327 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s7-07.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "esc-kant.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.2",
+   "img": "e-39.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-kant.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.5",
+   "img": "esc-hume.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "e-27.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "e-34.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.2",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "7.1",
+   "img": "e-23.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-anselmo.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.3",
+   "img": "e-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.6",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.1",
+   "img": "e-23.jpg",
+   "move": "up"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.3",
+   "type": "quote",
+   "src": "Kant · <i>Crítica de la razón pura</i>",
+   "text": "Los pensamientos sin contenido son vacíos, las intuiciones sin conceptos son ciegas.",
+   "tag": "conocer es siempre unir intuiciones y conceptos"
+  },
+  {
+   "at": "1.5",
+   "type": "compare",
+   "kicker": "La segunda gran parte de la <i>Crítica</i>",
+   "a": {
+    "h": "Estética",
+    "small": "la sensibilidad"
+   },
+   "b": {
+    "h": "Analítica",
+    "small": "conceptos puros del entendimiento"
+   },
+   "arrow": "y ahora",
+   "sym": true
+  },
+  {
+   "at": "2.1",
+   "type": "duo",
+   "a": "aristoteles",
+   "b": "kant",
+   "small": "el nombre es de Aristóteles, pero «reunidas sin principio»",
+   "big": "categorías"
+  },
+  {
+   "at": "2.2",
+   "type": "list",
+   "kicker": "Doce, desde las formas lógicas del juicio",
+   "items": [
+    "<b>cantidad</b> · unidad, pluralidad, totalidad",
+    "<b>cualidad</b> · realidad, negación, limitación",
+    "<b>relación</b> · sustancia, causa, comunidad",
+    "<b>modalidad</b> · posibilidad, existencia, necesidad"
+   ]
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "La deducción trascendental",
+   "h": "¿Con qué derecho se aplican a los objetos?",
+   "small": "la parte más difícil de la obra"
+  },
+  {
+   "at": "3.3",
+   "type": "mega",
+   "kicker": "La apercepción",
+   "word": "yo pienso",
+   "h2": "tiene que poder acompañar todas mis representaciones",
+   "small": "lo diverso se enlaza según reglas: las categorías"
+  },
+  {
+   "at": "3.5",
+   "type": "vs",
+   "kicker": "La respuesta a Hume: la causalidad",
+   "no": {
+    "h": "Un mero hábito",
+    "d": ""
+   },
+   "yes": {
+    "h": "Condición de la experiencia",
+    "d": "objetiva… aunque solo<br>de fenómenos"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "El precio vuelve a aparecer",
+   "h": "Sin intuición sensible, las categorías son formas vacías"
+  },
+  {
+   "at": "4.4",
+   "type": "compare",
+   "a": {
+    "h": "Fenómeno",
+    "small": "la cosa tal como aparece"
+   },
+   "b": {
+    "h": "Noúmeno",
+    "small": "objeto pensado por el puro entendimiento"
+   },
+   "sym": true
+  },
+  {
+   "at": "4.5",
+   "type": "term",
+   "kicker": "Noúmeno · «lo pensado»",
+   "term": "un concepto límite",
+   "def": "negativo: la cosa en cuanto no es objeto de nuestra intuición sensible; positivo: objeto de una intuición intelectual que no tenemos"
+  },
+  {
+   "at": "5.1",
+   "type": "mega",
+   "kicker": "La razón no se resigna",
+   "word": "lo incondicionado",
+   "h2": "la condición de todas las condiciones"
+  },
+  {
+   "at": "5.3",
+   "type": "words",
+   "kicker": "Tres ideas de la razón",
+   "items": [
+    "el alma",
+    "el mundo",
+    "Dios"
+   ],
+   "small": "los objetos de las tres metafísicas especiales de Wolff"
+  },
+  {
+   "at": "5.5",
+   "type": "big",
+   "kicker": "La ilusión trascendental",
+   "h": "Como la luna, mayor en el horizonte",
+   "small": "natural e inevitable: persiste aunque sepamos que no lo es"
+  },
+  {
+   "at": "6.1",
+   "type": "chain",
+   "kicker": "Paralogismos de la psicología racional",
+   "nodes": [
+    {
+     "h": "«Yo pienso»",
+     "small": "siempre sujeto lógico"
+    },
+    {
+     "h": "Alma",
+     "small": "sustancia simple y permanente"
+    }
+   ],
+   "arrows": [
+    "concluye indebidamente"
+   ]
+  },
+  {
+   "at": "6.2",
+   "type": "list",
+   "kicker": "Antinomias: tesis y antítesis con igual fuerza",
+   "items": [
+    "el mundo tiene un comienzo · y no lo tiene",
+    "todo se compone de partes simples · y nada es simple",
+    "hay causalidad por libertad · todo es ley natural",
+    "existe un ser necesario · y no existe"
+   ]
+  },
+  {
+   "at": "6.4",
+   "type": "thesis",
+   "left": "antinomias",
+   "op": "⇒",
+   "right": "idealismo trascendental",
+   "small": "para Kant, estas contradicciones lo confirman"
+  },
+  {
+   "at": "7.1",
+   "type": "chips",
+   "kicker": "La teología natural: tres pruebas",
+   "items": [
+    "ontológica",
+    "cosmológica",
+    "físico-teológica"
+   ],
+   "small": "del concepto de un ser perfectísimo · de algo contingente ·<br>del orden y la finalidad del mundo"
+  },
+  {
+   "at": "7.3",
+   "type": "compare",
+   "kicker": "El ser no es un predicado real",
+   "a": {
+    "h": "100 táleros reales"
+   },
+   "b": {
+    "h": "100 táleros posibles"
+   },
+   "arrow": "no contienen nada más que"
+  },
+  {
+   "at": "7.4",
+   "type": "pills",
+   "pills": [
+    "la cosmológica <b>esconde</b> la ontológica",
+    "la físico-teológica: un <b>arquitecto</b>, no un creador"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "sage",
+   "id": "anselmo",
+   "h2": "Kant tiene razón: Tomás ya había rechazado su argumento",
+   "tag": "del concepto de Dios no se pasa a su existencia"
+  },
+  {
+   "at": "8.3",
+   "type": "vs",
+   "kicker": "Las cinco vías de Tomás",
+   "no": {
+    "h": "Un concepto",
+    "d": "no esconden ninguna<br>prueba ontológica"
+   },
+   "yes": {
+    "h": "Hechos de experiencia",
+    "d": "el movimiento, la contingencia"
+   }
+  },
+  {
+   "at": "8.4",
+   "type": "compare",
+   "a": {
+    "h": "Kant",
+    "small": "el ser, simple posición de una cosa"
+   },
+   "b": {
+    "h": "Tomás",
+    "small": "el ser como acto"
+   },
+   "small": "lo que ha recibido el ser de otro remite a quien es el ser mismo",
+   "sym": true
+  },
+  {
+   "at": "8.6",
+   "type": "checks",
+   "h2": "Algo parecido sucede…",
+   "items": [
+    "el alma se conoce por sus actos: una vida espiritual",
+    "lo que las cosas son se abstrae de lo sensible"
+   ]
+  },
+  {
+   "at": "8.8",
+   "type": "quote",
+   "src": "Gilson",
+   "text": "Kant había criticado una metafísica que ya había olvidado el ser."
+  },
+  {
+   "at": "9.1",
+   "type": "big",
+   "kicker": "Kant no concluye que Dios no existe",
+   "h": "Ni su existencia ni su inexistencia se demuestran",
+   "small": "teóricamente · las ideas conservan un uso regulativo: guías para unificar el saber"
+  },
+  {
+   "at": "9.3",
+   "type": "quote",
+   "src": "Kant · prefacio de la segunda edición",
+   "text": "Tuve que suprimir el saber para dejar sitio a la fe.",
+   "tag": "una fe racional, que nace de la vida moral"
+  }
+ ]
+}

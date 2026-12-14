@@ -1,0 +1,43 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s6-09.jpg", "move": "in" },
+    { "at": "2.1", "img": "e-34.jpg", "move": "r" },
+    { "at": "3.1", "img": "esc-leibniz.jpg", "move": "l" },
+    { "at": "4.1", "img": "e-38.jpg", "move": "up" },
+    { "at": "5.1", "img": "e-28.jpg", "move": "in" },
+    { "at": "6.1", "img": "e-29.jpg", "move": "r" },
+    { "at": "7.1", "img": "e-37.jpg", "move": "l" },
+    { "at": "8.1", "img": "esc-hume.jpg", "move": "up" },
+    { "at": "8.2", "img": "esc-leibniz.jpg", "move": "out" },
+    { "at": "9.1", "img": "esc-tomas.jpg", "move": "in" },
+    { "at": "9.5", "img": "e-39.jpg", "move": "r" },
+    { "at": "9.7", "img": "academia/sem-6.jpg", "move": "out" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "big", "kicker": "Si hay una razón suficiente…", "h": "¿Por qué este mundo y no otro?" },
+    { "at": "1.2", "type": "mega", "kicker": "Una tesis famosa y ridiculizada", "word": "el mejor", "h2": "de los mundos posibles" },
+    { "at": "1.3", "type": "pills", "kicker": "Dejar de lado la caricatura", "strike": [ "todo es agradable", "no hay mal" ], "h2": "Leibniz dice algo…", "pills": [ "más <b>preciso</b>", "y más <b>discutible</b>" ] },
+    { "at": "2.1", "type": "term", "kicker": "En el entendimiento de Dios", "term": "Mundos posibles", "def": "Infinitas series completas de cosas que podrían existir juntas sin contradicción." },
+    { "at": "2.2", "type": "chain", "nodes": [ { "h": "Infinitos", "small": "mundos posibles" }, { "h": "Uno", "small": "solo uno puede existir" }, { "h": "Conveniencia", "small": "su grado de perfección" } ], "small": "debe haber una razón para que Dios elija uno" },
+    { "at": "2.4", "type": "thesis", "left": "variedad + orden", "right": "el mejor", "small": "la mayor variedad posible con el mayor orden posible", "tag": "Dios, sumamente sabio y bueno, elige como un geómetra la solución más elegante" },
+    { "at": "3.1", "type": "chips", "kicker": "<i>Ensayos de Teodicea</i> · 1710", "items": [ "la bondad de Dios", "la libertad del hombre", "el origen del mal" ] },
+    { "at": "3.2", "type": "compare", "sym": true, "kicker": "El único libro extenso que publicó en vida", "a": { "h": "Sofía Carlota", "small": "reina de Prusia: conversaciones" }, "b": { "h": "Pierre Bayle", "small": "la razón no puede conciliar el mal con un Dios bueno" } },
+    { "at": "3.3", "type": "eq", "kicker": "Una palabra acuñada por Leibniz", "terms": [ { "gr": "θεός", "tr": "theós", "me": "Dios" }, { "gr": "δίκη", "tr": "díke", "me": "justicia" } ], "result": { "gr": "teodicea", "me": "la justificación de Dios ante el mal" } },
+    { "at": "4.1", "type": "list", "kicker": "Tres clases de mal", "items": [ "<b>metafísico</b>: la imperfección de toda criatura finita", "<b>físico</b>: el sufrimiento", "<b>moral</b>: el pecado" ] },
+    { "at": "4.5", "type": "big", "kicker": "El origen último del mal", "h": "La limitación esencial de las criaturas", "small": "ya en las ideas de Dios, antes de su voluntad" },
+    { "at": "4.6", "type": "vs", "soft": true, "no": { "h": "Dios quiere el mal moral" }, "yes": { "h": "Lo permite", "d": "con criaturas libres y algunos males, el mundo puede ser mejor" } },
+    { "at": "4.7", "type": "quote", "src": "Leibniz", "text": "A veces, un poco de amargor agrada más que el azúcar." },
+    { "at": "5.1", "type": "timeline", "kicker": "La objeción más famosa: una novela", "points": [ { "y": "1755", "t": "terremoto de Lisboa" }, { "y": "1759", "t": "Voltaire: <em>Cándido</em>" } ], "small": "Pangloss: todo va de la mejor manera en el mejor de los mundos posibles" },
+    { "at": "5.3", "type": "big", "kicker": "La sátira deforma a Leibniz, que nunca negó el dolor", "h": "¿Justifica el bien del conjunto cualquier sufrimiento?" },
+    { "at": "6.1", "type": "compare", "sym": true, "kicker": "La lógica · dos clases de verdades", "a": { "h": "De razón", "small": "necesarias; se fundan en la contradicción<br>«el triángulo tiene tres lados»" }, "b": { "h": "De hecho", "small": "contingentes; se fundan en la razón suficiente<br>«César cruzó el Rubicón»" } },
+    { "at": "7.1", "type": "thesis", "left": "César", "op": "→", "right": "el Rubicón", "small": "el predicado está contenido en el concepto del sujeto", "tag": "la noción completa de César incluye que cruzará el Rubicón" },
+    { "at": "7.3", "type": "big", "h": "¿No lo vuelve eso necesario?", "small": "Leibniz responde que no" },
+    { "at": "7.5", "type": "compare", "sym": true, "a": { "h": "Razón", "small": "análisis finito" }, "b": { "h": "Hecho", "small": "análisis infinito: solo Dios lo abarca" }, "small": "lo contrario de un hecho no implica contradicción:<br>razones que <b>inclinan sin necesitar</b>" },
+    { "at": "8.1", "type": "chain", "kicker": "Una larga descendencia", "nodes": [ { "h": "Leibniz", "small": "razón · hecho" }, { "h": "Hume", "small": "relaciones de ideas · cuestiones de hecho" }, { "h": "Kant", "small": "analíticos · sintéticos" } ] },
+    { "at": "8.2", "type": "big", "kicker": "Puedes rechazar su optimismo, pero…", "h": "Dios, la libertad y el mal en un solo sistema", "small": "la <i>Teodicea</i>, referencia obligada del problema del mal" },
+    { "at": "9.1", "type": "checks", "h2": "Desde el realismo de Tomás, hay que agradecer…", "items": [ "el mal no es una sustancia: nace de la limitación", "Dios obra con sabiduría, no por capricho" ] },
+    { "at": "9.2", "type": "vs", "soft": true, "kicker": "Tres discrepancias · 1. la creación", "no": { "h": "El mejor mundo posible", "d": "una razón que obliga a elegir uno" }, "yes": { "h": "Creación libre", "d": "Dios siempre podría hacer otros mejores: un don gratuito" } },
+    { "at": "9.5", "type": "term", "kicker": "2. El llamado mal metafísico", "term": "Mal", "def": "La privación de un bien debido, como la ceguera en el ojo. Ser finito no es una carencia." },
+    { "at": "9.6", "type": "compare", "sym": true, "kicker": "3. La verdad", "a": { "h": "Leibniz", "small": "inclusión de conceptos: trata a las personas como conceptos" }, "b": { "h": "Tomás", "small": "adecuación del entendimiento con la cosa que existe" } }
+  ]
+}

@@ -1,0 +1,850 @@
+{
+  "bg": [
+    {
+      "at": "1.1",
+      "img": "esc-kant.jpg",
+      "move": "in"
+    },
+    {
+      "at": "1.7",
+      "img": "e-5.jpg",
+      "move": "r"
+    },
+    {
+      "at": "1.8",
+      "img": "esc-rousseau.jpg",
+      "move": "l"
+    },
+    {
+      "at": "2.1",
+      "img": "esc-leibniz.jpg",
+      "move": "up"
+    },
+    {
+      "at": "2.5",
+      "img": "e-27.jpg",
+      "move": "in"
+    },
+    {
+      "at": "3.1",
+      "img": "esc-hume.jpg",
+      "move": "out"
+    },
+    {
+      "at": "3.6",
+      "img": "e-25.jpg",
+      "move": "l"
+    },
+    {
+      "at": "4.1",
+      "img": "esc-aristoteles.jpg",
+      "move": "r"
+    },
+    {
+      "at": "4.3",
+      "img": "esc-tales.jpg",
+      "move": "up"
+    },
+    {
+      "at": "4.4",
+      "img": "esc-galileo.jpg",
+      "move": "in"
+    },
+    {
+      "at": "5.1",
+      "img": "esc-copernico.jpg",
+      "move": "zoom"
+    },
+    {
+      "at": "5.7",
+      "img": "academia/s7-06.jpg",
+      "move": "out"
+    },
+    {
+      "at": "6.1",
+      "img": "e-37.jpg",
+      "move": "l"
+    },
+    {
+      "at": "7.1",
+      "img": "e-29.jpg",
+      "move": "up"
+    },
+    {
+      "at": "8.1",
+      "img": "e-27.jpg",
+      "move": "r"
+    },
+    {
+      "at": "9.1",
+      "img": "e-34.jpg",
+      "move": "zoom"
+    },
+    {
+      "at": "10.1",
+      "img": "e-38.jpg",
+      "move": "in"
+    },
+    {
+      "at": "11.1",
+      "img": "e-6.jpg",
+      "move": "l"
+    },
+    {
+      "at": "12.1",
+      "img": "esc-einstein.jpg",
+      "move": "r"
+    },
+    {
+      "at": "12.7",
+      "img": "academia/sem-7.jpg",
+      "move": "out"
+    },
+    {
+      "at": "13.1",
+      "img": "esc-tomas.jpg",
+      "move": "in"
+    },
+    {
+      "at": "14.1",
+      "img": "e-3.jpg",
+      "move": "up"
+    },
+    {
+      "at": "14.7",
+      "img": "esc-aristoteles.jpg",
+      "move": "l"
+    },
+    {
+      "at": "15.1",
+      "img": "esc-b-suma.jpg",
+      "move": "in"
+    },
+    {
+      "at": "15.10",
+      "img": "esc-tomas.jpg",
+      "move": "r"
+    }
+  ],
+  "beats": [
+    {
+      "at": "1.1",
+      "type": "sage",
+      "id": "kant",
+      "h2": "Königsberg, Prusia oriental",
+      "tag": "cuarto hijo de un modesto talabartero"
+    },
+    {
+      "at": "1.3",
+      "type": "list",
+      "kicker": "Los años de formación",
+      "items": [
+        "una madre pietista: un recuerdo de rectitud",
+        "preceptor en casas nobles",
+        "quince años profesor sin sueldo fijo"
+      ]
+    },
+    {
+      "at": "1.5",
+      "type": "chips",
+      "kicker": "Enseñaba de todo",
+      "items": [
+        "lógica",
+        "metafísica",
+        "física",
+        "geografía",
+        "antropología"
+      ],
+      "small": "solo en 1770, a los cuarenta y seis años, la cátedra de lógica y metafísica"
+    },
+    {
+      "at": "1.7",
+      "type": "big",
+      "kicker": "Una vida regular",
+      "h": "Los vecinos ajustaban<br>el reloj al verlo pasear",
+      "small": "nunca se casó, casi no salió de su provincia"
+    },
+    {
+      "at": "2.1",
+      "type": "timeline",
+      "kicker": "La etapa precrítica",
+      "points": [
+        {
+          "y": "1755",
+          "t": "una nebulosa"
+        },
+        {
+          "y": "1770",
+          "t": "la disertación"
+        },
+        {
+          "y": "1772",
+          "t": "carta a Herz"
+        }
+      ],
+      "small": "un metafísico de la escuela de Leibniz y de Wolff, y un buen físico"
+    },
+    {
+      "at": "2.2",
+      "type": "compare",
+      "kicker": "La disertación de 1770",
+      "a": {
+        "h": "Ya",
+        "small": "espacio y tiempo, formas de la sensibilidad"
+      },
+      "b": {
+        "h": "Todavía",
+        "small": "el entendimiento conoce las cosas como son"
+      },
+      "sym": true,
+      "small": "después, once años casi sin publicar"
+    },
+    {
+      "at": "2.5",
+      "type": "quote",
+      "src": "Kant · carta a Marcus Herz, 1772",
+      "text": "¿En qué se funda la relación de lo que llamamos representación en nosotros con el objeto?"
+    },
+    {
+      "at": "2.6",
+      "type": "chain",
+      "kicker": "El enigma",
+      "nodes": [
+        {
+          "h": "objeto"
+        },
+        {
+          "h": "representación"
+        }
+      ],
+      "arrows": [
+        "¿concuerdan?"
+      ],
+      "small": "la <i>Crítica de la razón pura</i>: la respuesta, larga y difícil, a esa carta"
+    },
+    {
+      "at": "3.1",
+      "type": "sage",
+      "id": "hume",
+      "h2": "interrumpió el sueño dogmático de Kant",
+      "tag": "<i>Prolegómenos</i>, 1783"
+    },
+    {
+      "at": "3.2",
+      "type": "vs",
+      "soft": true,
+      "kicker": "Causa y efecto",
+      "no": {
+        "h": "Necesidades",
+        "d": "no se ven en la experiencia"
+      },
+      "yes": {
+        "h": "Sucesiones",
+        "d": "es lo único que vemos"
+      }
+    },
+    {
+      "at": "3.3",
+      "type": "list",
+      "kicker": "Kant generaliza el problema",
+      "items": [
+        "¿de dónde su necesidad la matemática y la física?",
+        "¿qué queda de la metafísica?",
+        "Dios y el alma, sin experiencia alguna"
+      ]
+    },
+    {
+      "at": "3.6",
+      "type": "eq",
+      "kicker": "El título lo dice todo",
+      "terms": [
+        {
+          "gr": "κρίνειν",
+          "tr": "krínein",
+          "me": "separar, juzgar"
+        }
+      ],
+      "result": {
+        "gr": "Crítica",
+        "me": "un juicio de la razón sobre sí misma"
+      }
+    },
+    {
+      "at": "3.8",
+      "type": "big",
+      "kicker": "Prólogo de 1781",
+      "h": "Un tribunal de la razón",
+      "small": "no por decreto, sino según sus propias leyes eternas"
+    },
+    {
+      "at": "4.1",
+      "type": "steps",
+      "src": "Prólogo de 1787 · el camino seguro",
+      "items": [
+        "la lógica: Aristóteles",
+        "la matemática: el triángulo isósceles",
+        "la física: Galileo y Torricelli"
+      ]
+    },
+    {
+      "at": "4.3",
+      "type": "vs",
+      "kicker": "Tales «o como se quiera»",
+      "no": {
+        "h": "Leer la figura",
+        "d": "las propiedades en lo dibujado"
+      },
+      "yes": {
+        "h": "Construirla",
+        "d": "según lo que él mismo pensaba en ella"
+      }
+    },
+    {
+      "at": "4.4",
+      "type": "sage",
+      "id": "galileo",
+      "h2": "Las esferas por el plano inclinado, con el peso elegido",
+      "tag": "a todos se les encendió una luz"
+    },
+    {
+      "at": "4.6",
+      "type": "compare",
+      "sym": true,
+      "kicker": "La razón ante la naturaleza",
+      "a": {
+        "h": "Alumno",
+        "small": "repite lo que el maestro quiere"
+      },
+      "b": {
+        "h": "Juez",
+        "small": "obliga a los testigos a responder"
+      },
+      "small": "solo entiende lo que ella misma produce según su propio proyecto"
+    },
+    {
+      "at": "5.1",
+      "type": "thesis",
+      "left": "objetos",
+      "op": "→",
+      "right": "nuestro conocer",
+      "small": "ensayemos en la metafísica lo que fue fecundo en matemática y física",
+      "tag": "supongamos que los objetos se rigen por nuestro conocimiento"
+    },
+    {
+      "at": "5.4",
+      "type": "sage",
+      "id": "copernico",
+      "h2": "hizo girar al espectador y dejó en reposo los astros"
+    },
+    {
+      "at": "5.5",
+      "type": "compare",
+      "kicker": "Nota importante",
+      "a": {
+        "h": "Prólogo",
+        "small": "una hipótesis, un ensayo"
+      },
+      "b": {
+        "h": "Cuerpo de la obra",
+        "small": "prueba apodíctica, es decir, necesaria"
+      },
+      "arrow": "experimento de la razón"
+    },
+    {
+      "at": "5.7",
+      "type": "list",
+      "kicker": "¿Cómo? Por dos caminos",
+      "items": [
+        "<b>Estética</b>: espacio y tiempo, formas de la intuición",
+        "<b>Dialéctica</b>: fenómenos como cosas en sí → contradicción",
+        "si la hipótesis la evita, queda confirmada"
+      ]
+    },
+    {
+      "at": "6.1",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Los juicios",
+      "a": {
+        "h": "Analíticos",
+        "small": "<i>Erläuterungsurteile</i> · explicativos"
+      },
+      "b": {
+        "h": "Sintéticos",
+        "small": "<i>Erweiterungsurteile</i> · extensivos"
+      },
+      "small": "aclarar lo ya pensado en el sujeto, o añadir lo que no contenía"
+    },
+    {
+      "at": "6.4",
+      "type": "vs",
+      "soft": true,
+      "no": {
+        "h": "A posteriori",
+        "d": "su fuente es la experiencia"
+      },
+      "yes": {
+        "h": "A priori",
+        "d": "independiente de toda experiencia"
+      }
+    },
+    {
+      "at": "6.7",
+      "type": "pills",
+      "kicker": "Lo que la experiencia no da",
+      "h2": "solo enseña que algo es así…",
+      "pills": [
+        "no que no pueda ser de otro modo",
+        "universalidad solo comparativa",
+        "por inducción: «hasta ahora»"
+      ]
+    },
+    {
+      "at": "6.10",
+      "type": "term",
+      "kicker": "Fíjate en la palabra",
+      "term": "a priori",
+      "def": "no significa antes en el tiempo, sino anterior en el fundamento"
+    },
+    {
+      "at": "7.1",
+      "type": "mega",
+      "kicker": "La tesis decisiva",
+      "word": "sintético a priori",
+      "h2": "de esto se compone la matemática"
+    },
+    {
+      "at": "7.2",
+      "type": "thesis",
+      "left": "7 + 5",
+      "op": "=",
+      "right": "12",
+      "small": "salir del concepto y acudir a la intuición: los dedos, los puntos",
+      "tag": "con números grandes se ve mejor"
+    },
+    {
+      "at": "7.4",
+      "type": "words",
+      "kicker": "También sintéticos a priori",
+      "items": [
+        "recta: cualidad · más corta: cantidad",
+        "en todo cambio se conserva la materia"
+      ]
+    },
+    {
+      "at": "7.6",
+      "type": "duo",
+      "a": "kant",
+      "b": "hume",
+      "small": "solo pensó en la causalidad; si hubiera visto la matemática…",
+      "big": "se habría guardado de esa conclusión"
+    },
+    {
+      "at": "8.1",
+      "type": "words",
+      "kicker": "Cuatro palabras alemanas",
+      "items": [
+        "<i>Anschauung</i> · intuición",
+        "<i>Begriff</i> · concepto",
+        "<i>Sinnlichkeit</i> · sensibilidad",
+        "<i>Verstand</i> · entendimiento"
+      ]
+    },
+    {
+      "at": "8.2",
+      "type": "compare",
+      "sym": true,
+      "a": {
+        "h": "Intuición",
+        "small": "inmediata, a un objeto singular"
+      },
+      "b": {
+        "h": "Concepto",
+        "small": "mediante notas comunes"
+      },
+      "small": "sensibilidad: recibir al ser afectados · entendimiento: pensar"
+    },
+    {
+      "at": "8.5",
+      "type": "term",
+      "term": "Erscheinung",
+      "def": "fenómeno o aparición: el objeto indeterminado de una intuición empírica"
+    },
+    {
+      "at": "8.6",
+      "type": "compare",
+      "sym": true,
+      "kicker": "En el fenómeno",
+      "a": {
+        "h": "Materia",
+        "small": "la sensación: el rojo, el calor, la dureza"
+      },
+      "b": {
+        "h": "Forma",
+        "small": "ordena lo diverso en relaciones"
+      },
+      "small": "la forma no puede venir de la sensación: en ella se ordenan las sensaciones"
+    },
+    {
+      "at": "8.10",
+      "type": "vs",
+      "soft": true,
+      "kicker": "Una advertencia",
+      "no": {
+        "h": "Trascendente",
+        "d": "sobrepasa la experiencia"
+      },
+      "yes": {
+        "h": "Trascendental",
+        "d": "la hace posible"
+      }
+    },
+    {
+      "at": "9.1",
+      "type": "list",
+      "kicker": "Exposición del espacio · segunda edición",
+      "items": [
+        "no es empírico: ya lo supongo",
+        "es necesario: no puedo pensar su ausencia",
+        "intuición pura: un solo espacio",
+        "magnitud infinita dada"
+      ]
+    },
+    {
+      "at": "9.4",
+      "type": "chain",
+      "kicker": "Tercero: no es un concepto general",
+      "nodes": [
+        {
+          "h": "un solo espacio"
+        },
+        {
+          "h": "espacios particulares",
+          "small": "limitaciones dentro de él"
+        }
+      ],
+      "arrows": [
+        "se limita en"
+      ]
+    },
+    {
+      "at": "9.6",
+      "type": "chain",
+      "kicker": "Exposición trascendental",
+      "nodes": [
+        {
+          "h": "geometría",
+          "small": "sintética a priori"
+        },
+        {
+          "h": "espacio",
+          "small": "forma del sentido externo"
+        },
+        {
+          "h": "en el sujeto",
+          "small": "antes de toda percepción"
+        }
+      ],
+      "arrows": [
+        "solo posible si",
+        "→"
+      ]
+    },
+    {
+      "at": "10.1",
+      "type": "vs",
+      "kicker": "El tiempo, en paralelo",
+      "no": {
+        "h": "Algo por sí",
+        "d": "ni determinación de las cosas"
+      },
+      "yes": {
+        "h": "Sentido interno",
+        "d": "la intuición de nosotros mismos"
+      }
+    },
+    {
+      "at": "10.3",
+      "type": "compare",
+      "sym": true,
+      "a": {
+        "h": "Inmediata",
+        "small": "de los fenómenos internos"
+      },
+      "b": {
+        "h": "Mediata",
+        "small": "de los externos"
+      },
+      "small": "toda representación es determinación de la mente: por eso el tiempo vale para todo"
+    },
+    {
+      "at": "10.5",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Dos fórmulas",
+      "a": {
+        "h": "Realidad empírica",
+        "small": "todo objeto de los sentidos está en ellos"
+      },
+      "b": {
+        "h": "Idealidad trascendental",
+        "small": "sin nuestra sensibilidad, no son nada"
+      }
+    },
+    {
+      "at": "10.8",
+      "type": "vs",
+      "no": {
+        "h": "Schein",
+        "d": "mera apariencia, ilusión"
+      },
+      "yes": {
+        "h": "Fenómeno",
+        "d": "su modo de darse depende de quien lo recibe"
+      }
+    },
+    {
+      "at": "11.1",
+      "type": "big",
+      "kicker": "Lambert y Mendelssohn, ante 1770",
+      "h": "Los cambios son reales:<br>el tiempo es real",
+      "small": "Kant: real, sí, como forma de la intuición interna"
+    },
+    {
+      "at": "11.4",
+      "type": "chain",
+      "kicker": "La reseña de 1782",
+      "nodes": [
+        {
+          "h": "Garve y Feder",
+          "small": "reseña anónima"
+        },
+        {
+          "h": "«como Berkeley»"
+        },
+        {
+          "h": "Prolegómenos",
+          "small": "y la Refutación del idealismo"
+        }
+      ],
+      "arrows": [
+        "acusa",
+        "Kant se indigna"
+      ]
+    },
+    {
+      "at": "11.7",
+      "type": "big",
+      "kicker": "Trendelenburg · la alternativa olvidada",
+      "h": "¿Formas nuestras…<br>y a la vez de las cosas?",
+      "small": "Kant nunca descartó con claridad esa posibilidad"
+    },
+    {
+      "at": "12.1",
+      "type": "chips",
+      "kicker": "Geometrías no euclídeas · siglo XIX",
+      "items": [
+        "Gauss",
+        "Lobachevski",
+        "Bolyai",
+        "Riemann",
+        "Einstein"
+      ],
+      "hl": [
+        4
+      ],
+      "small": "sin el postulado de las paralelas; la relatividad general las usa"
+    },
+    {
+      "at": "12.4",
+      "type": "compare",
+      "sym": true,
+      "kicker": "¿Quedó refutado Kant?",
+      "a": {
+        "h": "Kantianos",
+        "small": "el espacio tal como lo intuimos"
+      },
+      "b": {
+        "h": "Helmholtz",
+        "small": "la geometría física es empírica"
+      }
+    },
+    {
+      "at": "12.7",
+      "type": "chips",
+      "kicker": "Una vida inmensa",
+      "items": [
+        "Reinhold",
+        "Fichte",
+        "Marburgo",
+        "Baden",
+        "siglo XX"
+      ],
+      "small": "el sujeto aporta formas a la experiencia: a favor o en contra"
+    },
+    {
+      "at": "13.1",
+      "type": "sage",
+      "id": "tomas",
+      "h2": "Valoremos con justicia: el conocimiento no es un espejo pasivo",
+      "tag": "la escolástica lo sabía"
+    },
+    {
+      "at": "13.4",
+      "type": "quote",
+      "src": "Tomás de Aquino · <i>Suma de teología</i> I, q. 12, a. 4",
+      "text": "Lo conocido está en el que conoce según el modo del que conoce."
+    },
+    {
+      "at": "13.9",
+      "type": "checks",
+      "h2": "Kant tiene razón contra Hume",
+      "items": [
+        "hay conocimientos necesarios y universales",
+        "la acumulación de casos no los explica"
+      ]
+    },
+    {
+      "at": "13.11",
+      "type": "big",
+      "kicker": "Pero el realista pregunta",
+      "h": "¿Por qué el modo de conocer<br>nos encierra en la apariencia?"
+    },
+    {
+      "at": "13.12",
+      "type": "vs",
+      "kicker": "I, q. 85, a. 2",
+      "no": {
+        "h": "id quod",
+        "d": "lo que se conoce"
+      },
+      "yes": {
+        "h": "id quo",
+        "d": "aquello por lo cual se conoce la cosa"
+      }
+    },
+    {
+      "at": "13.15",
+      "type": "big",
+      "h": "Una ventana,<br>no un muro"
+    },
+    {
+      "at": "14.1",
+      "type": "steps",
+      "src": "<i>Sobre la verdad</i>, q. 1, a. 2 · la medida",
+      "items": [
+        "entendimiento divino: mide",
+        "cosas naturales: medidas y miden",
+        "nuestro entendimiento: medido"
+      ],
+      "small": "solo para Dios conocer es hacer"
+    },
+    {
+      "at": "14.6",
+      "type": "compare",
+      "a": {
+        "h": "Sujeto finito",
+        "small": "pone las condiciones del objeto"
+      },
+      "b": {
+        "h": "Fichte",
+        "small": "lo llevará al extremo"
+      },
+      "arrow": "función casi creadora"
+    },
+    {
+      "at": "14.7",
+      "type": "sage",
+      "id": "aristoteles",
+      "h2": "Otra vía para el espacio y el tiempo",
+      "tag": "<i>Física</i> IV"
+    },
+    {
+      "at": "14.8",
+      "type": "compare",
+      "sym": true,
+      "kicker": "<i>Física</i> IV, 4 y 11",
+      "a": {
+        "h": "Lugar",
+        "small": "límite del cuerpo continente"
+      },
+      "b": {
+        "h": "Tiempo",
+        "small": "número del movimiento según antes y después"
+      },
+      "small": "no son gafas del sujeto: medidas formadas desde la extensión y el cambio reales"
+    },
+    {
+      "at": "14.9",
+      "type": "big",
+      "kicker": "<i>Física</i> IV, 14",
+      "h": "¿Habría tiempo<br>sin alma que numerara?",
+      "small": "la relación del tiempo con el alma ya está en Aristóteles"
+    },
+    {
+      "at": "15.1",
+      "type": "chain",
+      "kicker": "¿Cómo sé que 7 + 5 son 12 siempre?",
+      "nodes": [
+        {
+          "h": "lo sensible"
+        },
+        {
+          "h": "cantidad inteligible"
+        },
+        {
+          "h": "relaciones necesarias",
+          "small": "que no inventa"
+        }
+      ],
+      "arrows": [
+        "abstrae",
+        "capta"
+      ],
+      "small": "I, q. 85, a. 1, ad 2"
+    },
+    {
+      "at": "15.6",
+      "type": "thesis",
+      "left": "primero",
+      "op": "→",
+      "right": "el ente",
+      "small": "en su noción se conocen los primeros principios, como el de no contradicción",
+      "tag": "<i>Sobre la verdad</i> q. 1, a. 1 · <i>Metafísica</i> IV, 3"
+    },
+    {
+      "at": "15.9",
+      "type": "vs",
+      "no": {
+        "h": "La pone el sujeto",
+        "d": ""
+      },
+      "yes": {
+        "h": "La descubre",
+        "d": "en lo que las cosas son"
+      },
+      "kicker": "La necesidad"
+    },
+    {
+      "at": "15.10",
+      "type": "quote",
+      "src": "Étienne Gilson · <i>El realismo metódico</i>, 1935",
+      "text": "Quien empieza por el pensamiento difícilmente llega a las cosas."
+    },
+    {
+      "at": "15.11",
+      "type": "compare",
+      "kicker": "Síntesis",
+      "a": {
+        "h": "Una pregunta",
+        "small": "legítima y profunda"
+      },
+      "b": {
+        "h": "Una respuesta",
+        "small": "separa la mente del ser"
+      },
+      "arrow": "el precio"
+    }
+  ],
+  "fin": "Ahora lee a Kant en la Crítica y juzga por ti mismo si la representación es ventana o muro."
+}

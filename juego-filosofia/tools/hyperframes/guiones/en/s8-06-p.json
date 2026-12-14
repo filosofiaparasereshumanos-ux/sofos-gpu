@@ -1,0 +1,841 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-29.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "academia/s8-06.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "e-27.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.5",
+   "img": "esc-mill.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "3.9",
+   "img": "e-22.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.3",
+   "img": "e-18.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.3",
+   "img": "e-6.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-russell.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.6",
+   "img": "e-37.jpg",
+   "move": "out"
+  },
+  {
+   "at": "7.1",
+   "img": "e-5.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.6",
+   "img": "esc-hegel.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.4",
+   "img": "esc-wittgenstein.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.8",
+   "img": "e-7.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.7",
+   "img": "e-39.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.10",
+   "img": "academia/sem-8.jpg",
+   "move": "l"
+  },
+  {
+   "at": "10.6",
+   "img": "e-26.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.2",
+   "img": "esc-godel.jpg",
+   "move": "l"
+  },
+  {
+   "at": "11.7",
+   "img": "esc-heidegger.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.1",
+   "img": "e-38.jpg",
+   "move": "up"
+  },
+  {
+   "at": "12.5",
+   "img": "e-25.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.2",
+   "img": "e-3.jpg",
+   "move": "out"
+  },
+  {
+   "at": "14.6",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "up"
+  },
+  {
+   "at": "15.5",
+   "img": "e-23.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "Gottlob Frege · Wismar, 1848",
+   "h": "A man almost<br>nobody read in his lifetime",
+   "small": "his whole career, professor of mathematics at the small university of Jena"
+  },
+  {
+   "at": "1.3",
+   "type": "term",
+   "kicker": "His project",
+   "term": "Logicism",
+   "def": "arithmetic rests not on intuition or experience, but on logic alone"
+  },
+  {
+   "at": "1.5",
+   "type": "words",
+   "kicker": "Concept-Script · 1879",
+   "big": "<i>Begriffsschrift</i>",
+   "items": [
+    "“for all x”",
+    "“there is an x”",
+    "“every number has a successor”"
+   ],
+   "small": "a formula language “for pure thought”"
+  },
+  {
+   "at": "1.7",
+   "type": "timeline",
+   "kicker": "The greatest renewal since Aristotle",
+   "points": [
+    {
+     "y": "1848",
+     "t": "born in Wismar"
+    },
+    {
+     "y": "1879",
+     "t": "Concept-Script"
+    },
+    {
+     "y": "1925",
+     "t": "dies almost unknown"
+    }
+   ],
+   "small": "the reviews were cold"
+  },
+  {
+   "at": "2.1",
+   "type": "list",
+   "kicker": "<i>The Foundations of Arithmetic</i> · 1884",
+   "h2": "Three principles to know by heart",
+   "items": [
+    "separate psychological from logical, subjective from objective",
+    "the word, in the context of a proposition",
+    "never confuse concept and object"
+   ]
+  },
+  {
+   "at": "2.5",
+   "type": "sage",
+   "id": "mill",
+   "h2": "Psychologism: numbers as generalizations from pebbles or gingerbread",
+   "tag": "the target of Frege’s mockery"
+  },
+  {
+   "at": "2.7",
+   "type": "vs",
+   "no": {
+    "h": "In my head",
+    "d": "or in a heap of pebbles"
+   },
+   "yes": {
+    "h": "Objective",
+    "d": "2 + 2 = 4 does not depend on my brain"
+   },
+   "kicker": "Without meaning to, Frege sounds realist"
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "The text in the source · 1892",
+   "h": "<i>On Sense<br>and Reference</i>",
+   "small": "Frege starts from a puzzle"
+  },
+  {
+   "at": "3.3",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "a = a",
+    "d": "trivial"
+   },
+   "yes": {
+    "h": "a = b",
+    "d": "can be a discovery"
+   },
+   "kicker": "The morning star and the evening star"
+  },
+  {
+   "at": "3.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two things in every sign",
+   "a": {
+    "h": "Bedeutung",
+    "small": "reference · the object: the planet Venus"
+   },
+   "b": {
+    "h": "Sinn",
+    "small": "sense · the mode in which the object is given"
+   },
+   "small": "<i>Art des Gegebenseins</i>"
+  },
+  {
+   "at": "3.9",
+   "type": "term",
+   "kicker": "Careful with the translation",
+   "term": "Bedeutung",
+   "def": "in everyday German, “meaning”; in Frege, a technical term: the reference"
+  },
+  {
+   "at": "3.10",
+   "type": "checks",
+   "h2": "There can be…",
+   "items": [
+    "same reference, different sense",
+    "sense without reference",
+    "“the celestial body most distant from the Earth”"
+   ]
+  },
+  {
+   "at": "4.1",
+   "type": "term",
+   "kicker": "A third element",
+   "term": "Vorstellung",
+   "def": "the idea: the inner picture, laden with memories and feelings, that each of us associates with a word"
+  },
+  {
+   "at": "4.3",
+   "type": "steps",
+   "src": "The telescope analogy",
+   "items": [
+    "the Moon · reference",
+    "the image in the tube · sense, partial but objective",
+    "the image on the retina · private idea"
+   ]
+  },
+  {
+   "at": "4.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "In complete sentences",
+   "a": {
+    "h": "Gedanke",
+    "small": "sense: the thought, shared by many"
+   },
+   "b": {
+    "h": "Truth value",
+    "small": "reference: the True or the False"
+   }
+  },
+  {
+   "at": "4.10",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Does Odysseus have a reference?",
+   "no": {
+    "h": "The <i>Odyssey</i> as a poem",
+    "d": "does not require it"
+   },
+   "yes": {
+    "h": "Did it happen?",
+    "d": "does require it: because we seek the truth"
+   }
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "<i>The Thought</i> · 1918",
+   "h": "A “third realm”",
+   "small": "thoughts would be neither physical nor mental"
+  },
+  {
+   "at": "5.3",
+   "type": "big",
+   "kicker": "June 1902",
+   "h": "The <i>Basic Laws</i>,<br>at the printer",
+   "small": "a letter arrives from a young Englishman: Bertrand Russell"
+  },
+  {
+   "at": "5.4",
+   "type": "thesis",
+   "left": "R ∈ R",
+   "op": "⟺",
+   "right": "R ∉ R",
+   "small": "the class of all classes that do not belong to themselves",
+   "tag": "a contradiction in the system"
+  },
+  {
+   "at": "5.6",
+   "type": "quote",
+   "src": "Frege answers Russell",
+   "text": "The discovery has surprised and almost dismayed me, because it shakes the foundation on which I meant to build arithmetic.",
+   "tag": "Russell: a unique case of dedication to truth above one’s own prestige"
+  },
+  {
+   "at": "6.1",
+   "type": "sage",
+   "id": "russell",
+   "h2": "<i>Principia Mathematica</i>, 1910–1913",
+   "tag": "with Whitehead: mathematics rebuilt from logic"
+  },
+  {
+   "at": "6.2",
+   "type": "words",
+   "kicker": "<i>On Denoting</i> · Mind, 1905",
+   "items": [
+    "“a man”",
+    "“every man”",
+    "“the present King of France”"
+   ],
+   "small": "Frank Ramsey: “a paradigm of philosophy”"
+  },
+  {
+   "at": "6.4",
+   "type": "vs",
+   "no": {
+    "h": "Meinong",
+    "d": "the round square: an object that does not exist"
+   },
+   "yes": {
+    "h": "Russell",
+    "d": "intolerable: it violates the principle of non-contradiction"
+   }
+  },
+  {
+   "at": "6.6",
+   "type": "term",
+   "kicker": "The bold solution",
+   "term": "Incomplete symbol",
+   "def": "definite descriptions are not names: they disappear when the whole proposition is analyzed"
+  },
+  {
+   "at": "7.1",
+   "type": "chain",
+   "kicker": "“The present King of France is bald”",
+   "nodes": [
+    {
+     "h": "at least one x",
+     "small": "is King of France"
+    },
+    {
+     "h": "at most one"
+    },
+    {
+     "h": "that x is bald"
+    }
+   ],
+   "small": "there is no King of France: the proposition is <b>false</b>, not absurd"
+  },
+  {
+   "at": "7.4",
+   "type": "compare",
+   "kicker": "First puzzle · George IV",
+   "a": {
+    "h": "Is Scott the author of <i>Waverley</i>?",
+    "small": "what the king wished to know"
+   },
+   "b": {
+    "h": "Is Scott Scott?",
+    "small": "ridiculous"
+   },
+   "arrow": "if we substitute"
+  },
+  {
+   "at": "7.6",
+   "type": "big",
+   "kicker": "Second puzzle · the excluded middle",
+   "h": "Neither among the bald<br>nor among the non-bald",
+   "small": "Russell jokes: the Hegelians will conclude he wears a wig"
+  },
+  {
+   "at": "7.7",
+   "type": "vs",
+   "soft": true,
+   "kicker": "The key: scope",
+   "no": {
+    "h": "Primary occurrence",
+    "d": "there is a King of France who is not bald: false"
+   },
+   "yes": {
+    "h": "Secondary occurrence",
+    "d": "it is not true that there is a bald King of France: true"
+   }
+  },
+  {
+   "at": "8.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Grammar deceives",
+   "a": {
+    "h": "Socrates",
+    "small": "a subject"
+   },
+   "b": {
+    "h": "the King of France",
+    "small": "looks like a subject; logically, it is not one"
+   },
+   "small": "surface form can hide logical form"
+  },
+  {
+   "at": "8.4",
+   "type": "sage",
+   "id": "wittgenstein",
+   "h2": "The third protagonist, the strangest of all",
+   "tag": "Vienna, 1889: one of the richest families of the Empire"
+  },
+  {
+   "at": "8.6",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Manchester",
+     "small": "aeronautical engineering"
+    },
+    {
+     "h": "Jena",
+     "small": "visits Frege"
+    },
+    {
+     "h": "Cambridge",
+     "small": "1911, with Russell"
+    }
+   ],
+   "small": "within a few months, the student was arguing with the master as an equal"
+  },
+  {
+   "at": "8.8",
+   "type": "timeline",
+   "kicker": "The Tractatus is born",
+   "points": [
+    {
+     "y": "War",
+     "t": "notebooks"
+    },
+    {
+     "y": "1918",
+     "t": "manuscript"
+    },
+    {
+     "y": "Italy",
+     "t": "prisoner of war"
+    }
+   ],
+   "small": "a volunteer in the Austrian army"
+  },
+  {
+   "at": "9.1",
+   "type": "big",
+   "kicker": "1921 in German · 1922 bilingual",
+   "h": "Numbered propositions",
+   "small": "1.1 comments on 1; 1.11 on 1.1 · seven theses · Russell’s preface, “a misunderstanding”"
+  },
+  {
+   "at": "9.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The world: facts, not things",
+   "a": {
+    "h": "Sachverhalt",
+    "small": "state of affairs: a combination of objects"
+   },
+   "b": {
+    "h": "Tatsache",
+    "small": "fact: the existence of states of affairs"
+   }
+  },
+  {
+   "at": "9.9",
+   "type": "big",
+   "kicker": "The proposition is a <i>Bild</i>",
+   "h": "A scale model<br>in a courtroom",
+   "small": "a traffic accident reconstructed: so the story goes, it inspired Wittgenstein"
+  },
+  {
+   "at": "9.10",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The key to the book",
+   "a": {
+    "h": "saying",
+    "small": "<i>sagen</i> · the proposition pictures"
+   },
+   "b": {
+    "h": "showing",
+    "small": "<i>zeigen</i> · logical form shows itself"
+   },
+   "small": "the picture and what it pictures share a logical form that cannot be pictured"
+  },
+  {
+   "at": "10.1",
+   "type": "thesis",
+   "left": "tautology",
+   "op": "=",
+   "right": "scaffolding",
+   "small": "says nothing about the world: it shows its scaffolding"
+  },
+  {
+   "at": "10.3",
+   "type": "pills",
+   "kicker": "Not false, but “unsinnig”",
+   "h2": "they try to say what can only be shown",
+   "pills": [
+    "ethics",
+    "aesthetics",
+    "metaphysics"
+   ]
+  },
+  {
+   "at": "10.4",
+   "type": "quote",
+   "src": "<i>Tractatus</i> 5.6",
+   "text": "The limits of my language mean the limits of my world."
+  },
+  {
+   "at": "10.6",
+   "type": "big",
+   "kicker": "Read the ending carefully",
+   "h": "Our problems of life,<br>not even touched",
+   "small": "what is mystical is not how the world is, but that it is"
+  },
+  {
+   "at": "10.9",
+   "type": "compare",
+   "kicker": "Letter to Ludwig von Ficker",
+   "a": {
+    "h": "what is written",
+    "small": "one part"
+   },
+   "b": {
+    "h": "what is not written",
+    "small": "the important part"
+   },
+   "arrow": "two parts",
+   "small": "the point of the book, he said, is <b>ethical</b>"
+  },
+  {
+   "at": "10.11",
+   "type": "big",
+   "kicker": "The limit",
+   "h": "Not to mock:<br>to protect",
+   "small": "but his readers in Vienna did not see it that way"
+  },
+  {
+   "at": "11.2",
+   "type": "chips",
+   "kicker": "Schlick’s Thursdays · from 1924",
+   "items": [
+    "Moritz Schlick",
+    "Otto Neurath",
+    "Rudolf Carnap",
+    "Hans Hahn",
+    "Friedrich Waismann",
+    "Herbert Feigl",
+    "Kurt Gödel"
+   ],
+   "hl": [
+    0
+   ],
+   "small": "scientists and philosophers; sometimes, a young logician"
+  },
+  {
+   "at": "11.3",
+   "type": "big",
+   "kicker": "The 1929 manifesto",
+   "h": "The Scientific Conception<br>of the World",
+   "small": "the <i>Tractatus</i>, read almost line by line as a program against metaphysics"
+  },
+  {
+   "at": "11.5",
+   "type": "chain",
+   "kicker": "Rudolf Carnap",
+   "nodes": [
+    {
+     "h": "1928",
+     "small": "<i>The Logical Structure of the World</i>"
+    },
+    {
+     "h": "1932",
+     "small": "frontal attack in <i>Erkenntnis</i>"
+    }
+   ],
+   "small": "every scientific concept, rebuilt from elementary experiences"
+  },
+  {
+   "at": "11.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two kinds of pseudo-statements",
+   "a": {
+    "h": "Empty words",
+    "small": "without verifiable meaning: “principle,” “God”"
+   },
+   "b": {
+    "h": "Broken syntax",
+    "small": "“Caesar is a prime number”"
+   },
+   "small": "Heidegger’s sentence about nothingness would be of the second kind"
+  },
+  {
+   "at": "12.1",
+   "type": "big",
+   "kicker": "It collapsed from within",
+   "h": "The criterion fails<br>its own test",
+   "small": "neither a tautology nor verifiable by experience: by its own criterion, meaningless"
+  },
+  {
+   "at": "12.3",
+   "type": "compare",
+   "kicker": "Ayer · <i>Language, Truth and Logic</i>, 1936",
+   "a": {
+    "h": "Verification",
+    "small": "too demanding"
+   },
+   "b": {
+    "h": "Weak verifiability",
+    "small": "almost any sentence passes the test"
+   },
+   "arrow": "weakened"
+  },
+  {
+   "at": "12.4",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Popper · <i>The Logic of Scientific Discovery</i>, 1934",
+   "no": {
+    "h": "Verification",
+    "d": "the universal laws of science are not verifiable"
+   },
+   "yes": {
+    "h": "Falsifiability",
+    "d": "separates science from non-science, not sense from nonsense"
+   }
+  },
+  {
+   "at": "12.5",
+   "type": "list",
+   "kicker": "More blows",
+   "items": [
+    "Quine, 1951: against the analytic and the synthetic",
+    "1936: Schlick, murdered by a former student",
+    "Nazism scatters the group toward the United States"
+   ]
+  },
+  {
+   "at": "12.7",
+   "type": "quote",
+   "src": "John Passmore · 1967",
+   "text": "Logical positivism is dead, or as dead as a philosophical movement ever becomes."
+  },
+  {
+   "at": "13.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "The assessment: first, recognize what is true",
+   "tag": "Frege’s antipsychologism: the realist endorses it without reservation"
+  },
+  {
+   "at": "13.4",
+   "type": "chain",
+   "kicker": "A precedent · <i>Peri hermeneias</i>",
+   "nodes": [
+    {
+     "h": "words"
+    },
+    {
+     "h": "affections of the soul"
+    },
+    {
+     "h": "things"
+    }
+   ],
+   "arrows": [
+    "signs of",
+    "likenesses of"
+   ],
+   "small": "Aristotle, at the beginning of the book"
+  },
+  {
+   "at": "13.6",
+   "type": "quote",
+   "src": "Thomas Aquinas · <i>Summa Theologiae</i>",
+   "text": "Words are signs of concepts, and concepts are likenesses of things.",
+   "tag": "names signify things by way of concepts"
+  },
+  {
+   "at": "13.7",
+   "type": "quote",
+   "src": "<i>Summa Theologiae</i> I, q. 13, a. 4",
+   "text": "They signify it under many and diverse aspects.",
+   "tag": "the names of God are not synonyms: almost the solution of the morning star"
+  },
+  {
+   "at": "13.10",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "one res",
+   "op": "·",
+   "right": "many rationes",
+   "small": "a single Venus, many modes of being given"
+  },
+  {
+   "at": "14.2",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Russell, too, takes up something ancient",
+   "a": {
+    "h": "Whether it is?",
+    "small": "Aristotle, <i>Posterior Analytics</i>"
+   },
+   "b": {
+    "h": "What is it?",
+    "small": "I can understand what a phoenix is without knowing whether it exists"
+   },
+   "small": "the description of the King of France has a sense, but reaches no one"
+  },
+  {
+   "at": "14.4",
+   "type": "big",
+   "kicker": "What the realist corrects",
+   "h": "To exist = for a concept<br>to have at least one instance?",
+   "small": "“the denial of the number nought,” as Frege writes"
+  },
+  {
+   "at": "14.6",
+   "type": "quote",
+   "src": "Thomas Aquinas · <i>Summa</i> I, q. 3, a. 4, ad 2",
+   "text": "Being is said in two ways: one signifies the act of being; the other, the composition of a proposition that the soul forms by joining the predicate to the subject."
+  },
+  {
+   "at": "14.9",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "The quantifier",
+    "d": "captures the composition of a proposition"
+   },
+   "yes": {
+    "h": "The <i>esse</i>",
+    "d": "the act of all acts: it escapes it"
+   }
+  },
+  {
+   "at": "15.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Positivism: an error of principle",
+   "a": {
+    "h": "The one who denies",
+    "small": "non-contradiction: uses it as soon as he speaks (<i>Metaphysics</i> IV)"
+   },
+   "b": {
+    "h": "The verificationist",
+    "small": "refutes his criterion as soon as he states it"
+   }
+  },
+  {
+   "at": "15.3",
+   "type": "big",
+   "kicker": "Reducing meaning to what can be seen and measured",
+   "h": "A metaphysical decision<br>disguised as analysis",
+   "small": "with Wittgenstein, on the other hand, more sympathy is possible"
+  },
+  {
+   "at": "15.5",
+   "type": "quote",
+   "src": "<i>Disputed Questions on the Power of God</i>, q. 7, a. 5, ad 14",
+   "text": "The ultimate in human knowledge of God is to know that we do not know him.",
+   "tag": "there is a limit to saying"
+  },
+  {
+   "at": "15.8",
+   "type": "term",
+   "kicker": "But that knowing is not mute",
+   "term": "Analogy",
+   "def": "allows us to speak truly, though imperfectly, of what surpasses us"
+  },
+  {
+   "at": "15.10",
+   "type": "chain",
+   "kicker": "Between two extremes",
+   "nodes": [
+    {
+     "h": "saying everything"
+    },
+    {
+     "h": "humble speech",
+     "small": "of the metaphysician"
+    },
+    {
+     "h": "silencing everything"
+    }
+   ]
+  }
+ ],
+ "fin": "Now, read Frege, Russell, Wittgenstein, and Carnap with a pencil in your hand."
+}

@@ -1,0 +1,41 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s2-03.jpg", "move": "in" },
+    { "at": "2.1", "img": "e-30.jpg", "move": "l" },
+    { "at": "3.1", "img": "esc-parmenides.jpg", "move": "r" },
+    { "at": "4.1", "img": "e-1.jpg", "move": "up" },
+    { "at": "5.2", "img": "e-34.jpg", "move": "in" },
+    { "at": "6.1", "img": "e-29.jpg", "move": "r" },
+    { "at": "7.1", "img": "esc-platon.jpg", "move": "zoom" },
+    { "at": "8.1", "img": "academia/sem-2.jpg", "move": "out" },
+    { "at": "9.1", "img": "esc-aristoteles.jpg", "move": "l" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "vs", "kicker": "Una pregunta socrática: ¿qué es la justicia?", "no": { "h": "Ejemplos", "d": "este acto justo, aquel otro" }, "yes": { "h": "Aquello por lo cual", "d": "todos los actos justos son justos" } },
+    { "at": "1.3", "type": "checks", "h2": "Platón: lo que buscamos debe ser…", "items": [ "algo real", "uno", "siempre idéntico a sí mismo" ] },
+    { "at": "1.4", "type": "mega", "kicker": "Del verbo «ver»", "word": "εἶδος", "h2": "eidos · idea · aspecto, forma", "small": "las Ideas o Formas platónicas" },
+    { "at": "2.1", "type": "compare", "kicker": "<i>Fedón</i> · lo igual en sí", "a": { "h": "Dos maderos", "small": "a uno le parecen iguales; a otro, no" }, "b": { "h": "Lo igual en sí", "small": "nunca parece desigual" } },
+    { "at": "2.5", "type": "chain", "nodes": [ { "h": "Cosas casi iguales", "small": "las juzgamos deficientes" }, { "h": "Lo igual en sí", "small": "conocido, pero no por los sentidos" } ], "arrows": [ "luego" ], "small": "ningún objeto sensible realiza la igualdad perfecta" },
+    { "at": "3.1", "type": "vs", "soft": true, "kicker": "Platón concilia a sus dos predecesores", "no": { "h": "Cosas sensibles", "d": "rasgos heraclíteos: nacen, cambian y perecen" }, "yes": { "h": "Ideas", "d": "rasgos parmenídeos: eternas, inmutables, únicas, inteligibles" } },
+    { "at": "3.4", "type": "words", "kicker": "¿Cómo se relacionan ambos planos?", "items": [ "μέθεξις<br><i>méthexis · participación</i>", "μίμησις<br><i>mímesis · imitación</i>" ] },
+    { "at": "3.6", "type": "quote", "src": "Platón · <i>Fedón</i>", "text": "Si algo es bello, no lo es por otra causa que porque participa de lo bello en sí.", "tag": "una respuesta deliberadamente sencilla, que él mismo pondrá en duda" },
+    { "at": "4.1", "type": "compare", "kicker": "<i>República</i>, libros V a VII", "a": { "h": "δόξα", "small": "doxa · opinión: lo que es y no es" }, "b": { "h": "ἐπιστήμη", "small": "epistéme · ciencia: lo que es plenamente" }, "small": "los amantes de espectáculos aman colores bellos;<br>el filósofo ama lo bello mismo" },
+    { "at": "4.4", "type": "chips", "kicker": "Tres imágenes que se iluminan entre sí", "items": [ "el sol", "la línea", "la caverna" ], "hl": [0] },
+    { "at": "5.2", "type": "thesis", "left": "el sol", "op": "∼", "right": "el Bien", "small": "el sol da a lo visible luz y crecimiento;<br>el Bien da a lo inteligible ser conocido, ser y esencia", "tag": "la Idea del Bien" },
+    { "at": "5.3", "type": "quote", "src": "Platón · <i>República</i>", "text": "El Bien no es esencia, sino que está todavía más allá de la esencia, por encima de ella en dignidad y en poder.", "tag": "sobre esta frase construirá Plotino su doctrina de lo Uno" },
+    { "at": "6.1", "type": "pills", "kicker": "La línea dividida", "pills": [ "lo <b>visible</b>", "lo <b>inteligible</b>" ], "h2": "dos partes desiguales, cortadas de nuevo en la misma proporción" },
+    { "at": "6.3", "type": "chain", "kicker": "En lo visible", "nodes": [ { "h": "Imágenes", "small": "sombras y reflejos" }, { "h": "Los objetos", "small": "las cosas mismas" } ], "arrows": [ "→" ], "small": "εἰκασία · conjetura  →  πίστις · creencia" },
+    { "at": "6.4", "type": "steps", "src": "La línea dividida: del conocer más bajo al más alto", "small": "en la cima, las Ideas, por la dialéctica", "items": [ "εἰκασία<br>conjetura", "πίστις<br>creencia", "διάνοια<br>matemáticas", "νόησις<br>las Ideas" ] },
+    { "at": "7.1", "type": "list", "kicker": "La alegoría de la caverna", "items": [ "prisioneros encadenados desde niños", "sombras proyectadas en un muro", "objetos transportados ante un fuego", "toman las sombras por la realidad" ] },
+    { "at": "7.3", "type": "steps", "src": "El prisionero liberado", "small": "solo poco a poco ve…", "items": [ "el fuego deslumbra", "los reflejos", "las cosas", "el sol mismo" ] },
+    { "at": "7.4", "type": "sage", "id": "socrates", "h2": "si regresa a liberar a los demás, se burlarán de él y, si pudieran, lo matarían", "tag": "una alusión evidente" },
+    { "at": "8.1", "type": "mega", "kicker": "La educación es una conversión", "word": "περιαγωγή", "h2": "periagogé", "small": "no poner la vista en ojos ciegos, sino girar el alma entera hacia lo que es" },
+    { "at": "8.2", "type": "big", "kicker": "Cuidado con una lectura simplista de dos mundos", "h": "¿Otro lugar o estructura inteligible de este mundo?", "small": "los intérpretes lo discuten" },
+    { "at": "8.4", "type": "duo", "a": "platon", "b": "aristoteles", "small": "Aristóteles lo leyó como defensor de una", "big": "separación" },
+    { "at": "9.1", "type": "checks", "h2": "¿Qué diría un realista? Platón acierta:", "items": [ "la inteligencia alcanza lo universal y necesario", "justicia e igualdad no son meras convenciones", "el Bien es fuente de ser y de inteligibilidad" ] },
+    { "at": "9.5", "type": "chain", "kicker": "Aristóteles y Tomás: lo universal está en las cosas", "nodes": [ { "h": "Las cosas", "small": "esencias realizadas en ellas" }, { "h": "El entendimiento", "small": "las abstrae" } ], "arrows": [ "sentidos →" ] },
+    { "at": "9.7", "type": "vs", "no": { "h": "Lo igual perfecto, de otro mundo" }, "yes": { "h": "Captado en las cosas iguales", "d": "la inteligencia entiende qué es la igualdad" } },
+    { "at": "9.8", "type": "thesis", "left": "lo sensible", "op": "=", "right": "punto de partida", "small": "no una sombra engañosa, sino el comienzo del saber" },
+    { "at": "9.9", "type": "term", "kicker": "Tomás de Aquino", "term": "el ser", "def": "el acto por el que cada cosa existe: algo que ninguna Idea por sí sola explica" }
+  ]
+}

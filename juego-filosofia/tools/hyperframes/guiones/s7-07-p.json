@@ -1,0 +1,861 @@
+{
+  "bg": [
+    {
+      "at": "1.1",
+      "img": "esc-kant.jpg",
+      "move": "in"
+    },
+    {
+      "at": "1.9",
+      "img": "e-27.jpg",
+      "move": "r"
+    },
+    {
+      "at": "2.1",
+      "img": "esc-aristoteles.jpg",
+      "move": "up"
+    },
+    {
+      "at": "2.6",
+      "img": "e-37.jpg",
+      "move": "in"
+    },
+    {
+      "at": "3.1",
+      "img": "academia/s7-07.jpg",
+      "move": "out"
+    },
+    {
+      "at": "4.1",
+      "img": "e-25.jpg",
+      "move": "r"
+    },
+    {
+      "at": "4.7",
+      "img": "esc-hume.jpg",
+      "move": "in"
+    },
+    {
+      "at": "5.1",
+      "img": "e-27.jpg",
+      "move": "zoom"
+    },
+    {
+      "at": "6.1",
+      "img": "e-5.jpg",
+      "move": "up"
+    },
+    {
+      "at": "7.1",
+      "img": "obras/gran-ola.jpg",
+      "move": "r"
+    },
+    {
+      "at": "7.5",
+      "img": "e-34.jpg",
+      "move": "zoom"
+    },
+    {
+      "at": "8.1",
+      "img": "obras/caminante.jpg",
+      "move": "in"
+    },
+    {
+      "at": "8.6",
+      "img": "obras/noche-estrellada.jpg",
+      "move": "out"
+    },
+    {
+      "at": "9.1",
+      "img": "esc-b-fedon.jpg",
+      "move": "l"
+    },
+    {
+      "at": "10.1",
+      "img": "e-38.jpg",
+      "move": "up"
+    },
+    {
+      "at": "10.6",
+      "img": "obras/libertad.jpg",
+      "move": "in"
+    },
+    {
+      "at": "11.1",
+      "img": "e-23.jpg",
+      "move": "r"
+    },
+    {
+      "at": "11.8",
+      "img": "e-29.jpg",
+      "move": "out"
+    },
+    {
+      "at": "12.1",
+      "img": "academia/sem-7.jpg",
+      "move": "in"
+    },
+    {
+      "at": "12.5",
+      "img": "esc-hegel.jpg",
+      "move": "l"
+    },
+    {
+      "at": "13.1",
+      "img": "esc-tomas.jpg",
+      "move": "in"
+    },
+    {
+      "at": "14.1",
+      "img": "e-3.jpg",
+      "move": "up"
+    },
+    {
+      "at": "14.6",
+      "img": "esc-aristoteles.jpg",
+      "move": "l"
+    },
+    {
+      "at": "15.1",
+      "img": "esc-anselmo.jpg",
+      "move": "r"
+    },
+    {
+      "at": "15.4",
+      "img": "esc-b-suma.jpg",
+      "move": "zoom"
+    }
+  ],
+  "beats": [
+    {
+      "at": "1.1",
+      "type": "compare",
+      "kicker": "La otra mitad del conocimiento",
+      "a": {
+        "h": "Sensibilidad",
+        "small": "recibe"
+      },
+      "b": {
+        "h": "Entendimiento",
+        "small": "piensa"
+      },
+      "sym": true
+    },
+    {
+      "at": "1.3",
+      "type": "chain",
+      "kicker": "Dos troncos del conocimiento",
+      "nodes": [
+        {
+          "h": "raíz común",
+          "small": "quizá · desconocida"
+        },
+        {
+          "h": "sensibilidad",
+          "small": "los objetos son dados"
+        },
+        {
+          "h": "entendimiento",
+          "small": "son pensados"
+        }
+      ],
+      "arrows": [
+        "→",
+        "y"
+      ]
+    },
+    {
+      "at": "1.5",
+      "type": "vs",
+      "soft": true,
+      "no": {
+        "h": "Receptividad",
+        "d": "ser afectados"
+      },
+      "yes": {
+        "h": "Espontaneidad",
+        "d": "producir representaciones por sí mismo"
+      }
+    },
+    {
+      "at": "1.7",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Los predecesores",
+      "a": {
+        "h": "Leibniz",
+        "small": "sensibilidad: entendimiento confuso"
+      },
+      "b": {
+        "h": "Locke",
+        "small": "entendimiento: sensibilidad elaborada"
+      }
+    },
+    {
+      "at": "1.9",
+      "type": "big",
+      "kicker": "Dos fuentes distintas",
+      "h": "El entendimiento no intuye.<br>Los sentidos no piensan.",
+      "small": "solo de su unión nace el conocimiento"
+    },
+    {
+      "at": "2.1",
+      "type": "vs",
+      "soft": true,
+      "kicker": "Lógica trascendental",
+      "no": {
+        "h": "Lógica general",
+        "d": "Aristóteles: formas sin contenido"
+      },
+      "yes": {
+        "h": "Lógica trascendental",
+        "d": "conceptos con que pensamos a priori objetos"
+      }
+    },
+    {
+      "at": "2.4",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Dos partes",
+      "a": {
+        "h": "Analítica",
+        "small": "lógica de la verdad"
+      },
+      "b": {
+        "h": "Dialéctica",
+        "small": "lógica de la ilusión"
+      },
+      "small": "los elementos de todo objeto · su uso más allá de la experiencia"
+    },
+    {
+      "at": "2.7",
+      "type": "compare",
+      "kicker": "Nombres de la tradición",
+      "a": {
+        "h": "Aristóteles",
+        "small": "<i>Analíticos</i>: demostrar · <i>Tópicos</i>: lo probable"
+      },
+      "b": {
+        "h": "Kant",
+        "small": "una ilusión que nace de la razón misma"
+      },
+      "arrow": "cambia su sentido"
+    },
+    {
+      "at": "3.1",
+      "type": "term",
+      "kicker": "¿De dónde salen las categorías?",
+      "term": "Leitfaden",
+      "def": "hilo conductor: la tabla de los juicios de la lógica formal"
+    },
+    {
+      "at": "3.4",
+      "type": "chain",
+      "nodes": [
+        {
+          "h": "pensar"
+        },
+        {
+          "h": "juzgar"
+        },
+        {
+          "h": "unificar",
+          "small": "representaciones"
+        }
+      ],
+      "arrows": [
+        "es",
+        "es"
+      ],
+      "small": "la misma función unifica el juicio y la síntesis de una intuición"
+    },
+    {
+      "at": "3.6",
+      "type": "words",
+      "kicker": "De la forma del juicio a la categoría",
+      "items": [
+        "si A, entonces B → causa y efecto",
+        "sujeto y predicado → sustancia y accidente"
+      ],
+      "small": "doce categorías de doce formas de juicio"
+    },
+    {
+      "at": "3.9",
+      "type": "pills",
+      "kicker": "El reproche a Aristóteles",
+      "h2": "reunidas de modo rapsódico",
+      "pills": [
+        "diez categorías",
+        "cinco postpredicamentos",
+        "el cuándo y el dónde"
+      ],
+      "strike": [
+        "sin un principio"
+      ]
+    },
+    {
+      "at": "4.1",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Deducción trascendental · lenguaje jurídico",
+      "a": {
+        "h": "quid facti",
+        "small": "la cuestión de hecho"
+      },
+      "b": {
+        "h": "quid iuris",
+        "small": "la cuestión de derecho"
+      }
+    },
+    {
+      "at": "4.4",
+      "type": "vs",
+      "kicker": "Deducción",
+      "no": {
+        "h": "De lo general a lo particular",
+        "d": ""
+      },
+      "yes": {
+        "h": "La prueba de un título",
+        "d": "que tengo derecho a algo"
+      }
+    },
+    {
+      "at": "4.5",
+      "type": "big",
+      "kicker": "La causa",
+      "h": "¿Con qué derecho<br>la aplicamos a los objetos?",
+      "small": "que de hecho la usamos no se discute"
+    },
+    {
+      "at": "4.7",
+      "type": "compare",
+      "a": {
+        "h": "Hume",
+        "small": "con ningún derecho: costumbre"
+      },
+      "b": {
+        "h": "Kant",
+        "small": "condiciones sin las cuales no habría objeto"
+      },
+      "arrow": "si se logra, Hume queda respondido"
+    },
+    {
+      "at": "5.1",
+      "type": "chain",
+      "kicker": "La clave · segunda edición",
+      "nodes": [
+        {
+          "h": "sentidos",
+          "small": "dan datos"
+        },
+        {
+          "h": "enlace",
+          "small": "<i>Verbindung</i>: acto del sujeto"
+        },
+        {
+          "h": "unidad previa"
+        }
+      ],
+      "arrows": [
+        "no dan el",
+        "supone"
+      ]
+    },
+    {
+      "at": "5.5",
+      "type": "mega",
+      "kicker": "¿Cuál?",
+      "word": "yo pienso",
+      "h2": "tiene que poder acompañar todas mis representaciones",
+      "small": "si no, habría en mí representaciones que no serían nada para mí"
+    },
+    {
+      "at": "5.8",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Apercepción",
+      "a": {
+        "h": "Pura u originaria",
+        "small": "la unidad del yo pienso"
+      },
+      "b": {
+        "h": "Empírica",
+        "small": "conciencia cambiante de mis estados"
+      }
+    },
+    {
+      "at": "5.10",
+      "type": "duo",
+      "a": "hume",
+      "b": "kant",
+      "small": "Hume buscó el yo entre las percepciones y halló un haz:",
+      "big": "no es una percepción más"
+    },
+    {
+      "at": "6.1",
+      "type": "term",
+      "kicker": "La definición kantiana",
+      "term": "Objeto",
+      "def": "aquello en cuyo concepto se une lo diverso de una intuición dada, según reglas necesarias"
+    },
+    {
+      "at": "6.3",
+      "type": "quote",
+      "src": "Kant · primera edición",
+      "text": "El orden y la regularidad de los fenómenos, que llamamos naturaleza, los introducimos nosotros mismos.",
+      "tag": "una frase que escandalizó"
+    },
+    {
+      "at": "6.5",
+      "type": "thesis",
+      "left": "entendimiento",
+      "op": "→",
+      "right": "leyes",
+      "small": "de la naturaleza como conjunto de fenómenos: no olvides la restricción"
+    },
+    {
+      "at": "6.7",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Segunda analogía de la experiencia",
+      "a": {
+        "h": "La casa",
+        "small": "arriba-abajo o abajo-arriba: arbitrario"
+      },
+      "b": {
+        "h": "El barco",
+        "small": "río abajo: no puedo invertirlo"
+      }
+    },
+    {
+      "at": "6.10",
+      "type": "vs",
+      "soft": true,
+      "no": {
+        "h": "Desfile de imágenes",
+        "d": ""
+      },
+      "yes": {
+        "h": "Sucesión objetiva",
+        "d": "irreversible, regulada por la causa"
+      }
+    },
+    {
+      "at": "7.1",
+      "type": "big",
+      "kicker": "Una imagen marinera",
+      "h": "El país de la verdad:<br>una isla",
+      "small": "medida, encerrada en límites inalterables"
+    },
+    {
+      "at": "7.4",
+      "type": "pills",
+      "kicker": "Alrededor, un océano tempestuoso",
+      "h2": "sede propia de la ilusión",
+      "pills": [
+        "bancos de niebla",
+        "hielo que pronto se derrite",
+        "nuevas tierras fingidas"
+      ]
+    },
+    {
+      "at": "7.5",
+      "type": "eq",
+      "kicker": "Noúmeno",
+      "terms": [
+        {
+          "gr": "νοῦς",
+          "tr": "nous",
+          "me": "la inteligencia"
+        }
+      ],
+      "result": {
+        "gr": "νοούμενον",
+        "tr": "nooúmenon",
+        "me": "lo pensado por la inteligencia"
+      }
+    },
+    {
+      "at": "7.6",
+      "type": "compare",
+      "sym": true,
+      "a": {
+        "h": "Sentido negativo",
+        "small": "no objeto de intuición sensible"
+      },
+      "b": {
+        "h": "Sentido positivo",
+        "small": "objeto de una intuición intelectual que no tenemos"
+      }
+    },
+    {
+      "at": "7.9",
+      "type": "term",
+      "kicker": "El noúmeno",
+      "term": "Grenzbegriff",
+      "def": "concepto límite: no amplía el saber, frena la pretensión de la sensibilidad"
+    },
+    {
+      "at": "8.1",
+      "type": "chain",
+      "kicker": "La razón no se queda en la isla",
+      "nodes": [
+        {
+          "h": "A"
+        },
+        {
+          "h": "B"
+        },
+        {
+          "h": "C"
+        }
+      ],
+      "arrows": [
+        "depende de",
+        "depende de"
+      ],
+      "small": "busca, para lo condicionado, lo incondicionado: la serie entera"
+    },
+    {
+      "at": "8.4",
+      "type": "list",
+      "kicker": "Tres ideas de la razón",
+      "items": [
+        "<b>alma</b>: unidad del sujeto pensante",
+        "<b>mundo</b>: totalidad de las condiciones",
+        "<b>Dios</b>: condición suprema de lo pensable"
+      ]
+    },
+    {
+      "at": "8.5",
+      "type": "big",
+      "kicker": "Una ilusión natural e inevitable",
+      "h": "El mar, más alto en el centro.<br>La luna, mayor al salir.",
+      "small": "descubierta, no nos engaña; pero no desaparece"
+    },
+    {
+      "at": "8.8",
+      "type": "term",
+      "kicker": "Uso regulativo",
+      "term": "focus imaginarius",
+      "def": "un foco imaginario hacia el que convergen las líneas del saber"
+    },
+    {
+      "at": "9.1",
+      "type": "list",
+      "kicker": "Psicología racional",
+      "items": [
+        "lo que solo es sujeto es sustancia",
+        "el yo solo puede pensarse como sujeto",
+        "luego es sustancia"
+      ]
+    },
+    {
+      "at": "9.3",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Paralogismo: el término medio cambia",
+      "a": {
+        "h": "Mayor",
+        "small": "sujeto: cosa real que subsiste"
+      },
+      "b": {
+        "h": "Menor",
+        "small": "sujeto lógico del pensamiento"
+      },
+      "small": "una proposición idéntica no prueba una sustancia"
+    },
+    {
+      "at": "9.6",
+      "type": "compare",
+      "kicker": "Contra Mendelssohn · <i>Fedón</i>, 1767",
+      "a": {
+        "h": "Simple",
+        "small": "luego inmortal"
+      },
+      "b": {
+        "h": "Kant",
+        "small": "podría apagarse como una luz"
+      },
+      "arrow": "debilitamiento gradual"
+    },
+    {
+      "at": "10.1",
+      "type": "term",
+      "kicker": "Segunda ilusión",
+      "term": "Antinomia",
+      "def": "conflicto de leyes · según Kant, lo que primero lo despertó del sueño dogmático (carta a Garve, 1798)"
+    },
+    {
+      "at": "10.3",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Cuatro antinomias",
+      "a": {
+        "h": "Matemáticas",
+        "small": "comienzo · partes simples: ambas falsas"
+      },
+      "b": {
+        "h": "Dinámicas",
+        "small": "libertad · ser necesario: ambas verdaderas"
+      },
+      "small": "el mundo no es una totalidad dada en sí"
+    },
+    {
+      "at": "10.6",
+      "type": "vs",
+      "soft": true,
+      "kicker": "La tercera, decisiva para la ética",
+      "no": {
+        "h": "Fenómenos",
+        "d": "todo según leyes naturales"
+      },
+      "yes": {
+        "h": "Cosa en sí",
+        "d": "carácter inteligible y libre"
+      }
+    },
+    {
+      "at": "10.9",
+      "type": "checks",
+      "h2": "La libertad…",
+      "items": [
+        "no queda probada",
+        "tampoco refutada",
+        "queda pensable: basta a la razón práctica"
+      ]
+    },
+    {
+      "at": "11.1",
+      "type": "term",
+      "kicker": "Teología racional",
+      "term": "ens realissimum",
+      "def": "el ser realísimo, que contiene toda la realidad"
+    },
+    {
+      "at": "11.3",
+      "type": "thesis",
+      "left": "ser",
+      "op": "≠",
+      "right": "predicado real",
+      "small": "todas las pruebas descansan en la ontológica"
+    },
+    {
+      "at": "11.5",
+      "type": "words",
+      "kicker": "Ser: mera posición · <i>Position</i>",
+      "items": [
+        "«Dios es omnipotente»: une",
+        "«Dios es»: pone el objeto"
+      ],
+      "small": "no añade una nota nueva al concepto"
+    },
+    {
+      "at": "11.8",
+      "type": "big",
+      "kicker": "Los cien táleros",
+      "h": "Reales o posibles:<br>ni un céntimo más",
+      "small": "aunque mi patrimonio sí cambie"
+    },
+    {
+      "at": "11.9",
+      "type": "chain",
+      "kicker": "La prueba cosmológica",
+      "nodes": [
+        {
+          "h": "algo contingente"
+        },
+        {
+          "h": "ser necesario"
+        },
+        {
+          "h": "ser realísimo"
+        }
+      ],
+      "arrows": [
+        "→",
+        "= ?"
+      ],
+      "small": "según Kant, vuelve a escondidas a la ontológica"
+    },
+    {
+      "at": "12.1",
+      "type": "mega",
+      "kicker": "Mendelssohn, 1785",
+      "word": "Alleszermalmer",
+      "h2": "el que todo lo tritura"
+    },
+    {
+      "at": "12.3",
+      "type": "vs",
+      "soft": true,
+      "no": {
+        "h": "Destruir la religión",
+        "d": "lo que temían muchos lectores"
+      },
+      "yes": {
+        "h": "Destruir el dogmatismo",
+        "d": "suprimir el saber para dejar sitio a la fe"
+      }
+    },
+    {
+      "at": "12.4",
+      "type": "sage",
+      "id": "hegel",
+      "quote": "Quien traza un límite ya lo ha sobrepasado.",
+      "tag": "los idealistas atacaron el noúmeno"
+    },
+    {
+      "at": "12.6",
+      "type": "chips",
+      "kicker": "Después",
+      "items": [
+        "Schopenhauer: la cosa en sí es voluntad",
+        "Strawson: <i>Los límites del sentido</i>, 1966"
+      ],
+      "small": "salvar la teoría de la experiencia sin el idealismo trascendental"
+    },
+    {
+      "at": "13.1",
+      "type": "sage",
+      "id": "tomas",
+      "h2": "La valoración: lo que un tomista reconoce"
+    },
+    {
+      "at": "13.3",
+      "type": "term",
+      "kicker": "<i>Suma de teología</i> I, q. 84, a. 7",
+      "term": "convertendo se ad phantasmata",
+      "def": "en esta vida no entendemos nada en acto sin volvernos a las imágenes sensibles"
+    },
+    {
+      "at": "13.6",
+      "type": "checks",
+      "h2": "Kant acierta",
+      "items": [
+        "conceptos sin intuición: un eco escolástico",
+        "el alma se conoce por sus actos (I, q. 87)",
+        "el comienzo del mundo no se demuestra (I, q. 46)"
+      ]
+    },
+    {
+      "at": "13.13",
+      "type": "compare",
+      "kicker": "La primera antinomia, antecedente medieval",
+      "a": {
+        "h": "Kant",
+        "small": "luego el mundo es fenómeno"
+      },
+      "b": {
+        "h": "Tomás",
+        "small": "su comienzo depende de la libre voluntad de Dios"
+      },
+      "sym": true
+    },
+    {
+      "at": "14.1",
+      "type": "big",
+      "kicker": "La discrepancia de fondo",
+      "h": "El objeto propio:<br>la quididad",
+      "small": "la esencia de la cosa material (I, q. 84, a. 7)"
+    },
+    {
+      "at": "14.5",
+      "type": "vs",
+      "kicker": "La abstracción",
+      "no": {
+        "h": "Proyecta un orden",
+        "d": ""
+      },
+      "yes": {
+        "h": "Extrae lo inteligible",
+        "d": "que ya está en lo sensible"
+      }
+    },
+    {
+      "at": "14.6",
+      "type": "compare",
+      "kicker": "<i>Metafísica</i> V, 7",
+      "a": {
+        "h": "Kant",
+        "small": "funciones del juicio"
+      },
+      "b": {
+        "h": "Aristóteles",
+        "small": "modos del ser"
+      },
+      "sym": true,
+      "small": "el ente se dice de tantas maneras como significan las categorías"
+    },
+    {
+      "at": "14.7",
+      "type": "big",
+      "kicker": "Contra el reproche de rapsodia",
+      "h": "Modos en que un predicado<br>se refiere a la sustancia",
+      "small": "Tomás, <i>Comentario a la Física</i> III, lección 5"
+    },
+    {
+      "at": "14.8",
+      "type": "chain",
+      "kicker": "El alma inmaterial (I, q. 75, a. 2)",
+      "nodes": [
+        {
+          "h": "entender lo universal"
+        },
+        {
+          "h": "ningún cuerpo puede"
+        },
+        {
+          "h": "alma inmaterial"
+        }
+      ],
+      "arrows": [
+        "acto que",
+        "luego"
+      ],
+      "small": "no parte del yo lógico: el paralogismo no lo alcanza"
+    },
+    {
+      "at": "15.1",
+      "type": "duo",
+      "a": "kant",
+      "b": "anselmo",
+      "small": "Tomás coincide con Kant: entender el nombre no prueba",
+      "big": "que la cosa exista fuera de la mente"
+    },
+    {
+      "at": "15.4",
+      "type": "steps",
+      "src": "Las vías",
+      "items": [
+        "hechos: movimiento, contingencia",
+        "una causa primera",
+        "el ser mismo subsistente"
+      ],
+      "small": "lo realísimo se muestra después, no se presupone"
+    },
+    {
+      "at": "15.11",
+      "type": "compare",
+      "kicker": "La raíz",
+      "a": {
+        "h": "Kant",
+        "small": "ser: mera posición, algo vacío"
+      },
+      "b": {
+        "h": "Tomás",
+        "small": "esse: actualidad de todos los actos"
+      },
+      "sym": true,
+      "small": "la perfección de todas las perfecciones · <i>Sobre la potencia</i> q. 7, a. 2"
+    },
+    {
+      "at": "15.16",
+      "type": "quote",
+      "src": "Gilson · <i>El ser y los filósofos</i>, 1949",
+      "text": "Kant criticó una metafísica de esencias que ya había olvidado el acto de ser."
+    }
+  ],
+  "fin": "Ahora lee a Kant en la Crítica: la apercepción, el noúmeno y los cien táleros."
+}

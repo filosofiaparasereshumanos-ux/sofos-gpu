@@ -1,0 +1,839 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "academia/sem-5.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "obras/escuela-atenas.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "2.5",
+   "img": "e-27.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "e-2.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.5",
+   "img": "esc-averroes.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-tomas.jpg",
+   "move": "up"
+  },
+  {
+   "at": "5.1",
+   "img": "e-28.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "academia/s5-06.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.6",
+   "img": "e-37.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-platon.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.6",
+   "img": "e-39.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "e-23.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-b-suma.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.7",
+   "img": "e-18.jpg",
+   "move": "r"
+  },
+  {
+   "at": "10.3",
+   "img": "cos-sol.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.8",
+   "img": "e-35.jpg",
+   "move": "up"
+  },
+  {
+   "at": "11.4",
+   "img": "e-38.jpg",
+   "move": "out"
+  },
+  {
+   "at": "12.1",
+   "img": "e-16.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.5",
+   "img": "e-25.jpg",
+   "move": "l"
+  },
+  {
+   "at": "13.1",
+   "img": "e-4.jpg",
+   "move": "r"
+  },
+  {
+   "at": "13.4",
+   "img": "e-7.jpg",
+   "move": "out"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.1",
+   "img": "e-32.jpg",
+   "move": "up"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "timeline",
+   "kicker": "The first part of the Summa",
+   "points": [
+    {
+     "y": "1265",
+     "t": "Santa Sabina"
+    },
+    {
+     "y": "Rome",
+     "t": "Dominican priory"
+    },
+    {
+     "y": "Viterbo",
+     "t": "afterwards"
+    },
+    {
+     "y": "1268",
+     "t": "end of the period"
+    }
+   ],
+   "small": "one of Aquinas’s finest achievements: his doctrine of the soul"
+  },
+  {
+   "at": "1.4",
+   "type": "chain",
+   "kicker": "Line-by-line commentary",
+   "nodes": [
+    {
+     "h": "Aristotle",
+     "small": "<i>On the Soul</i>"
+    },
+    {
+     "h": "Moerbeke",
+     "small": "translation from the Greek"
+    },
+    {
+     "h": "Thomas",
+     "small": "the commentary"
+    }
+   ],
+   "arrows": [
+    "→",
+    "→"
+   ]
+  },
+  {
+   "at": "1.5",
+   "type": "big",
+   "kicker": "Paris, 1268 · second term as master",
+   "h": "A storm:<br>a single intellect for all",
+   "small": "young arts masters read Aristotle through Averroes"
+  },
+  {
+   "at": "1.6",
+   "type": "chips",
+   "kicker": "A single front",
+   "items": [
+    "<i>Summa</i>, questions 75–89",
+    "<i>Disputed Questions on the Soul</i>",
+    "<i>On the Unity of the Intellect</i>"
+   ],
+   "hl": [
+    2
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "term",
+   "kicker": "<i>On the Soul</i>, book II",
+   "term": "<i>entelécheia hē prṓtē</i>",
+   "def": "the first actuality of a natural organized body"
+  },
+  {
+   "at": "2.3",
+   "type": "thesis",
+   "left": "soul : body",
+   "op": "=",
+   "right": "sight : eye",
+   "small": "if the eye were an animal, sight would be its soul",
+   "tag": "a sober, biological definition"
+  },
+  {
+   "at": "2.5",
+   "type": "pills",
+   "kicker": "Book III · the intellect",
+   "h2": "Aristotle says difficult things",
+   "pills": [
+    "<i>chōristós</i> · separable",
+    "<i>apathḗs</i> · impassible",
+    "<i>amigḗs</i> · unmixed"
+   ]
+  },
+  {
+   "at": "2.7",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Becomes",
+    "small": "all things"
+   },
+   "b": {
+    "h": "Makes",
+    "small": "all things, “like light”"
+   },
+   "small": "chapter five: this one alone is <b>immortal and eternal</b>"
+  },
+  {
+   "at": "3.1",
+   "type": "compare",
+   "kicker": "The commentators split",
+   "sym": true,
+   "a": {
+    "h": "Alexander",
+    "small": "2nd century · the one that makes all things is God, the first mover"
+   },
+   "b": {
+    "h": "Themistius",
+    "small": "one agent for all, but each man his own receptive intellect"
+   }
+  },
+  {
+   "at": "3.4",
+   "type": "sage",
+   "id": "avicena",
+   "h2": "A separate agent intellect, the last of the celestial intelligences",
+   "tag": "it pours forms into souls that are prepared"
+  },
+  {
+   "at": "3.5",
+   "type": "sage",
+   "id": "averroes",
+   "h2": "The possible intellect too is a separate and single substance",
+   "tag": "<i>Long Commentary</i> · the boldest step"
+  },
+  {
+   "at": "3.7",
+   "type": "big",
+   "kicker": "Averroes was not careless",
+   "h": "One truth,<br>one intellect",
+   "small": "he wanted to safeguard the universality of knowledge"
+  },
+  {
+   "at": "4.1",
+   "type": "list",
+   "kicker": "Thomas answers step by step",
+   "h2": "First step · <i>Summa</i> I, q. 75, a. 2",
+   "items": [
+    "the intellectual soul is <b>subsistent</b>",
+    "recall the sick man’s tongue"
+   ]
+  },
+  {
+   "at": "4.4",
+   "type": "quote",
+   "src": "Thomas · <i>Summa</i> I, q. 75, a. 2",
+   "text": "Nothing can act by itself unless it subsists by itself.",
+   "tag": "we do not say that heat heats, but the hot thing"
+  },
+  {
+   "at": "4.6",
+   "type": "mega",
+   "kicker": "The scholastics’ axiom",
+   "word": "operari sequitur esse",
+   "h2": "acting follows being"
+  },
+  {
+   "at": "4.7",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "understanding",
+     "small": "the body does not share it"
+    },
+    {
+     "h": "its principle",
+     "small": "does not depend on the body"
+    },
+    {
+     "h": "a high form",
+     "small": "by the height of its activity"
+    }
+   ],
+   "small": "not a soul that comes from another world"
+  },
+  {
+   "at": "5.1",
+   "type": "vs",
+   "kicker": "Article 6 · two ways of ceasing to exist",
+   "soft": true,
+   "no": {
+    "h": "By itself",
+    "d": "nothing is separated from itself"
+   },
+   "yes": {
+    "h": "Incidentally",
+    "d": "the composite it belongs to is destroyed"
+   }
+  },
+  {
+   "at": "5.3",
+   "type": "list",
+   "kicker": "What dies with the composite",
+   "items": [
+    "the color of an apple that rots",
+    "a dog’s soul, with no operation of its own without organs"
+   ]
+  },
+  {
+   "at": "5.4",
+   "type": "checks",
+   "h2": "The subsistent form",
+   "items": [
+    "does not lose being incidentally: it has it by itself",
+    "nor by itself: being belongs to the form as such"
+   ]
+  },
+  {
+   "at": "5.6",
+   "type": "compare",
+   "kicker": "A sign, not a demonstration",
+   "sym": true,
+   "a": {
+    "h": "Senses",
+    "small": "being here and now"
+   },
+   "b": {
+    "h": "Intellect",
+    "small": "being absolutely and for all time"
+   }
+  },
+  {
+   "at": "5.7",
+   "type": "big",
+   "h": "A natural desire<br>cannot be in vain",
+   "small": "not simply to live tomorrow, but never to die"
+  },
+  {
+   "at": "6.1",
+   "type": "pills",
+   "kicker": "Second step · question 76",
+   "h2": "the most delicate",
+   "pills": [
+    "subsistent principle",
+    "form of the body"
+   ]
+  },
+  {
+   "at": "6.2",
+   "type": "mega",
+   "kicker": "An argument from experience",
+   "word": "hic homo intelligit",
+   "h2": "this man understands"
+  },
+  {
+   "at": "6.3",
+   "type": "vs",
+   "no": {
+    "h": "A tenant",
+    "d": "nor a common intellect thinking through me"
+   },
+   "yes": {
+    "h": "It is I",
+    "d": "the same one who sees, feels hunger and gets tired"
+   }
+  },
+  {
+   "at": "6.6",
+   "type": "compare",
+   "kicker": "Against Averroes, a brilliant image",
+   "a": {
+    "h": "The eye",
+    "small": "sees"
+   },
+   "b": {
+    "h": "The wall",
+    "small": "does not see: it is seen"
+   },
+   "arrow": "separate intellect",
+   "small": "I would not be the one who understands, but what is understood by another"
+  },
+  {
+   "at": "7.1",
+   "type": "vs",
+   "kicker": "Against Plato",
+   "no": {
+    "h": "Pilot and ship",
+    "d": "Socrates would be an aggregate"
+   },
+   "yes": {
+    "h": "One thing",
+    "d": "each of us knows himself to be one"
+   }
+  },
+  {
+   "at": "7.4",
+   "type": "big",
+   "kicker": "The objection",
+   "h": "Form of the body<br>and operation without the body?",
+   "small": "Thomas answers with an idea of scale"
+  },
+  {
+   "at": "7.6",
+   "type": "steps",
+   "src": "The nobler the form, the more it exceeds matter",
+   "items": [
+    "mineral",
+    "plant: grows",
+    "animal: senses",
+    "man: understands"
+   ]
+  },
+  {
+   "at": "7.8",
+   "type": "compare",
+   "kicker": "<i>Summa contra Gentiles</i>",
+   "sym": true,
+   "a": {
+    "h": "Horizon",
+    "small": "the highest of bodily forms"
+   },
+   "b": {
+    "h": "Boundary",
+    "small": "where earth touches sky"
+   },
+   "small": "a power in which matter has no share"
+  },
+  {
+   "at": "8.1",
+   "type": "list",
+   "kicker": "The most disputed thesis",
+   "h2": "Several forms in man, said many Franciscans",
+   "items": [
+    "corporeity",
+    "vegetative",
+    "sensitive",
+    "intellective"
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "vs",
+   "kicker": "Article 3",
+   "no": {
+    "h": "An ordered heap",
+    "d": "living, animal and man by different forms"
+   },
+   "yes": {
+    "h": "A substance",
+    "d": "a thing receives being and unity from the same source"
+   }
+  },
+  {
+   "at": "8.5",
+   "type": "big",
+   "kicker": "A single root",
+   "h": "Someone thinking hard<br>does not hear what is said",
+   "small": "the higher soul contains the lower as the pentagon contains the square"
+  },
+  {
+   "at": "8.8",
+   "type": "chain",
+   "kicker": "After his death",
+   "nodes": [
+    {
+     "h": "William de la Mare",
+     "small": "Franciscan"
+    },
+    {
+     "h": "<i>Correctorium of Brother Thomas</i>"
+    },
+    {
+     "h": "the Dominicans",
+     "small": "correctoria of that “corruption”"
+    }
+   ],
+   "arrows": [
+    "writes",
+    "reply"
+   ]
+  },
+  {
+   "at": "9.1",
+   "type": "term",
+   "kicker": "Question 84, article 7",
+   "term": "<i>quidditas</i>",
+   "def": "the essence of material things: the proper object of our intellect"
+  },
+  {
+   "at": "9.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "The angel",
+    "small": "separate substances"
+   },
+   "b": {
+    "h": "We",
+    "small": "the nature of stone, existing in this stone"
+   }
+  },
+  {
+   "at": "9.5",
+   "type": "mega",
+   "kicker": "Turning to images",
+   "word": "conversio ad phantasmata",
+   "small": "Thomas offers two indications"
+  },
+  {
+   "at": "9.7",
+   "type": "list",
+   "kicker": "A medical indication",
+   "h2": "If the organ is damaged…",
+   "items": [
+    "of imagination, as in delirium",
+    "of memory, as in lethargy",
+    "even knowledge already had cannot be used"
+   ]
+  },
+  {
+   "at": "9.8",
+   "type": "checks",
+   "h2": "An indication from experience",
+   "items": [
+    "to understand, we form examples",
+    "to make others understand, we offer examples"
+   ]
+  },
+  {
+   "at": "10.1",
+   "type": "big",
+   "h": "The image is particular.<br>How do we reach the universal?",
+   "small": "here the agent intellect comes in, compared to light"
+  },
+  {
+   "at": "10.4",
+   "type": "vs",
+   "kicker": "Question 79, article 3",
+   "no": {
+    "h": "Separate forms",
+    "d": "as Plato believed"
+   },
+   "yes": {
+    "h": "Forms in matter",
+    "d": "not actually intelligible"
+   }
+  },
+  {
+   "at": "10.5",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "potency"
+    },
+    {
+     "h": "agent intellect",
+     "small": "abstracts the species"
+    },
+    {
+     "h": "act"
+    }
+   ],
+   "arrows": [
+    "something in act",
+    "→"
+   ],
+   "small": "nothing passes from potency to act except through something in act"
+  },
+  {
+   "at": "10.7",
+   "type": "eq",
+   "kicker": "The possible intellect",
+   "terms": [
+    {
+     "gr": "γραμματεῖον",
+     "tr": "grammateîon",
+     "me": "a wax tablet not yet written on"
+    }
+   ],
+   "result": {
+    "gr": "tabula rasa",
+    "me": "as the Latins called it"
+   }
+  },
+  {
+   "at": "10.8",
+   "type": "quote",
+   "src": "Psalm 4 · quoted by Thomas",
+   "text": "The light of your face is stamped upon us.",
+   "tag": "our light: a participated likeness of the uncreated light"
+  },
+  {
+   "at": "11.1",
+   "type": "big",
+   "kicker": "Question 85 · the fate of epistemology",
+   "h": "Do we know the species<br>or by means of it?"
+  },
+  {
+   "at": "11.3",
+   "type": "vs",
+   "no": {
+    "h": "<i>id quod</i>",
+    "d": "what is known"
+   },
+   "yes": {
+    "h": "<i>id quo</i>",
+    "d": "that by which we know"
+   }
+  },
+  {
+   "at": "11.4",
+   "type": "list",
+   "kicker": "If we knew only representations",
+   "items": [
+    "the sciences would be about our mind, not about things",
+    "every judgment would be true"
+   ]
+  },
+  {
+   "at": "11.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Healthy palate",
+    "small": "honey is sweet"
+   },
+   "b": {
+    "h": "Sick person",
+    "small": "honey is bitter"
+   },
+   "small": "and both would be right: Protagoras’s old thesis"
+  },
+  {
+   "at": "11.8",
+   "type": "duo",
+   "a": "descartes",
+   "b": "locke",
+   "small": "ideas as the first thing known:",
+   "big": "a door Thomas had closed centuries earlier"
+  },
+  {
+   "at": "12.1",
+   "type": "big",
+   "kicker": "Paris, 1270",
+   "h": "Siger of Brabant",
+   "small": "<i>Questions on the Third Book of On the Soul</i>: a version of Averroes’s thesis"
+  },
+  {
+   "at": "12.3",
+   "type": "chips",
+   "kicker": "<i>On the Unity of the Intellect</i> · texts, not faith",
+   "items": [
+    "Aristotle",
+    "Theophrastus",
+    "Themistius",
+    "Avicenna",
+    "al-Ghazali"
+   ],
+   "hl": [
+    0
+   ],
+   "small": "Averroes: not a faithful interpreter but a “perverter” of the Philosopher"
+  },
+  {
+   "at": "12.5",
+   "type": "list",
+   "kicker": "December 10, 1270 · Étienne Tempier",
+   "h2": "Thirteen propositions condemned. The first:",
+   "items": [
+    "the intellect of all men is one and the same in number",
+    "the sentence “man understands” is false or improper"
+   ]
+  },
+  {
+   "at": "12.8",
+   "type": "big",
+   "kicker": "Siger, around 1273",
+   "h": "He does not know for certain<br>what Aristotle thought",
+   "small": "a treatise on the intellective soul, more hesitant"
+  },
+  {
+   "at": "13.1",
+   "type": "quote",
+   "src": "Council of Vienne · 1312",
+   "text": "The rational or intellective soul is the form of the body of itself and essentially.",
+   "tag": "the reception was long"
+  },
+  {
+   "at": "13.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Lateran V · 1513",
+    "small": "condemns the soul as mortal or one for all"
+   },
+   "b": {
+    "h": "Pomponazzi",
+    "small": "by reason and Aristotle, it cannot be proved immortal"
+   },
+   "small": "three years later, in Bologna"
+  },
+  {
+   "at": "13.4",
+   "type": "sage",
+   "id": "descartes",
+   "h2": "The soul, a thinking thing; the body, an extended thing",
+   "tag": "and their union becomes a puzzle"
+  },
+  {
+   "at": "13.5",
+   "type": "words",
+   "kicker": "Recent analytic philosophy",
+   "big": "hylomorphism",
+   "items": [
+    "does the person survive in the separated soul?",
+    "or cease to exist until the resurrection?"
+   ]
+  },
+  {
+   "at": "14.1",
+   "type": "big",
+   "kicker": "The evaluation: the realist is at home",
+   "h": "The core of<br>realist anthropology",
+   "small": "it unites what Plato separated, without reducing man to what materialism sees"
+  },
+  {
+   "at": "14.3",
+   "type": "compare",
+   "kicker": "Two statements of Aristotle",
+   "sym": true,
+   "a": {
+    "h": "Form",
+    "small": "“the first actuality of a natural organized body”"
+   },
+   "b": {
+    "h": "Intellect",
+    "small": "“separable, impassible and unmixed”"
+   },
+   "small": "reconciled in a single form that exceeds the matter it informs"
+  },
+  {
+   "at": "14.5",
+   "type": "sage",
+   "id": "averroes",
+   "h2": "We must be fair: his intuition was true",
+   "tag": "truth is not private"
+  },
+  {
+   "at": "14.7",
+   "type": "vs",
+   "kicker": "Thomas saves it in another way",
+   "no": {
+    "h": "A single intellect",
+    "d": "numerically one for all"
+   },
+   "yes": {
+    "h": "Unity of the object",
+    "d": "the nature known and the participated divine light"
+   }
+  },
+  {
+   "at": "15.1",
+   "type": "term",
+   "kicker": "Question 89 · the most human lesson",
+   "term": "<i>praeter naturam</i>",
+   "def": "the separated soul is in a state not natural to it: its way of knowing passes through the body"
+  },
+  {
+   "at": "15.4",
+   "type": "vs",
+   "kicker": "“My soul is not I” · commenting on Paul",
+   "no": {
+    "h": "Trapped spirit",
+    "d": "nor a complicated animal"
+   },
+   "yes": {
+    "h": "Rational animal",
+    "d": "a single substance that senses and understands"
+   }
+  },
+  {
+   "at": "15.6",
+   "type": "checks",
+   "h2": "If I am my animated body, a moral weight of their own belongs to…",
+   "items": [
+    "its care",
+    "its sexuality",
+    "its death"
+   ]
+  },
+  {
+   "at": "15.8",
+   "type": "chain",
+   "kicker": "Thomas reasons like an engineer",
+   "nodes": [
+    {
+     "h": "piece"
+    },
+    {
+     "h": "piece"
+    },
+    {
+     "h": "piece"
+    }
+   ],
+   "arrows": [
+    "supports",
+    "supports"
+   ],
+   "small": "read the arguments slowly in the source"
+  }
+ ],
+ "fin": "Now, read Thomas slowly: the Summa, On the Unity of the Intellect and his commentary on Corinthians."
+}

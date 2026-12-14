@@ -1,0 +1,38 @@
+{
+  "bg": [
+    { "at": "1.2", "img": "academia/s1-01.jpg", "move": "in" },
+    { "at": "2.1", "img": "e-1.jpg", "move": "up" },
+    { "at": "2.3", "img": "esc-pitagoras.jpg", "move": "r" },
+    { "at": "3.1", "img": "obras/escuela-atenas.jpg", "move": "zoom" },
+    { "at": "4.1", "img": "esc-gilgamesh.jpg", "move": "l" },
+    { "at": "5.1", "img": "e-0.jpg", "move": "in" },
+    { "at": "5.4", "img": "esc-tales.jpg", "move": "l" },
+    { "at": "6.1", "img": "e-0.jpg", "move": "out" },
+    { "at": "7.1", "img": "academia/s1-02.jpg", "move": "in" }
+  ],
+  "beats": [
+    { "at": "1.2", "type": "timeline", "kicker": "Un recorrido de ocho semestres", "points": [
+      { "y": "Sumer", "t": "las primeras tablillas" }, { "y": "Grecia", "t": "el logos" }, { "y": "Edad Media", "t": "fe y razón" }, { "y": "Modernidad", "t": "el sujeto" }, { "y": "Hoy", "t": "los debates actuales" } ] },
+    { "at": "1.3", "type": "big", "kicker": "La pregunta más sencilla y más difícil", "h": "¿Qué es filosofar?" },
+    { "at": "2.1", "type": "eq", "terms": [ { "gr": "φιλία", "tr": "philía", "me": "amor, amistad" }, { "gr": "σοφία", "tr": "sophía", "me": "sabiduría" } ], "result": { "gr": "φιλοσοφία", "tr": "philosophía", "me": "amor a la sabiduría" } },
+    { "at": "2.2", "type": "vs", "no": { "h": "Posee la sabiduría", "d": "el que ya la tiene" }, "yes": { "h": "La ama y la busca", "d": "el filósofo" } },
+    { "at": "2.3", "type": "sage", "id": "pitagoras", "quote": "Solo los dioses son sabios; a los seres humanos nos queda el deseo de saber.", "tag": "filósofo, no sabio" },
+    { "at": "3.1", "type": "duo", "a": "platon", "b": "aristoteles", "small": "coinciden en el", "big": "punto de partida" },
+    { "at": "3.2", "type": "quote", "src": "Platón · <i>Teeteto</i> 155d", "text": "El asombro es la experiencia propia del filósofo: no hay otro principio de la filosofía.", "tag": "θαυμάζειν · thaumázein · asombrarse" },
+    { "at": "3.3", "type": "steps", "src": "Aristóteles · <i>Metafísica</i> I, 2", "small": "movidos por la admiración, los seres humanos preguntan…", "items": [ "las cosas extrañas más cercanas", "la luna, el sol y los astros", "el origen del todo" ] },
+    { "at": "4.1", "type": "big", "h": "Pero asombrarse no basta." },
+    { "at": "4.2", "type": "list", "kicker": "Mito · μῦθος", "h2": "Relatos sagrados que explican el origen…", "items": [ "del mundo", "de los dioses", "de los seres humanos" ] },
+    { "at": "4.3", "type": "pills", "strike": [ "mentira", "ingenuidad" ], "h2": "una forma profunda de <em>dar sentido</em>", "pills": [ "se transmite por <b>tradición</b>", "se acepta por <b>autoridad</b>" ] },
+    { "at": "5.1", "type": "mega", "kicker": "El logos es otra cosa", "word": "λόγος" },
+    { "at": "5.2", "type": "words", "big": "λόγος", "items": [ "palabra", "razón", "cuenta", "proporción" ] },
+    { "at": "5.3", "type": "checks", "h2": "dar razones que <em>cualquiera</em> puede…", "items": [ "examinar", "discutir", "corregir" ] },
+    { "at": "5.4", "type": "thesis", "id": "tales", "left": "ἀρχή", "right": "ὕδωρ", "small": "el principio de todo es el agua", "tag": "no invoca a un dios: propone una tesis que puede criticarse" },
+    { "at": "5.5", "type": "chain", "nodes": [ { "h": "Tales", "small": "el agua" }, { "h": "Anaximandro", "small": "ἄπειρον · lo ilimitado" } ], "arrows": [ "→ crítica →" ], "small": "su propio discípulo la discute" },
+    { "at": "6.1", "type": "compare", "a": { "h": "MITO", "small": "tradición · autoridad" }, "b": { "h": "LOGOS", "small": "razones · discusión" }, "small": "el paso del mito al logos" },
+    { "at": "6.2", "type": "compare", "a": { "h": "MITO", "small": "tradición · autoridad" }, "b": { "h": "LOGOS", "small": "razones · discusión" }, "note": "⚠ no fue una ruptura total", "small": "los filósofos siguieron usando imágenes míticas;<br>los mitos ya contenían preguntas filosóficas" },
+    { "at": "6.4", "type": "mega", "kicker": "Lo nuevo fue la actitud", "word": "ἀρχή", "h2": "arjé · el principio", "small": "buscar razones · aceptar la discusión" },
+    { "at": "7.1", "type": "chips", "kicker": "Este semestre", "items": [ "Sumer", "Egipto", "India", "China", "Persia", "Grecia" ], "hl": [5], "small": "el orden del mundo · la muerte · el bien" },
+    { "at": "7.3", "type": "big", "kicker": "La pregunta de la metafísica", "h": "¿Qué es el ser?" },
+    { "at": "7.4", "type": "big", "h": "¿Por qué hay algo<br>y no más bien nada?" }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s6-08.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.2",
+   "img": "esc-leibniz.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-descartes.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "e-34.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "e-27.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.4",
+   "img": "obras/gran-ola.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "e-18.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.1",
+   "img": "e-29.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "academia/s1-01.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.5",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.1",
+   "img": "e-34.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.4",
+   "img": "esc-heidegger.jpg",
+   "move": "up"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "sage",
+   "id": "leibniz",
+   "h2": "Leipzig · perhaps the last universal genius"
+  },
+  {
+   "at": "1.2",
+   "type": "chips",
+   "kicker": "A universal genius",
+   "items": [
+    "infinitesimal calculus",
+    "calculating machine",
+    "diplomat",
+    "historian",
+    "librarian in Hanover",
+    "reconciling the churches"
+   ],
+   "hl": [
+    0
+   ],
+   "small": "calculus, independently of Newton"
+  },
+  {
+   "at": "1.3",
+   "type": "duo",
+   "a": "leibniz",
+   "b": "spinoza",
+   "small": "thousands of letters, few books · The Hague, 1676",
+   "big": "the visit to Spinoza"
+  },
+  {
+   "at": "2.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A double dissatisfaction",
+   "a": {
+    "h": "Descartes",
+    "small": "body = extension: infinitely divisible, a mere aggregate, no unity or activity"
+   },
+   "b": {
+    "h": "Spinoza",
+    "small": "a single substance: creatures lose their individuality"
+   }
+  },
+  {
+   "at": "2.4",
+   "type": "mega",
+   "kicker": "True active unities",
+   "word": "μονάς",
+   "h2": "monás · unit",
+   "small": "hence: <b>monads</b>"
+  },
+  {
+   "at": "3.1",
+   "type": "term",
+   "kicker": "<i>Monadology</i> · 1714, written in French",
+   "term": "Monad",
+   "def": "A simple substance, without parts."
+  },
+  {
+   "at": "3.2",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Without parts, it neither arises nor perishes by…",
+   "no": {
+    "h": "Composition or dissolution"
+   },
+   "yes": {
+    "h": "Creation or annihilation"
+   }
+  },
+  {
+   "at": "3.3",
+   "type": "big",
+   "h": "Monads have no windows",
+   "small": "all their activity arises from within · each one a living mirror of the universe from its point of view"
+  },
+  {
+   "at": "4.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "What does a monad do?",
+   "a": {
+    "h": "It perceives",
+    "small": "multiplicity represented in unity"
+   },
+   "b": {
+    "h": "It strives",
+    "small": "it tends to pass from one perception to another"
+   }
+  },
+  {
+   "at": "4.4",
+   "type": "term",
+   "term": "Small perceptions",
+   "def": "Not every perception is conscious: the roar of the sea is made up of the noise of each wave, which we do not hear separately."
+  },
+  {
+   "at": "4.5",
+   "type": "steps",
+   "small": "conscious and reflective: the human soul, a monad capable of reason",
+   "items": [
+    "small perceptions",
+    "perception",
+    "apperception"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "checks",
+   "no": true,
+   "h2": "Without windows, how do soul and body correspond? Neither…",
+   "items": [
+    "real influence, as in Descartes",
+    "occasionalism: God intervening at every instant"
+   ]
+  },
+  {
+   "at": "5.3",
+   "type": "chain",
+   "kicker": "Pre-established harmony",
+   "nodes": [
+    {
+     "h": "God",
+     "small": "from the beginning"
+    },
+    {
+     "h": "Each substance",
+     "small": "follows its own laws"
+    },
+    {
+     "h": "Agrees",
+     "small": "with all the others"
+    }
+   ]
+  },
+  {
+   "at": "5.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two perfect clocks",
+   "a": {
+    "h": "Clock",
+    "small": "not connected"
+   },
+   "b": {
+    "h": "Clock",
+    "small": "not connected"
+   },
+   "small": "always the same time: so the clockmaker made them from the start"
+  },
+  {
+   "at": "6.1",
+   "type": "list",
+   "kicker": "Two great principles",
+   "items": [
+    "<b>Contradiction</b>: whatever involves one is false",
+    "<b>Sufficient reason</b>"
+   ]
+  },
+  {
+   "at": "6.3",
+   "type": "big",
+   "kicker": "Principle of sufficient reason",
+   "h": "Nothing is so without a reason why it is so",
+   "small": "and not otherwise, though those reasons are usually unknown to us"
+  },
+  {
+   "at": "6.4",
+   "type": "pills",
+   "kicker": "Identity of indiscernibles",
+   "strike": [
+    "two perfectly identical beings"
+   ],
+   "h2": "there are none in nature",
+   "pills": [
+    "follows from sufficient reason"
+   ]
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "<i>Principles of Nature and Grace</i> · 1714",
+   "h": "Why is there something rather than nothing?",
+   "small": "the first question we have the right to ask"
+  },
+  {
+   "at": "7.3",
+   "type": "list",
+   "items": [
+    "nothing is simpler and easier than something",
+    "why do things exist?",
+    "and why in this way and not otherwise?"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "checks",
+   "h2": "What would a realist say? Leibniz is right…",
+   "items": [
+    "bodies have their own unity and activity",
+    "he recovers something of Aristotle’s substantial forms",
+    "he seeks reasons, like the principle of causality"
+   ]
+  },
+  {
+   "at": "8.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Leibniz",
+    "small": "windowless: each substance shut up in its perceptions"
+   },
+   "b": {
+    "h": "Thomas",
+    "small": "true causes: to know is to receive the form of the thing"
+   },
+   "small": "opening oneself to the real"
+  },
+  {
+   "at": "8.6",
+   "type": "vs",
+   "kicker": "Ingenious, but…",
+   "no": {
+    "h": "Programmed agreement",
+    "d": "pre-established harmony"
+   },
+   "yes": {
+    "h": "Real dealings",
+    "d": "between things"
+   }
+  },
+  {
+   "at": "8.7",
+   "type": "thesis",
+   "left": "being",
+   "op": "≠",
+   "right": "the explainable",
+   "small": "the realist starts from being as act, which is not deduced but encountered",
+   "tag": "Leibniz’s sufficient reason tends to reduce being to concepts"
+  },
+  {
+   "at": "9.1",
+   "type": "chain",
+   "kicker": "The series of contingent things",
+   "nodes": [
+    {
+     "h": "thing"
+    },
+    {
+     "h": "thing"
+    },
+    {
+     "h": "thing"
+    },
+    {
+     "h": "… ∞"
+    }
+   ],
+   "arrows": [
+    "←",
+    "←",
+    "←"
+   ],
+   "small": "each refers to another; the whole series remains unexplained"
+  },
+  {
+   "at": "9.2",
+   "type": "mega",
+   "kicker": "Outside the series: a necessary substance",
+   "word": "God",
+   "h2": "carries within itself the reason for its existence"
+  },
+  {
+   "at": "9.4",
+   "type": "sage",
+   "id": "heidegger",
+   "quote": "The fundamental question of metaphysics.",
+   "tag": "a new form of the cosmological argument"
+  }
+ ]
+}

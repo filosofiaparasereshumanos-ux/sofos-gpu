@@ -1,0 +1,340 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s3-04.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "academia/sem-3.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "e-27.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-seneca.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-epicteto.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.1",
+   "img": "e-38.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-marcoaurelio.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.5",
+   "img": "e-1.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.6",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.1",
+   "img": "e-31.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.3",
+   "img": "e-25.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "The consequence of the physics",
+   "h": "Living in agreement with nature",
+   "small": "for a human being: living according to reason"
+  },
+  {
+   "at": "1.2",
+   "type": "chain",
+   "kicker": "Oikeíosis · appropriation",
+   "nodes": [
+    {
+     "h": "instinct",
+     "small": "self-preservation, from birth"
+    },
+    {
+     "h": "maturity",
+     "small": "discovers reason and order"
+    },
+    {
+     "h": "the rational good",
+     "small": "above everything"
+    }
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "thesis",
+   "left": "virtue",
+   "right": "the only good",
+   "small": "and vice, the only evil",
+   "tag": "their most radical thesis"
+  },
+  {
+   "at": "2.2",
+   "type": "vs",
+   "kicker": "Health, wealth, fame, even life: indifferent",
+   "no": {
+    "h": "Dispreferred",
+    "d": "like illness"
+   },
+   "yes": {
+    "h": "Preferred",
+    "d": "like health: it is reasonable to choose them"
+   }
+  },
+  {
+   "at": "2.5",
+   "type": "big",
+   "kicker": "Virtue is a kind of knowledge",
+   "h": "Straight or crooked, like a stick",
+   "small": "you are either wise or you are not · the perfect sage is extremely rare"
+  },
+  {
+   "at": "3.1",
+   "type": "words",
+   "kicker": "The passions: mistaken judgments",
+   "big": "πάθη",
+   "items": [
+    "pleasure",
+    "distress",
+    "desire",
+    "fear"
+   ],
+   "small": "taking for a true good or evil what is indifferent"
+  },
+  {
+   "at": "3.3",
+   "type": "mega",
+   "word": "ἀπάθεια",
+   "h2": "apátheia",
+   "small": "not insensitivity: freedom from disturbances"
+  },
+  {
+   "at": "3.4",
+   "type": "list",
+   "kicker": "The sage",
+   "items": [
+    "<i>eupátheiai</i> · serene joy, caution, right will",
+    "first movements · turning pale in the face of danger",
+    "but he does not give them his assent"
+   ]
+  },
+  {
+   "at": "4.1",
+   "type": "sage",
+   "id": "seneca",
+   "h2": "born in Córdoba · tutor and adviser to Nero",
+   "tag": "Nero ordered him to take his own life in 65"
+  },
+  {
+   "at": "4.3",
+   "type": "vs",
+   "kicker": "<i>Letters to Lucilius</i> · time, friendship, death",
+   "no": {
+    "h": "“They are slaves”",
+    "d": "says the interlocutor"
+   },
+   "yes": {
+    "h": "“They are human beings”",
+    "d": "Seneca replies"
+   }
+  },
+  {
+   "at": "5.1",
+   "type": "sage",
+   "id": "epicteto",
+   "h2": "born in Hierapolis in Phrygia",
+   "tag": "he was a slave in Rome"
+  },
+  {
+   "at": "5.2",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Musonius Rufus",
+     "small": "women should study philosophy"
+    },
+    {
+     "h": "Epictetus",
+     "small": "freed, banished by Domitian"
+    },
+    {
+     "h": "Nicopolis",
+     "small": "teaches in Greece"
+    }
+   ]
+  },
+  {
+   "at": "5.4",
+   "type": "pills",
+   "kicker": "He wrote nothing",
+   "h2": "his student Arrian collected…",
+   "pills": [
+    "the <i>Discourses</i>",
+    "a <i>Handbook</i>, the <i>Enchiridion</i>"
+   ]
+  },
+  {
+   "at": "6.1",
+   "type": "vs",
+   "kicker": "The fundamental distinction · confuse them and you will suffer",
+   "soft": true,
+   "no": {
+    "h": "Not up to us",
+    "d": "body, property, reputation, office"
+   },
+   "yes": {
+    "h": "Up to us",
+    "d": "judgments, impulses, desires, aversions"
+   }
+  },
+  {
+   "at": "6.3",
+   "type": "quote",
+   "src": "Epictetus",
+   "text": "It is not things that disturb us, but the opinions we have about things.",
+   "tag": "death is not terrible; what is terrible is the opinion that it is"
+  },
+  {
+   "at": "6.5",
+   "type": "compare",
+   "kicker": "Freedom is inward",
+   "a": {
+    "h": "SLAVE",
+    "small": "can be free"
+   },
+   "b": {
+    "h": "EMPEROR",
+    "small": "a slave to his passions"
+   }
+  },
+  {
+   "at": "7.1",
+   "type": "sage",
+   "id": "marcoaurelio",
+   "h2": "the <i>Meditations</i>: notes to himself, in Greek",
+   "tag": "emperor from 161 to 180 · campaigns on the Danube"
+  },
+  {
+   "at": "7.2",
+   "type": "checks",
+   "h2": "He urges himself to…",
+   "items": [
+    "do his duty",
+    "accept what the whole brings him",
+    "not grow angry with others"
+   ]
+  },
+  {
+   "at": "7.3",
+   "type": "chain",
+   "kicker": "Stoic cosmopolitanism",
+   "nodes": [
+    {
+     "h": "common reason"
+    },
+    {
+     "h": "common law"
+    },
+    {
+     "h": "fellow citizens",
+     "small": "the world, like a city"
+    }
+   ],
+   "small": "“As Antoninus, my homeland is Rome; as a human being, the world”"
+  },
+  {
+   "at": "8.1",
+   "type": "pills",
+   "kicker": "What it teaches the realist",
+   "h2": "Thomas Aquinas quotes Seneca and Cicero with respect",
+   "pills": [
+    "the <b>dignity</b> of every human being",
+    "<b>inner freedom</b>",
+    "the value of <b>duty</b>"
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "vs",
+   "kicker": "Three disagreements · 1 · the passions",
+   "no": {
+    "h": "False judgments",
+    "d": "to be rooted out"
+   },
+   "yes": {
+    "h": "Natural movements",
+    "d": "ordered by reason: a just anger can be virtuous"
+   }
+  },
+  {
+   "at": "8.5",
+   "type": "compare",
+   "kicker": "2 · Virtue",
+   "a": {
+    "h": "ALL OR NOTHING",
+    "small": "the straight or crooked stick"
+   },
+   "b": {
+    "h": "HABIT",
+    "small": "grows by degrees · a mean"
+   }
+  },
+  {
+   "at": "8.6",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "3 · bodily and external goods",
+   "tag": "they contribute to happiness, even though they do not constitute it"
+  },
+  {
+   "at": "8.7",
+   "type": "big",
+   "kicker": "The fundamental difference",
+   "h": "A free person before a personal God",
+   "small": "not a piece that accepts the fate of a divine cosmos"
+  },
+  {
+   "at": "9.1",
+   "type": "mega",
+   "kicker": "A fruitful legacy",
+   "word": "cosmopolis",
+   "h2": "by sharing reason, a single community",
+   "small": "Cicero · Roman law · Church Fathers · human rights"
+  },
+  {
+   "at": "9.3",
+   "type": "big",
+   "kicker": "A critical question",
+   "h": "Is accepting fate resigning oneself to injustice?",
+   "small": "next week, the Skeptics"
+  }
+ ]
+}

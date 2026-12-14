@@ -1,0 +1,312 @@
+{
+ "bg": [
+  {
+   "at": "1.2",
+   "img": "academia/s8-05.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-heidegger.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "e-7.jpg",
+   "move": "up"
+  },
+  {
+   "at": "4.1",
+   "img": "e-28.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-sartre.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.1",
+   "img": "e-38.jpg",
+   "move": "out"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-beauvoir.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.1",
+   "img": "academia/sem-8.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.7",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.1",
+   "img": "e-24.jpg",
+   "move": "l"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "timeline",
+   "kicker": "Something that must be said honestly",
+   "points": [
+    {
+     "y": "1933",
+     "t": "rector · Nazi party"
+    },
+    {
+     "y": "1934",
+     "t": "resigns"
+    }
+   ],
+   "small": "speeches in support of the regime; never a clear self-criticism"
+  },
+  {
+   "at": "1.4",
+   "type": "big",
+   "kicker": "<i>Black Notebooks</i> · from 2014",
+   "h": "Antisemitic passages",
+   "small": "reading him seriously means not forgetting this"
+  },
+  {
+   "at": "2.1",
+   "type": "mega",
+   "kicker": "After <i>Being and Time</i>",
+   "word": "Kehre",
+   "h2": "the turn",
+   "small": "no longer from Dasein, but from being itself, which gives and conceals itself"
+  },
+  {
+   "at": "2.3",
+   "type": "quote",
+   "src": "Heidegger · <i>Letter on Humanism</i> · 1946",
+   "text": "Language is the house of being, and the human being is its shepherd."
+  },
+  {
+   "at": "2.4",
+   "type": "compare",
+   "kicker": "Thinking draws close to poetry: Hölderlin",
+   "a": {
+    "h": "foundation",
+    "small": "that we master"
+   },
+   "b": {
+    "h": "event",
+    "small": "to which we must listen"
+   },
+   "small": "being is no longer mastered: it is listened to"
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "<i>The Question Concerning Technology</i> · 1953",
+   "h": "Not just machines: a way of revealing the world"
+  },
+  {
+   "at": "3.2",
+   "type": "chain",
+   "kicker": "Everything appears as standing-reserve",
+   "nodes": [
+    {
+     "h": "the Rhine"
+    },
+    {
+     "h": "power plant",
+     "small": "water pressure"
+    },
+    {
+     "h": "stock",
+     "small": "ordered up and stored"
+    }
+   ]
+  },
+  {
+   "at": "3.4",
+   "type": "term",
+   "term": "Gestell",
+   "def": "enframing: the essence of modern technology"
+  },
+  {
+   "at": "4.1",
+   "type": "vs",
+   "kicker": "The danger",
+   "no": {
+    "h": "That the machines will fail"
+   },
+   "yes": {
+    "h": "That the human being becomes a resource",
+    "d": "and forgets other ways of letting things be"
+   }
+  },
+  {
+   "at": "4.2",
+   "type": "quote",
+   "src": "Hölderlin, quoted by Heidegger",
+   "text": "Where the danger is, there grows also what saves."
+  },
+  {
+   "at": "4.3",
+   "type": "pills",
+   "strike": [
+    "destroying technology"
+   ],
+   "h2": "thinking it through · <em>releasement</em>",
+   "pills": [
+    "using our devices",
+    "without letting them absorb us completely"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "sage",
+   "id": "sartre",
+   "h2": "<i>Being and Nothingness</i> · 1943",
+   "tag": "in Paris, a reader of Husserl and Heidegger"
+  },
+  {
+   "at": "5.2",
+   "type": "words",
+   "kicker": "Two modes of being",
+   "items": [
+    "<b>in-itself</b> · solid, like a stone",
+    "<b>for-itself</b> · lack, distance, possibility"
+   ]
+  },
+  {
+   "at": "5.3",
+   "type": "thesis",
+   "left": "existence",
+   "op": "→",
+   "right": "essence",
+   "small": "in the human being, existence precedes essence",
+   "tag": "Existentialism Is a Humanism · 1945"
+  },
+  {
+   "at": "6.1",
+   "type": "compare",
+   "kicker": "If there is no God to conceive human nature…",
+   "a": {
+    "h": "paper knife",
+    "small": "its essence precedes its existence"
+   },
+   "b": {
+    "h": "human being",
+    "small": "first exists, then defines himself by what he does"
+   }
+  },
+  {
+   "at": "6.3",
+   "type": "big",
+   "h": "Condemned to be free."
+  },
+  {
+   "at": "6.4",
+   "type": "term",
+   "term": "Bad faith",
+   "def": "pretending that we do not choose, hiding behind our character or our circumstances"
+  },
+  {
+   "at": "7.1",
+   "type": "sage",
+   "id": "beauvoir",
+   "h2": "my freedom is fulfilled only by willing that of others as well",
+   "tag": "<i>The Ethics of Ambiguity</i> · 1947"
+  },
+  {
+   "at": "7.3",
+   "type": "quote",
+   "src": "Beauvoir · <i>The Second Sex</i> · 1949",
+   "text": "One is not born a woman, one becomes one.",
+   "tag": "phenomenology applied to the condition of women"
+  },
+  {
+   "at": "8.1",
+   "type": "chain",
+   "kicker": "A realist? There is much to be grateful for",
+   "nodes": [
+    {
+     "h": "each thing"
+    },
+    {
+     "h": "a nature"
+    },
+    {
+     "h": "its own end"
+    }
+   ],
+   "small": "so he shares the alarm: technology can turn everything into reserve"
+  },
+  {
+   "at": "8.4",
+   "type": "checks",
+   "h2": "Sartre and Beauvoir defend…",
+   "items": [
+    "freedom and responsibility",
+    "woman is not “the other”: equal dignity as a person"
+   ]
+  },
+  {
+   "at": "8.5",
+   "type": "pills",
+   "kicker": "But realism disagrees",
+   "strike": [
+    "existence precedes essence"
+   ],
+   "h2": "why do <em>all</em> human beings…",
+   "pills": [
+    "think",
+    "love",
+    "choose"
+   ]
+  },
+  {
+   "at": "8.7",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "essence and act of being: distinct, but neither precedes the other",
+   "tag": "freedom does not create nature: it brings it to fulfillment"
+  },
+  {
+   "at": "8.8",
+   "type": "vs",
+   "kicker": "Freedom",
+   "no": {
+    "h": "A sentence"
+   },
+   "yes": {
+    "h": "Choosing the good",
+    "d": "and the sexed body, part of the person herself"
+   }
+  },
+  {
+   "at": "9.1",
+   "type": "term",
+   "kicker": "Beauvoir opens up philosophical feminism",
+   "term": "the other",
+   "def": "woman, always defined in relation to man, who thinks of himself as the essential"
+  },
+  {
+   "at": "9.3",
+   "type": "chain",
+   "kicker": "The arc of this semester",
+   "nodes": [
+    {
+     "h": "Kierkegaard",
+     "small": "existence"
+    },
+    {
+     "h": "Beauvoir",
+     "small": "situated freedom"
+    }
+   ],
+   "small": "next week: analytic philosophy"
+  }
+ ]
+}

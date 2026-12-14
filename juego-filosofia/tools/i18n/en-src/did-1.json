@@ -1,0 +1,1618 @@
+{
+ "s1-1": {
+  "frase": "Philosophy is born of wonder, but it truly begins when we look for reasons that can be examined about the principle of all things, and not merely for inherited stories.",
+  "ideas": [
+   "The philosopher does not possess wisdom: he loves it and seeks it, because he recognizes his ignorance before what fills him with wonder.",
+   "Plato and Aristotle agree that wonder is the beginning of philosophy, from what is close at hand all the way to the origin of the whole.",
+   "Myth gives meaning through tradition and authority; logos gives reasons that anyone can examine, discuss, and correct."
+  ],
+  "glosario": [
+   [
+    "Philosophy",
+    "From the Greek philía, love or friendship, and sophía, wisdom: the love and pursuit of wisdom by someone who knows he does not possess it."
+   ],
+   [
+    "Wonder (thaumázein)",
+    "Thaumázein is the Greek verb “to wonder” or “to marvel.” It is the experience of someone who marvels at something, recognizes his ignorance, and begins to ask questions: the beginning of philosophy."
+   ],
+   [
+    "Myth",
+    "A sacred story that explains the origin of the world, of the gods, and of human beings; it is handed down by tradition and accepted on the authority of the one who tells it. It is neither a lie nor mere naivety."
+   ],
+   [
+    "Logos",
+    "A Greek word meaning word, reason, account, and proportion. To explain by logos is to give reasons that anyone can examine, discuss, and correct."
+   ],
+   [
+    "Arché",
+    "Principle: that which is at once the origin and the foundation of everything that exists; the first philosophers asked about it in search of reasons."
+   ]
+  ],
+  "esquema": [
+   "Opening question: what is it to philosophize?",
+   "The word: love of wisdom, not possession of it",
+   "The starting point: wonder, according to Plato and Aristotle",
+   "Two responses to wonder: myth, through tradition, and logos, through reasons open to discussion",
+   "A nuance: there was no total break; what was new was the attitude of seeking the arché through reasons"
+  ],
+  "pensar": "If no one could ever discuss or correct an explanation, could it still be called reasonable? What, then, would distinguish it from a mere custom?"
+ },
+ "s1-2": {
+  "frase": "In Sumer and Babylon the great questions already appear in writing: where order comes from, what is just, and what to do with a life that comes to an end.",
+  "ideas": [
+   "In the Enuma Elish the cosmos is an order won against chaos: Marduk defeats Tiamat and fashions heaven and earth from her body.",
+   "The Code of Hammurabi expresses an enormous idea: power must submit to a law that is written, public, and equal for equal cases.",
+   "The Epic of Gilgamesh confronts death; Siduri answers with a wisdom of finitude: if we cannot conquer death, let us learn to live."
+  ],
+  "glosario": [
+   [
+    "Cosmos and chaos",
+    "In the Enuma Elish, the cosmos is the order of heaven, earth, the stars, and the days, established by Marduk when he defeats Tiamat; chaos is the primordial disorder of the waters that this order overcomes."
+   ],
+   [
+    "Written law",
+    "A public, inscribed norm, like Hammurabi’s stele, that everyone can read and that subjects power to a rule equal for equal cases, so that the strong may not oppress the weak."
+   ],
+   [
+    "Finitude",
+    "The condition of the human being who knows he will die; Gilgamesh discovers it at the death of Enkidu and fails in his quest for immortality."
+   ],
+   [
+    "Practical wisdom",
+    "Knowledge directed toward how to live, like the advice of Siduri or the proverbs of Shuruppak: enjoy everyday life, care for your own, and act with prudence."
+   ]
+  ],
+  "esquema": [
+   "Context: cuneiform writing makes it possible to fix hymns, laws, proverbs, and epics",
+   "First question, order: the Enuma Elish and water as origin",
+   "Second question, justice: Hammurabi’s written law",
+   "Third question, death: Gilgamesh and Siduri’s advice",
+   "Assessment: not yet philosophy in the strict sense, but the questions are already there"
+  ],
+  "pensar": "Why does a written, public law protect the weak better than the word of a just king? Would it be enough for the king to be good?"
+ },
+ "s1-3": {
+  "frase": "For Egypt, Maat unites truth, justice, and the order of the cosmos in a single principle: the same one that guides the course of the sun and upright conduct.",
+  "ideas": [
+   "Maat does not separate natural order from moral order; the pharaoh and every person must uphold it against chaos, Isfet.",
+   "In the judgment of the dead, the heart is weighed against the feather of Maat: the worth of a life is measured by its conduct.",
+   "The Instruction of Ptahhotep teaches intellectual humility, and the Memphite Theology presents Ptah creating through the heart and the word."
+  ],
+  "glosario": [
+   [
+    "Maat",
+    "The central Egyptian concept that is at once truth, justice, balance, and the order of the cosmos; depicted as a goddess with an ostrich feather, it must be upheld by the pharaoh and lived by every person."
+   ],
+   [
+    "Isfet",
+    "Chaos, the disorder opposed to Maat, against which the pharaoh must sustain order."
+   ],
+   [
+    "Sebayt (instruction)",
+    "Sebayt is the Egyptian word for “teaching” or “instruction”: a genre of written wisdom in which a teacher or father gives advice, as in the Instruction of Ptahhotep."
+   ],
+   [
+    "Creative word",
+    "The idea in the Memphite Theology that the god Ptah conceives things in his heart and names them with his tongue, and so they come to exist."
+   ]
+  ],
+  "esquema": [
+   "Central concept: Maat, the unity of cosmic order and moral order",
+   "A life judged by its conduct: the scales and the negative confession",
+   "Written wisdom: Ptahhotep’s sebayt and intellectual humility",
+   "Creation by thought and word in the Memphite Theology",
+   "The dialogue with the ba and the Greek admiration for Egypt"
+  ],
+  "pensar": "Ptahhotep advises consulting the ignorant as well as the wise. What could someone who knows less than you teach you, and what keeps you from listening?"
+ },
+ "s1-4": {
+  "frase": "India raises a first-rank metaphysical debate very early: is there a single, unchanging foundation of everything, or is everything process and change?",
+  "ideas": [
+   "The Nasadiya Sukta of the Rigveda asks about the origin and confesses the limits of knowledge: perhaps not even the one who watches from on high knows.",
+   "The Upanishads teach that Brahman, the foundation of everything, and Atman, the innermost self, are at bottom the same: tat tvam asi.",
+   "The Buddha teaches the Four Noble Truths and anatman: there is no permanent self, and everything compounded is impermanent."
+  ],
+  "glosario": [
+   [
+    "Brahman",
+    "In the Upanishads, the absolute foundation of everything that exists."
+   ],
+   [
+    "Atman",
+    "In the Upanishads, the innermost self of each being, which at bottom is the same as Brahman; like dissolved salt, it is present even though it cannot be seen."
+   ],
+   [
+    "Tat tvam asi",
+    "A Sanskrit formula from the Chandogya Upanishad meaning “you are that”: Uddalaka teaches Shvetaketu that the subtle essence of everything is also his own being."
+   ],
+   [
+    "Dukkha",
+    "The Buddha’s term for the suffering or unsatisfactoriness that marks existence; its cause is desire or thirst, according to the first and second Noble Truths."
+   ],
+   [
+    "Anatman",
+    "The Buddhist doctrine of “no self”: there is no permanent self behind the changing processes of body and mind. It is opposed to the Upanishadic thesis of Atman."
+   ],
+   [
+    "Impermanence",
+    "The Buddhist thesis that everything compounded changes and does not remain; it grounds the denial of a stable self."
+   ]
+  ],
+  "esquema": [
+   "The Vedas and the Nasadiya Sukta: the question of the origin and the limits of knowledge",
+   "The Upanishads: Brahman and Atman are the same (the example of the salt)",
+   "The Buddha: the Four Noble Truths and the path",
+   "Against the Upanishads: anatman and impermanence",
+   "Realist assessment: participation and analogy, not identity with the Absolute; the person endures through change"
+  ],
+  "pensar": "If there were no self that endures, who would remember your promises, and who would have to keep them?"
+ },
+ "s1-5": {
+  "frase": "Confucius thinks about human order through virtue and ritual; Laozi thinks about the ineffable foundation of everything: ethics and metaphysics as two sides of the question.",
+  "ideas": [
+   "For Confucius the central question is how to live together: ren, li, and the junzi, noble by character and not by birth.",
+   "Confucian reciprocity is put this way: what you do not want for yourself, do not do to others, one of the earliest versions of the golden rule.",
+   "The Daodejing presents the Dao as the unnameable principle from which everything arises; hence wu wei and the complementarity of yin and yang."
+  ],
+  "glosario": [
+   [
+    "Ren",
+    "In Confucius, humaneness or benevolence: the virtue of treating others humanely."
+   ],
+   [
+    "Li",
+    "In Confucius, the rites: the forms of courtesy and respect that give shape to human relationships."
+   ],
+   [
+    "Junzi",
+    "In Confucius, the noble or exemplary person, who is so not by birth but by character."
+   ],
+   [
+    "Dao",
+    "The way: in the Daodejing, the ineffable principle from which everything arises and to which everything returns; the Dao that can be named is not the eternal Dao."
+   ],
+   [
+    "Wu wei",
+    "Action without forcing, in harmony with the natural course of things, in the image of water, which is the softest of all and overcomes the hardest."
+   ],
+   [
+    "Yin and yang",
+    "A pair of complementary opposites that, according to Daoism, do not destroy each other but generate each other."
+   ]
+  ],
+  "esquema": [
+   "Context: wars between kingdoms and the flourishing of the Hundred Schools",
+   "Confucius: how to live together through ren, li, and the ideal of the junzi",
+   "Reciprocity and the union of study and thought",
+   "Laozi: the unnameable Dao, wu wei, and yin and yang",
+   "Zhuangzi and the butterfly; a final contrast between ethics and metaphysics"
+  ],
+  "pensar": "Can someone be truly kind without any form of courtesy, or does kindness need gestures and customs in order to exist between people?"
+ },
+ "s1-6": {
+  "frase": "Zarathustra teaches that the world is shot through with the struggle between truth and the lie, and that human dignity lies in freely choosing the good.",
+  "ideas": [
+   "Ahura Mazda is the good creator; the world lives out the conflict between Asha, truth and right order, and Druj, the lie.",
+   "According to Yasna 30, two twin spirits chose good and evil, and every human being must also choose with his own mind.",
+   "Zarathustra leaves open the question of the origin of evil, which Mani’s dualism and Augustine’s answer will take up."
+  ],
+  "glosario": [
+   [
+    "Ahura Mazda",
+    "The “Wise Lord” of the Gathas: the good creator."
+   ],
+   [
+    "Asha and Druj",
+    "Asha is truth, right order; Druj is the lie or deception. Their conflict runs through the world, according to Zarathustra."
+   ],
+   [
+    "Free choice",
+    "The capacity of every human being to choose for himself, with a clear mind, between good and evil; his dignity lies in it, according to Yasna 30."
+   ],
+   [
+    "Dualism",
+    "The idea of two opposing principles, good and evil, in conflict; many read it into the doctrine of the two spirits, though that interpretation is disputed; it becomes explicit with Mani in the third century."
+   ],
+   [
+    "Problem of evil",
+    "The question of why there is evil in the world if a good creator exists; Zarathustra leaves it open for all later philosophy."
+   ]
+  ],
+  "esquema": [
+   "Zarathustra and the Gathas: a disputed date and a surviving source",
+   "The moral and cosmic order: Asha versus Druj",
+   "What is decisive: the two spirits and the choice of every human being",
+   "The ethics of the triad and a history directed toward the triumph of the good",
+   "Legacy: possible influences and the question of the origin of evil"
+  ],
+  "pensar": "If evil were as original as good, could we still be sure that good will triumph in the end? What would that hope rest on?"
+ },
+ "s1-7": {
+  "frase": "In Miletus the search begins for a single principle behind multiplicity, and with it a tradition in which the disciple corrects the master with arguments.",
+  "ideas": [
+   "Thales, known through testimonies such as Aristotle’s, proposed that the principle of everything is water, perhaps because food and seeds are moist.",
+   "According to the reconstruction Aristotle allows, Anaximander reasons that the principle cannot be an element, since it would destroy its contraries: it is the ápeiron, unlimited and indeterminate.",
+   "Anaximenes proposes air and explains the diversity of things by degrees of density: rarefaction and condensation."
+  ],
+  "glosario": [
+   [
+    "Arché",
+    "The principle that is at once origin and foundation of everything that exists: water for Thales, the ápeiron for Anaximander, air for Anaximenes."
+   ],
+   [
+    "Physis",
+    "A Greek word meaning “nature”: the whole of the things that come to be and change, about which the Milesians propose theses open to criticism, without invoking gods or ancestors."
+   ],
+   [
+    "Ápeiron",
+    "In Greek, “the unlimited”: for Anaximander, the indeterminate, eternal, and ageless principle from which all worlds are born, and which is none of the elements."
+   ],
+   [
+    "Rarefaction and condensation",
+    "The processes by which, according to Anaximenes, air becomes fire when it is rarefied, and wind, cloud, water, earth, and stone when it is condensed."
+   ],
+   [
+    "The one and the many",
+    "The problem of finding the unity that lies behind the diversity of things; the search for it is, according to the lesson, the founding gesture of metaphysics."
+   ]
+  ],
+  "esquema": [
+   "Context: Miletus, a city open to Egypt and Mesopotamia, in the sixth century BC",
+   "Thales: water as arché and the new form of the question",
+   "Anaximander: criticism of Thales and the ápeiron; the cosmos as an order of justice",
+   "Anaximenes: air and degrees of density",
+   "What was new: criticism and discussion between masters and disciples"
+  ],
+  "pensar": "What do we gain by explaining many things through a single principle, and what might we lose of the real variety of the world in doing so?"
+ },
+ "s1-8": {
+  "frase": "Pythagoras seeks a permanent numerical structure and Heraclitus the law of change, but both affirm that reality has an order accessible to reason.",
+  "ideas": [
+   "The Pythagoreans found that musical consonances correspond to simple ratios and conceived the cosmos as a numerical harmony.",
+   "For Heraclitus everything changes, like the ever-living fire that is kindled and quenched in measure, but change is not chaos.",
+   "Behind becoming there is a common logos that unites opposites, just as the tension of the bow and the lyre produces harmony."
+  ],
+  "glosario": [
+   [
+    "Number and harmony",
+    "The Pythagorean thesis that the principles of mathematics are the principles of all things: just as musical intervals are numerical ratios, the cosmos would be a numerical harmony."
+   ],
+   [
+    "Kósmos",
+    "A Greek word meaning order and beauty; a late and unreliable doxography attributes to the Pythagoreans its use to name the ordered universe."
+   ],
+   [
+    "Becoming",
+    "The ceaseless change of things, which Heraclitus symbolizes with fire and the river: upon those who step into the same rivers, different waters flow."
+   ],
+   [
+    "Logos",
+    "In Heraclitus, the common, eternal reason or measure that governs all change and that human beings fail to understand; by listening to it one recognizes that all is one."
+   ],
+   [
+    "Unity of opposites",
+    "Heraclitus’s thesis that opposites are united and their tension produces harmony: the way up and the way down are one and the same."
+   ]
+  ],
+  "esquema": [
+   "Pythagoras: a philosophical and religious community hard to separate from legend",
+   "All is number: music as ratio and the cosmos as harmony",
+   "Heraclitus: the ever-living fire and the ceaseless flux",
+   "The logos that governs change and unites opposites",
+   "Realist assessment: number is a quantity of something, and change requires a subject that endures"
+  ],
+  "pensar": "If everything changed ceaselessly, could we even say that something changes? What has to endure for there to be change?"
+ },
+ "s1-9": {
+  "frase": "Parmenides founds ontology by asking about being itself: being is and non-being is not, even if reason contradicts the senses.",
+  "ideas": [
+   "The goddess shows two paths and declares the path of non-being impassable, because it can be neither known nor spoken: thinking and being are the same.",
+   "From being, by reason alone, it follows that it is ungenerated, imperishable, one, continuous, and motionless; change and plurality would be appearance.",
+   "Zeno defends his master by reductio ad absurdum: if motion is accepted, one falls into paradoxes such as Achilles and the tortoise."
+  ],
+  "glosario": [
+   [
+    "Being and non-being",
+    "The central thesis of Parmenides: being is and cannot not be; non-being is not and can be neither known nor spoken."
+   ],
+   [
+    "Ontology",
+    "The inquiry not into which thing is the principle, but into being itself, into what it means for something to be; Aristotle will call it the science of being as being."
+   ],
+   [
+    "The way of truth and the way of opinion",
+    "The paths of the poem: the way of truth, which affirms that being is, and the way of the opinions of mortals, who trust the senses and mix being and non-being."
+   ],
+   [
+    "Reason versus the senses",
+    "A conflict Parmenides resolves in favor of reason: the senses show birth, change, and motion, but reason deduces that being is one and motionless."
+   ],
+   [
+    "Reductio ad absurdum",
+    "Zeno’s form of argument, which accepts the opposing thesis, here motion, in order to show that it leads to impossible consequences."
+   ]
+  ],
+  "esquema": [
+   "The two paths: being is; non-being is unthinkable",
+   "Criticism of the third path, that of those who trust the senses",
+   "Attributes of being deduced by reason; change as appearance",
+   "Zeno and his paradoxes; the task bequeathed: to explain change without being arising from nothing",
+   "Realist assessment: being is said in many ways, and potency stands between being and nothingness"
+  ],
+  "pensar": "When you say that something “is not there,” are you thinking absolute nothingness, or thinking something else? What does that difference teach you about Parmenides’s argument?"
+ },
+ "s1-10": {
+  "frase": "Pluralists and atomists accept that being neither comes to be nor perishes, but they explain change as the mixing and separating of many eternal principles.",
+  "ideas": [
+   "Empedocles proposes four eternal roots joined and separated by Love and Strife: birth is only a name that men give.",
+   "Anaxagoras holds that in everything there is a portion of everything and that Nous orders motion; Socrates lamented that he then explained things only by material causes.",
+   "Leucippus and Democritus affirm indivisible atoms and the void, and distinguish qualities that exist by convention from the reality of matter."
+  ],
+  "glosario": [
+   [
+    "Pluralism",
+    "The position of those who, after Parmenides, accept that being neither comes to be nor perishes, but posit many eternal principles that mix and separate."
+   ],
+   [
+    "Four roots",
+    "For Empedocles, the eternal principles of everything: earth, water, air, and fire, whose mixing and separating explains things."
+   ],
+   [
+    "Love and Strife",
+    "The two forces of Empedocles: Love unites the roots and Strife, or Discord, separates them; the cosmos swings in cycles between the dominance of one and the other."
+   ],
+   [
+    "Nous",
+    "The Greek word for “intelligence”: according to Anaxagoras, what orders the motion of the whole; it is unlimited, self-ruling, and mixed with nothing."
+   ],
+   [
+    "Atoms and the void",
+    "For Leucippus and Democritus, reality itself: atoms, the “indivisibles,” eternal and without sensible qualities, which move and combine in the void."
+   ],
+   [
+    "Convention and reality",
+    "Democritus’s distinction: sweet, bitter, or color exist by convention; in reality there are only atoms and the void."
+   ]
+  ],
+  "esquema": [
+   "The inherited dilemma: nothing comes from nothing, yet the world changes",
+   "The pluralist way out: many eternal principles that mix and separate",
+   "Empedocles (roots, Love and Strife) and Anaxagoras (seeds and Nous)",
+   "Atomism: atoms and the void as a response to Parmenides and a correction of him",
+   "Realist assessment: sensible qualities are real and beings have form; the parts do not explain everything"
+  ],
+  "pensar": "If everything were only atoms and the void, where would the truth of what Democritus says fit? Would it too be a mere convention?"
+ },
+ "s2-1": {
+  "frase": "In fifth-century Athens philosophy turns toward the human being: the sophists teach persuasion, and Socrates examines with questions what virtue is.",
+  "ideas": [
+   "The sophists, who deserve to be read fairly, reflected on language, education, and the origin of laws, and set nomos against physis.",
+   "Protagoras asserts that the human being is the measure of all things; Plato interprets this as relativism: as it seems to me, so it is for me.",
+   "Socrates refutes through irony and élenchos, helps others give birth through maieutics, and holds that the unexamined life is not worth living."
+  ],
+  "glosario": [
+   [
+    "Sophistry and political areté",
+    "The teaching of the sophists, itinerant masters who charged fees to teach rhetoric and areté, political “excellence” or virtue, useful for persuading and governing in the assembly."
+   ],
+   [
+    "Man the measure (homo mensura)",
+    "Homo mensura is Latin: “man, the measure.” Protagoras’s thesis: the human being is the measure of all things; Plato reads it as relativism."
+   ],
+   [
+    "Nomos and physis",
+    "The opposition the sophists drew between nomos, conventional law, and physis, nature: are laws just by nature, or are they mere human agreements?"
+   ],
+   [
+    "Irony and élenchos",
+    "The first movement of the Socratic method: Socrates declares himself ignorant and, through questions, leads his interlocutor to contradict himself; in Greek élenchos means “refutation.”"
+   ],
+   [
+    "Maieutics",
+    "From the Greek for “the midwife’s art”: like his mother, Socrates helps others give birth, but to souls, and examines whether what has been brought forth is true or a mere phantom."
+   ],
+   [
+    "Moral intellectualism",
+    "The Socratic thesis that no one does wrong knowingly: whoever acts badly is ignorant of the true good. Aristotle will dispute it."
+   ]
+  ],
+  "esquema": [
+   "The sophists: rhetoric, homo mensura, Gorgias, and the nomos-physis opposition",
+   "Socrates and the Socratic problem: what is justice, courage, piety?",
+   "The method: irony and élenchos; maieutics",
+   "Trial and death: the oracle, the examined life, and moral intellectualism",
+   "Realist assessment: truth is the adequation of the mind with what is real; Protagoras’s relativism refutes itself"
+  ],
+  "pensar": "If each person were the measure of all things, would it make sense to argue with someone who thinks differently? What are we looking for when we argue?"
+ },
+ "s2-2": {
+  "frase": "Plato, disillusioned with politics, founds the Academy and writes dialogues whose method, dialectic, consists in giving and receiving an account.",
+  "ideas": [
+   "The experience of the Thirty and the condemnation of Socrates lead Plato to conclude that philosophers must rule or rulers must philosophize.",
+   "His dialogues are grouped as early, middle, and late, a chronology supported by stylometry but not beyond dispute.",
+   "In the Republic dialectic ascends to an unhypothetical principle; in the Phaedrus it is presented as collection and division."
+  ],
+  "glosario": [
+   [
+    "Academy",
+    "The school Plato founded around 387 BC beside the grove of the hero Academus: a research community in mathematics, astronomy, dialectic, and politics."
+   ],
+   [
+    "Dialogue and aporia",
+    "Plato writes dialogues, not treatises; the early ones seek definitions and end in aporia, a Greek word meaning “no way out,” or perplexity."
+   ],
+   [
+    "Chronology of the dialogues",
+    "The division of the works into early, middle, and late, based on stylometry and internal evidence; it is not beyond dispute."
+   ],
+   [
+    "Unwritten doctrines",
+    "Plato’s oral teachings in the Academy, which Aristotle would report, according to interpreters such as the Tübingen school; it is an open debate."
+   ],
+   [
+    "Dialectic: collection and division",
+    "Plato’s method: in the Phaedrus, to gather what is scattered into one idea and divide it along its natural joints; in the Republic, to ascend without images to an unhypothetical principle."
+   ]
+  ],
+  "esquema": [
+   "Life: aristocracy, political disillusionment, and journeys to Italy and Syracuse",
+   "The Academy as a research community",
+   "The dialogues: groups, disputed chronology, and Stephanus pagination",
+   "Why dialogues? The critique of writing and the debate over unwritten doctrines",
+   "The method: dialectic as giving and receiving an account"
+  ],
+  "pensar": "Do you truly understand something you could not defend before someone who challenges it? What is the difference between repeating it and knowing it?"
+ },
+ "s2-3": {
+  "frase": "For Plato there exist intelligible realities, eternal and identical with themselves, the Ideas, in which sensible things participate and which culminate in the Good.",
+  "ideas": [
+   "The argument from the equal itself: we judge nearly equal things to fall short, so we know a perfect equality that does not come from the senses.",
+   "The Ideas have Parmenidean features and sensible things Heraclitean ones; the two are related by participation and imitation.",
+   "The sun, the line, and the cave show the hierarchy of knowing and of being; education is a turning of the whole soul toward what is."
+  ],
+  "glosario": [
+   [
+    "Idea or Form (eidos)",
+    "In Greek, eidos and idea come from the verb “to see” and mean look or form. For Plato, that by which things are what they are: real, one, eternal, and unchanging."
+   ],
+   [
+    "Participation and imitation",
+    "In Greek méthexis and mímesis: images with which Plato explains the relation between sensible things and the Ideas; something is beautiful because it participates in the beautiful itself."
+   ],
+   [
+    "Doxa and epistéme",
+    "Doxa, “opinion,” deals with what both is and is not, like the sensible; epistéme, “knowledge,” deals with what fully is."
+   ],
+   [
+    "Idea of the Good",
+    "According to the analogy of the sun, what gives the intelligible its being known, its being, and its essence; it is not essence, but beyond it in dignity and power."
+   ],
+   [
+    "Divided line",
+    "An image from the Republic: the visible (images through eikasía, things through pístis) and the intelligible (mathematical objects through diánoia, Ideas through nóesis)."
+   ],
+   [
+    "Cave and conversion",
+    "The allegory of prisoners who take shadows for reality; to be freed is to turn the whole soul toward what is, the conversion or periagogé."
+   ]
+  ],
+  "esquema": [
+   "The Socratic problem: what is that by which the just is just?",
+   "Thesis: there exist real and unchanging Ideas (the argument from the equal itself)",
+   "Relation to the sensible: participation and imitation; doxa versus epistéme",
+   "Three images: the sun and the Good, the divided line, and the cave",
+   "Realist assessment: the universal is in things and is abstracted from the sensible, without separate Ideas"
+  ],
+  "pensar": "If you have never seen two perfectly equal things, where do you get the idea of perfect equality with which you compare them?"
+ },
+ "s2-4": {
+  "frase": "Plato unites three doctrines: the soul knows the Ideas because it remembers them, it is immortal, and it is lifted by Eros from sensible beauty to the beautiful itself.",
+  "ideas": [
+   "Faced with Meno’s paradox, Socrates proposes that learning is recollection, and illustrates it with the slave boy who discovers the square on the diagonal.",
+   "The Phaedo offers several arguments for immortality, but the interlocutors raise objections and Socrates asks that the premises be examined still further.",
+   "For Diotima, Eros is a daímon, lack and longing, who ascends a ladder until he contemplates the beautiful itself."
+  ],
+  "glosario": [
+   [
+    "Meno’s paradox",
+    "Meno’s objection: you cannot search for what you do not know, since you would not know what to look for nor recognize what you found."
+   ],
+   [
+    "Anamnesis",
+    "A Greek word meaning “recollection”: the doctrine that the immortal soul has already seen everything, and that learning is nothing but remembering."
+   ],
+   [
+    "Immortality of the soul",
+    "The thesis of the Phaedo, supported by the arguments from opposites, from recollection, from the soul’s affinity with the Ideas, and from the soul that always brings life."
+   ],
+   [
+    "Tripartite soul",
+    "In the Republic and the Phaedrus, the soul has three parts or functions: reason, the spirited part, and the appetitive part; the Phaedrus pictures them as a charioteer and two horses."
+   ],
+   [
+    "Eros as daímon",
+    "According to Diotima, Eros is not a god but a daímon, an intermediary, son of Poros, resource, and Penia, poverty: he desires the beautiful because he does not have it."
+   ],
+   [
+    "Ladder of love",
+    "The ascent Diotima describes: from one beautiful body to all bodies, to souls, laws, and branches of knowledge, until one contemplates the beautiful itself."
+   ]
+  ],
+  "esquema": [
+   "The problem: how do we know the Ideas, if they cannot be seen with the eyes?",
+   "Meno: the paradox of inquiry and the answer of anamnesis",
+   "Phaedo: the immortality of the soul, its arguments, and its objections",
+   "Republic and Phaedrus: the tripartite soul; Symposium: Eros and the ladder of love",
+   "Realist assessment: to know is to abstract, not to remember; the soul is the form of the body, and the person is a unity"
+  ],
+  "pensar": "The slave boy in the Meno makes progress when he recognizes that he did not know. Why can discovering your own ignorance already be a step toward the truth?"
+ },
+ "s2-5": {
+  "frase": "In his late dialogues Plato subjects the Ideas to an honest critique, rethinks non-being as otherness, and explains the cosmos through the demiurge and the khôra.",
+  "ideas": [
+   "In the Parmenides, the old Eleatic presses the young Socrates on the scope of the Ideas, the dilemma of participation, and the regress of the third man.",
+   "Even so, without Ideas thought would have nowhere to turn: the problem is not to abandon them, but to train better in dialectic.",
+   "The Sophist commits the “parricide” of Parmenides: non-being is not nothingness but the other, and that is why error is possible."
+  ],
+  "glosario": [
+   [
+    "Third man",
+    "An objection in the Parmenides, with a name that comes from Aristotle and was popularized by Gregory Vlastos: if the large itself and large things require another Idea of the large to explain their largeness, an infinite regress follows."
+   ],
+   [
+    "Self-predication",
+    "The hidden assumption of the third man: that the Idea is predicated of itself, for example, that the large itself is large. Whether Plato accepted it is disputed."
+   ],
+   [
+    "Parricide of Parmenides",
+    "The gesture of the Eleatic Stranger in the Sophist: to put the thesis of “father” Parmenides to the test and assert that, in a certain sense, what is not, is."
+   ],
+   [
+    "Greatest kinds",
+    "The five kinds the Sophist examines: being, motion, rest, the same, and the other, which communicate with one another."
+   ],
+   [
+    "Non-being as otherness",
+    "The Sophist’s solution: non-being is not the contrary of being, nothingness, but the other; to say that something is not something else is to assert that it is different."
+   ],
+   [
+    "Demiurge and khôra",
+    "In the Timaeus, the demiurge is the good divine craftsman who orders the world by looking to an eternal model; the khôra, “space” or receptacle, receives all forms without having any."
+   ]
+  ],
+  "esquema": [
+   "Parmenides: objections to the scope of the Ideas and to participation",
+   "The third man and the assumption of self-predication",
+   "Sophist: the greatest kinds and non-being as otherness, which makes error possible",
+   "Timaeus: the demiurge, the eternal model, and the khôra",
+   "Realist assessment: a great discovery in non-being as otherness, but the demiurge orders and does not create"
+  ],
+  "pensar": "When you are mistaken, do you assert something that does not exist at all, or something that exists but is not as you say? What, then, does the possibility of error require?"
+ },
+ "s2-6": {
+  "frase": "Aristotle, after twenty years in the Academy, places the forms in things, makes the concrete individual the primary substance, and founds logic.",
+  "ideas": [
+   "Because he prefers truth to friendship, he criticizes the separate Ideas: they explain neither the being nor the motion of things and are poetic metaphors.",
+   "In the Categories, primary substance is the individual; species and genera are secondary substances, which do not exist apart from it.",
+   "He distinguishes ten categories and defines the syllogism as reasoning whose conclusion follows necessarily: its validity depends on its form."
+  ],
+  "glosario": [
+   [
+    "Lyceum and Peripatetics",
+    "The Lyceum is the school Aristotle founded in Athens around 335; his followers were called Peripatetics, probably after the peripatos, the covered walkway where he taught."
+   ],
+   [
+    "Critique of separation",
+    "Aristotle’s objection to Plato: if the Ideas are separate from things, they explain neither their being nor their motion, and talk of participation is the use of poetic metaphors."
+   ],
+   [
+    "Primary and secondary substance",
+    "Primary substance is the concrete individual, which is neither said of a subject nor in a subject, like this horse; secondary substances are species and genera, which are said of it."
+   ],
+   [
+    "Categories",
+    "The ten ways in which something can be said of something: substance, quantity, quality, relation, place, time, position, state or having, action, and passion."
+   ],
+   [
+    "Syllogism",
+    "Reasoning in which, certain things being laid down, something other than what was laid down follows necessarily because these things are so; its validity depends on form, not content."
+   ],
+   [
+    "Organon",
+    "From the Greek for “instrument”: the name under which Aristotle’s followers gathered his logical works, which he himself called analytics."
+   ]
+  ],
+  "esquema": [
+   "Life: the Academy, Assos and Lesbos, Alexander, the Lyceum, and Chalcis",
+   "The texts: school writings edited later; citation by Bekker",
+   "Critique of the Ideas: separation explains neither being nor motion",
+   "The alternative: forms in things; primary and secondary substance; categories",
+   "Logic: the syllogism and the Organon"
+  ],
+  "pensar": "If all horses disappeared, would “the horse” still exist? Where is what all horses share?"
+ },
+ "s2-7": {
+  "frase": "Aristotle makes a science of what changes possible: change goes from potency to act in a subject that endures, and it is explained by four causes.",
+  "ideas": [
+   "Nature is an internal principle of motion and rest: the tree grows by itself, while the artifact receives its principle from the craftsman.",
+   "Every change presupposes a subject that endures, a form that is acquired, and a privation; thus nothing comes from absolute non-being.",
+   "To know is to know the causes: material, formal, efficient, and final; nature acts for an end, though without deliberating."
+  ],
+  "glosario": [
+   [
+    "Nature (physis)",
+    "Physis is the Greek word for “nature”: the principle and cause of motion and rest in that to which it belongs primarily and in itself, not by accident."
+   ],
+   [
+    "Subject, form, and privation",
+    "The three elements of every change: the subject that endures (the man), the form that is acquired (the musical), and the privation from which it starts (the unmusical)."
+   ],
+   [
+    "Act and potency",
+    "Potency is the real capacity to become something, as the acorn is to the oak; act, enérgeia or entelékheia, is the fullness already achieved."
+   ],
+   [
+    "Four causes",
+    "The four senses of “why”: material (what it is made of), formal (its form or essence), efficient (the principle of change), and final (that for the sake of which it is done)."
+   ],
+   [
+    "Teleology",
+    "The thesis that nature acts for an end, like sharp teeth for cutting, always or for the most part and not by chance, without nature deliberating."
+   ],
+   [
+    "Time as the number of motion",
+    "Aristotle’s definition of time: the number of motion with respect to before and after."
+   ]
+  ],
+  "esquema": [
+   "Parmenides’s challenge: how is change possible?",
+   "Definition of nature: natural beings versus artifacts",
+   "Analysis of change: subject, form, and privation; act and potency",
+   "The four causes and the defense of natural finality",
+   "Cosmology and its limits, and the step to the question of being as being"
+  ],
+  "pensar": "What is the difference between saying that a seed “can” become a tree and saying that a stone “could” become one? Is it the same possibility?"
+ },
+ "s2-8": {
+  "frase": "First philosophy studies being as being; since being is said in relation to substance, the question of being is the question of substance.",
+  "ideas": [
+   "Being is not a genus, but it has pros hen unity: just as everything healthy refers to health, all the senses of being refer to substance.",
+   "In Book Zeta, neither matter without qualities nor the universal is primary substance; form is, since it makes matter be this kind of thing.",
+   "The principle of non-contradiction is the firmest of all: it cannot be demonstrated, but whoever denies it is refuted as soon as he says anything meaningful."
+  ],
+  "glosario": [
+   [
+    "Being as being",
+    "The object of the science Aristotle calls first philosophy: it considers everything that is, but only insofar as it is, and what belongs to it in itself."
+   ],
+   [
+    "Pros hen unity",
+    "In Greek pros hen means “in relation to one”: the many senses of being refer to substance, as the healthy refers to health. Aristotle does not call it analogy."
+   ],
+   [
+    "Substance (ousía)",
+    "Ousía is the Greek term translated as “substance”: the primary sense of being, separable and something determinate, a “this”; Zeta asks what it is."
+   ],
+   [
+    "Form and matter (hylomorphism)",
+    "Hylomorphism, from hýle, “matter,” and morphé, “form”: the concrete substance is a compound in which form makes this matter be this kind of thing, such as a human being."
+   ],
+   [
+    "Principle of non-contradiction",
+    "It is impossible for the same thing to belong and not belong at the same time to the same thing in the same respect; it cannot be demonstrated, because every demonstration presupposes it."
+   ]
+  ],
+  "esquema": [
+   "The name “metaphysics” and what Aristotle called first philosophy",
+   "The problem: can there be a science of being, if being is not a genus?",
+   "The solution: pros hen unity; substance is the primary sense",
+   "Zeta: the candidates for substance and the primacy of form; the debate over its universality",
+   "The principle of non-contradiction and its defense by refutation"
+  ],
+  "pensar": "Can you deny the principle of non-contradiction without using it at the same time to make your denial mean something? Try it and see what happens."
+ },
+ "s2-9": {
+  "frase": "Aristotle crowns his philosophy with a first unmoved mover, pure act that moves as the beloved moves, and understands the soul as the form of the living body.",
+  "ideas": [
+   "From the eternal motion of the heavens and the impossibility of an infinite regress, he concludes that there is a first mover without potency or matter.",
+   "It is not a creator but a final cause: it moves as what is desired and loved, and its life is thought thinking itself.",
+   "The soul is the first act of an organized body; there are grades of soul, and in the human being an intellect, one aspect of which is separate."
+  ],
+  "glosario": [
+   [
+    "Unmoved mover",
+    "The first principle that moves without being moved, as the desirable and the beloved do: the final cause of the eternal revolution of the heavens, on which “the heavens and nature depend.”"
+   ],
+   [
+    "Pure act",
+    "A reality without potency or matter; the first mover must be one, because if it had potency it might not move."
+   ],
+   [
+    "Thought of thought",
+    "In Greek nóesis noéseos: the activity of the first mover, which thinks what is most excellent, that is, itself, without changing its object."
+   ],
+   [
+    "Soul as form of the body",
+    "The soul is the first act of a natural body that has life potentially; soul and body are one as the wax and its shape are one."
+   ],
+   [
+    "Grades of soul",
+    "Levels of life: the nutritive soul in plants, the sensitive soul in animals, and, in the human being, intellect (nous) as well."
+   ],
+   [
+    "Agent intellect",
+    "The name tradition gave to the intellect that “makes” all things intelligible, as light makes colors visible; Aristotle calls it separate, impassible, and in essence act."
+   ]
+  ],
+  "esquema": [
+   "Metaphysics as theological science: does an eternal, unmoved substance exist?",
+   "The argument: eternal motion, no infinite regress, a first mover that is pure act",
+   "How it moves (as the beloved) and what it thinks (itself); a note on the many movers",
+   "The soul as the form of the body and its grades",
+   "The agent intellect and the debate among Alexander, Averroes, and Thomas"
+  ],
+  "pensar": "How can something attract and move without doing anything itself? Look in your own life for something that moves you only because you love it."
+ },
+ "s2-10": {
+  "frase": "For Aristotle happiness is activity of the soul in accordance with virtue in a complete life, and the human being attains it only in the city.",
+  "ideas": [
+   "By the function argument, the human being is fulfilled by exercising reason well; eudaimonía is a life well lived, not a mood.",
+   "Moral virtue is acquired by habit and is a mean determined by the reason of the prudent person; knowing the good is not enough, for akrasía exists.",
+   "The human being is a political animal because he has logos; the city comes into being for the sake of living, but exists for the sake of living well."
+  ],
+  "glosario": [
+   [
+    "Eudaimonía",
+    "A Greek word translated as happiness, though it rather means a life well lived, or fulfillment: activity of the soul in accordance with virtue, in a complete life."
+   ],
+   [
+    "Proper function (ergon)",
+    "In Greek ergon means “work” or “function”: what is proper to something; just as the flute player is fulfilled by playing well, the human being is fulfilled by exercising reason well."
+   ],
+   [
+    "Virtue as a mean",
+    "A habit of choice consisting in a mean relative to us, determined by reason as the prudent person would determine it; it is neither mediocrity nor an arithmetic average."
+   ],
+   [
+    "Phrónesis",
+    "The Greek word for “prudence”: the intellectual virtue that deliberates well about what serves living well as a whole; without it there is no moral virtue."
+   ],
+   [
+    "Akrasía",
+    "The Greek word for weakness of will or incontinence: knowing what is better and doing what is worse. It shows, against Socrates, that knowing the good is not enough."
+   ],
+   [
+    "Political animal",
+    "In Greek zóon politikón: the human being is by nature a creature of the city, because he has logos to express the just and the unjust."
+   ]
+  ],
+  "esquema": [
+   "Ethics and politics: a single inquiry into the human good, with its own kind of precision",
+   "The supreme good: eudaimonía and the function argument",
+   "Virtue: habit, the mean, and phrónesis; akrasía against Socrates",
+   "The contemplative life as the happiest, and the debate over its relation to practical life",
+   "The city: political animal, right and deviant regimes, and theses rejected today"
+  ],
+  "pensar": "If virtue is formed by habit, what are you doing today, without realizing it, to become the person you will be ten years from now?"
+ },
+ "s3-1": {
+  "frase": "After the death of Alexander, philosophy becomes an art of living, and the Cynics respond radically: virtue is enough, and it is reached with the bare minimum.",
+  "ideas": [
+   "The Hellenistic period runs from the death of Alexander (323 BC) to Actium (31 BC): the polis gives way to great kingdoms, and philosophy seeks how to live serenely in a world we do not control.",
+   "To say that Hellenistic philosophy is “above all ethics” is a half-truth: the Stoics and Epicureans worked out physics and logic, but in the service of the good life, as a medicine for the soul.",
+   "Diogenes of Sinope embodies Cynicism: discrediting conventions, living with the bare minimum, training in virtue, and speaking frankly. His legacy passes to Stoicism through Crates and Zeno."
+  ],
+  "glosario": [
+   [
+    "Hellenistic period",
+    "The age usually reckoned from the death of Alexander the Great (323 BC) to the battle of Actium (31 BC), in which the polis is absorbed by great kingdoms and Greek becomes a common language."
+   ],
+   [
+    "Philosophy as an art of living",
+    "The Hellenistic conception of philosophy as a medicine for the soul and a practical guide to living well and serenely, to which physics and logic are subordinated."
+   ],
+   [
+    "Cynicism",
+    "A way of life, more than a theory, embodied by Diogenes: rejection of conventions and a return to nature. The name comes from the Greek kyon, “dog,” Diogenes’s nickname."
+   ],
+   [
+    "Áskesis and autárkeia",
+    "Áskesis means “training” of body and soul, through which virtue is reached; autárkeia means “self-sufficiency”: needing no more than the minimum to live well."
+   ],
+   [
+    "Parrhesia",
+    "From the Greek parrhesía, “saying everything”: the frankness with which the Cynics spoke bluntly, even before the powerful, as Diogenes did before Alexander."
+   ],
+   [
+    "Cosmopolitanism",
+    "From kosmopolítes, “citizen of the world,” Diogenes’s answer when asked where he was from; the Stoics will turn that word into an ideal."
+   ]
+  ],
+  "esquema": [
+   "Context: Alexander dies, the polis dissolves into great kingdoms, and knowing how to live well becomes urgent.",
+   "Thesis: philosophy is understood as an art of living, with physics and logic in the service of ethics.",
+   "Diogenes: defacing the currency, living with the minimum, áskesis, parrhesia, and cosmopolitanism.",
+   "Legacy: Crates and Hipparchia, and from Crates to Zeno and Stoicism.",
+   "Realist assessment: human nature is rational and social; virtue uses goods well rather than despising them."
+  ],
+  "pensar": "If someone gives up almost everything in order to be free, does he depend less on others, or does he come to depend on others continuing to work and produce what he does not?"
+ },
+ "s3-2": {
+  "frase": "Epicurus builds on an atomist physics an ethics of serene pleasure: no pain in the body and no disturbance in the soul, with no fear of the gods or of death.",
+  "ideas": [
+   "Everything is atoms and void; the soul is a compound of fine atoms that disperses at death, and the gods live happily without concerning themselves with us. Physics serves to free us from fear.",
+   "The pleasure that is the end is not that of the dissolute, but aponía and ataraxia; to reach it one must distinguish desires that are natural and necessary, natural but unnecessary, and empty.",
+   "Death is nothing to us: all good and all evil lie in sensation, and death is the privation of sensation. While we are, death is not; when death is, we are no longer."
+  ],
+  "glosario": [
+   [
+    "Atomism",
+    "The doctrine, taken from Democritus, that everything that exists consists of bodies composed of atoms moving in an infinite void; nothing comes from nothing or is reduced to nothing."
+   ],
+   [
+    "Swerve (clinamen)",
+    "Clinamen is the Latin word for “inclination” or “deviation”: atoms veer ever so slightly from their fall at an uncertain time and place, which allows collisions and leaves room for free will."
+   ],
+   [
+    "Ataraxia and aponía",
+    "Ataraxia is “freedom from disturbance” in the soul; aponía, “freedom from pain” in the body. Together they make up the pleasure Epicurus sets as the end of the happy life."
+   ],
+   [
+    "Classification of desires",
+    "The Epicurean division of desires into natural and necessary (eating when hungry), natural but unnecessary (refined delicacies), and empty, neither natural nor necessary (unlimited wealth, power, fame)."
+   ],
+   [
+    "Death is nothing to us",
+    "The thesis of the Letter to Menoeceus: since all good and all evil reside in sensation, and death is the privation of sensation, death is an evil neither for the one who exists nor for the one who no longer exists."
+   ],
+   [
+    "Tetrapharmakos",
+    "The “fourfold remedy” handed down by Philodemus of Gadara: do not fear the gods, do not fear death, the good is easy to obtain, and evil is easy to endure."
+   ]
+  ],
+  "esquema": [
+   "Physics: atoms and void, with the swerve that allows collisions and freedom (according to Lucretius).",
+   "Ethics: pleasure as the end, understood as aponía and ataraxia and guided by the classification of desires.",
+   "Against the fear of death: the privation of sensation and Lucretius’s symmetry argument.",
+   "Synthesis and critique: the tetrapharmakos and the retired life; rejection for denying providence and immortality.",
+   "Realist assessment: atomism does not explain intellect or freedom; pleasure accompanies acting well."
+  ],
+  "pensar": "If the supreme good is to neither suffer nor be disturbed, would a quiet life without great loves or undertakings be preferable to an intense and risky one? What would be lost?"
+ },
+ "s3-3": {
+  "frase": "For the Stoics the cosmos is a living being pervaded by a corporeal logos that orders everything, and a logic of propositions teaches how to reason well about it.",
+  "ideas": [
+   "Only bodies exist in the full sense. There is a passive principle, matter without qualities, and an active one, the logos or god, which pervades it as pneuma and gives it cohesion through its tension.",
+   "Everything happens according to fate and providence; Chrysippus saves responsibility with the cylinder: the push comes from outside, but assent depends on our own nature.",
+   "Chrysippus creates a logic of propositions, with five indemonstrables such as modus ponens; and the school distinguishes the sound and the object, which are bodies, from the lekton, the meaning, which is incorporeal."
+  ],
+  "glosario": [
+   [
+    "Logos and matter",
+    "The two principles of Stoic physics: matter, the passive principle without qualities, and logos or reason, the active principle that is in it and that they call god; it is not outside the world but pervades it."
+   ],
+   [
+    "Pneuma and tension",
+    "Pneuma, “breath,” is the active principle as a warm breath of fire and air that penetrates bodies; its tension (tónos) gives cohesion to the stone, nature to the plant, soul to the animal, and reason to man."
+   ],
+   [
+    "Fate and providence",
+    "Fate (heimarméne) is the chain of causes through which everything happens; providence (prónoia) is that same order seen as rational and good."
+   ],
+   [
+    "Propositional logic",
+    "Chrysippus’s logic, which studies how statements are connected by particles such as “if,” “and,” and “or,” unlike Aristotle’s logic of terms; it rests on five indemonstrable arguments."
+   ],
+   [
+    "Lekta and incorporeals",
+    "Lekton, “the sayable,” is the meaning of what is said: it is not a body, but “subsists.” Together with void, place, and time it makes up the group of the incorporeals."
+   ],
+   [
+    "Cataleptic impression",
+    "A “grasping” impression (from katálepsis, “apprehension”) that comes from what is real, reproduces it faithfully, and could not come from what is not; it is the criterion of truth proposed by Zeno."
+   ]
+  ],
+  "esquema": [
+   "Physics: only bodies act; passive matter and active logos as pneuma that gives cohesion.",
+   "Fate and providence, and the compatibilist answer of Chrysippus’s cylinder.",
+   "Logic: propositions and indemonstrables; the incorporeal lekton versus the spoken sound and the object.",
+   "Knowledge: the cataleptic impression, the point the skeptics will attack.",
+   "Realist assessment: being is not reduced to body, and God is not the soul of the world but the transcendent Creator."
+  ],
+  "pensar": "If the meaning of “Dion is walking” is not a body and yet is true or false, can one hold without strain that only bodies exist in the full sense?"
+ },
+ "s3-4": {
+  "frase": "Stoic ethics teaches that only virtue is good and that freedom lies in what is up to us: our judgments, not external things.",
+  "ideas": [
+   "To live according to nature is, for the human being, to live according to reason; oikeíosis explains how we move from the instinct of self-preservation to valuing the rational good above all else.",
+   "Virtue is the only good; health or wealth are indifferent, though some are preferable. The passions are mistaken judgments, and apátheia is freedom from them, not insensitivity.",
+   "Seneca, Epictetus, and Marcus Aurelius give the doctrine practical form: to distinguish what is up to us and to recognize, through our common reason, that the world is like a single city."
+  ],
+  "glosario": [
+   [
+    "Living according to nature",
+    "The Stoic formula for the moral end: to live in accordance with the rational order of the cosmos, which for the human being means living according to reason."
+   ],
+   [
+    "Oikeíosis",
+    "“Appropriation” or familiarization: every living being is inclined from birth to preserve itself; the human being, as he matures, discovers reason and values the rational good above what he sought by instinct."
+   ],
+   [
+    "Preferred indifferents",
+    "Things that are not goods and do not bring happiness, such as health, but that it is reasonable to choose over their opposites, the dispreferred indifferents, such as illness."
+   ],
+   [
+    "Apátheia",
+    "“Freedom from passion”: not insensitivity, but freedom from the passions, understood as mistaken judgments; the sage keeps good feelings (eupátheiai) and does not assent to first movements."
+   ],
+   [
+    "What is up to us",
+    "The distinction with which Epictetus’s Enchiridion opens: judgment, impulse, desire, and aversion are up to us; body, property, reputation, and office are not."
+   ],
+   [
+    "Cosmopolis",
+    "The “world city”: if reason, and therefore law, is common to us, all human beings are fellow citizens and the world is like a city (Marcus Aurelius)."
+   ]
+  ],
+  "esquema": [
+   "The radical thesis: only virtue is good; everything else is indifferent, preferred or dispreferred.",
+   "The passions as false judgments; the ideal of apátheia with good feelings.",
+   "Imperial Stoicism: Seneca, Epictetus (what is up to us), and Marcus Aurelius (cosmopolis).",
+   "Legacy and a critical question: does accepting fate invite resignation in the face of injustice?",
+   "Realist assessment: the passions are ordered, not uprooted; virtue grows by degrees; goods count."
+  ],
+  "pensar": "If the health or the life of a loved one is “indifferent,” what room is left for grief? Can someone be wise and, at the same time, weep over a loss?"
+ },
+ "s3-5": {
+  "frase": "The skeptic does not claim that nothing can be known: he sets arguments of equal force against each other, suspends judgment, and finds in that suspension tranquility of soul.",
+  "ideas": [
+   "Pyrrho, according to Timon, teaches that things are undifferentiable, unmeasurable, and undecidable, and that from affirming nothing follows imperturbability; whether he spoke of reality or of us is disputed.",
+   "In the Academy, Arcesilaus and Carneades attack the cataleptic impression: if every impression can be false, the sage must suspend judgment and be guided in practice by the persuasive.",
+   "Sextus Empiricus systematizes Pyrrhonism with the modes of Aenesidemus and of Agrippa, and answers the objection of inaction: the skeptic lives by following appearances without holding opinions about their truth."
+  ],
+  "glosario": [
+   [
+    "Suspension of judgment (epoché)",
+    "Epoché means “holding back” or “stopping”: neither affirming nor denying in the face of opposing arguments of equal force; for Arcesilaus, it is what the sage must do if there is no cataleptic impression."
+   ],
+   [
+    "Equipollence",
+    "The “equal force” of opposing reasons on the same question, which according to Sextus Empiricus leads first to suspension of judgment and then to ataraxia."
+   ],
+   [
+    "Ataraxia",
+    "“Imperturbability” of the soul; for the skeptics it is not reached by resolving contradictions, but follows suspension of judgment “as a shadow follows the body.”"
+   ],
+   [
+    "The persuasive (pithanón)",
+    "To pithanón means “the persuasive” or “the convincing”: Carneades’s practical criterion for avoiding paralysis; not the true, but what seems most convincing after examination."
+   ],
+   [
+    "Modes of Aenesidemus and of Agrippa",
+    "Patterns for opposing arguments: the ten modes of Aenesidemus show how appearances vary according to who perceives and in what state; the five of Agrippa are disagreement, infinite regress, relativity, hypothesis, and circularity."
+   ]
+  ],
+  "esquema": [
+   "The attitude: the skeptic examines, sets arguments of equal force against each other, and suspends judgment.",
+   "The New Academy: Arcesilaus and Carneades against the cataleptic impression; the persuasive.",
+   "Sextus Empiricus: the definition of skepticism and the modes of Aenesidemus and of Agrippa.",
+   "The objection from practical life: following appearances; ataraxia arrives as in the story of Apelles.",
+   "Realist assessment: total skepticism refutes itself as soon as it is stated; knowledge starts from first principles."
+  ],
+  "pensar": "When the skeptic crosses the street because it “appears” that no cart is coming, is he truly suspending judgment, or has he already affirmed something about the world?"
+ },
+ "s3-6": {
+  "frase": "Cicero brings Greek philosophy into Latin and hands down natural law to the West: a universal right reason that stands above the laws of each city.",
+  "ideas": [
+   "Rome conquers Greece but adopts its philosophy; Panaetius and Posidonius soften Stoicism, and Cicero, an Academic who follows what is most probable, creates much of the Latin philosophical vocabulary.",
+   "True law is right reason in agreement with nature, the same in Rome and in Athens; if right depended only on votes, one could vote that theft or adultery were just.",
+   "In On Duties, the conflict between the honorable and the useful is only apparent. To call Cicero simply an eclectic is unfair: he does not mix without criteria, but examines and adopts what is most probable."
+  ],
+  "glosario": [
+   [
+    "Middle Stoicism",
+    "The Stoicism of Panaetius of Rhodes and his disciple Posidonius, who softened the rigor of the school and made it more practical, in contact with the Roman elite."
+   ],
+   [
+    "Natural law",
+    "A universal, eternal, and unchanging norm that reason can know and that stands above the laws of each city; that is why an unjust human law does not deserve the name of law."
+   ],
+   [
+    "Right reason",
+    "In Latin, recta ratio: reason that judges in accordance with nature. Cicero defines true law as right reason in agreement with nature, spread among all, constant and eternal."
+   ],
+   [
+    "The honorable and the useful",
+    "The honorable (honestum) is the morally good; the useful (utile), the advantageous. In On Duties, Cicero holds that their conflict is apparent: nothing dishonorable can be truly useful."
+   ],
+   [
+    "Eclecticism",
+    "The attitude of taking from each school what seems most reasonable. Applied to Cicero the label is unfair, because he examines and adopts what is most probable; Antiochus, by contrast, did hold that several schools were saying the same thing."
+   ],
+   [
+    "Latin philosophical vocabulary",
+    "Terms coined to render Greek philosophy into Latin, such as qualitas, “quality,” for poiótes, and also essentia, which Seneca attributes to Cicero and Quintilian to others; by this route Hellenistic philosophy reached the Middle Ages."
+   ]
+  ],
+  "esquema": [
+   "Context: Rome dominates Greece, assimilates its philosophy, and Middle Stoicism emerges.",
+   "Cicero, the Academic: he confronts the schools and creates the Latin philosophical vocabulary.",
+   "Central thesis: natural law, a universal right reason above the laws of each city.",
+   "Argument: if right depended on votes, stealing could become just.",
+   "Ethics and assessment: the honorable and the useful are not opposed; critical eclecticism, not mixing without criteria."
+  ],
+  "pensar": "If natural law is the same for everyone, why do peoples disagree so much about what is just? Does that disagreement prove that it does not exist, or only that it is hard to know?"
+ },
+ "s3-7": {
+  "frase": "Philo of Alexandria reads the Bible through Plato’s eyes: through allegory he reconciles the two and makes the Ideas thoughts of God contained in his Logos.",
+  "ideas": [
+   "Philo believes that Moses and the best Greek philosophy speak the same truth; allegory uncovers a spiritual sense beneath the letter, without abandoning the literal sense or the observance of the Law.",
+   "God is absolutely transcendent: we know that he exists, not what he is. Between God and the world stands the Logos, image and instrument of God and seat of the intelligible world, like the plan in the architect’s mind.",
+   "Philo’s Logos resembles that of the Gospel of John in vocabulary, but the content differs: for John the Logos became flesh. Philo belongs to Middle Platonism."
+  ],
+  "glosario": [
+   [
+    "Septuagint",
+    "The Greek translation of the Hebrew Bible made in Alexandria for its Greek-speaking Jewish community; it is called the version of the Seventy, which is what the Latin word means."
+   ],
+   [
+    "Allegory",
+    "An interpretation that seeks, behind the literal sense, another deeper, spiritual, and philosophical one; Philo applies it to the Bible without abandoning the letter: the symbol is like the soul and the letter like the body."
+   ],
+   [
+    "Transcendence of God",
+    "For Philo, God is above everything: we can know that he exists, but not what he is, nor give him a proper name; he reads “I am who am” as a declaration that God is true being."
+   ],
+   [
+    "Philo’s Logos",
+    "God’s reason, his image, the instrument of creation, and the place of the ideas that serve as the model of the world; Philo calls it God’s firstborn and even a second god."
+   ],
+   [
+    "Intelligible world",
+    "The whole of the world’s models, which for Philo is nothing other than the Logos of God already engaged in creating, as the planned city is in the architect’s mind."
+   ],
+   [
+    "Middle Platonism",
+    "A current between the first century BC and the third century AD (Plutarch, Alcinous, Numenius) that reads Plato as a system, with Aristotelian, Stoic, and Pythagorean elements, and makes the Ideas thoughts of a transcendent god."
+   ]
+  ],
+  "esquema": [
+   "The problem: reconciling the God of Genesis, described with human features, with the god of the philosophers.",
+   "Method: allegory, which respects the letter and seeks the philosophical sense.",
+   "Theology: a transcendent God and the Logos as mediator and seat of the intelligible world.",
+   "Assessment: similarities with and differences from John, and Philo’s place in Middle Platonism.",
+   "Realist assessment: Ideas in the divine mind, yes; a subordinate Logos, no; by analogy we know something of God."
+  ],
+  "pensar": "Philo says that we know God exists, but not what he is. Can one know that something exists without knowing anything about what it is? What would we have to know at the very least?"
+ },
+ "s3-8": {
+  "frase": "Plotinus places at the origin of everything the One, an absolutely simple principle beyond being and thought, from which everything proceeds and to which everything can return.",
+  "ideas": [
+   "Each thing is what it is by being one; that is why unity is more fundamental than being, and the supreme principle must be absolutely simple: the One, which is also the Good.",
+   "The One is beyond being and does not even think, since that would imply duality: we say of it what it is not, not what it is. This is negative theology in its most rigorous form.",
+   "The One overflows and produces without losing anything, in an eternal dependence that is neither deliberate choice nor blind necessity; each reality proceeds and turns back toward its origin to contemplate it."
+  ],
+  "glosario": [
+   [
+    "The One or the Good",
+    "Plotinus’s supreme principle, absolutely simple, without parts or divisions, from which everything proceeds; it is called One because each thing is what it is through its unity, and Good because it is perfect and needs nothing."
+   ],
+   [
+    "Beyond being",
+    "An expression taken from Plato’s Republic: the One is not a determinate being and has no form, because then it would already be something and there would be duality in it."
+   ],
+   [
+    "Procession or emanation",
+    "The production of the lower by the overflowing of the One, which remains unaltered, as the sun radiates its light; it is an eternal dependence, not a temporal event or a choice. “Emanation” is a later Latin word."
+   ],
+   [
+    "Hypostasis",
+    "A Greek word for “what subsists”: in Plotinus, each of the three principal realities, the One, Intellect, and Soul, each proceeding from the one before."
+   ],
+   [
+    "Conversion (epistrophé)",
+    "Epistrophé means “turning back”: the reality that proceeds turns back toward its origin to contemplate it and thereby receives its form; the human soul too can turn inward and ascend to the One."
+   ],
+   [
+    "Negative theology",
+    "A way of speaking about the principle by saying what it is not, because no concept can encompass it: “we speak about it, but we do not say it.”"
+   ]
+  ],
+  "esquema": [
+   "Thesis: unity is more fundamental than being; at the origin stands the One, beyond being.",
+   "Consequence: of the One we can say only what it is not; it does not even think.",
+   "Procession by overflowing, distinct both from free creation and from blind necessity.",
+   "Return: the conversion of each hypostasis and the union of the soul with the One.",
+   "Realist assessment: God is not beyond being but is subsistent being itself, and he creates freely."
+  ],
+  "pensar": "If the One neither thinks nor deliberates, in what sense can a principle that produces without knowing or choosing what it produces be called “Good”?"
+ },
+ "s3-9": {
+  "frase": "From Intellect, which thinks the Ideas, proceeds Soul, and on the last rung matter, privation and evil; the return passes through a beauty that transforms the one who contemplates it.",
+  "ideas": [
+   "Intellect is the second hypostasis: thought thinking itself, whose content is Plato’s Ideas; in it thinking and being are the same.",
+   "The World Soul gives life to the cosmos, and one part of our soul never descended. Matter, the end point of procession, is the total privation of form and of good: evil is not a substance but a lack.",
+   "Beauty is not merely symmetry, since there are simple beauties: it is participation in a form that unifies. The soul ascends a ladder of beauties to the Good, polishing itself like a sculptor."
+  ],
+  "glosario": [
+   [
+    "Intellect (Nous)",
+    "Nous is the Greek word for “intellect”: the second hypostasis, manifold yet perfectly united, thought thinking itself, whose content is Plato’s Ideas."
+   ],
+   [
+    "World Soul",
+    "The third hypostasis insofar as it organizes and gives life to the whole cosmos, which is therefore beautiful and ordered; a bridge between the intelligible and the sensible, of the same family as our souls."
+   ],
+   [
+    "Undescended soul",
+    "Plotinus’s thesis that one part of our soul always remains in the intelligible world, even if we are not aware of it; Iamblichus and Proclus will reject it."
+   ],
+   [
+    "Matter as privation",
+    "Matter is the limit of procession, where the power coming from the One is exhausted: without any form or quality, pure indeterminacy and privation, a kind of non-being."
+   ],
+   [
+    "Evil as lack",
+    "For Plotinus evil is not a force rivaling the Good, but the total absence of good; yet that absence is matter itself, the “first evil,” cause of the soul’s weakness and of its vice."
+   ],
+   [
+    "Beauty and ascent",
+    "Something is beautiful when it participates in a form that comes from Intellect and gathers what is scattered; the soul ascends from the beauty of bodies to that of actions and virtues, the soul, Intellect, and the Good."
+   ]
+  ],
+  "esquema": [
+   "Intellect: thought that thinks itself and contains the Ideas.",
+   "Matter as privation and first evil; an objection (does evil come from the Good?) and its answer.",
+   "Beauty: the critique of symmetry and the ladder of beauties up to the Good.",
+   "The return: inner purification and a contemplation that makes the contemplator like what he contemplates.",
+   "Realist assessment: matter is potency, not evil; evil is the privation of a due good in a subject that is good."
+  ],
+  "pensar": "If contemplating beauty makes us better, why are there people highly sensitive to art who act with cruelty? What is missing from that contemplation?"
+ },
+ "s3-10": {
+  "frase": "Plotinus’s successors transform his legacy and pass it on to the Middle Ages: Porphyry leaves the problem of universals, and Proclus the scheme of procession and return.",
+  "ideas": [
+   "Porphyry’s Isagoge sets out the five predicables and raises, without answering them, three questions about genera and species that, through Boethius, will give rise to the problem of universals.",
+   "Iamblichus, believing that the soul descended entirely, adds theurgy to reason; Proclus systematizes everything into remaining, procession, and return and places the henads between the One and Intellect.",
+   "Hypatia was a respected mathematician and Platonist philosopher, murdered in 415 in a political conflict; her figure requires separating history from legend. Neoplatonism then passes to Christians and Muslims."
+  ],
+  "glosario": [
+   [
+    "Isagoge and predicables",
+    "The Isagoge, “introduction,” is Porphyry’s work on Aristotle’s Categories; it sets out the five predicables: genus, species, difference, property, and accident, the basis of the Porphyrian tree."
+   ],
+   [
+    "Problem of universals",
+    "The three questions Porphyry leaves open: whether genera and species subsist or exist only in thought; whether they are corporeal or incorporeal; and whether they are separate from sensible things or in them."
+   ],
+   [
+    "Theurgy",
+    "Literally “divine work”: rites, symbols, and prayers given by the gods that, for Iamblichus, are necessary because reason alone is not enough for the soul, having descended entirely, to return to the divine."
+   ],
+   [
+    "Remaining, procession, and return",
+    "Proclus’s triadic scheme (Elements of Theology, proposition 35): everything caused remains in its cause, proceeds from it, and turns back toward it."
+   ],
+   [
+    "Henads",
+    "From the Greek hen, “one”: divine unities that Proclus places between the One and Intellect and that correspond to the gods of the Greek tradition."
+   ],
+   [
+    "Hypatia of Alexandria",
+    "A mathematician, astronomer, and Platonist philosopher, daughter of Theon; she taught pagans and Christians and was murdered in 415 by a Christian mob, in a conflict between the prefect Orestes and the bishop Cyril."
+   ]
+  ],
+  "esquema": [
+   "Porphyry: the edition of the Enneads, the Isagoge, and the three questions about universals.",
+   "Proclus: a systematic synthesis with the triad of remaining, procession, and return, and the henads.",
+   "Hypatia: what the sources say and what legend adds.",
+   "Transmission: the closing of the school of Athens and the passage of Neoplatonism into Christianity and Islam.",
+   "Realist assessment: only God gives being, without a chain of intermediaries; secondary causes act, they do not create."
+  ],
+  "pensar": "Iamblichus believes that reason alone is not enough to unite oneself with the divine. Are there realities that can be reached only by practicing something, and not merely by reasoning about it?"
+ },
+ "s4-1": {
+  "frase": "Nascent Christianity raises the question of the centuries to come: does faith reject philosophy, appropriate it, or see it as a preparation for Christ?",
+  "ideas": [
+   "On the Areopagus, Paul starts from the altar to the unknown God and quotes Greek poets, but loses his audience when he speaks of the resurrection; his letters show both suspicion and appreciation of reason.",
+   "Justin sees seeds of the Logos in all human beings: whatever good has been said by anyone belongs to Christians. Tertullian, by contrast, asks what Athens has to do with Jerusalem.",
+   "Clement of Alexandria proposes a third way: philosophy was for the Greeks a tutor leading to Christ; it does not save, but it prepares, and faith is the beginning of knowledge."
+  ],
+  "glosario": [
+   [
+    "Faith and reason",
+    "The problem of the relation between what is believed by revelation and what the reason of the philosophers can know; it will be the great question for Christians, Muslims, and Jews for a thousand years."
+   ],
+   [
+    "Seminal Logos",
+    "Justin’s doctrine: the divine Logos, who became flesh in Christ, sowed seeds of truth in all human beings; that is why Socrates and Heraclitus saw the truth in part."
+   ],
+   [
+    "Apologetics",
+    "A reasoned defense of the Christian faith before its critics, like the Apologies of Justin, a converted philosopher who never took off the philosopher’s cloak and engaged in dialogue with Greek philosophy."
+   ],
+   [
+    "Philosophy as tutor",
+    "The thesis of Clement of Alexandria: philosophy educated the Greeks toward Christ as the law did the Hebrews; it is a preparation that opens the way, not salvation."
+   ],
+   [
+    "Athens and Jerusalem",
+    "Tertullian’s formula (“What has Athens to do with Jerusalem?”), which sets philosophy, symbolized by the Academy, against the faith of the Church; for him, heresies are born of philosophy."
+   ]
+  ],
+  "esquema": [
+   "Starting point: Paul on the Areopagus, between dialogue with the Greeks and the scandal of the resurrection.",
+   "The Pauline tension: the cross is folly to the Greeks, yet God lets himself be seen through creation.",
+   "Justin: the appropriation of philosophy through the seminal logos.",
+   "Tertullian: suspicion of philosophy; a correction about the spurious “I believe because it is absurd.”",
+   "Clement: philosophy as tutor; three attitudes that will run through the semester."
+  ],
+  "pensar": "If faith uses words like “Logos” taken from the philosophers, can it then reject philosophy while still making use of what it borrowed from it?"
+ },
+ "s4-2": {
+  "frase": "To think of a free and triune Creator God, Christians transform the Greek vocabulary: they distinguish ousía and hypóstasis and establish creation from nothing.",
+  "ideas": [
+   "Origen, the first great Christian systematic thinker, distinguishes literal, moral, and spiritual senses in Scripture and speculates boldly; Origenist doctrines were condemned around the year 553.",
+   "Against Arius, who made the Son a creature, Nicaea (325) declares him begotten, not made, and homooúsios with the Father: for the first time a philosophical term enters a profession of faith.",
+   "The Cappadocians distinguish ousía, what is common, and hypóstasis, what subsists as a particular: one ousía and three hypóstaseis in God. From this the concept of the person will be born."
+  ],
+  "glosario": [
+   [
+    "Creation from nothing",
+    "The doctrine established by the Christian tradition against the eternity of the world held by many Greeks: the world is not a necessary emanation of the divine, as in Plotinus, but the fruit of a free decision."
+   ],
+   [
+    "Homooúsios (consubstantial)",
+    "A Greek term meaning “of the same substance” (homós, “same”; ousía, “substance”); Nicaea applied it to the Son in relation to the Father against Arius."
+   ],
+   [
+    "Ousía and hypóstasis",
+    "Ousía, “substance” or “essence,” designates what is common; hypóstasis, what subsists as a particular. Basil: as “living being” relates to “this man.” In God there is one ousía and three hypóstaseis."
+   ],
+   [
+    "Arianism",
+    "The doctrine of Arius, a presbyter of Alexandria: the Son is the first and highest of creatures, but a creature (“there was a time when he was not”). Nicaea rejected it."
+   ],
+   [
+    "Senses of Scripture",
+    "For Origen, Scripture has three senses, just as the human being has body, soul, and spirit: literal, moral, and spiritual, which build up the simple, the one making progress, and the perfect."
+   ],
+   [
+    "Divine infinity",
+    "The thesis of Gregory of Nyssa: God is infinite, and therefore the soul can advance toward him without end (epéktasis); the infinite, an imperfection for many Greeks, becomes a name for fullness."
+   ]
+  ],
+  "esquema": [
+   "The problem: thinking with Greek categories about a free Creator God, one and triune.",
+   "Origen: the senses of Scripture, bold speculations, and the later condemnation of Origenist theses.",
+   "Creation from nothing versus the eternity of the world and necessary emanation.",
+   "Arius and Nicaea: the only-begotten of the Father, consubstantial with him.",
+   "The Cappadocians: ousía and hypóstasis; consequences for the person and for divine infinity."
+  ],
+  "pensar": "Is asking “what” someone is the same as asking “who” they are? Think of a friend: what would you lose if you could describe only what he is and not who he is?"
+ },
+ "s4-3": {
+  "frase": "Augustine, from his restless heart, thinks of evil as the privation of good and of time as a distension of the soul, and finds a certainty in “if I am mistaken, I exist.”",
+  "ideas": [
+   "Against Manichaean dualism, Augustine finds in the Platonists that everything that is, insofar as it is, is good: evil is not a substance but the privation of a good that ought to be there.",
+   "Moral evil is born of the free will that disorders its love and prefers lesser goods; against Pelagius, Augustine will insist that the wounded will needs grace in order to will well.",
+   "God created time with the world; time is in the soul as memory, attention, and expectation, and it is a distension of the soul. Against the Academics: if I am mistaken, I exist."
+  ],
+  "glosario": [
+   [
+    "Evil as privation",
+    "Evil is not a substance but the lack of a good that ought to be there, like blindness in an eye; everything that is, insofar as it is, is good, because it comes from God, the supreme good."
+   ],
+   [
+    "Manichaean dualism",
+    "The doctrine of the Manichaeans, which Augustine followed for some nine years: evil is explained by two eternal principles at war, a good one of light and an evil one of darkness."
+   ],
+   [
+    "Distension of the soul",
+    "Augustine’s definition of time: the mind stretches out between what it remembers and what it awaits, and it is in the mind that we measure time."
+   ],
+   [
+    "The three presents",
+    "The present of past things, which is memory; the present of present things, which is sight or attention; and the present of future things, which is expectation. All three are in some way in the soul."
+   ],
+   [
+    "Si fallor, sum",
+    "Latin: “if I am mistaken, I exist.” An argument in the City of God against the skeptics: one who does not exist cannot be mistaken; thus the soul knows with certainty that it is, that it knows, and that it loves."
+   ]
+  ],
+  "esquema": [
+   "The journey: the restless heart, from Manichaeism and skepticism to conversion.",
+   "The problem of evil: rejection of dualism; evil as privation.",
+   "Moral evil: the will that disorders love; the need for grace.",
+   "Time: created with the world; the three presents and the distension of the soul.",
+   "Certainty against skepticism: if I am mistaken, I exist; the difference from Descartes."
+  ],
+  "pensar": "If evil is only the lack of a good, why does pain feel so present and real? Can a lack be felt?"
+ },
+ "s4-4": {
+  "frase": "For Augustine truth is sought from the outside in and from the inside upward: in the soul are found the light of God, his trinitarian image, and the love that builds cities.",
+  "ideas": [
+   "“Do not go outside, return into yourself,” but transcend yourself as well: the soul, discovering itself to be changeable, points to an unchangeable truth. Interiority is not confinement but openness to transcendence.",
+   "We know necessary truths not by recollection, which Augustine rejects, but by an illumination that comes from God; words only invite us to look, and the true teacher is within.",
+   "The soul is an image of the Trinity (memory, understanding, and will), and two loves make two cities mingled in history; without justice, kingdoms are great bands of robbers."
+  ],
+  "glosario": [
+   [
+    "Interiority",
+    "The Augustinian movement from external things to the soul and from the soul to the unchangeable truth above it: God is more inward than one’s innermost self and higher than one’s highest."
+   ],
+   [
+    "Illumination",
+    "Augustine’s explanation of our knowledge of necessary truths: the mind sees them in an intelligible light that comes from God, as the eye sees bodies in the light of the sun."
+   ],
+   [
+    "Inner teacher",
+    "The thesis of On the Teacher: words do not teach by themselves, they only invite us to look; the one who truly teaches is the Truth dwelling in the mind, which Augustine identifies with Christ."
+   ],
+   [
+    "Trinitarian image",
+    "The trace of the triune God in the soul, made in his image: above all memory, understanding, and will, which are three and yet one life, one mind, and one essence."
+   ],
+   [
+    "The two cities",
+    "The earthly city, made by love of self to the point of contempt for God, and the heavenly city, made by love of God to the point of contempt for self; they are not simply State and Church, and they remain mingled until the end."
+   ],
+   [
+    "Tranquility of order",
+    "Augustine’s definition of peace in the City of God (in Latin, tranquillitas ordinis): peace is the serenity that results when things are duly ordered."
+   ]
+  ],
+  "esquema": [
+   "The principle: truth is sought within, and from within one must transcend oneself upward.",
+   "Knowledge: necessary truths are explained by illumination, not by recollection.",
+   "The inner teacher and the debate over how to understand illumination.",
+   "The Trinity: the triads of the soul as an image of God.",
+   "History: two loves, two cities, justice and peace; Augustine’s later influence."
+  ],
+  "pensar": "If a teacher’s words do not teach by themselves and only invite you to look, what must you do to truly learn something, and what can no one do for you?"
+ },
+ "s4-5": {
+  "frase": "Boethius, in prison, is consoled by philosophy: happiness lies in God, divine eternity does not cancel our freedom, and the person is an individual substance of a rational nature.",
+  "ideas": [
+   "As translator of Porphyry’s Isagoge and of Aristotle’s logic, Boethius transmitted nearly everything the Latin West knew of Aristotle until the twelfth century.",
+   "Fortune is changeable by nature; happiness lies not in partial goods but in the perfect good, which is God. God sees our acts from his eternity as present, without imposing necessity on them.",
+   "A person is an individual substance of a rational nature. On universals, Boethius sets out the Aristotelian solution, though he warns that he is not deciding between Plato and Aristotle."
+  ],
+  "glosario": [
+   [
+    "Wheel of Fortune",
+    "An image from the Consolation: Fortune is changeable by nature and turns her wheel, so that whoever is on top will come down; to complain that she changes is to misunderstand what she is."
+   ],
+   [
+    "Eternity",
+    "Boethius’s definition: the whole, simultaneous, and perfect possession of unending life; not a very long time, but a life without before or after."
+   ],
+   [
+    "Foreknowledge and freedom",
+    "The problem of whether God’s prior knowledge abolishes freedom. Boethius: everything is known according to the capacity of the knower, and God sees from his eternal present, without imposing necessity on what we see to be free."
+   ],
+   [
+    "Person",
+    "An individual substance of a rational nature: substance, because it subsists in itself and is not an accident; individual, because it is not universal; rational, because we do not call a stone or a horse a person."
+   ],
+   [
+    "Problem of universals",
+    "Porphyry’s three questions about genera and species; in his second commentary, Boethius explains that they subsist in sensible things but are understood apart from them."
+   ]
+  ],
+  "esquema": [
+   "Context: Boethius in the service of Theodoric and his project of translating Plato and Aristotle.",
+   "Consolation: changeable Fortune and happiness in the perfect good, which is God.",
+   "Foreknowledge and freedom: eternity as a present without succession that imposes no necessity.",
+   "The definition of the person, worked out in order to speak about Christ.",
+   "Legacy: the Aristotelian solution to Porphyry’s questions."
+  ],
+  "pensar": "If happiness lay in something Fortune can take from you, could you be happy in a stable way? Is there anything no one can take from you?"
+ },
+ "s4-6": {
+  "frase": "Pseudo-Dionysius teaches that God is beyond all affirmation and negation, and Eriugena conceives the whole of nature as a going forth from God and a return to him.",
+  "ideas": [
+   "The writings attributed to Dionysius the Areopagite are by an anonymous author, probably a Syrian monk of around the year 500, who depends on Proclus, as Koch and Stiglmayr showed in 1895.",
+   "The affirmative way gives God true names because he is the cause of everything, but the negative way is higher: God is superessential, and the soul reaches him in a luminous darkness of unknowing.",
+   "Eriugena divides nature into four: that which creates and is not created, that which is created and creates, that which is created and does not create, and that which neither creates nor is created; everything goes forth from God and returns to him."
+  ],
+  "glosario": [
+   [
+    "Negative (apophatic) theology",
+    "Apophatic comes from the Greek apóphasis, “negation”: the way that speaks of God by denying of him everything we know; for Dionysius it is higher than the affirmative way."
+   ],
+   [
+    "Way of eminence",
+    "A way of naming God that affirms perfections of him to a degree surpassing all measure: Dionysius calls him superessential, more than good, more than being. The Scholastics will take it from him."
+   ],
+   [
+    "Hierarchy",
+    "A word Dionysius put into circulation: an order of degrees through which the divine light descends, like the choirs of angels and the orders of the Church."
+   ],
+   [
+    "Divine darkness",
+    "The goal of the soul’s ascent, which leaves senses and concepts behind: a luminous darkness, an unknowing that is the highest knowledge."
+   ],
+   [
+    "Division of nature",
+    "The scheme of the Periphyseon: nature, which embraces what is and what is not, is divided into that which creates and is not created, that which is created and creates, that which is created and does not create, and that which neither creates nor is created."
+   ],
+   [
+    "Going forth and return",
+    "The movement by which everything goes forth from God as its principle and returns to him as its end; in Eriugena, God is at once the first and the fourth division of nature."
+   ]
+  ],
+  "esquema": [
+   "Authorship: from nearly apostolic authority to the discovery of its dependence on Proclus.",
+   "Synthesis: God as the Good that diffuses itself, and the hierarchies through which his light descends.",
+   "Naming God: the affirmative way, the negative way, and eminence; the luminous darkness.",
+   "Eriugena: translator of Dionysius and author of the fourfold division of nature.",
+   "Realist assessment: negation presupposes analogy; God is not the formal being of things but their Creator."
+  ],
+  "pensar": "If we could only deny things of God, how would we know what to deny? Does not every negation presuppose some prior knowledge of that of which something is denied?"
+ },
+ "s4-7": {
+  "frase": "Anselm, starting from faith seeking understanding, tries to prove the existence of God from the mere notion of “that than which nothing greater can be thought.”",
+  "ideas": [
+   "Anselm does not seek to understand in order to believe, but believes in order to understand: faith sets reason in motion, and reason can show the coherence and even the necessity of what is believed.",
+   "If that than which nothing greater can be thought existed only in the understanding, something greater could be thought, one that also existed in reality; that is contradictory, so it exists.",
+   "Gaunilo objects with the lost island, and Anselm replies that the argument holds only for the greatest thing that can be thought. Thomas rejected it; Kant called it ontological and denied that existence is a real predicate."
+  ],
+  "glosario": [
+   [
+    "Fides quaerens intellectum",
+    "Latin: “faith seeking understanding,” the title Anselm first had in mind for the Proslogion; reason works within faith to comprehend what is believed and loved."
+   ],
+   [
+    "That than which nothing greater can be thought",
+    "The notion of God from which the Proslogion starts and which even the fool understands on hearing it; Anselm holds that it cannot exist only in the understanding."
+   ],
+   [
+    "Ontological argument",
+    "The name Kant gave to the argument that concludes the existence of God from his concept alone, like the one in chapter two of the Proslogion."
+   ],
+   [
+    "The lost island",
+    "Gaunilo’s objection: by the same pattern one could prove that the most excellent island exists; Anselm answers that his argument applies only to that than which nothing greater can be thought."
+   ],
+   [
+    "Existence as a predicate",
+    "The question of whether existence is a property that adds something to the concept of a thing; Kant denies it: existence is not a real predicate."
+   ]
+  ],
+  "esquema": [
+   "Method: faith seeking understanding, with reasons and without relying on the authority of Scripture.",
+   "Starting point: the fool understands “that than which nothing greater can be thought.”",
+   "Reductio ad absurdum: if it existed only in the understanding, something greater could be thought.",
+   "Gaunilo’s objection, the lost island, and Anselm’s reply.",
+   "Realist assessment: “God exists” is self-evident in itself, not to us; it is demonstrated from effects."
+  ],
+  "pensar": "Is understanding what a sentence means the same as understanding the reality it refers to? Is it enough to grasp Anselm’s formula to have God in the understanding?"
+ },
+ "s4-8": {
+  "frase": "The dispute over universals asks whether “human being” names something real or is only a word; Abelard answers with meaningful words grounded in what is real.",
+  "ideas": [
+   "Roscelin, according to Anselm, reduced universals to a breath of the voice, with tritheistic consequences; William of Champeaux, at the other extreme, placed the same whole essence in each individual.",
+   "Abelard: a universal is what is predicated of many, and only words are predicated; but not as sounds, rather as signifying (sermones), grounded in the status, which is not a thing.",
+   "With the Yes and No, Abelard anticipates the Scholastic method; at Chartres, masters who read the Timaeus affirm that nature has an order that reason can investigate."
+  ],
+  "glosario": [
+   [
+    "Universals",
+    "What is predicated of many, as “human being” is of Socrates and of Plato; the dispute asks whether universals are realities, mere names, or something in between."
+   ],
+   [
+    "Realism",
+    "The position that universals are realities; in its strong form, that of William of Champeaux, the same essence is wholly present in each individual, which differs only by its accidents."
+   ],
+   [
+    "Flatus vocis",
+    "Latin: “a breath of the voice.” The thesis Anselm attributes to Roscelin: universal substances would be nothing more than sounds uttered in speech."
+   ],
+   [
+    "Sermonism",
+    "Abelard’s position: universals are words, not as sounds, but as signifying (sermones, from sermo, “a word with meaning”); that is why they are not arbitrary."
+   ],
+   [
+    "Status",
+    "A Latin term (“state,” “condition”) with which Abelard names the real ground of universal names, such as the being-a-man of Socrates and Plato: it is not a thing, but the reason the same name is imposed on them."
+   ],
+   [
+    "Sic et non",
+    "Latin: “Yes and No.” Abelard’s work that gathers texts from authorities in apparent contradiction and invites reason to resolve them; the seed of the Scholastic method."
+   ]
+  ],
+  "esquema": [
+   "The problem: does “human being” name something real, or is it only a useful word?",
+   "One extreme: Roscelin and the flatus vocis, with its trinitarian problem.",
+   "The other extreme: the realism of William of Champeaux and Abelard’s critique.",
+   "Abelard’s solution: words with meaning (sermones) grounded in the status.",
+   "Realist assessment: the universal in the mind with a foundation in things, against William’s extreme realism."
+  ],
+  "pensar": "If Socrates and Plato share no “thing,” yet do share “being men,” what is this “being a man” that is not a thing and yet grounds something real?"
+ },
+ "s4-9": {
+  "frase": "Falsafa inherits Greek philosophy in Arabic: Avicenna distinguishes essence and existence and proves a Necessary in itself; al-Ghazali criticizes the philosophers with their own weapons.",
+  "ideas": [
+   "Al-Kindi welcomes the truth wherever it comes from and denies the eternity of the world; al-Farabi, the “second master,” proposes a cosmology of intelligences emanating from the First.",
+   "Avicenna distinguishes essence and existence in created things and proves a Necessary in itself from contingency; with the flying man he holds that the soul grasps itself without the body.",
+   "Al-Ghazali holds that the philosophers fail to demonstrate twenty theses and that three amount to unbelief; he denies necessary causality: cotton burns with fire, not by fire, because God joins the two events."
+  ],
+  "glosario": [
+   [
+    "Falsafa",
+    "An Arabic word, taken from the Greek philosophía, for the Greek-inspired philosophy written in Arabic, born of the translations made mainly in Baghdad between the eighth and tenth centuries."
+   ],
+   [
+    "Essence and existence",
+    "Avicenna’s distinction, in created things, between what something is and the fact that it is; if the essence does not include existence, existence comes to it from another."
+   ],
+   [
+    "Necessary and possible",
+    "What is necessary in itself cannot be supposed not to exist without impossibility; what is possible in itself can be or not be and exists only if another makes it necessary. Hence the proof of a Necessary in itself, one and simple."
+   ],
+   [
+    "Flying man",
+    "Avicenna’s thought experiment: a man created as an adult, perceiving nothing of his body or of the world, would still affirm his existence; therefore the soul is distinct from the body."
+   ],
+   [
+    "Occasionalism",
+    "A later name, from the seventeenth century, for the thesis defended here by al-Ghazali: between cause and effect there is no necessary connection; it is God who joins each event with the one that accompanies it, and he could refrain from doing so."
+   ],
+   [
+    "Eternity of the world",
+    "The thesis that the world had no beginning; al-Kindi rejects it because an actual infinite is impossible, and al-Ghazali counts it among the three theses of the philosophers that he considers unbelief."
+   ]
+  ],
+  "esquema": [
+   "Al-Kindi and al-Farabi: openness to truth, the creation of the world, and a cosmology of emanation.",
+   "Avicenna: essence and existence, the proof from contingency, and the flying man.",
+   "Al-Ghazali: twenty undemonstrated theses and three contrary to the faith.",
+   "The critique of necessary causality, made with the philosophers’ own logic.",
+   "Realist assessment: being is act, not an accident; creatures are true causes under the first cause."
+  ],
+  "pensar": "If existence is not part of what something is, what changes in a thing when it passes from being merely possible to actually existing?"
+ },
+ "s4-10": {
+  "frase": "Averroes and Maimonides, twelfth-century natives of Córdoba, hold that the truth of reason and the truth of revelation cannot contradict each other, even if they are expressed in different ways.",
+  "ideas": [
+   "Averroes, the Commentator, holds that religious law commands philosophizing; if a demonstration clashes with the letter of the sacred text, the text must be interpreted, because truth does not contradict truth.",
+   "His thesis of a single material intellect for all humanity provoked the response of Thomas Aquinas and the condemnations of Tempier; the “double truth” is an accusation, not a doctrine of Averroes.",
+   "Maimonides, in the Guide of the Perplexed, strictly admits only negative attributes and attributes of action, and holds that neither eternity nor creation can be demonstrated; he accepts creation with Scripture."
+  ],
+  "glosario": [
+   [
+    "Harmony of reason and revelation",
+    "Averroes’s principle in the Decisive Treatise: demonstrative reflection cannot contradict what religious law teaches, because truth agrees with truth and bears witness to it."
+   ],
+   [
+    "Allegorical interpretation",
+    "A non-literal reading of the sacred text that Averroes requires when a demonstration clashes with its literal sense; difficult interpretations must not be divulged to those who cannot understand them."
+   ],
+   [
+    "Unity of the intellect",
+    "The thesis of Averroes’s long commentary on On the Soul: the material intellect, which receives intelligibles, would be one and the same for all humanity, which calls personal immortality into question."
+   ],
+   [
+    "Double truth (accusation)",
+    "Tempier’s accusation (1277) against masters who supposedly said that something is true according to philosophy but not according to faith, as if there were two contrary truths; no known master openly held it."
+   ],
+   [
+    "Negative attributes",
+    "Maimonides’s doctrine: since God is absolutely one and simple, his attributes are not qualities added to his essence; strictly speaking we say only what he is not, and each demonstrated negation brings us closer to him. He also admits attributes of action, which name God by his works."
+   ],
+   [
+    "Creation and eternity",
+    "Maimonides’s position: neither the eternity of the world nor its creation can be demonstrated, Aristotle did not prove eternity, and creation is accepted with Scripture; Thomas will adopt a similar stance."
+   ]
+  ],
+  "esquema": [
+   "Decisive Treatise: the law commands philosophizing; a single truth spoken to three classes of people.",
+   "The unity of the intellect and the Latin reaction: Thomas Aquinas and Tempier’s condemnations.",
+   "A clarification: double truth as an accusation, not as a doctrine of Averroes.",
+   "Maimonides: negative attributes and attributes of action; creation accepted without demonstration.",
+   "Realist assessment: this man understands, against the single intellect; divine names hold by analogy."
+  ],
+  "pensar": "If neither the eternity of the world nor its creation can be demonstrated, is it irrational to accept one of the two? What distinguishes a reasonable belief from a demonstrated one?"
+ }
+}

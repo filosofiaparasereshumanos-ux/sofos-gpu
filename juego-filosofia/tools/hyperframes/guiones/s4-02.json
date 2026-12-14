@@ -1,0 +1,43 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s4-02.jpg", "move": "in" },
+    { "at": "1.3", "img": "e-23.jpg", "move": "up" },
+    { "at": "2.1", "img": "e-2.jpg", "move": "r" },
+    { "at": "3.2", "img": "e-35.jpg", "move": "l" },
+    { "at": "4.1", "img": "e-3.jpg", "move": "in" },
+    { "at": "4.3", "img": "e-34.jpg", "move": "zoom" },
+    { "at": "5.1", "img": "academia/sem-4.jpg", "move": "out" },
+    { "at": "6.2", "img": "e-1.jpg", "move": "r" },
+    { "at": "6.3", "img": "e-24.jpg", "move": "l" },
+    { "at": "7.1", "img": "e-3.jpg", "move": "up" },
+    { "at": "8.1", "img": "e-39.jpg", "move": "in" },
+    { "at": "8.4", "img": "e-26.jpg", "move": "zoom" }
+  ],
+  "beats": [
+    { "at": "1.2", "type": "chain", "kicker": "De la pregunta al concepto", "nodes": [ { "h": "Fe y razón", "small": "la pregunta" }, { "h": "Trabajo conceptual", "small": "hoy" } ] },
+    { "at": "1.3", "type": "list", "kicker": "Siglos III y IV", "h2": "Pensar con categorías griegas un Dios que…", "items": [ "crea el mundo libremente", "crea desde la nada", "es a la vez uno y trino" ] },
+    { "at": "1.4", "type": "big", "h": "El vocabulario de la filosofía<br>cambió para siempre" },
+    { "at": "2.1", "type": "big", "kicker": "Orígenes de Alejandría · hacia 185", "h": "El primer gran sistemático cristiano", "small": "hijo de un mártir · ¿oyente de Amonio Saccas, maestro de Plotino? (discutido)" },
+    { "at": "2.3", "type": "timeline", "kicker": "La vida de Orígenes", "points": [ { "y": "c. 185", "t": "nace" }, { "y": "Alejandría", "t": "enseña" }, { "y": "Cesarea", "t": "de Palestina" }, { "y": "c. 254", "t": "muere tras la persecución de Decio" } ] },
+    { "at": "2.4", "type": "chips", "kicker": "Una obra inmensa", "items": [ "Comentarios bíblicos", "Héxapla", "Sobre los principios" ], "hl": [1], "small": "la Héxapla compara en seis columnas el texto hebreo y sus versiones griegas" },
+    { "at": "3.1", "type": "big", "kicker": "<i>Sobre los principios</i>", "h": "Leer con cautela", "small": "se conserva sobre todo en la traducción latina de Rufino, que suavizó algunos pasajes" },
+    { "at": "3.2", "type": "steps", "src": "Orígenes · los sentidos de la Escritura", "small": "como en el ser humano hay cuerpo, alma y espíritu", "items": [ "literal · cuerpo", "moral · alma", "espiritual · espíritu" ] },
+    { "at": "3.3", "type": "chain", "kicker": "Una especulación audaz", "nodes": [ { "h": "Dios", "small": "siempre bueno y todopoderoso" }, { "h": "Criaturas", "small": "siempre las ha tenido" } ], "arrows": [ "→ luego →" ], "small": "siempre tuvo sobre quién ejercer su poder" },
+    { "at": "3.4", "type": "mega", "kicker": "Las almas preexistían, y al final…", "word": "apocatástasis", "h2": "todas las criaturas podrían volver a Dios" },
+    { "at": "4.1", "type": "pills", "kicker": "II Concilio de Constantinopla · 553", "h2": "se condenan doctrinas origenistas, pero…", "pills": [ "¿del propio Orígenes?", "¿de sus seguidores tardíos?" ] },
+    { "at": "4.3", "type": "vs", "kicker": "Frente a la eternidad del mundo", "no": { "h": "Emanación necesaria", "d": "de lo divino, como en Plotino" }, "yes": { "h": "Creación desde la nada", "d": "fruto de una decisión libre" } },
+    { "at": "5.1", "type": "quote", "src": "Los seguidores de Arrio, presbítero de Alejandría", "text": "Hubo un tiempo en que no era.", "tag": "el Hijo: la primera y más alta de las criaturas, pero criatura" },
+    { "at": "5.3", "type": "eq", "kicker": "Concilio de Nicea · 325 · «engendrado, no hecho»", "terms": [ { "gr": "ὁμός", "tr": "homós", "me": "mismo" }, { "gr": "οὐσία", "tr": "ousía", "me": "sustancia" } ], "result": { "gr": "ὁμοούσιος", "tr": "homooúsios", "me": "consustancial al Padre" } },
+    { "at": "5.4", "type": "big", "kicker": "Por primera vez", "h": "Un término filosófico que no está en la Biblia", "small": "entra en una profesión de fe" },
+    { "at": "6.1", "type": "big", "kicker": "El problema", "h": "Si son de la misma sustancia,<br>¿en qué se distinguen?" },
+    { "at": "6.2", "type": "chips", "kicker": "Los Capadocios · en la actual Turquía", "items": [ "Basilio de Cesarea", "Gregorio Nacianceno", "Gregorio de Nisa" ], "small": "Nacianceno, amigo de Basilio · Gregorio de Nisa, su hermano menor" },
+    { "at": "6.3", "type": "compare", "sym": true, "kicker": "Detrás de ellos: Macrina, la hermana mayor", "a": { "h": "Macrina", "small": "discute sobre el alma y la resurrección" }, "b": { "h": "Sócrates", "small": "en el <i>Fedón</i>" }, "arrow": "como" },
+    { "at": "7.1", "type": "list", "kicker": "La solución: distinguir dos palabras", "items": [ "<b>οὐσία</b> · ousía · sustancia o esencia: lo común", "<b>ὑπόστασις</b> · hypóstasis: lo que subsiste en particular" ] },
+    { "at": "7.3", "type": "compare", "sym": true, "kicker": "El ejemplo de Basilio", "a": { "h": "«ser vivo»", "small": "ousía · lo común" }, "b": { "h": "«este hombre»", "small": "hypóstasis · lo propio" } },
+    { "at": "7.4", "type": "thesis", "left": "1 ousía", "op": "·", "right": "3 hypóstasis", "small": "Padre, Hijo y Espíritu Santo", "tag": "Constantinopla, 381: confirma Nicea y afirma la divinidad del Espíritu" },
+    { "at": "8.1", "type": "chain", "kicker": "Lo que significa para la metafísica", "nodes": [ { "h": "QUÉ", "small": "lo que una realidad es" }, { "h": "QUIÉN", "small": "el que subsiste" } ], "arrows": [ "≠" ] },
+    { "at": "8.3", "type": "big", "kicker": "A través de Boecio · semana cinco", "h": "El concepto de persona" },
+    { "at": "8.4", "type": "mega", "kicker": "Gregorio de Nisa · Dios es infinito", "word": "epéktasis", "h2": "el alma avanza hacia él sin término", "small": "un crecimiento perpetuo" },
+    { "at": "8.5", "type": "compare", "kicker": "Lo infinito", "a": { "h": "Imperfección", "small": "para muchos griegos" }, "b": { "h": "Plenitud", "small": "aquí" } }
+  ]
+}

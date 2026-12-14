@@ -1,0 +1,881 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s1-02.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.4",
+   "img": "e-15.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.1",
+   "img": "e-23.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "e-34.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.10",
+   "img": "e-15.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.3",
+   "img": "e-28.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-35.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-hammurabi.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.5",
+   "img": "e-25.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "academia/sem-1.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-hammurabi.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-gilgamesh.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.9",
+   "img": "esc-b-gilgamesh-libro.jpg",
+   "move": "up"
+  },
+  {
+   "at": "10.1",
+   "img": "e-31.jpg",
+   "move": "r"
+  },
+  {
+   "at": "10.7",
+   "img": "esc-gilgamesh.jpg",
+   "move": "out"
+  },
+  {
+   "at": "11.1",
+   "img": "e-37.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.5",
+   "img": "e-15.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "12.1",
+   "img": "esc-shuruppak.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.3",
+   "img": "e-38.jpg",
+   "move": "up"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.6",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.1",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "14.5",
+   "img": "esc-b-suma.jpg",
+   "move": "up"
+  },
+  {
+   "at": "15.1",
+   "img": "e-27.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.3",
+   "img": "esc-b-etica.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.4",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "mega",
+   "kicker": "A landscape without stone or timber",
+   "word": "Mesopotamia",
+   "h2": "two rivers: the Tigris and the Euphrates",
+   "small": "they brought life and destruction"
+  },
+  {
+   "at": "1.2",
+   "type": "chips",
+   "kicker": "Uruk, around 3200 BC · wedges on soft clay",
+   "items": [
+    "contracts",
+    "letters",
+    "hymns",
+    "laws",
+    "epics"
+   ],
+   "small": "the first written tablets: cuneiform writing is used for everything"
+  },
+  {
+   "at": "1.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Sumerian",
+    "small": "no known relatives · language of learning"
+   },
+   "b": {
+    "h": "Akkadian",
+    "small": "Semitic · living language of Babylonia and Assyria"
+   },
+   "small": "two languages for one civilization"
+  },
+  {
+   "at": "1.5",
+   "type": "timeline",
+   "kicker": "Where the tablets come from",
+   "points": [
+    {
+     "y": "7th c. BC",
+     "t": "Ashurbanipal"
+    },
+    {
+     "y": "Nineveh",
+     "t": "his library"
+    },
+    {
+     "y": "19th century",
+     "t": "rediscovered"
+    },
+    {
+     "y": "1872",
+     "t": "George Smith"
+    }
+   ],
+   "small": "an account of the flood that shook Europe"
+  },
+  {
+   "at": "2.1",
+   "type": "words",
+   "kicker": "The me: powers that make civilization possible",
+   "items": [
+    "kingship",
+    "priesthood",
+    "writing",
+    "carpentry",
+    "song",
+    "judgment"
+   ],
+   "small": "and even the descent to the underworld"
+  },
+  {
+   "at": "2.4",
+   "type": "chain",
+   "kicker": "A Sumerian myth",
+   "nodes": [
+    {
+     "h": "Inanna",
+     "small": "visits Enki"
+    },
+    {
+     "h": "Enki",
+     "small": "drinks and gives her the me"
+    },
+    {
+     "h": "Uruk",
+     "small": "she carries them in her boat"
+    }
+   ],
+   "arrows": [
+    "→",
+    "→"
+   ]
+  },
+  {
+   "at": "2.5",
+   "type": "vs",
+   "no": {
+    "h": "A whimsical invention",
+    "d": "culture made to human liking"
+   },
+   "yes": {
+    "h": "A received form",
+    "d": "each craft has a model that must be respected"
+   }
+  },
+  {
+   "at": "2.7",
+   "type": "big",
+   "kicker": "Not yet the Greek idea of essence",
+   "h": "An order we do not make:<br>we receive and safeguard it",
+   "small": "a serious intuition"
+  },
+  {
+   "at": "3.1",
+   "type": "mega",
+   "kicker": "The great Babylonian poem of creation",
+   "word": "Enuma Elish",
+   "h2": "Marduk, chief god of Babylon",
+   "small": "date disputed · recited at the akitu, the New Year festival"
+  },
+  {
+   "at": "3.4",
+   "type": "quote",
+   "src": "<i>Enuma Elish</i> · the opening formula",
+   "text": "When on high the heaven had not been named…",
+   "tag": "to be and to have a name go together: to exist is to be named and receive a destiny"
+  },
+  {
+   "at": "3.6",
+   "type": "list",
+   "kicker": "At first",
+   "items": [
+    "Apsu and Tiamat mingle their waters",
+    "gods spring forth, and their noise disturbs Apsu",
+    "Ea defeats him with a spell",
+    "Tiamat prepares an army of monsters"
+   ]
+  },
+  {
+   "at": "3.10",
+   "type": "thesis",
+   "left": "order of the world",
+   "op": "=",
+   "right": "order of a king",
+   "small": "Marduk’s condition: that his word fix the destinies"
+  },
+  {
+   "at": "4.1",
+   "type": "pills",
+   "kicker": "Marduk against Tiamat",
+   "h2": "the evil wind in her mouth, the arrow in her heart",
+   "pills": [
+    "a net",
+    "the winds",
+    "an arrow"
+   ]
+  },
+  {
+   "at": "4.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Like a fish laid out to dry",
+   "a": {
+    "h": "One half",
+    "small": "the roof of the sky, with guards"
+   },
+   "b": {
+    "h": "The other",
+    "small": "sets the earth in place"
+   }
+  },
+  {
+   "at": "4.5",
+   "type": "checks",
+   "h2": "Marduk orders the world",
+   "items": [
+    "fixes the stations of the stars",
+    "divides the year into twelve months",
+    "the moon marks the days",
+    "from Tiamat’s eyes, the Tigris and the Euphrates"
+   ]
+  },
+  {
+   "at": "4.7",
+   "type": "chain",
+   "kicker": "At Ea’s proposal",
+   "nodes": [
+    {
+     "h": "Kingu",
+     "small": "commander of Tiamat’s army"
+    },
+    {
+     "h": "his blood"
+    },
+    {
+     "h": "humanity",
+     "small": "to bear the labor"
+    }
+   ],
+   "arrows": [
+    "punished",
+    "forms"
+   ],
+   "small": "so that the gods may rest"
+  },
+  {
+   "at": "4.8",
+   "type": "big",
+   "h": "The cosmos, made from<br>the corpse of chaos",
+   "small": "and man, a servant made for toil"
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "Hermann Gunkel, 1895",
+   "h": "“Creation and chaos”",
+   "small": "the poem, compared with the first chapter of Genesis"
+  },
+  {
+   "at": "5.3",
+   "type": "thesis",
+   "left": "tehom",
+   "op": "≈",
+   "right": "Tiamat",
+   "small": "the watery deep of Genesis: waters above and below, and the stars",
+   "tag": "real echoes"
+  },
+  {
+   "at": "5.4",
+   "type": "vs",
+   "kicker": "The differences teach more",
+   "no": {
+    "h": "Combat and genealogy",
+    "d": "no defeated body from which the world is made"
+   },
+   "yes": {
+    "h": "God speaks, and things are",
+    "d": "the sun and the moon: lamps, not deities"
+   }
+  },
+  {
+   "at": "5.8",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Slave",
+    "small": "made so that the gods may rest"
+   },
+   "b": {
+    "h": "Image of God",
+    "small": "set as lord of the earth"
+   },
+   "small": "two very different ways of understanding the origin of order"
+  },
+  {
+   "at": "6.1",
+   "type": "sage",
+   "id": "hammurabi",
+   "h2": "Let us turn to law",
+   "tag": "reigned in Babylon from 1792 to 1750 BC, by the most widely used chronology"
+  },
+  {
+   "at": "6.3",
+   "type": "timeline",
+   "kicker": "The journey of the stele",
+   "points": [
+    {
+     "y": "12th c. BC",
+     "t": "booty to Susa"
+    },
+    {
+     "y": "1901-1902",
+     "t": "French expedition"
+    },
+    {
+     "y": "today",
+     "t": "the Louvre"
+    }
+   ],
+   "small": "black stone, a little over two meters high"
+  },
+  {
+   "at": "6.5",
+   "type": "big",
+   "kicker": "The relief",
+   "h": "Hammurabi standing<br>before Shamash",
+   "small": "the sun god is the god of justice: the sun sees everything · below, in Akkadian, some 282 paragraphs"
+  },
+  {
+   "at": "6.7",
+   "type": "eq",
+   "kicker": "The ideal of the stele",
+   "terms": [
+    {
+     "gr": "kittum",
+     "me": "truth, firmness: what holds steady"
+    },
+    {
+     "gr": "mīšarum",
+     "me": "equity: straightens what is crooked"
+    }
+   ],
+   "result": {
+    "gr": "šar mīšarim",
+    "me": "king of justice"
+   }
+  },
+  {
+   "at": "7.1",
+   "type": "thesis",
+   "left": "if a man…",
+   "op": "→",
+   "right": "then…",
+   "small": "a casuistic form: concrete cases"
+  },
+  {
+   "at": "7.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Jean Bottéro",
+   "a": {
+    "h": "Laws",
+    "small": "“if a man does such and such…”"
+   },
+   "b": {
+    "h": "Omens",
+    "small": "“if a man has such and such a symptom…”"
+   },
+   "small": "the same structure as the treatises on omens and medicine"
+  },
+  {
+   "at": "7.4",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "A mechanical code",
+    "d": "to be applied without thinking"
+   },
+   "yes": {
+    "h": "A treatise of jurisprudence",
+    "d": "an exemplary collection of just rulings"
+   }
+  },
+  {
+   "at": "7.5",
+   "type": "list",
+   "kicker": "Varied contents",
+   "items": [
+    "punishes the one who accuses without proof",
+    "removes the judge who changes his verdict",
+    "forgives the farmer’s interest after a storm",
+    "limits debt servitude to three years",
+    "the builder answers for the house that collapses",
+    "the city compensates if the thief is not found"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "steps",
+   "src": "Do not idealize the stele · the destroyed eye of…",
+   "items": [
+    "a slave: half his price",
+    "a muškēnum: one mina of silver",
+    "an awīlum: an eye for an eye, retaliation"
+   ],
+   "small": "an unequal justice"
+  },
+  {
+   "at": "8.6",
+   "type": "big",
+   "kicker": "Terrible penalties, sometimes on the innocent",
+   "h": "They shall kill<br>the builder’s son",
+   "small": "if a badly built house kills the owner’s son"
+  },
+  {
+   "at": "8.7",
+   "type": "quote",
+   "src": "Epilogue to the Code of Hammurabi",
+   "text": "Let the wronged man who has a lawsuit come before his statue, read the stele, and hear his words, so that his case may be made clear and his heart may breathe easy.",
+   "tag": "written law: the weak can read their rights, without depending on the whim of the powerful"
+  },
+  {
+   "at": "9.1",
+   "type": "sage",
+   "id": "gilgamesh",
+   "h2": "Probably a real king of Uruk",
+   "tag": "around 2700 BC, turned into a hero"
+  },
+  {
+   "at": "9.3",
+   "type": "timeline",
+   "kicker": "How the epic took shape",
+   "points": [
+    {
+     "y": "first",
+     "t": "Sumerian poems"
+    },
+    {
+     "y": "c. 1800 BC",
+     "t": "Akkadian epic"
+    },
+    {
+     "y": "late 2nd millennium",
+     "t": "11 + 1 tablets"
+    }
+   ],
+   "small": "tradition attributes the standard version to Sîn-lēqi-unninni"
+  },
+  {
+   "at": "9.6",
+   "type": "compare",
+   "kicker": "The standard version changed the opening",
+   "a": {
+    "h": "“Surpassing all kings”",
+    "small": "the old version"
+   },
+   "b": {
+    "h": "“He who saw the deep”",
+    "small": "ša nagba īmuru"
+   },
+   "arrow": "from strength to wisdom"
+  },
+  {
+   "at": "9.9",
+   "type": "chain",
+   "kicker": "The prologue invites the reader",
+   "nodes": [
+    {
+     "h": "the wall",
+     "small": "baked bricks"
+    },
+    {
+     "h": "a cedar chest"
+    },
+    {
+     "h": "the tablet",
+     "small": "of lapis lazuli"
+    }
+   ],
+   "arrows": [
+    "climb",
+    "open"
+   ],
+   "small": "it ends with the same words about the wall: a circle"
+  },
+  {
+   "at": "10.1",
+   "type": "big",
+   "kicker": "Enkidu, the other protagonist",
+   "h": "Formed from clay<br>in the steppe",
+   "small": "to balance Gilgamesh · he lives with the gazelles until Shamhat draws him into human life"
+  },
+  {
+   "at": "10.4",
+   "type": "list",
+   "kicker": "The old version",
+   "h2": "Enkidu becomes a man",
+   "items": [
+    "bread, what belongs to life",
+    "beer, the custom of the land",
+    "he washes and anoints himself with oil"
+   ]
+  },
+  {
+   "at": "10.5",
+   "type": "pills",
+   "kicker": "The human appears as",
+   "h2": "they fight, recognize each other, become friends",
+   "pills": [
+    "shared culture",
+    "a table",
+    "friendship"
+   ]
+  },
+  {
+   "at": "10.7",
+   "type": "quote",
+   "src": "Gilgamesh before the dead Enkidu",
+   "text": "Shall I not lie down like him too, never to rise again?",
+   "tag": "he does not let him be buried until a worm falls from his nose"
+  },
+  {
+   "at": "11.1",
+   "type": "chain",
+   "kicker": "A philosophical quest in the form of an adventure",
+   "nodes": [
+    {
+     "h": "mountains",
+     "small": "and the garden of precious stones"
+    },
+    {
+     "h": "the waters",
+     "small": "of death"
+    },
+    {
+     "h": "Utnapishtim",
+     "small": "survived the flood"
+    }
+   ],
+   "small": "the only man to whom the gods gave eternal life"
+  },
+  {
+   "at": "11.3",
+   "type": "list",
+   "kicker": "Utnapishtim speaks of death",
+   "items": [
+    "no one sees its face or hears its voice",
+    "no house or contract lasts forever",
+    "the dragonfly gazes at the sun a moment and vanishes",
+    "the gods did not reveal the day of death"
+   ]
+  },
+  {
+   "at": "11.5",
+   "type": "compare",
+   "kicker": "The test",
+   "a": {
+    "h": "Conquer sleep",
+    "small": "six days and seven nights"
+   },
+   "b": {
+    "h": "He falls asleep",
+    "small": "at once"
+   },
+   "arrow": "fails",
+   "small": "sleep, like a rehearsal for death"
+  },
+  {
+   "at": "11.8",
+   "type": "big",
+   "kicker": "The plant",
+   "h": "“The old man<br>becomes young”",
+   "small": "a snake steals it while he bathes, and sheds its skin"
+  },
+  {
+   "at": "12.1",
+   "type": "sage",
+   "id": "shuruppak",
+   "h2": "Among the oldest literary texts in the world",
+   "tag": "copies from around 2500 BC · don’t buy a donkey that brays, don’t stand surety"
+  },
+  {
+   "at": "12.3",
+   "type": "mega",
+   "kicker": "The Babylonian Job",
+   "word": "Ludlul bēl nēmeqi",
+   "h2": "“I will praise the lord of wisdom”",
+   "small": "a righteous man who suffers without understanding why"
+  },
+  {
+   "at": "12.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The Dialogue of Pessimism",
+   "a": {
+    "h": "The master",
+    "small": "proposes one thing and then its opposite"
+   },
+   "b": {
+    "h": "The slave",
+    "small": "finds reasons for both"
+   },
+   "small": "“nothing matters”: wisdom begins to examine its limits"
+  },
+  {
+   "at": "13.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "The assessment from realism",
+   "tag": "with the respect these texts deserve"
+  },
+  {
+   "at": "13.3",
+   "type": "checks",
+   "h2": "First: the intuition about law",
+   "items": [
+    "it exists for the common good",
+    "it protects the weak",
+    "it must be public"
+   ]
+  },
+  {
+   "at": "13.4",
+   "type": "quote",
+   "src": "Thomas Aquinas · the definition of law",
+   "text": "An ordinance of reason for the common good, promulgated by the one who has care of the community.",
+   "tag": "the stele is a solemn form of promulgation"
+  },
+  {
+   "at": "13.6",
+   "type": "sage",
+   "id": "aristoteles",
+   "quote": "Natural justice has the same force everywhere.",
+   "tag": "almost all peoples punish murder, theft and false testimony"
+  },
+  {
+   "at": "13.7",
+   "type": "chain",
+   "kicker": "But realism also corrects",
+   "nodes": [
+    {
+     "h": "natural law"
+    },
+    {
+     "h": "human law"
+    },
+    {
+     "h": "corruption of law",
+     "small": "if it departs from it"
+    }
+   ],
+   "arrows": [
+    "derives",
+    "→"
+   ]
+  },
+  {
+   "at": "13.9",
+   "type": "vs",
+   "no": {
+    "h": "Penalties by class",
+    "d": "or that punish an innocent son"
+   },
+   "yes": {
+    "h": "Equal dignity",
+    "d": "of the person"
+   }
+  },
+  {
+   "at": "14.1",
+   "type": "big",
+   "kicker": "Second: the origin of order",
+   "h": "Gods born<br>from the waters",
+   "small": "part of the world, not its cause · order arises from a war"
+  },
+  {
+   "at": "14.3",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "He criticized the poet-theologians, like Hesiod",
+   "tag": "who had the gods being born"
+  },
+  {
+   "at": "14.4",
+   "type": "vs",
+   "no": {
+    "h": "One more victor",
+    "d": "among others"
+   },
+   "yes": {
+    "h": "An intelligence",
+    "d": "that governs"
+   }
+  },
+  {
+   "at": "14.5",
+   "type": "chain",
+   "kicker": "The fifth way",
+   "nodes": [
+    {
+     "h": "things without knowledge"
+    },
+    {
+     "h": "act for an end"
+    },
+    {
+     "h": "an intelligent being",
+     "small": "who orders them"
+    }
+   ]
+  },
+  {
+   "at": "14.6",
+   "type": "compare",
+   "kicker": "Creation, for Thomas",
+   "a": {
+    "h": "Giving form",
+    "small": "to a pre-existing material"
+   },
+   "b": {
+    "h": "Producing being",
+    "small": "whole, presupposing nothing"
+   },
+   "arrow": "not… but"
+  },
+  {
+   "at": "14.7",
+   "type": "quote",
+   "src": "Thomas Aquinas · <i>Summa contra Gentiles</i>",
+   "text": "The rational creature is governed by God for its own sake, and not only for the sake of the species or of others.",
+   "tag": "man is not a slave: God does not need our labor in order to rest"
+  },
+  {
+   "at": "15.1",
+   "type": "pills",
+   "kicker": "Third, and deepest: death",
+   "h2": "Siduri’s advice has much truth in it",
+   "strike": [
+    "an empty glory"
+   ],
+   "pills": [
+    "the table",
+    "the embrace",
+    "the child holding your hand"
+   ]
+  },
+  {
+   "at": "15.3",
+   "type": "quote",
+   "src": "Aristotle · <i>Ethics</i>",
+   "text": "As far as possible, we should make ourselves immortal by living according to what is highest in us.",
+   "tag": "not thinking only human thoughts because we are human"
+  },
+  {
+   "at": "15.4",
+   "type": "sage",
+   "id": "tomas",
+   "quote": "A natural desire cannot be in vain.",
+   "h2": "Every being that has understanding desires to exist always"
+  },
+  {
+   "at": "15.6",
+   "type": "thesis",
+   "left": "desire to exist always",
+   "op": "→",
+   "right": "incorruptible soul",
+   "small": "the intellectual soul does not perish with the body"
+  },
+  {
+   "at": "15.7",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "In a plant",
+    "d": "at the bottom of the sea: he lost it"
+   },
+   "yes": {
+    "h": "In the soul",
+    "d": "its spiritual nature"
+   }
+  }
+ ],
+ "fin": "Now, read Gilgamesh and the stele of Hammurabi with your own eyes."
+}

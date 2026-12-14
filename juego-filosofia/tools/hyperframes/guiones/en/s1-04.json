@@ -1,0 +1,266 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s1-04.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "e-13.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "obras/nataraja.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "e-13.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-buda.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.1",
+   "img": "e-34.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.2",
+   "img": "esc-parmenides.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "e-39.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.6",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.1",
+   "img": "academia/sem-1.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "India",
+   "h": "Reflection on being",
+   "small": "very early, with astonishing depth"
+  },
+  {
+   "at": "1.2",
+   "type": "timeline",
+   "kicker": "In ancient Sanskrit",
+   "points": [
+    {
+     "y": "2nd millennium BC",
+     "t": "the Vedas: ritual hymns"
+    },
+    {
+     "y": "8th–5th c. BC",
+     "t": "the Upanishads"
+    },
+    {
+     "y": "5th c. BC",
+     "t": "the Buddha"
+    }
+   ]
+  },
+  {
+   "at": "1.3",
+   "type": "big",
+   "kicker": "Rigveda · tenth book",
+   "h": "Nasadiya Sukta",
+   "small": "the hymn of creation: pure metaphysics"
+  },
+  {
+   "at": "2.1",
+   "type": "quote",
+   "src": "<i>Nasadiya Sukta</i> · opening",
+   "text": "There was neither non-being nor being then; there was no air, nor any sky beyond."
+  },
+  {
+   "at": "2.2",
+   "type": "big",
+   "kicker": "A dizzying doubt",
+   "h": "Who truly knows where this creation came from?",
+   "small": "the gods came afterward"
+  },
+  {
+   "at": "2.4",
+   "type": "quote",
+   "src": "<i>Nasadiya Sukta</i> · ending",
+   "text": "The one who watches over it from the highest heaven perhaps knows, or perhaps does not know.",
+   "tag": "a sacred text that confesses the limits of knowledge"
+  },
+  {
+   "at": "3.1",
+   "type": "mega",
+   "kicker": "Roughly the 8th–5th c. BC",
+   "word": "Upanishads",
+   "h2": "“sitting down near the teacher”"
+  },
+  {
+   "at": "3.3",
+   "type": "thesis",
+   "left": "Brahman",
+   "op": "=",
+   "right": "Atman",
+   "small": "the absolute ground of all · the innermost self of each being",
+   "tag": "at bottom, the same"
+  },
+  {
+   "at": "4.1",
+   "type": "chain",
+   "kicker": "Chandogya Upanishad",
+   "nodes": [
+    {
+     "h": "Uddalaka",
+     "small": "the sage"
+    },
+    {
+     "h": "Shvetaketu",
+     "small": "his son"
+    }
+   ],
+   "arrows": [
+    "teaches"
+   ]
+  },
+  {
+   "at": "4.2",
+   "type": "checks",
+   "h2": "Salt dissolved in water: it is salty…",
+   "items": [
+    "at the top",
+    "in the middle",
+    "at the bottom"
+   ]
+  },
+  {
+   "at": "4.4",
+   "type": "mega",
+   "kicker": "That is the real, that is the Atman",
+   "word": "tat tvam asi",
+   "h2": "you are that"
+  },
+  {
+   "at": "5.1",
+   "type": "sage",
+   "id": "buda",
+   "h2": "“the awakened one”",
+   "tag": "around the 5th c. BC (dates disputed) · a different path"
+  },
+  {
+   "at": "5.2",
+   "type": "list",
+   "kicker": "The Four Noble Truths",
+   "items": [
+    "existence is marked by suffering: <b>dukkha</b>",
+    "its cause: desire or thirst",
+    "suffering can cease",
+    "the path: the Noble Eightfold Path"
+   ]
+  },
+  {
+   "at": "5.3",
+   "type": "compare",
+   "a": {
+    "h": "ATMAN",
+    "small": "Upanishads · the self"
+   },
+   "b": {
+    "h": "ANATMAN",
+    "small": "the Buddha · no-self"
+   },
+   "small": "no permanent self behind the processes of body and mind;<br>everything composite is impermanent"
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "A first-rate metaphysical debate",
+   "h": "One unchanging ground, or is all process and change?"
+  },
+  {
+   "at": "6.2",
+   "type": "duo",
+   "a": "parmenides",
+   "b": "heraclito",
+   "small": "the same tension",
+   "big": "in Greece"
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "The realist reading",
+   "h": "How does a realist look at all this?",
+   "small": "with the respect these traditions deserve"
+  },
+  {
+   "at": "7.2",
+   "type": "checks",
+   "h2": "He recognizes…",
+   "items": [
+    "in the hymn, humility before the mystery of the origin",
+    "in the Upanishads, an ultimate ground",
+    "in the Buddha, clarity about desire and suffering"
+   ]
+  },
+  {
+   "at": "7.4",
+   "type": "thesis",
+   "left": "the self",
+   "op": "≠",
+   "right": "the ground",
+   "small": "if they were identical, the distinction between Creator and creature would be erased",
+   "tag": "first disagreement"
+  },
+  {
+   "at": "7.6",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "things participate in being without being being itself",
+   "tag": "resemblance by analogy, not by identity"
+  },
+  {
+   "at": "7.7",
+   "type": "list",
+   "kicker": "Second disagreement",
+   "h2": "Without a permanent self, who…",
+   "items": [
+    "remembers?",
+    "makes promises?",
+    "answers for his actions?"
+   ]
+  },
+  {
+   "at": "7.8",
+   "type": "term",
+   "kicker": "For realism",
+   "term": "the person",
+   "def": "a substance that changes without ceasing to be itself: it can grow, love and be responsible"
+  },
+  {
+   "at": "8.1",
+   "type": "chips",
+   "kicker": "Great schools of India",
+   "items": [
+    "Nyaya · logic",
+    "Vedanta · the Upanishads"
+   ],
+   "small": "in the game, the world of India lets you talk with its sages"
+  }
+ ]
+}

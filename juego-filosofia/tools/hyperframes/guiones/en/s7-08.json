@@ -1,0 +1,352 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s7-08.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "esc-kant.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-25.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.4",
+   "img": "academia/sem-7.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "e-38.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "e-25.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "e-31.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.1",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "e-23.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "8.2",
+   "img": "academia/s7-08.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.6",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.9",
+   "img": "e-23.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "timeline",
+   "kicker": "Practical reason: reason also commands",
+   "points": [
+    {
+     "y": "1785",
+     "t": "Groundwork"
+    },
+    {
+     "y": "1788",
+     "t": "Critique of Practical Reason"
+    },
+    {
+     "y": "1797",
+     "t": "Metaphysics of Morals"
+    }
+   ]
+  },
+  {
+   "at": "1.3",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "What makes us happy?",
+    "d": "not his question"
+   },
+   "yes": {
+    "h": "What ought we to do?",
+    "d": "a principle valid for<br>every rational being"
+   }
+  },
+  {
+   "at": "2.1",
+   "type": "quote",
+   "src": "Kant · <i>Groundwork</i>",
+   "text": "Nothing can be thought, in the world or even outside it, that is good without limitation, except a good will."
+  },
+  {
+   "at": "2.2",
+   "type": "pills",
+   "kicker": "They can serve evil",
+   "pills": [
+    "intelligence",
+    "courage",
+    "wealth"
+   ],
+   "h2": "the good will is good through its willing, not because of what it achieves"
+  },
+  {
+   "at": "2.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "In accordance with duty",
+    "small": "the shopkeeper who does not cheat a child… for his reputation"
+   },
+   "b": {
+    "h": "From duty",
+    "small": "the only genuine moral worth"
+   }
+  },
+  {
+   "at": "3.1",
+   "type": "term",
+   "kicker": "Reason commands through imperatives",
+   "term": "hypothetical imperative",
+   "def": "if you want such an end, do such a thing: “if you want to pass, study”; it binds only those who want that end"
+  },
+  {
+   "at": "3.5",
+   "type": "quote",
+   "src": "The categorical imperative · first formula",
+   "text": "Act only according to that maxim through which you can at the same time will that it become a universal law.",
+   "tag": "it commands without conditions"
+  },
+  {
+   "at": "3.7",
+   "type": "big",
+   "kicker": "Maxim: the subjective principle of your action",
+   "h": "Could you will that everyone act this way?",
+   "small": "without contradiction"
+  },
+  {
+   "at": "4.1",
+   "type": "chain",
+   "kicker": "The classic example: the false promise",
+   "nodes": [
+    {
+     "h": "I need money"
+    },
+    {
+     "h": "I promise to pay it back",
+     "small": "though I know I will not be able to"
+    }
+   ]
+  },
+  {
+   "at": "4.3",
+   "type": "steps",
+   "src": "If I universalize that maxim…",
+   "items": [
+    "everyone makes false promises",
+    "no one believes in promises",
+    "the maxim destroys itself"
+   ]
+  },
+  {
+   "at": "4.4",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "A calculation of consequences",
+    "d": "that is not it"
+   },
+   "yes": {
+    "h": "A contradiction in the will",
+    "d": "the rule for everyone,<br>the exception for itself"
+   }
+  },
+  {
+   "at": "5.1",
+   "type": "quote",
+   "src": "Formula of humanity",
+   "text": "Act in such a way that you treat humanity, in your own person and in that of anyone else, always at the same time as an end and never merely as a means."
+  },
+  {
+   "at": "5.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Things",
+    "small": "have a price"
+   },
+   "b": {
+    "h": "Persons",
+    "small": "have dignity"
+   }
+  },
+  {
+   "at": "5.4",
+   "type": "vs",
+   "kicker": "Formula of autonomy",
+   "no": {
+    "h": "Heteronomy",
+    "d": "law from outside: pleasure,<br>fear, authority"
+   },
+   "yes": {
+    "h": "Autonomy",
+    "d": "the will as universal lawgiver:<br>a kingdom of ends"
+   }
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "But are we free?",
+   "h": "Among appearances, it can be neither proved nor refuted",
+   "small": "there everything is determined by causes"
+  },
+  {
+   "at": "6.3",
+   "type": "mega",
+   "kicker": "The consciousness of the moral law",
+   "word": "a fact of reason",
+   "h2": "if I know that I ought, I know that I can obey"
+  },
+  {
+   "at": "6.5",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Moral law",
+    "small": "by it we know freedom"
+   },
+   "b": {
+    "h": "Freedom",
+    "small": "the reason the moral law exists"
+   },
+   "small": "the keystone of the whole edifice of reason"
+  },
+  {
+   "at": "7.1",
+   "type": "eq",
+   "kicker": "Practical reason seeks the highest good",
+   "terms": [
+    {
+     "gr": "virtue"
+    },
+    {
+     "gr": "happiness",
+     "me": "proportioned to it"
+    }
+   ],
+   "result": {
+    "gr": "highest good",
+    "me": "it is not found in this world"
+   }
+  },
+  {
+   "at": "7.3",
+   "type": "list",
+   "kicker": "Postulates of practical reason",
+   "items": [
+    "<b>immortality of the soul</b> · infinite progress toward holiness",
+    "<b>existence of God</b> · harmonizes nature and morality",
+    "not pieces of knowledge: <b>a faith of reason</b>"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "quote",
+   "src": "Kant · end of the <i>Critique of Practical Reason</i>",
+   "text": "Two things fill the mind with ever new admiration and reverence: the starry heavens above me and the moral law within me.",
+   "tag": "a plaque recalls it at the cathedral of Kaliningrad, the former Königsberg"
+  },
+  {
+   "at": "8.2",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Rigorist?",
+    "small": "no lying even to a murderer asking where your friend is"
+   },
+   "b": {
+    "h": "Dignity",
+    "small": "at the heart of human rights"
+   }
+  },
+  {
+   "at": "9.1",
+   "type": "checks",
+   "h2": "A realist would admire, and Thomas would endorse:",
+   "items": [
+    "the dignity of the person, never merely a means",
+    "the seriousness of duty, which utility cannot buy"
+   ]
+  },
+  {
+   "at": "9.4",
+   "type": "big",
+   "kicker": "But realism disagrees at the root",
+   "h": "Does seeking one’s own fulfillment contaminate morality?",
+   "small": "Kant separates duty from the good and from happiness"
+  },
+  {
+   "at": "9.6",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "natural law: the participation of the eternal law in the rational creature",
+   "tag": "reason does not invent the good: it discovers it in what we are"
+  },
+  {
+   "at": "9.8",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Autonomy",
+    "small": "reason gives itself the law"
+   },
+   "b": {
+    "h": "Realism",
+    "small": "reasonable, but not the ultimate source of the norm"
+   }
+  },
+  {
+   "at": "9.9",
+   "type": "vs",
+   "no": {
+    "h": "God at the end",
+    "d": "a postulate that<br>guarantees the reward"
+   },
+   "yes": {
+    "h": "God at the beginning",
+    "d": "creator and final end,<br>knowable by reason"
+   }
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s6-04.jpg", "move": "in" },
+    { "at": "2.1", "img": "e-3.jpg", "move": "up" },
+    { "at": "3.1", "img": "e-39.jpg", "move": "r" },
+    { "at": "4.1", "img": "e-28.jpg", "move": "l" },
+    { "at": "5.1", "img": "e-27.jpg", "move": "in" },
+    { "at": "6.1", "img": "e-37.jpg", "move": "up" },
+    { "at": "7.1", "img": "academia/sem-6.jpg", "move": "out" },
+    { "at": "7.3", "img": "esc-descartes.jpg", "move": "r" },
+    { "at": "7.5", "img": "esc-heidegger.jpg", "move": "l" },
+    { "at": "8.1", "img": "e-25.jpg", "move": "in" },
+    { "at": "8.4", "img": "academia/s6-04.jpg", "move": "out" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "mega", "kicker": "Un puente entre la escolástica y la filosofía moderna", "word": "Disputaciones", "h2": "metafísicas · Francisco Suárez", "small": "Salamanca, 1597" },
+    { "at": "1.2", "type": "chips", "kicker": "Jesuita · Granada, 1548 – Lisboa, 1617", "items": [ "Segovia", "Valladolid", "Roma", "Alcalá", "Salamanca", "Coímbra" ], "hl": [5], "small": "sus contemporáneos lo llamaron <b>Doctor Eximio</b>" },
+    { "at": "2.1", "type": "compare", "kicker": "La novedad del libro: su forma", "a": { "h": "Comentario", "small": "los libros de Aristóteles en su orden" }, "b": { "h": "Tratado", "small": "según un plan propio" } },
+    { "at": "2.3", "type": "list", "kicker": "Cincuenta y cuatro disputaciones", "items": [ "el objeto de la metafísica y el concepto de ente", "sus propiedades: la unidad, la verdad y el bien", "las causas", "el ente infinito y los entes finitos", "la sustancia y los accidentes" ] },
+    { "at": "2.4", "type": "big", "h": "El tratado sistemático más influyente", "small": "no fue el único intento, pero sí el que más pesó" },
+    { "at": "3.1", "type": "term", "kicker": "El objeto adecuado de la metafísica", "term": "Ente en cuanto ente real", "def": "Lo que tienen en común todas las cosas reales: no solo Dios, no solo la sustancia." },
+    { "at": "3.3", "type": "mega", "kicker": "Entre Escoto y Tomás", "word": "analogía", "h2": "de atribución intrínseca", "small": "un único concepto objetivo de ente, dicho de Dios y de las criaturas" },
+    { "at": "4.1", "type": "big", "h": "¿Qué significa «ente real»?", "small": "dos sentidos de la palabra «ente»" },
+    { "at": "4.3", "type": "compare", "a": { "h": "Participio", "small": "lo que existe en acto" }, "b": { "h": "Nombre", "small": "lo que tiene una esencia real,<br>apta para existir" }, "small": "ni ficción ni contradicción" },
+    { "at": "4.5", "type": "vs", "no": { "h": "Una quimera", "d": "mitad león, mitad cabra: solo un ente de razón" }, "yes": { "h": "Una rosa en invierno", "d": "hoy no existe, pero es ente como nombre" } },
+    { "at": "5.1", "type": "thesis", "left": "esencia", "op": "?", "right": "existencia", "small": "el problema central de la metafísica escolástica", "tag": "su relación en las criaturas" },
+    { "at": "5.2", "type": "chain", "kicker": "Muchos tomistas, como Báñez: distinción real", "nodes": [ { "h": "Esencia", "small": "como una potencia" }, { "h": "Acto de ser" } ], "arrows": [ "recibe" ] },
+    { "at": "5.3", "type": "thesis", "left": "existencia", "right": "esencia actual", "small": "en la realidad son lo mismo", "tag": "Suárez niega la distinción real" },
+    { "at": "5.5", "type": "term", "kicker": "Distinción de razón con fundamento en la cosa", "term": "Solo con la mente", "def": "Distinguimos esencia y existencia porque la criatura podría no existir." },
+    { "at": "6.1", "type": "chain", "kicker": "Sigue discutiéndose · Étienne Gilson", "nodes": [ { "h": "Acto de ser" }, { "h": "Esencias" }, { "h": "Racionalismo", "small": "el ser como lo pensable" } ] },
+    { "at": "6.3", "type": "big", "kicker": "Otros: esa lectura simplifica a Suárez", "h": "Te toca a ti leer y juzgar.", "small": "su ontología es más rica que el esquema" },
+    { "at": "7.1", "type": "chips", "kicker": "Influencia indiscutible: un manual", "items": [ "universidades católicas", "universidades protestantes", "Alemania", "Países Bajos" ], "hl": [2, 3] },
+    { "at": "7.3", "type": "sage", "id": "descartes", "h2": "Formado con los jesuitas de La Flèche", "tag": "cita a Suárez en sus respuestas a las objeciones" },
+    { "at": "7.4", "type": "chain", "nodes": [ { "h": "Wolff", "small": "siglo XVIII: meditó «con más penetración»" }, { "h": "Heidegger", "small": "la vía de la metafísica medieval a la moderna" } ] },
+    { "at": "8.1", "type": "list", "kicker": "Filósofo del derecho · <i>Sobre las leyes</i>, 1612", "items": [ "la ley natural", "el derecho de gentes de Vitoria", "el poder político reside en la comunidad…", "…que lo transfiere al gobernante" ] },
+    { "at": "8.3", "type": "vs", "kicker": "<i>Defensa de la fe</i> · 1613 · quemado en Londres", "no": { "h": "Derecho divino", "d": "de los reyes · Jacobo de Inglaterra" }, "yes": { "h": "Poder de la comunidad", "d": "transferido al gobernante" } },
+    { "at": "8.4", "type": "big", "kicker": "Con Suárez culmina el gran ciclo escolástico", "h": "La próxima semana: construirlo todo desde cero" }
+  ]
+}

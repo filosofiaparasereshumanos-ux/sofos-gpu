@@ -1,0 +1,868 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s4-06.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.4",
+   "img": "e-2.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-22.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.6",
+   "img": "e-1.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-b-republica.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "e-35.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.6",
+   "img": "e-23.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "e-37.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.5",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.1",
+   "img": "e-3.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.6",
+   "img": "obras/david.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "7.1",
+   "img": "e-26.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "e-39.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.5",
+   "img": "academia/sem-4.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.1",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.7",
+   "img": "e-38.jpg",
+   "move": "r"
+  },
+  {
+   "at": "10.1",
+   "img": "e-28.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.1",
+   "img": "e-29.jpg",
+   "move": "up"
+  },
+  {
+   "at": "12.1",
+   "img": "obras/creacion-adan.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.5",
+   "img": "e-4.jpg",
+   "move": "l"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.5",
+   "img": "esc-b-suma.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.1",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "14.4",
+   "img": "esc-tomas.jpg",
+   "move": "out"
+  },
+  {
+   "at": "15.1",
+   "img": "academia/sem-4.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.6",
+   "img": "e-34.jpg",
+   "move": "up"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "A mysterious and fruitful current",
+   "h": "Let’s begin with<br>the riddle of the author"
+  },
+  {
+   "at": "1.3",
+   "type": "timeline",
+   "kicker": "The first mention",
+   "points": [
+    {
+     "y": "c. 520",
+     "t": "Severus of Antioch"
+    },
+    {
+     "y": "532",
+     "t": "colloquy"
+    }
+   ],
+   "small": "writings attributed to Dionysius the Areopagite, the Athenian converted by Paul"
+  },
+  {
+   "at": "1.4",
+   "type": "big",
+   "kicker": "Hypatius of Ephesus, in Constantinople",
+   "h": "How is it that no<br>ancient Father cites them?",
+   "small": "a keen critical instinct… but the doubt went nowhere"
+  },
+  {
+   "at": "1.6",
+   "type": "chain",
+   "kicker": "How their authority was secured",
+   "nodes": [
+    {
+     "h": "John of Scythopolis",
+     "small": "notes defending their orthodoxy"
+    },
+    {
+     "h": "Maximus the Confessor",
+     "small": "7th century · a profound reading"
+    },
+    {
+     "h": "The East",
+     "small": "authority secured"
+    }
+   ],
+   "small": "the author plays his part well: he claims to have seen the eclipse at the crucifixion and writes to Timothy and Titus"
+  },
+  {
+   "at": "2.1",
+   "type": "compare",
+   "kicker": "1895 · Hugo Koch and Josef Stiglmayr",
+   "a": {
+    "h": "Proclus",
+    "small": "<i>On the Existence of Evils</i>"
+   },
+   "b": {
+    "h": "Dionysius",
+    "small": "<i>The Divine Names</i>, ch. 4"
+   },
+   "arrow": "step by step",
+   "small": "each independently: the analysis of evil follows Proclus"
+  },
+  {
+   "at": "2.4",
+   "type": "pills",
+   "kicker": "So who was he?",
+   "h2": "Proclus died in 485: the author writes after him",
+   "pills": [
+    "Peter the Iberian?",
+    "Severus himself?",
+    "no agreement"
+   ]
+  },
+  {
+   "at": "2.6",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "A fraud",
+    "d": "not always, in antiquity"
+   },
+   "yes": {
+    "h": "A belonging",
+    "d": "“what I write belongs to the tradition he began”"
+   }
+  },
+  {
+   "at": "2.7",
+   "type": "compare",
+   "kicker": "The pseudonym is a program",
+   "a": {
+    "h": "Athens",
+    "small": "the best of Greek philosophy"
+   },
+   "b": {
+    "h": "Gospel",
+    "small": "the one Paul preached on the Areopagus"
+   },
+   "arrow": "finds its fulfillment"
+  },
+  {
+   "at": "3.1",
+   "type": "compare",
+   "kicker": "The starting point is the Good",
+   "a": {
+    "h": "The sun",
+    "small": "illuminates everything that can receive its light"
+   },
+   "b": {
+    "h": "The Good",
+    "small": "pours out its goodness according to the capacity of each"
+   },
+   "arrow": "just as",
+   "small": "not because it reasons or chooses, but by its very being · <i>The Divine Names</i> IV"
+  },
+  {
+   "at": "3.3",
+   "type": "mega",
+   "kicker": "The scholastics’ formula",
+   "word": "bonum diffusivum sui",
+   "h2": "the good is diffusive of itself"
+  },
+  {
+   "at": "3.5",
+   "type": "big",
+   "kicker": "A step Plotinus would not have taken",
+   "h": "The cause of all things<br>goes outside itself",
+   "small": "out of a beautiful and good love, to care providentially for all things"
+  },
+  {
+   "at": "3.6",
+   "type": "eq",
+   "terms": [
+    {
+     "gr": "ἔρως",
+     "tr": "érōs",
+     "me": "the love that desires"
+    },
+    {
+     "gr": "ἔκστασις",
+     "tr": "ékstasis",
+     "me": "going out of oneself"
+    }
+   ],
+   "result": {
+    "gr": "God loves",
+    "me": "Plotinus’s One does not love what proceeds from it"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "eq",
+   "kicker": "The second great idea",
+   "terms": [
+    {
+     "gr": "ἱερός",
+     "tr": "hierós",
+     "me": "sacred"
+    },
+    {
+     "gr": "ἀρχή",
+     "tr": "arkhḗ",
+     "me": "principle or order"
+    }
+   ],
+   "result": {
+    "gr": "hierarchy",
+    "me": "a word Dionysius coins"
+   }
+  },
+  {
+   "at": "4.3",
+   "type": "term",
+   "kicker": "<i>The Celestial Hierarchy</i>",
+   "term": "Hierarchy",
+   "def": "A sacred order, a knowledge and an activity that become as much like the divine as they can and rise to imitate God."
+  },
+  {
+   "at": "4.4",
+   "type": "vs",
+   "no": {
+    "h": "Chain of command",
+    "d": "not that, first of all"
+   },
+   "yes": {
+    "h": "Channel of light",
+    "d": "receives from above, passes on: seeks union with God"
+   }
+  },
+  {
+   "at": "4.6",
+   "type": "list",
+   "kicker": "Nine choirs in three triads",
+   "items": [
+    "seraphim · cherubim · thrones",
+    "dominions · virtues · powers",
+    "principalities · archangels · angels"
+   ]
+  },
+  {
+   "at": "4.7",
+   "type": "steps",
+   "src": "The spiritual life in three acts",
+   "items": [
+    "purification · kátharsis",
+    "illumination · phōtismós",
+    "perfection · teleíōsis"
+   ],
+   "small": "the Church reproduces that order in its ministers and its faithful"
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "The heart of this week",
+   "h": "Language about God",
+   "small": "Dionysius distinguishes two theologies · the affirmative: katáphasis, affirmation"
+  },
+  {
+   "at": "5.4",
+   "type": "words",
+   "kicker": "<i>The Divine Names</i>, one by one",
+   "items": [
+    "Good",
+    "Light",
+    "Beauty",
+    "Love",
+    "Being",
+    "Life"
+   ],
+   "small": "and also Wisdom, Power, Peace"
+  },
+  {
+   "at": "5.5",
+   "type": "pills",
+   "kicker": "<i>Symbolic Theology</i> · a lost work",
+   "h2": "All say something true: God is the cause of what they name",
+   "pills": [
+    "rock",
+    "fire",
+    "warrior",
+    "grows angry",
+    "sleeps"
+   ]
+  },
+  {
+   "at": "5.7",
+   "type": "term",
+   "kicker": "From apóphasis, negation",
+   "term": "Apophatic theology",
+   "def": "It travels the opposite road: it denies of God everything we know."
+  },
+  {
+   "at": "5.8",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>The Mystical Theology</i>, chapter 3",
+   "a": {
+    "h": "Affirmation",
+    "small": "descends from the highest names to the lowest"
+   },
+   "b": {
+    "h": "Negation",
+    "small": "climbs from the lowest to the highest"
+   }
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "In affirming, what is closest",
+   "h": "God is Good and Life<br>before a rock",
+   "small": "is God not more life and goodness than air or stone?"
+  },
+  {
+   "at": "6.4",
+   "type": "steps",
+   "src": "In denying, what is farthest first",
+   "items": [
+    "does not get drunk or fly into a rage",
+    "bodies, passions, places",
+    "soul, intellect, life",
+    "even essence"
+   ]
+  },
+  {
+   "at": "6.6",
+   "type": "chain",
+   "kicker": "The image of the sculptor",
+   "nodes": [
+    {
+     "h": "adds nothing"
+    },
+    {
+     "h": "removes what hides it"
+    },
+    {
+     "h": "the beauty appears"
+    }
+   ],
+   "small": "this is how negation works · <i>The Mystical Theology</i>"
+  },
+  {
+   "at": "6.7",
+   "type": "mega",
+   "kicker": "The prefix hypér, “above”",
+   "word": "ὑπερούσιος",
+   "h2": "hyperoúsios · supra-essential",
+   "small": "he does not lack being: he exceeds it"
+  },
+  {
+   "at": "7.1",
+   "type": "list",
+   "kicker": "Where does this road lead? Into darkness",
+   "h2": "Moses’s ascent of Sinai",
+   "items": [
+    "he purifies himself",
+    "hears the trumpets, sees many lights",
+    "separates from the crowd",
+    "climbs with the chosen priests",
+    "at the summit sees only the place where God is"
+   ]
+  },
+  {
+   "at": "7.6",
+   "type": "eq",
+   "kicker": "Leaving behind what is seen and those who see",
+   "terms": [
+    {
+     "gr": "γνόφος",
+     "tr": "gnóphos",
+     "me": "the darkness of Exodus"
+    }
+   ],
+   "result": {
+    "gr": "ἀγνωσία",
+    "tr": "agnōsía",
+    "me": "united to the wholly unknown: knows by knowing nothing"
+   }
+  },
+  {
+   "at": "7.8",
+   "type": "vs",
+   "kicker": "A common misunderstanding",
+   "no": {
+    "h": "Irrationalism",
+    "d": "a darkness before thought"
+   },
+   "yes": {
+    "h": "After the work",
+    "d": "darkness comes after all the labor of thought"
+   }
+  },
+  {
+   "at": "7.10",
+   "type": "big",
+   "kicker": "Like someone looking at the sun",
+   "h": "A darkness<br>more than luminous",
+   "small": "he does not see because of an excess of light"
+  },
+  {
+   "at": "8.1",
+   "type": "big",
+   "kicker": "Dionysius does not stop at silence",
+   "h": "How do we know him,<br>if he is neither sensible nor intelligible?",
+   "small": "not from his nature, but from the order of beings, which bears images of their divine models"
+  },
+  {
+   "at": "8.4",
+   "type": "words",
+   "kicker": "<i>The Divine Names</i> VII · three paths",
+   "items": [
+    "aphaíresis · removal",
+    "hyperokhḗ · eminence",
+    "aitía · cause"
+   ],
+   "small": "we rise from that order, as far as our strength allows"
+  },
+  {
+   "at": "8.5",
+   "type": "quote",
+   "src": "Dionysius · <i>The Divine Names</i> VII",
+   "text": "God is known in all things and apart from all, through knowledge and through unknowing."
+  },
+  {
+   "at": "8.6",
+   "type": "chips",
+   "kicker": "The scholastics’ method",
+   "items": [
+    "way of causality",
+    "way of removal",
+    "way of eminence"
+   ],
+   "hl": [
+    0
+   ],
+   "small": "hold on to this: in Dionysius, negation never walks alone"
+  },
+  {
+   "at": "9.1",
+   "type": "timeline",
+   "kicker": "Three centuries later, heading west",
+   "points": [
+    {
+     "y": "827",
+     "t": "a Greek codex"
+    },
+    {
+     "y": "Saint-Denis",
+     "t": "near Paris"
+    }
+   ],
+   "small": "Michael II of Byzantium sends it to Louis the Pious"
+  },
+  {
+   "at": "9.3",
+   "type": "chips",
+   "kicker": "A triple confusion",
+   "items": [
+    "Paul’s Areopagite",
+    "the Syrian author",
+    "Denis, martyr of Paris"
+   ],
+   "small": "a single person · and an almost unreadable translation by Hilduin"
+  },
+  {
+   "at": "9.5",
+   "type": "big",
+   "kicker": "c. 860 · commissioned by Charles the Bald",
+   "h": "John Scotus Eriugena",
+   "small": "he knew Greek, something extremely rare: he also translated Maximus the Confessor and Gregory of Nyssa"
+  },
+  {
+   "at": "9.7",
+   "type": "compare",
+   "kicker": "<i>On Predestination</i>",
+   "a": {
+    "h": "Against Gottschalk",
+    "small": "Eriugena’s treatise"
+   },
+   "b": {
+    "h": "Condemned",
+    "small": "councils of Valence and Langres"
+   },
+   "arrow": "“Irish porridge”"
+  },
+  {
+   "at": "10.1",
+   "type": "term",
+   "kicker": "<i>Periphyseon</i> · “On Natures”",
+   "term": "On the Division of Nature",
+   "def": "A dialogue in five books between a master, the Nutritor, and a student."
+  },
+  {
+   "at": "10.3",
+   "type": "mega",
+   "kicker": "A bold decision",
+   "word": "φύσις",
+   "h2": "phýsis: everything that is and everything that is not"
+  },
+  {
+   "at": "10.4",
+   "type": "list",
+   "kicker": "Modes of being and not being",
+   "h2": "of the five, three examples · man is; the angel, as angel, is not man",
+   "items": [
+    "<b>1</b> · what is perceived is; what surpasses it is not",
+    "<b>2</b> · to affirm the lower is to deny the higher",
+    "<b>3</b> · what is in act is; what is in seeds is not"
+   ]
+  },
+  {
+   "at": "11.1",
+   "type": "list",
+   "kicker": "The fourfold division",
+   "items": [
+    "creates and is not created",
+    "is created and creates",
+    "is created and does not create",
+    "neither creates nor is created"
+   ]
+  },
+  {
+   "at": "11.2",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The first and the fourth: the same God",
+   "a": {
+    "h": "Beginning",
+    "small": "creates and is not created"
+   },
+   "b": {
+    "h": "End",
+    "small": "neither creates nor is created"
+   },
+   "small": "the distinction lies in our way of looking, not in him"
+  },
+  {
+   "at": "11.3",
+   "type": "chain",
+   "kicker": "Between the two extremes",
+   "nodes": [
+    {
+     "h": "God"
+    },
+    {
+     "h": "primordial causes",
+     "small": "eternal ideas in the Word"
+    },
+    {
+     "h": "theophanies",
+     "small": "creatures, manifestations of God"
+    }
+   ]
+  },
+  {
+   "at": "11.4",
+   "type": "thesis",
+   "left": "God",
+   "op": "=",
+   "right": "“nothing”",
+   "small": "by excellence: he surpasses everything that is",
+   "tag": "his riskiest formulas"
+  },
+  {
+   "at": "11.6",
+   "type": "pills",
+   "kicker": "And from there",
+   "h2": "Creation, a coming forth from that super-essential nothing",
+   "pills": [
+    "God himself as “nothing”",
+    "in manifesting himself, in a way he comes to be in them"
+   ]
+  },
+  {
+   "at": "12.1",
+   "type": "steps",
+   "src": "Book V · the return, <i>reditus</i>",
+   "items": [
+    "the body, to its elements",
+    "rises again and is raised to the soul",
+    "to the causes",
+    "everything returns to God"
+   ]
+  },
+  {
+   "at": "12.3",
+   "type": "mega",
+   "kicker": "Human nature, the key piece",
+   "word": "officina omnium",
+   "h2": "the workshop where all the levels come together",
+   "small": "in Christ, who assumes it, everything is led back"
+  },
+  {
+   "at": "12.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The natures are not destroyed",
+   "a": {
+    "h": "Air lit by the sun",
+    "small": "seems all light, remains air"
+   },
+   "b": {
+    "h": "Iron in the fire",
+    "small": "seems all fire, remains iron"
+   }
+  },
+  {
+   "at": "12.5",
+   "type": "big",
+   "kicker": "1225 · Honorius III",
+   "h": "Condemns the <i>Periphyseon</i>",
+   "small": "his formulas lent themselves to pantheistic readings"
+  },
+  {
+   "at": "12.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two destinies",
+   "a": {
+    "h": "Eriugena",
+    "small": "survives in excerpts · inspires Nicholas of Cusa"
+   },
+   "b": {
+    "h": "Dionysius",
+    "small": "Albert the Great, Thomas · Eckhart, <i>The Cloud of Unknowing</i>, John of the Cross"
+   }
+  },
+  {
+   "at": "13.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "The assessment from realism",
+   "tag": "how much Thomas owes to Dionysius"
+  },
+  {
+   "at": "13.3",
+   "type": "quote",
+   "src": "Thomas · <i>Disputed Questions on the Power of God</i>, q. 7, a. 5",
+   "text": "The ultimate in human knowledge of God is to know that we do not know him.",
+   "tag": "quod sciat se Deum nescire"
+  },
+  {
+   "at": "13.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>Summa Theologiae</i> I, q. 13, a. 3",
+   "a": {
+    "h": "What is signified",
+    "small": "the perfection: goodness, life"
+   },
+   "b": {
+    "h": "The mode",
+    "small": "how we signify it"
+   },
+   "small": "a decisive clarification"
+  },
+  {
+   "at": "13.6",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "The mode",
+    "d": "limited and human: denied"
+   },
+   "yes": {
+    "h": "What is signified",
+    "d": "belongs to God more properly than to creatures"
+   }
+  },
+  {
+   "at": "13.7",
+   "type": "thesis",
+   "left": "negation",
+   "op": "→",
+   "right": "affirmation",
+   "small": "if we knew nothing positive about God, we would not know what to deny",
+   "tag": "every negation rests on some affirmation"
+  },
+  {
+   "at": "14.1",
+   "type": "pills",
+   "kicker": "With Eriugena, a more serious correction",
+   "h2": "even though he distinguishes the Creator from the created",
+   "pills": [
+    "a “nature” that embraces God and creatures",
+    "a God who “comes to be” in things"
+   ]
+  },
+  {
+   "at": "14.3",
+   "type": "big",
+   "kicker": "<i>Summa contra Gentiles</i> I, 26",
+   "h": "God is not the formal being<br>of all things"
+  },
+  {
+   "at": "14.4",
+   "type": "vs",
+   "kicker": "“The divinity is the being of all things”",
+   "no": {
+    "h": "As their essence",
+    "d": "a reading Thomas rejects"
+   },
+   "yes": {
+    "h": "As their cause",
+    "d": "efficient and exemplary: how Thomas reads Dionysius"
+   }
+  },
+  {
+   "at": "14.5",
+   "type": "quote",
+   "src": "Thomas · <i>Summa Theologiae</i> I, q. 8",
+   "text": "God is in all things, not as part of their essence nor as an accident, but as an agent is present to that in which it acts."
+  },
+  {
+   "at": "14.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "God",
+    "small": "subsistent being itself"
+   },
+   "b": {
+    "h": "Creatures",
+    "small": "received being, by participation"
+   }
+  },
+  {
+   "at": "15.1",
+   "type": "checks",
+   "h2": "Dionysius and Eriugena are right",
+   "items": [
+    "God is not one more object in the world",
+    "everything we say of him falls short",
+    "unknowing: an intellectual virtue, not a defeat",
+    "an order that comes from God and returns to him"
+   ]
+  },
+  {
+   "at": "15.5",
+   "type": "vs",
+   "kicker": "Realism corrects two excesses · 1",
+   "no": {
+    "h": "Total silence",
+    "d": "being unable to say anything of God"
+   },
+   "yes": {
+    "h": "Analogy",
+    "d": "true things, even if said imperfectly"
+   }
+  },
+  {
+   "at": "15.7",
+   "type": "vs",
+   "kicker": "Realism corrects two excesses · 2",
+   "no": {
+    "h": "Confusion",
+    "d": "between God and the world"
+   },
+   "yes": {
+    "h": "A being of their own",
+    "d": "received, yet truly theirs"
+   }
+  },
+  {
+   "at": "15.8",
+   "type": "big",
+   "kicker": "Synthesis",
+   "h": "In all, without being any",
+   "small": "things, traces of God without ceasing to be things · in the reading, <i>The Mystical Theology</i>"
+  }
+ ],
+ "fin": "Now read slowly the five short chapters of The Mystical Theology, like a prayer that thinks."
+}

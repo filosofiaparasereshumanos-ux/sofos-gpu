@@ -1,0 +1,336 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s3-08.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "e-21.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-2.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "e-29.jpg",
+   "move": "up"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-platon.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "e-23.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "e-26.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-agustin.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.3",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.1",
+   "img": "e-26.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.5",
+   "img": "academia/sem-3.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "quote",
+   "src": "Porphyry · <i>Life of Plotinus</i>",
+   "text": "He seemed ashamed of being in a body.",
+   "tag": "Plotinus is born in Egypt around AD 205"
+  },
+  {
+   "at": "1.3",
+   "type": "chain",
+   "kicker": "At 28, dissatisfied with the teachers of Alexandria",
+   "nodes": [
+    {
+     "h": "Plotinus"
+    },
+    {
+     "h": "Ammonius Saccas",
+     "small": "“this is the one I was looking for”"
+    }
+   ],
+   "small": "eleven years of study with him"
+  },
+  {
+   "at": "1.5",
+   "type": "timeline",
+   "points": [
+    {
+     "y": "Persia",
+     "t": "a failed expedition, to learn from Persians and Indians"
+    },
+    {
+     "y": "c. 244",
+     "t": "settles in Rome"
+    }
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "chips",
+   "kicker": "His school in Rome",
+   "items": [
+    "senators",
+    "physicians",
+    "Gemina",
+    "her daughter Gemina",
+    "Amphiclea"
+   ],
+   "hl": [
+    2,
+    3,
+    4
+   ],
+   "small": "women too, whom Porphyry mentions"
+  },
+  {
+   "at": "2.2",
+   "type": "mega",
+   "kicker": "He writes late · dies in 270",
+   "word": "Enneads",
+   "h2": "54 treatises = 6 groups of 9",
+   "small": "arranged by Porphyry · cited this way: <i>Ennead</i> V, 2, 1"
+  },
+  {
+   "at": "2.5",
+   "type": "compare",
+   "a": {
+    "h": "PLATO"
+   },
+   "b": {
+    "h": "PLOTINUS",
+    "small": "profoundly original"
+   },
+   "arrow": "interpreter of"
+  },
+  {
+   "at": "3.1",
+   "type": "pills",
+   "kicker": "How is the many related to unity?",
+   "h2": "everything is something by being <em>one</em>",
+   "pills": [
+    "an army",
+    "a choir",
+    "a flock",
+    "a house"
+   ]
+  },
+  {
+   "at": "3.3",
+   "type": "thesis",
+   "left": "unity",
+   "op": ">",
+   "right": "being",
+   "small": "at the origin, an absolutely simple principle, without parts",
+   "tag": "the One, also called the Good"
+  },
+  {
+   "at": "4.1",
+   "type": "quote",
+   "src": "Plato · <i>Republic</i>",
+   "text": "The Good is beyond essence in dignity and in power.",
+   "tag": "the One is beyond being"
+  },
+  {
+   "at": "4.3",
+   "type": "checks",
+   "no": true,
+   "h2": "The One is not…",
+   "items": [
+    "a determinate being: it would have form and duality",
+    "thought: it would split thinker from thought"
+   ]
+  },
+  {
+   "at": "4.5",
+   "type": "big",
+   "kicker": "Negative theology in its most rigorous form",
+   "h": "We speak about it,<br>but we do not speak it",
+   "small": "we say what the One is not"
+  },
+  {
+   "at": "5.1",
+   "type": "chain",
+   "kicker": "How does multiplicity arise?",
+   "nodes": [
+    {
+     "h": "the One",
+     "small": "perfect, remains unchanging"
+    },
+    {
+     "h": "overflowing"
+    },
+    {
+     "h": "the inferior"
+    }
+   ],
+   "small": "as the sun produces its light or fire its heat, without losing anything"
+  },
+  {
+   "at": "5.4",
+   "type": "words",
+   "kicker": "“Emanation”: a Latin, later word",
+   "items": [
+    "the spring that never runs dry",
+    "the light that radiates from its center"
+   ],
+   "small": "Plotinus prefers images"
+  },
+  {
+   "at": "6.1",
+   "type": "vs",
+   "kicker": "Understanding procession correctly",
+   "no": {
+    "h": "Free creation",
+    "d": "nor an event in time"
+   },
+   "yes": {
+    "h": "Eternal dependence",
+    "d": "the One does not need what it produces"
+   }
+  },
+  {
+   "at": "6.4",
+   "type": "big",
+   "kicker": "Nor is it blind necessity",
+   "h": "The One is as it wills to be",
+   "small": "procession or creation? One of the great medieval debates"
+  },
+  {
+   "at": "7.1",
+   "type": "chain",
+   "kicker": "The three hypostases",
+   "nodes": [
+    {
+     "h": "the One"
+    },
+    {
+     "h": "the Intellect"
+    },
+    {
+     "h": "the Soul"
+    }
+   ]
+  },
+  {
+   "at": "7.3",
+   "type": "mega",
+   "kicker": "Not only downward",
+   "word": "ἐπιστροφή",
+   "h2": "epistrophé · the turning back toward the origin",
+   "small": "remaining · procession · return: the heart of Neoplatonism"
+  },
+  {
+   "at": "7.6",
+   "type": "steps",
+   "small": "the human soul turns inward and ascends…",
+   "items": [
+    "the soul",
+    "the Intellect",
+    "the One"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "sage",
+   "id": "agustin",
+   "h2": "for a realist, Plotinus is a summit",
+   "tag": "simplicity, the primacy of the good, the longing for union: they will mark Augustine and mysticism"
+  },
+  {
+   "at": "8.3",
+   "type": "big",
+   "kicker": "Thomas disagrees on the central point",
+   "h": "Beyond being?",
+   "small": "Plotinus understands being as determinate form, limited essence"
+  },
+  {
+   "at": "8.5",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "God is not beyond being: he is subsistent being itself",
+   "tag": "being, the act of all acts · in God, understanding and being are the same"
+  },
+  {
+   "at": "8.7",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Procession and creation",
+   "no": {
+    "h": "Overflowing",
+    "d": "cannot help giving itself · by degrees"
+   },
+   "yes": {
+    "h": "Free act",
+    "d": "gives the whole of being, immediately, from nothing"
+   }
+  },
+  {
+   "at": "8.9",
+   "type": "big",
+   "h": "Cornelio Fabro",
+   "small": "studied this difference in depth in his work on participation"
+  },
+  {
+   "at": "9.1",
+   "type": "pills",
+   "kicker": "Four times in six years, says Porphyry",
+   "h2": "union with the One",
+   "pills": [
+    "beyond thought",
+    "the soul no longer distinct from what it sees"
+   ]
+  },
+  {
+   "at": "9.3",
+   "type": "quote",
+   "src": "End of the <i>Enneads</i>",
+   "text": "The flight of the alone to the Alone.",
+   "tag": "“take away everything”: strip away every image and concept"
+  },
+  {
+   "at": "9.5",
+   "type": "chips",
+   "kicker": "Next week",
+   "items": [
+    "the Intellect",
+    "the Soul",
+    "matter",
+    "beauty"
+   ]
+  }
+ ]
+}

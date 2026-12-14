@@ -1,0 +1,330 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "esc-hume.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "esc-newton.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "academia/s7-04.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.1",
+   "img": "e-37.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.4",
+   "img": "e-29.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "academia/sem-7.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.6",
+   "img": "e-35.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "e-5.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.1",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "e-22.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.6",
+   "img": "esc-hume.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.7",
+   "img": "e-27.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-kant.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "sage",
+   "id": "hume",
+   "h2": "Edinburgh · and La Flèche, where Descartes had studied",
+   "tag": "<i>Treatise of Human Nature</i> · 1739–1740"
+  },
+  {
+   "at": "1.3",
+   "type": "quote",
+   "src": "Hume, on his <i>Treatise</i>",
+   "text": "It fell dead-born from the press."
+  },
+  {
+   "at": "1.4",
+   "type": "compare",
+   "a": {
+    "h": "Treatise",
+    "small": "1739–1740"
+   },
+   "b": {
+    "h": "Enquiry",
+    "small": "1748 · more accessible"
+   },
+   "arrow": "he rewrites it",
+   "small": "never obtained a professorship: reputation as a skeptic and unbeliever"
+  },
+  {
+   "at": "1.5",
+   "type": "duo",
+   "a": "newton",
+   "b": "hume",
+   "small": "the experimental method, applied to",
+   "big": "the science of man"
+  },
+  {
+   "at": "2.1",
+   "type": "compare",
+   "kicker": "All our perceptions",
+   "a": {
+    "h": "Impressions",
+    "small": "sensations and passions, with force and vivacity"
+   },
+   "b": {
+    "h": "Ideas",
+    "small": "faint copies: thought and memory"
+   },
+   "arrow": "copy"
+  },
+  {
+   "at": "2.5",
+   "type": "thesis",
+   "left": "idea",
+   "op": "←",
+   "right": "impression",
+   "small": "copy principle: every simple idea derives from a resembling simple impression",
+   "tag": "a minor exception: the shade of blue never seen"
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "The principle becomes a weapon",
+   "h": "From what impression is this supposed idea derived?",
+   "small": "if there is none, the term is empty"
+  },
+  {
+   "at": "3.4",
+   "type": "compare",
+   "kicker": "The objects of reason",
+   "a": {
+    "h": "Relations of ideas",
+    "small": "geometry, arithmetic: the contrary is contradictory"
+   },
+   "b": {
+    "h": "Matters of fact",
+    "small": "the contrary is always possible"
+   },
+   "small": "that the sun will not rise tomorrow is not contradictory, however improbable"
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "All reasoning about facts: cause and effect",
+   "h": "Where does that idea come from?",
+   "small": "watch one billiard ball strike another"
+  },
+  {
+   "at": "4.4",
+   "type": "vs",
+   "kicker": "What you see at the billiard table",
+   "no": {
+    "h": "Necessary connection",
+    "d": "no power that forces<br>the second ball"
+   },
+   "yes": {
+    "h": "Constant conjunction",
+    "d": "contiguity · priority ·<br>always the same"
+   }
+  },
+  {
+   "at": "4.6",
+   "type": "pills",
+   "kicker": "Adam, newly created, could not infer…",
+   "pills": [
+    "that water would drown him",
+    "that fire would burn him"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "h": "Why do we expect the future to resemble the past?",
+   "small": "not by reasoning: it would already presuppose that very principle"
+  },
+  {
+   "at": "5.3",
+   "type": "chain",
+   "kicker": "Custom or habit",
+   "nodes": [
+    {
+     "h": "Impression of A"
+    },
+    {
+     "h": "Lively idea of B"
+    }
+   ],
+   "arrows": [
+    "the mind passes of its own accord"
+   ],
+   "small": "necessary connection: a determination felt in the mind,<br>projected onto things"
+  },
+  {
+   "at": "5.5",
+   "type": "quote",
+   "src": "Hume",
+   "text": "Custom is the great guide of human life."
+  },
+  {
+   "at": "6.1",
+   "type": "mega",
+   "kicker": "The same test reaches the self",
+   "word": "self?",
+   "h2": "simple and permanent?"
+  },
+  {
+   "at": "6.3",
+   "type": "words",
+   "kicker": "Hume enters into himself and finds only…",
+   "items": [
+    "heat or cold",
+    "love or hatred",
+    "pleasure or pain"
+   ],
+   "small": "he never catches himself without a perception"
+  },
+  {
+   "at": "6.5",
+   "type": "term",
+   "kicker": "The self according to Hume",
+   "term": "a bundle of perceptions",
+   "def": "in perpetual flux, like a theater whose location we do not know; it did not satisfy even him"
+  },
+  {
+   "at": "7.1",
+   "type": "list",
+   "kicker": "Hume’s fork",
+   "h2": "faced with a book of theology or school metaphysics:",
+   "items": [
+    "abstract reasoning about quantity or number?",
+    "experimental reasoning about matters of fact?",
+    "if not: <b>to the flames</b>"
+   ]
+  },
+  {
+   "at": "7.6",
+   "type": "pills",
+   "kicker": "A mitigated skepticism",
+   "h2": "nature cured him of doubt",
+   "pills": [
+    "dine",
+    "play backgammon",
+    "converse with friends"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "chain",
+   "kicker": "What does realism answer?",
+   "nodes": [
+    {
+     "h": "Loose impressions"
+    },
+    {
+     "h": "They dissolve",
+     "small": "causality · substance · self"
+    }
+   ],
+   "small": "that proves something against the starting point, not against causality"
+  },
+  {
+   "at": "8.4",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "the intellect grasps what things are and what they can do",
+   "tag": "with Thomas: we do not see only colors and motions"
+  },
+  {
+   "at": "8.5",
+   "type": "vs",
+   "kicker": "Fire burns because it is fire",
+   "no": {
+    "h": "One ball that precedes",
+    "d": "a habit that is felt"
+   },
+   "yes": {
+    "h": "A being that communicates its act",
+    "d": "something understood"
+   }
+  },
+  {
+   "at": "8.7",
+   "type": "big",
+   "kicker": "The self",
+   "h": "Not one more perception: the one who perceives",
+   "small": "we know it in exercising our acts"
+  },
+  {
+   "at": "8.8",
+   "type": "checks",
+   "no": true,
+   "h2": "The fork refutes itself: its rule is neither…",
+   "items": [
+    "a calculation",
+    "an experiment"
+   ]
+  },
+  {
+   "at": "9.1",
+   "type": "chips",
+   "kicker": "The problem he leaves us",
+   "items": [
+    "causality",
+    "induction"
+   ],
+   "small": "if reason cannot justify them,<br>what is left of science and metaphysics?"
+  },
+  {
+   "at": "9.2",
+   "type": "duo",
+   "a": "hume",
+   "b": "kant",
+   "small": "a professor in Königsberg: he interrupted his",
+   "big": "dogmatic slumber"
+  }
+ ]
+}

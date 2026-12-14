@@ -1,0 +1,43 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s4-03.jpg", "move": "in" },
+    { "at": "1.3", "img": "esc-ciceron.jpg", "move": "r" },
+    { "at": "1.4", "img": "esc-agustin.jpg", "move": "l" },
+    { "at": "2.3", "img": "e-2.jpg", "move": "up" },
+    { "at": "3.1", "img": "e-23.jpg", "move": "in" },
+    { "at": "3.3", "img": "e-14.jpg", "move": "r" },
+    { "at": "4.1", "img": "e-21.jpg", "move": "l" },
+    { "at": "4.5", "img": "academia/sem-4.jpg", "move": "out" },
+    { "at": "5.1", "img": "e-38.jpg", "move": "up" },
+    { "at": "6.1", "img": "e-34.jpg", "move": "zoom" },
+    { "at": "7.1", "img": "e-27.jpg", "move": "in" },
+    { "at": "7.7", "img": "esc-aristoteles.jpg", "move": "r" },
+    { "at": "8.1", "img": "esc-agustin.jpg", "move": "out" },
+    { "at": "8.3", "img": "esc-descartes.jpg", "move": "l" }
+  ],
+  "beats": [
+    { "at": "1.2", "type": "sage", "id": "agustin", "h2": "born in Thagaste, in North Africa", "tag": "son of Patricius, a pagan, and Monica, a Christian" },
+    { "at": "1.3", "type": "sage", "id": "ciceron", "h2": "<i>Hortensius</i>: a dialogue now lost that exhorted readers to philosophy", "tag": "Augustine, at 19: set on fire with the love of wisdom" },
+    { "at": "1.4", "type": "big", "kicker": "<i>Confessions</i> · around the year 400", "h": "A long conversation with God" },
+    { "at": "2.1", "type": "quote", "src": "Augustine · <i>Confessions</i>, opening sentence", "text": "You have made us for yourself, and our heart is restless until it rests in you.", "tag": "the restless heart" },
+    { "at": "2.3", "type": "list", "kicker": "Many paths toward rest", "items": [ "a Manichaean for about nine years", "the skepticism of the Academy", "Milan, 384: professor of rhetoric; hears Ambrose", "the books of the Platonists: Plotinus and Porphyry?" ] },
+    { "at": "3.1", "type": "big", "kicker": "Milan · summer of 386 · a garden", "h": "“Take up and read”", "small": "he opens the letters of Paul: the Letter to the Romans" },
+    { "at": "3.3", "type": "timeline", "kicker": "From Thagaste to Hippo", "points": [ { "y": "354", "t": "born in Thagaste" }, { "y": "384", "t": "Milan" }, { "y": "386", "t": "the garden" }, { "y": "395", "t": "bishop of Hippo" }, { "y": "430", "t": "dies during the Vandal siege" } ] },
+    { "at": "4.1", "type": "compare", "sym": true, "kicker": "Manichaean dualism: two eternal principles", "a": { "h": "LIGHT", "small": "the good principle" }, "b": { "h": "DARKNESS", "small": "the evil principle" }, "arrow": "at war" },
+    { "at": "4.3", "type": "thesis", "id": "agustin", "left": "being", "op": "=", "right": "good", "small": "everything that is, insofar as it is, is good", "tag": "because it comes from God, the highest good" },
+    { "at": "4.5", "type": "vs", "kicker": "Evil", "no": { "h": "A substance", "d": "a principle existing in itself" }, "yes": { "h": "A privation", "d": "the lack of a good that ought to be there: blindness, sickness" } },
+    { "at": "5.1", "type": "chain", "kicker": "Where does moral evil come from?", "nodes": [ { "h": "Free will" }, { "h": "Lesser goods", "small": "instead of the greater good" } ], "arrows": [ "→ turns away →" ], "small": "to sin is not to desire something evil in itself, but to disorder one’s love" },
+    { "at": "5.4", "type": "compare", "kicker": "The problem of evil moves", "a": { "h": "COSMOLOGY", "small": "evil in things" }, "b": { "h": "WILLING", "small": "evil in the use we make of them" } },
+    { "at": "5.5", "type": "big", "kicker": "Against Pelagius", "h": "The wounded will needs grace", "small": "in order to will well" },
+    { "at": "6.1", "type": "quote", "src": "<i>Confessions</i>, book eleven · some people mocked", "text": "What was God doing before he made heaven and earth?" },
+    { "at": "6.3", "type": "vs", "no": { "h": "“Preparing hell”", "d": "the joke, which Augustine rejects" }, "yes": { "h": "He created time with the world", "d": "there was no “before” in which God sat idle" } },
+    { "at": "6.5", "type": "quote", "src": "Augustine · What is time?", "text": "If no one asks me, I know; if I want to explain it to someone who asks, I do not know." },
+    { "at": "7.1", "type": "checks", "no": true, "h2": "Where, then, is time?", "items": [ "the past no longer is", "the future is not yet", "an always-present present would be eternity" ] },
+    { "at": "7.4", "type": "words", "kicker": "In the soul · three presents", "items": [ "<b>memory</b><br>of things past", "<b>attention</b><br>to things present", "<b>expectation</b><br>of things future" ] },
+    { "at": "7.5", "type": "term", "term": "Distension of the soul", "def": "The mind stretches out between what it remembers and what it awaits: in it we measure time." },
+    { "at": "7.7", "type": "thesis", "id": "aristoteles", "left": "time", "op": "=", "right": "number of motion", "small": "Aristotle and Thomas, more realist: it is in the things that change", "tag": "even though only a soul counts it" },
+    { "at": "8.1", "type": "mega", "kicker": "Against the skeptics · <i>City of God</i>", "word": "Si fallor, sum", "h2": "if I am mistaken, I exist", "small": "one who does not exist cannot be mistaken" },
+    { "at": "8.3", "type": "duo", "a": "agustin", "b": "descartes", "small": "twelve centuries later", "big": "a similar argument" },
+    { "at": "8.4", "type": "checks", "h2": "Not a ground for all knowledge: the soul knows with certainty that it…", "items": [ "is", "knows", "loves" ] }
+  ]
+}

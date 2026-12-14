@@ -1,0 +1,35 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s1-02.jpg", "move": "in" },
+    { "at": "2.1", "img": "e-15.jpg", "move": "up" },
+    { "at": "2.5", "img": "esc-tales.jpg", "move": "r" },
+    { "at": "3.1", "img": "esc-hammurabi.jpg", "move": "l" },
+    { "at": "4.1", "img": "esc-gilgamesh.jpg", "move": "in" },
+    { "at": "5.1", "img": "e-15.jpg", "move": "out" },
+    { "at": "6.1", "img": "esc-enheduanna.jpg", "move": "r" },
+    { "at": "6.2", "img": "esc-shuruppak.jpg", "move": "l" },
+    { "at": "7.1", "img": "academia/sem-1.jpg", "move": "in" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "mega", "kicker": "Entre el Tigris y el Éufrates", "word": "Sumer", "h2": "la escritura cuneiforme", "small": "hace más de cinco mil años" },
+    { "at": "1.2", "type": "chips", "kicker": "Mucho más que cuentas de cebada", "items": [ "himnos", "leyes", "proverbios", "la primera gran epopeya" ], "hl": [3] },
+    { "at": "1.3", "type": "big", "kicker": "Por primera vez por escrito", "h": "Preguntas que la filosofía<br>no ha dejado de hacerse" },
+    { "at": "2.1", "type": "eq", "kicker": "1 · El orden del cosmos — <i>Enuma Elish</i>, «cuando en lo alto»", "terms": [ { "gr": "Apsu", "me": "el agua dulce" }, { "gr": "Tiamat", "me": "el agua salada" } ], "result": { "gr": "el agua", "me": "primordial" } },
+    { "at": "2.3", "type": "chain", "kicker": "Marduk vence a Tiamat", "nodes": [ { "h": "su cuerpo", "small": "el de Tiamat" }, { "h": "cielo y tierra" }, { "h": "los astros", "small": "y los días" } ], "arrows": [ "forma", "fija" ] },
+    { "at": "2.4", "type": "compare", "a": { "h": "CAOS", "small": "las aguas primordiales" }, "b": { "h": "COSMOS", "small": "un orden ganado" }, "arrow": "Marduk" },
+    { "at": "2.5", "type": "sage", "id": "tales", "h2": "también el agua como origen…", "tag": "…pero sin dioses en guerra" },
+    { "at": "3.1", "type": "sage", "id": "hammurabi", "h2": "2 · La justicia", "tag": "hacia 1750 a.C. · leyes grabadas en una estela de basalto" },
+    { "at": "3.3", "type": "list", "kicker": "Prólogo del Código", "h2": "Los dioses lo llamaron…", "items": [ "para que la justicia brillara en el país", "para destruir al malvado", "para que el fuerte no oprimiera al débil" ] },
+    { "at": "3.4", "type": "checks", "h2": "La <em>ley escrita</em>: una idea enorme", "items": [ "pública", "igual para casos iguales", "el poder, sometido a una norma" ] },
+    { "at": "4.1", "type": "sage", "id": "gilgamesh", "h2": "3 · La muerte", "tag": "rey de Uruk · al morir Enkidu, descubre que él también morirá" },
+    { "at": "4.3", "type": "chain", "kicker": "En busca de la inmortalidad", "nodes": [ { "h": "Utnapishtim", "small": "sobreviviente del diluvio" }, { "h": "la planta", "small": "que rejuvenece" }, { "h": "la serpiente", "small": "se la roba" } ] },
+    { "at": "4.5", "type": "big", "h": "Con las manos vacías", "small": "Gilgamesh contempla las murallas de Uruk" },
+    { "at": "5.1", "type": "quote", "src": "El consejo de Siduri · <i>Epopeya de Gilgamesh</i>", "text": "Llena tu vientre, alégrate día y noche, viste ropas limpias, mira al niño que te toma la mano… esa es la tarea de los seres humanos.", "tag": "una primera sabiduría práctica" },
+    { "at": "5.2", "type": "vs", "kicker": "Sabiduría de la finitud", "no": { "h": "Vencer la muerte", "d": "no podemos" }, "yes": { "h": "Aprender a vivir", "d": "eso sí está en nuestras manos" } },
+    { "at": "6.1", "type": "sage", "id": "enheduanna", "h2": "la primera autora conocida por su nombre", "tag": "sacerdotisa de Ur · hija de Sargón de Acad · himnos a Inanna (atribución discutida)" },
+    { "at": "6.2", "type": "sage", "id": "shuruppak", "h2": "consejos de un padre a su hijo", "tag": "la prudencia" },
+    { "at": "7.1", "type": "big", "kicker": "Balance", "h": "Todavía no es filosofía en sentido estricto", "small": "las respuestas vienen de los dioses y de la tradición" },
+    { "at": "7.2", "type": "list", "kicker": "Pero las preguntas ya están ahí", "items": [ "¿De dónde viene el orden?", "¿Qué es lo justo?", "¿Qué hacer con una vida que termina?" ] },
+    { "at": "7.5", "type": "chips", "kicker": "En el juego: Sumer", "items": [ "Enheduanna", "Shuruppak", "Hammurabi", "Gilgamesh" ], "small": "visítalos y conversa con ellos" }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s1-08.jpg", "move": "in" },
+    { "at": "2.1", "img": "esc-pitagoras.jpg", "move": "r" },
+    { "at": "3.1", "img": "e-29.jpg", "move": "up" },
+    { "at": "3.5", "img": "esc-galileo.jpg", "move": "l" },
+    { "at": "4.1", "img": "esc-heraclito.jpg", "move": "in" },
+    { "at": "5.1", "img": "academia/s1-08.jpg", "move": "out" },
+    { "at": "6.1", "img": "esc-heraclito.jpg", "move": "l" },
+    { "at": "7.1", "img": "esc-aristoteles.jpg", "move": "r" },
+    { "at": "7.7", "img": "e-1.jpg", "move": "in" },
+    { "at": "8.1", "img": "academia/sem-1.jpg", "move": "in" },
+    { "at": "8.3", "img": "esc-parmenides.jpg", "move": "out" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "duo", "a": "pitagoras", "b": "heraclito", "small": "desde extremos opuestos del mundo griego", "big": "el número<br>y el logos" },
+    { "at": "2.1", "type": "sage", "id": "pitagoras", "h2": "de Samos a Crotona, en el sur de Italia", "tag": "una comunidad: escuela filosófica y hermandad religiosa" },
+    { "at": "2.2", "type": "pills", "kicker": "El hombre y la leyenda", "pills": [ "no escribió nada", "la transmigración de las almas", "una vida de purificación" ] },
+    { "at": "3.1", "type": "mega", "kicker": "Su gran intuición, según Aristóteles", "word": "todo es número", "small": "los principios de las matemáticas son los principios de todas las cosas" },
+    { "at": "3.2", "type": "words", "kicker": "Intervalos consonantes = proporciones simples", "items": [ "la octava<br><b>1 : 2</b>", "la quinta<br><b>2 : 3</b>", "la cuarta<br><b>3 : 4</b>" ] },
+    { "at": "3.3", "type": "big", "kicker": "Si la música es número…", "h": "¿Todo el cosmos,<br>una armonía numérica?" },
+    { "at": "3.4", "type": "term", "kicker": "Una noticia tardía y poco segura", "term": "κόσμος · kósmos", "def": "orden y belleza: así habrían llamado los pitagóricos al universo" },
+    { "at": "3.5", "type": "duo", "a": "pitagoras", "b": "galileo", "small": "la física matemática moderna", "big": "heredera" },
+    { "at": "4.1", "type": "sage", "id": "heraclito", "dates": "hacia el 500 a.C.", "h2": "«el Oscuro»", "tag": "aristócrata · solitario · aforismos enigmáticos" },
+    { "at": "4.2", "type": "vs", "kicker": "El principio es el fuego", "no": { "h": "materia inerte" }, "yes": { "h": "símbolo del cambio incesante" } },
+    { "at": "4.3", "type": "quote", "src": "Heráclito · fragmento 30", "text": "Este cosmos, el mismo para todos, no lo hizo ningún dios ni ningún hombre: siempre fue, es y será fuego siempre vivo, que se enciende y se apaga según medida." },
+    { "at": "5.1", "type": "mega", "kicker": "Todo fluye", "word": "πάντα ῥεῖ", "h2": "panta rei" },
+    { "at": "5.2", "type": "quote", "src": "Heráclito", "text": "A los que entran en los mismos ríos les fluyen aguas distintas.", "tag": "«no es posible entrar dos veces en el mismo río» es una paráfrasis de Plutarco" },
+    { "at": "5.4", "type": "term", "kicker": "Pero el cambio no es caos", "term": "λόγος · logos", "def": "una razón, una medida común que rige todo" },
+    { "at": "5.6", "type": "list", "kicker": "Los opuestos están unidos", "items": [ "el camino hacia arriba y hacia abajo es uno y el mismo", "la enfermedad hace dulce la salud", "la guerra es padre de todas las cosas" ] },
+    { "at": "5.7", "type": "eq", "terms": [ { "gr": "tensión", "me": "de los contrarios" } ], "result": { "gr": "armonía", "me": "como el arco y la lira" } },
+    { "at": "6.1", "type": "quote", "src": "Heráclito · fragmento 1", "text": "Los seres humanos no comprenden este logos, aunque es eterno, ni antes de oírlo ni después.", "tag": "un reproche" },
+    { "at": "6.2", "type": "big", "kicker": "Fragmento 50", "h": "Todo es uno", "small": "«escuchando no a mí, sino al logos, es sabio reconocer…»" },
+    { "at": "7.1", "type": "duo", "a": "aristoteles", "b": "tomas", "small": "desde el realismo", "big": "mucho que agradecer" },
+    { "at": "7.2", "type": "checks", "h2": "Vieron bien…", "items": [ "los pitagóricos: la naturaleza tiene medida y proporción", "Heráclito: el cambio no es caos, obedece a un logos" ] },
+    { "at": "7.3", "type": "chain", "kicker": "Primera precisión: el número es real, pero no es lo primero", "nodes": [ { "h": "algo que es contado", "small": "una sustancia con su forma" }, { "h": "su cantidad", "small": "el número" } ], "arrows": [ "tiene" ], "small": "reducirlo todo a número: confundir un aspecto de lo real con lo real entero" },
+    { "at": "7.6", "type": "thesis", "left": "este río", "op": "=", "right": "este río", "small": "aunque su agua sea otra: el cambio necesita algo que permanezca", "tag": "segunda precisión" },
+    { "at": "7.7", "type": "sage", "id": "aristoteles", "h2": "el devenir: acto y potencia", "tag": "una cosa no puede ser y no ser a la vez y en el mismo sentido" },
+    { "at": "8.1", "type": "list", "kicker": "Dos búsquedas", "items": [ "<b>Pitágoras</b>: la estructura numérica permanente", "<b>Heráclito</b>: la ley del cambio" ] },
+    { "at": "8.2", "type": "big", "kicker": "Ambos coinciden", "h": "La realidad tiene un orden inteligible", "small": "accesible a la razón, y no a los sentidos solos" },
+    { "at": "8.3", "type": "sage", "id": "parmenides", "h2": "la semana que viene", "tag": "llevará esa idea al extremo" }
+  ]
+}

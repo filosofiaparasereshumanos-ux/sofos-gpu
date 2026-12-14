@@ -1,0 +1,39 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s2-02.jpg", "move": "in" },
+    { "at": "1.3", "img": "e-1.jpg", "move": "up" },
+    { "at": "2.3", "img": "e-0.jpg", "move": "r" },
+    { "at": "3.1", "img": "obras/escuela-atenas.jpg", "move": "zoom" },
+    { "at": "4.1", "img": "esc-platon.jpg", "move": "l" },
+    { "at": "5.1", "img": "e-29.jpg", "move": "in" },
+    { "at": "6.1", "img": "esc-socrates.jpg", "move": "r" },
+    { "at": "7.1", "img": "esc-platon.jpg", "move": "out" },
+    { "at": "8.3", "img": "academia/sem-2.jpg", "move": "up" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "sage", "id": "platon", "h2": "familia aristocrática, emparentada con Solón por línea materna", "tag": "Atenas, hacia el 428 o 427 a. C." },
+    { "at": "1.2", "type": "big", "kicker": "Una tradición tardía · Diógenes Laercio", "h": "¿Aristocles, apodado «el ancho»?", "small": "Platón alude a lo ancho; no es seguro" },
+    { "at": "1.3", "type": "chain", "kicker": "De joven quiso dedicarse a la política", "nodes": [ { "h": "Los Treinta", "small": "un gobierno violento" }, { "h": "La democracia restaurada", "small": "condena a Sócrates" } ], "arrows": [ "luego" ], "small": "dos experiencias que lo desengañaron" },
+    { "at": "2.1", "type": "quote", "src": "Platón · <i>Carta séptima</i>", "text": "Los males de la humanidad no cesarán hasta que los filósofos gobiernen o los gobernantes filosofen.", "tag": "autenticidad discutida · muchos la creen auténtica o bien informada" },
+    { "at": "2.3", "type": "chips", "kicker": "Viajes", "items": [ "Sur de Italia · los pitagóricos", "Arquitas de Tarento", "Siracusa · Dionisio I", "Dionisio II" ], "hl": [2, 3], "small": "tres intentos de influir en los tiranos, con resultados desastrosos" },
+    { "at": "3.1", "type": "term", "kicker": "Hacia el 387 a. C.", "term": "Academia", "def": "junto al bosque consagrado al héroe Academo, en las afueras de Atenas" },
+    { "at": "3.2", "type": "vs", "no": { "h": "Una universidad moderna" }, "yes": { "h": "Una comunidad de investigación", "d": "matemáticas · astronomía · dialéctica · política" } },
+    { "at": "3.3", "type": "big", "kicker": "Una tradición muy tardía: en su entrada…", "h": "«Que no entre nadie que no sepa geometría»" },
+    { "at": "3.4", "type": "timeline", "points": [ { "y": "c. 387 a. C.", "t": "funda la Academia" }, { "y": "c. 348/347", "t": "muere Platón" }, { "y": "hoy", "t": "nuestras academias" } ] },
+    { "at": "4.1", "type": "pills", "strike": [ "tratados" ], "h2": "<em>diálogos</em>, casi siempre con Sócrates como protagonista", "pills": [ "conservamos <b>todas</b> las obras atribuidas", "algunas de autenticidad <b>dudosa</b>" ] },
+    { "at": "4.3", "type": "mega", "kicker": "Diálogos de juventud · <i>Eutifrón</i>, <i>Laques</i>", "word": "ἀπορία", "h2": "aporía · «sin salida»", "small": "buscan definiciones y terminan sin respuesta<br>(el <i>Critón</i>, del mismo grupo, no acaba en aporía)" },
+    { "at": "4.5", "type": "list", "kicker": "Tres grupos de diálogos", "items": [ "<b>Juventud</b> · <i>Eutifrón</i>, <i>Laques</i>, <i>Critón</i>", "<b>Madurez</b> · <i>Fedón</i>, <i>Banquete</i>, <i>República</i>, <i>Fedro</i>: las Ideas", "<b>Entre medio y tardío</b> · el <i>Parménides</i> las examina", "<b>Tardíos</b> · <i>Sofista</i>, <i>Timeo</i>, <i>Leyes</i>" ] },
+    { "at": "5.1", "type": "pills", "kicker": "La cronología se apoya en…", "pills": [ "la <b>estilometría</b> · el estudio del estilo", "<b>indicios internos</b>" ], "h2": "pero no es indiscutible" },
+    { "at": "5.2", "type": "term", "kicker": "Paginación Stephanus", "term": "514a", "def": "página + letra de la a a la e · edición de Henri Estienne, Ginebra, 1578" },
+    { "at": "5.3", "type": "thesis", "left": "<i>República</i> 514a", "op": "=", "right": "la caverna", "small": "en cualquier edición del mundo" },
+    { "at": "6.1", "type": "quote", "src": "¿Por qué diálogos? · <i>Fedro</i>", "text": "Los textos parecen hablar con inteligencia, pero si les preguntas algo, responden siempre lo mismo.", "tag": "y no saben defenderse" },
+    { "at": "6.3", "type": "big", "kicker": "<i>Carta séptima</i>", "h": "Sobre lo más serio, no hay ni habrá un escrito de Platón" },
+    { "at": "6.4", "type": "chain", "kicker": "Escuela de Tubinga · doctrinas no escritas", "nodes": [ { "h": "La Academia", "small": "enseñanza oral" }, { "h": "Aristóteles", "small": "da noticia de ellas" } ], "small": "un debate abierto" },
+    { "at": "7.1", "type": "eq", "kicker": "El método de Platón", "terms": [ { "gr": "διαλέγεσθαι", "tr": "dialégesthai", "me": "conversar" } ], "result": { "gr": "διαλεκτική", "tr": "dialéctica", "me": "el método" } },
+    { "at": "7.2", "type": "steps", "src": "Platón · <i>República</i>", "small": "la cumbre del saber: sin imágenes sensibles, asciende…", "items": [ "de hipótesis", "en hipótesis", "hasta un principio no hipotético" ] },
+    { "at": "7.3", "type": "compare", "kicker": "<i>Fedro</i> · un doble movimiento", "a": { "h": "Reunión", "small": "abarca en una idea lo disperso" }, "b": { "h": "División", "small": "corta según las articulaciones naturales" }, "small": "como un buen carnicero" },
+    { "at": "8.1", "type": "big", "kicker": "El dialéctico", "h": "Dar y recibir razón", "small": "rendir cuentas de lo que afirma: la herencia socrática hecha método" },
+    { "at": "8.3", "type": "quote", "src": "Alfred North Whitehead · siglo XX", "text": "Toda la tradición filosófica europea puede describirse como una serie de notas a pie de página a Platón.", "tag": "exagera, pero no tanto" },
+    { "at": "8.5", "type": "big", "kicker": "La próxima semana", "h": "La teoría de las Ideas" }
+  ]
+}

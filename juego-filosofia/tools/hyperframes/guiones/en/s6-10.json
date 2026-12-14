@@ -1,0 +1,362 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s6-10.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.2",
+   "img": "esc-pascal.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.4",
+   "img": "esc-agustin.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "e-34.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "e-38.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-descartes.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.1",
+   "img": "e-18.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-algazali.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.3",
+   "img": "esc-hume.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.3",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.1",
+   "img": "e-5.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "sage",
+   "id": "pascal",
+   "h2": "Clermont · a prodigy",
+   "tag": "conic sections at sixteen · a calculating machine · the vacuum · probability, with Fermat"
+  },
+  {
+   "at": "1.3",
+   "type": "mega",
+   "kicker": "The night of November 23, 1654",
+   "word": "1654",
+   "h2": "a religious experience",
+   "small": "written on a paper he kept sewn into his clothing until his death"
+  },
+  {
+   "at": "2.1",
+   "type": "quote",
+   "src": "The <i>Memorial</i>",
+   "text": "Fire. God of Abraham, God of Isaac, God of Jacob, not of the philosophers and the learned."
+  },
+  {
+   "at": "2.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "God of the philosophers",
+    "small": "demonstrated by metaphysics"
+   },
+   "b": {
+    "h": "Living God",
+    "small": "of Abraham, Isaac and Jacob"
+   },
+   "small": "against much of what we studied this semester"
+  },
+  {
+   "at": "2.4",
+   "type": "chain",
+   "kicker": "Port-Royal · Jansenism",
+   "nodes": [
+    {
+     "h": "Augustine",
+     "small": "a strict reading on grace"
+    },
+    {
+     "h": "Jansenists"
+    },
+    {
+     "h": "Jesuits",
+     "small": "heirs of Molina"
+    }
+   ],
+   "arrows": [
+    "→",
+    "against"
+   ],
+   "small": "<i>Provincial Letters</i>: irony against the Jesuits’ casuistic morality"
+  },
+  {
+   "at": "3.1",
+   "type": "thesis",
+   "left": "human being",
+   "right": "thinking reed",
+   "small": "<i>Pensées</i> (he dies in 1662): the weakest in nature",
+   "tag": "suspended between two infinities: the infinitely large and the infinitely small"
+  },
+  {
+   "at": "3.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two spirits",
+   "a": {
+    "h": "Geometry",
+    "small": "reasons from clear principles"
+   },
+   "b": {
+    "h": "Finesse",
+    "small": "grasps the subtle at a single glance"
+   }
+  },
+  {
+   "at": "3.4",
+   "type": "quote",
+   "src": "Pascal · <i>Pensées</i>",
+   "text": "The heart has its reasons, which reason does not know."
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "The wager",
+   "h": "We cannot avoid betting",
+   "small": "reason cannot decide whether God exists, but to live is already to choose"
+  },
+  {
+   "at": "4.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Betting that God exists",
+   "a": {
+    "h": "If you win",
+    "small": "you win everything: an infinitely happy life"
+   },
+   "b": {
+    "h": "If you lose",
+    "small": "you lose nothing comparable"
+   },
+   "small": "decision theory before that theory existed"
+  },
+  {
+   "at": "4.5",
+   "type": "list",
+   "kicker": "The critics object",
+   "items": [
+    "one cannot believe at will",
+    "there are many possible gods to bet on",
+    "Pascal: start by acting as if one believed"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "timeline",
+   "kicker": "Nicolas Malebranche · priest of the Oratory",
+   "points": [
+    {
+     "y": "1638",
+     "t": "born in Paris"
+    },
+    {
+     "y": "1664",
+     "t": "reads the <em>Treatise on Man</em>"
+    },
+    {
+     "y": "1674–1675",
+     "t": "<em>The Search after Truth</em>"
+    }
+   ],
+   "small": "uniting Descartes and Augustine; such enthusiasm it gave him palpitations"
+  },
+  {
+   "at": "5.3",
+   "type": "mega",
+   "kicker": "Facing Elisabeth’s problem, a radical doctrine",
+   "word": "occasionalism"
+  },
+  {
+   "at": "6.1",
+   "type": "term",
+   "term": "True cause",
+   "def": "One between which and its effect the mind perceives a necessary connection."
+  },
+  {
+   "at": "6.2",
+   "type": "checks",
+   "no": true,
+   "h2": "But I see no necessary connection between…",
+   "items": [
+    "my will and the movement of my arm",
+    "one ball that strikes and another that moves"
+   ]
+  },
+  {
+   "at": "6.3",
+   "type": "thesis",
+   "left": "omnipotent will",
+   "op": "→",
+   "right": "effect",
+   "small": "the only necessary connection we conceive",
+   "tag": "God alone is a true cause; creatures, occasional causes under general laws"
+  },
+  {
+   "at": "7.1",
+   "type": "sage",
+   "id": "algazali",
+   "h2": "Late 11th century: something similar",
+   "tag": "the Cartesians La Forge and Geulincx also anticipated him"
+  },
+  {
+   "at": "7.2",
+   "type": "vs",
+   "soft": true,
+   "kicker": "The vision in God: we do not see…",
+   "no": {
+    "h": "Things directly"
+   },
+   "yes": {
+    "h": "The ideas in God"
+   }
+  },
+  {
+   "at": "7.3",
+   "type": "sage",
+   "id": "hume",
+   "h2": "An unexpected heir",
+   "tag": "he takes God out of the equation: no necessary connection perceived in nature"
+  },
+  {
+   "at": "8.1",
+   "type": "checks",
+   "h2": "From realism: in Pascal there is a profound truth",
+   "items": [
+    "the human being is not known by geometry alone",
+    "the heart grasps principles reason does not demonstrate"
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "chain",
+   "kicker": "But Thomas does not set the philosophers’ God against Abraham’s",
+   "nodes": [
+    {
+     "h": "Reason",
+     "small": "can reach the existence of God"
+    },
+    {
+     "h": "Faith",
+     "small": "does not cancel that knowledge: it elevates it"
+    }
+   ],
+   "arrows": [
+    "+"
+   ]
+  },
+  {
+   "at": "8.4",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Malebranche",
+   "no": {
+    "h": "Creatures without efficacy",
+    "d": "what occasionalism takes away"
+   },
+   "yes": {
+    "h": "God’s sovereignty",
+    "d": "his vivid sense of it, worthy of admiration"
+   }
+  },
+  {
+   "at": "8.6",
+   "type": "steps",
+   "src": "Thomas: giving things the power to be causes",
+   "small": "is more worthy of God, like a teacher…",
+   "items": [
+    "a teacher",
+    "wise students",
+    "capable of teaching others"
+   ]
+  },
+  {
+   "at": "8.8",
+   "type": "big",
+   "kicker": "Against the vision in God",
+   "h": "We know the things themselves",
+   "small": "not their ideas in God"
+  },
+  {
+   "at": "9.1",
+   "type": "timeline",
+   "kicker": "So ends the sixth semester",
+   "points": [
+    {
+     "y": "Cusa",
+     "t": "learned ignorance"
+    },
+    {
+     "y": "Pico",
+     "t": "human dignity"
+    },
+    {
+     "y": "Salamanca",
+     "t": "law of nations"
+    },
+    {
+     "y": "Suárez",
+     "t": "grace and metaphysics"
+    },
+    {
+     "y": "Rationalism",
+     "t": "God, the soul and the world"
+    }
+   ]
+  },
+  {
+   "at": "9.3",
+   "type": "chips",
+   "kicker": "Semester seven",
+   "items": [
+    "Locke",
+    "Berkeley",
+    "Hume",
+    "Kant"
+   ],
+   "hl": [
+    3
+   ],
+   "small": "experience puts reason to the test · now, the exam: good luck!"
+  }
+ ]
+}

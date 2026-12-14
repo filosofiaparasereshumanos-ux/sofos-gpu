@@ -1,0 +1,330 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s8-06.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "e-29.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "4.1",
+   "img": "e-22.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-wittgenstein.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.4",
+   "img": "academia/sem-8.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "e-7.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.5",
+   "img": "esc-tomas.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-heidegger.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.3",
+   "img": "e-18.jpg",
+   "move": "up"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "compare",
+   "a": {
+    "h": "phenomenology",
+    "small": "and existentialism · Germany and France"
+   },
+   "b": {
+    "h": "analytic philosophy",
+    "small": "another line"
+   },
+   "arrow": "meanwhile",
+   "small": "starting point: not existence or consciousness, but logic and language"
+  },
+  {
+   "at": "1.3",
+   "type": "big",
+   "kicker": "A strong suspicion",
+   "h": "What if metaphysics comes from misunderstanding language?"
+  },
+  {
+   "at": "2.1",
+   "type": "timeline",
+   "kicker": "Gottlob Frege, a mathematician at Jena",
+   "points": [
+    {
+     "y": "1879",
+     "t": "Concept-Script"
+    },
+    {
+     "y": "1884",
+     "t": "Foundations"
+    },
+    {
+     "y": "1892",
+     "t": "Sense and Reference"
+    }
+   ],
+   "small": "the modern logic of quantifiers: the greatest renewal since Aristotle"
+  },
+  {
+   "at": "2.3",
+   "type": "vs",
+   "kicker": "The context principle",
+   "no": {
+    "h": "The word in isolation"
+   },
+   "yes": {
+    "h": "The word in a proposition",
+    "d": "that is where we ask for its meaning"
+   }
+  },
+  {
+   "at": "3.1",
+   "type": "compare",
+   "kicker": "<i>On Sense and Reference</i> · 1892",
+   "a": {
+    "h": "morning star"
+   },
+   "b": {
+    "h": "evening star"
+   },
+   "arrow": "Venus",
+   "small": "the same reference, two senses: two modes of presenting it"
+  },
+  {
+   "at": "3.3",
+   "type": "big",
+   "kicker": "An astronomical discovery, not a triviality",
+   "h": "“The morning star is the evening star”",
+   "small": "the distinction will reappear in week seven"
+  },
+  {
+   "at": "4.1",
+   "type": "chain",
+   "kicker": "A paradox in Frege’s system",
+   "nodes": [
+    {
+     "h": "Bertrand Russell"
+    },
+    {
+     "h": "Gottlob Frege"
+    }
+   ],
+   "arrows": [
+    "→ a letter, 1902 →"
+   ],
+   "small": "the set of all sets that do not belong to themselves"
+  },
+  {
+   "at": "4.2",
+   "type": "list",
+   "kicker": "<i>On Denoting</i> · 1905",
+   "h2": "“The present king of France is bald” says that…",
+   "items": [
+    "there exists a king of France",
+    "only one",
+    "and he is bald: <b>false</b>, not meaningless"
+   ]
+  },
+  {
+   "at": "4.4",
+   "type": "compare",
+   "a": {
+    "h": "GRAMMAR",
+    "small": "deceives"
+   },
+   "b": {
+    "h": "LOGICAL FORM",
+    "small": "reveals what we are really saying"
+   }
+  },
+  {
+   "at": "5.1",
+   "type": "sage",
+   "id": "wittgenstein",
+   "quote": "The world is the totality of facts, not of things.",
+   "h2": "<i>Tractatus Logico-Philosophicus</i> · 1921",
+   "tag": "Russell’s student at Cambridge"
+  },
+  {
+   "at": "5.3",
+   "type": "term",
+   "term": "Picture theory",
+   "def": "a proposition is a logical picture of a possible fact: only what can picture facts has sense"
+  },
+  {
+   "at": "5.4",
+   "type": "pills",
+   "strike": [
+    "false"
+   ],
+   "h2": "ethics · aesthetics · metaphysics: <em>nonsensical</em>",
+   "pills": [
+    "they try to say what can only be shown"
+   ]
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "The mystical exists: it shows itself",
+   "h": "A ladder to be thrown away after climbing it"
+  },
+  {
+   "at": "6.3",
+   "type": "quote",
+   "src": "<i>Tractatus</i> · the last sentence",
+   "text": "What we cannot speak about, we must remain silent about."
+  },
+  {
+   "at": "6.4",
+   "type": "chain",
+   "kicker": "Wittgenstein against Wittgenstein",
+   "nodes": [
+    {
+     "h": "<i>Tractatus</i>",
+     "small": "1921"
+    },
+    {
+     "h": "<i>Philosophical Investigations</i>",
+     "small": "1953, after his death"
+    }
+   ],
+   "arrows": [
+    "→ criticism →"
+   ]
+  },
+  {
+   "at": "7.1",
+   "type": "chips",
+   "kicker": "The Vienna Circle",
+   "items": [
+    "Moritz Schlick",
+    "Rudolf Carnap"
+   ],
+   "hl": [
+    0
+   ],
+   "small": "read the <i>Tractatus</i> as an anti-metaphysical manifesto"
+  },
+  {
+   "at": "7.2",
+   "type": "term",
+   "kicker": "Logical positivism",
+   "term": "Verification principle",
+   "def": "a proposition has meaning only if it is a logical truth or can be verified by experience"
+  },
+  {
+   "at": "7.3",
+   "type": "big",
+   "kicker": "Rudolf Carnap · 1932",
+   "h": "The Elimination of Metaphysics",
+   "small": "through logical analysis of language"
+  },
+  {
+   "at": "8.1",
+   "type": "duo",
+   "a": "aristoteles",
+   "b": "tomas",
+   "small": "much to learn:",
+   "big": "logical rigor, distrust of empty words"
+  },
+  {
+   "at": "8.3",
+   "type": "pills",
+   "kicker": "An assumption the realist rejects",
+   "strike": [
+    "meaningful = verifiable by the senses"
+   ],
+   "h2": "would decide in advance that the only things that exist are",
+   "pills": [
+    "what can be seen",
+    "what can be measured"
+   ]
+  },
+  {
+   "at": "8.5",
+   "type": "list",
+   "kicker": "The intellect does not merely record facts",
+   "h2": "it grasps in them…",
+   "items": [
+    "being",
+    "essence",
+    "cause"
+   ]
+  },
+  {
+   "at": "8.6",
+   "type": "sage",
+   "id": "aristoteles",
+   "quote": "Being is said in many ways.",
+   "tag": "by analogy: it does not fit into a single logical sign"
+  },
+  {
+   "at": "8.7",
+   "type": "vs",
+   "kicker": "The unsayable",
+   "no": {
+    "h": "Condemned to silence"
+   },
+   "yes": {
+    "h": "Analogical concepts",
+    "d": "and humble ones: the task of metaphysics"
+   }
+  },
+  {
+   "at": "9.1",
+   "type": "quote",
+   "src": "Heidegger, quoted by Carnap",
+   "text": "The nothing itself nothings.",
+   "tag": "a pseudo-proposition: an attitude toward life, like musicians without musical talent"
+  },
+  {
+   "at": "9.3",
+   "type": "list",
+   "kicker": "The program did not fall to a single objection",
+   "items": [
+    "the principle is neither a logical truth nor verifiable",
+    "Popper: universal laws cannot be verified",
+    "Quine, 1951: against the analytic and the synthetic",
+    "no satisfactory criterion was ever formulated"
+   ]
+  },
+  {
+   "at": "9.5",
+   "type": "big",
+   "kicker": "Next week",
+   "h": "Metaphysics comes back through the door of logic"
+  }
+ ]
+}

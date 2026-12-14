@@ -1,0 +1,44 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s3-01.jpg", "move": "in" },
+    { "at": "2.1", "img": "e-2.jpg", "move": "up" },
+    { "at": "3.1", "img": "academia/sem-3.jpg", "move": "r" },
+    { "at": "4.1", "img": "esc-socrates.jpg", "move": "l" },
+    { "at": "5.1", "img": "esc-diogenes.jpg", "move": "in" },
+    { "at": "6.4", "img": "e-2.jpg", "move": "out" },
+    { "at": "7.2", "img": "e-24.jpg", "move": "r" },
+    { "at": "8.1", "img": "esc-diogenes.jpg", "move": "out" },
+    { "at": "9.1", "img": "esc-aristoteles.jpg", "move": "l" },
+    { "at": "9.6", "img": "e-1.jpg", "move": "up" },
+    { "at": "9.7", "img": "esc-tomas.jpg", "move": "in" }
+  ],
+  "beats": [
+    { "at": "1.2", "type": "duo", "a": "platon", "b": "aristoteles", "small": "el semestre anterior:", "big": "las dos grandes metafísicas" },
+    { "at": "1.3", "type": "timeline", "kicker": "Ahora damos un salto: la época helenística", "points": [
+      { "y": "323 a.C.", "t": "muere Alejandro Magno en Babilonia" }, { "y": "322 a.C.", "t": "muere Aristóteles" }, { "y": "31 a.C.", "t": "batalla de Accio" } ] },
+    { "at": "2.1", "type": "compare", "kicker": "El mundo cambia de escala", "a": { "h": "POLIS", "small": "la ciudad independiente" }, "b": { "h": "REINOS", "small": "los sucesores de Alejandro · luego Roma" }, "arrow": "absorbida por", "small": "el griego, lengua común de Egipto a la India · Alejandría rivaliza con Atenas" },
+    { "at": "2.5", "type": "big", "kicker": "Súbditos de imperios lejanos", "h": "¿Cómo vivir bien, con serenidad,<br>en un mundo que no controlamos?" },
+    { "at": "3.1", "type": "chain", "kicker": "«Sobre todo ética»: verdad a medias", "nodes": [ { "h": "física" }, { "h": "lógica" }, { "h": "la vida buena", "small": "medicina del alma · arte de vivir" } ], "arrows": [ "+", "al servicio de" ] },
+    { "at": "3.5", "type": "chips", "kicker": "Este semestre", "items": [ "cínicos", "epicúreos", "estoicos", "escépticos", "Roma", "Alejandría", "Plotino" ], "hl": [6], "small": "el neoplatonismo, gran puente hacia la Edad Media" },
+    { "at": "4.1", "type": "chain", "kicker": "Empecemos por los más provocadores", "nodes": [ { "h": "Sócrates" }, { "h": "Antístenes", "small": "de Atenas" } ], "arrows": [ "discípulo" ], "small": "presente en su muerte, según el <i>Fedón</i> de Platón" },
+    { "at": "4.3", "type": "thesis", "left": "virtud", "op": "basta para", "right": "felicidad", "small": "sin nada más que la fuerza de un Sócrates", "tag": "Antístenes admiraba la fortaleza socrática" },
+    { "at": "4.4", "type": "quote", "src": "Atribuida a Antístenes", "text": "Preferiría enloquecer antes que sentir placer.", "tag": "¿fundador del cinismo? Muchos estudiosos dudan de un vínculo directo con Diógenes" },
+    { "at": "5.1", "type": "sage", "id": "diogenes", "h2": "el cínico por excelencia", "tag": "llegó a Atenas desterrado" },
+    { "at": "5.2", "type": "mega", "kicker": "Una tinaja de barro · comer y dormir en público", "word": "κύων", "h2": "kyon · «perro»", "small": "de ahí el nombre de <b>cínicos</b>" },
+    { "at": "5.3", "type": "big", "kicker": "Su lema, según Diógenes Laercio", "h": "Alterar la moneda", "small": "desacreditar las convenciones para volver a la naturaleza" },
+    { "at": "5.4", "type": "term", "kicker": "La virtud se alcanza con lo mínimo", "term": "ἄσκησις · áskesis", "def": "entrenamiento del cuerpo y del alma" },
+    { "at": "6.1", "type": "list", "kicker": "Anécdotas célebres, no todas históricas", "items": [ "de día, con una lámpara: «busco un ser humano»", "a Alejandro Magno: que se aparte, que le tapa el sol" ] },
+    { "at": "6.4", "type": "mega", "kicker": "¿De dónde eres?", "word": "κοσμοπολίτης", "h2": "kosmopolítes · ciudadano del mundo", "small": "nos llega por Diógenes Laercio (s. III d.C.) · los estoicos lo harán ideal" },
+    { "at": "7.1", "type": "term", "kicker": "Incluso ante los poderosos", "term": "παρρησία · parresía", "def": "la franqueza de decirlo todo" },
+    { "at": "7.2", "type": "compare", "a": { "h": "Crates de Tebas", "small": "regaló su fortuna" }, "b": { "h": "Hiparquia de Maronea", "small": "contra la voluntad de su familia" }, "arrow": "la misma vida", "sym": true, "small": "Crates, discípulo de Diógenes · Hiparquia se casó con él" },
+    { "at": "7.3", "type": "quote", "src": "Hiparquia, ante un rival que le reprochó dejar el telar", "text": "No he perdido el tiempo: lo he dedicado a educarme.", "tag": "una de las pocas filósofas antiguas cuyas palabras nos han llegado" },
+    { "at": "8.1", "type": "chain", "kicker": "Menos una teoría que un modo de vida", "nodes": [ { "h": "Diógenes" }, { "h": "Crates" }, { "h": "Zenón de Citio", "small": "fundador del estoicismo" } ], "arrows": [ "→", "alumno →" ] },
+    { "at": "8.2", "type": "pills", "kicker": "Una herencia enorme", "h2": "en estoicos, monjes cristianos y críticos de la sociedad", "pills": [ "crítica de las <b>convenciones</b>", "desprecio de la <b>riqueza</b>", "<b>autárkeia</b> · autosuficiencia" ] },
+    { "at": "8.3", "type": "big", "kicker": "La pregunta cínica del semestre", "h": "¿Cuánto necesitamos realmente para vivir bien?" },
+    { "at": "9.1", "type": "checks", "h2": "Un realista: el cinismo <em>acierta</em> en algo serio", "items": [ "la felicidad no depende de riqueza ni fama", "la virtud exige entrenamiento", "y libertad interior" ] },
+    { "at": "9.3", "type": "vs", "kicker": "Pero confunde la naturaleza con el instinto", "no": { "h": "Convenciones arbitrarias", "d": "costumbres, pudor, ley y ciudad, para destruir" }, "yes": { "h": "Obras de la razón", "d": "perfeccionan una naturaleza racional y social" } },
+    { "at": "9.6", "type": "sage", "id": "aristoteles", "quote": "El ser humano es por naturaleza un animal político; quien no necesita vivir en una ciudad es una bestia o un dios.", "tag": "<i>Política</i>" },
+    { "at": "9.7", "type": "pills", "strike": [ "necesitar lo mínimo" ], "h2": "la virtud: <em>usar bien</em> los bienes según la razón", "pills": [ "la amistad", "la familia", "los bienes exteriores" ] },
+    { "at": "9.8", "type": "big", "kicker": "Un riesgo", "h": "Del desprecio a la soberbia" }
+  ]
+}

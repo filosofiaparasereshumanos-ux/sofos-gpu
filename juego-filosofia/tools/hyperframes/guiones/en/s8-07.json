@@ -1,0 +1,337 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s8-07.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "e-29.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.3",
+   "img": "e-18.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-kant.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.2",
+   "img": "esc-leibniz.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.3",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "e-37.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "8.1",
+   "img": "academia/sem-8.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.4",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.6",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.1",
+   "img": "academia/s8-07.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "Barely twenty years later",
+   "h": "Analytic philosophy does metaphysics again",
+   "small": "with very fine logical instruments"
+  },
+  {
+   "at": "1.2",
+   "type": "pills",
+   "h2": "today, one of the liveliest fields",
+   "pills": [
+    "the English-speaking academic world"
+   ]
+  },
+  {
+   "at": "1.4",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Its protagonists",
+   "no": {
+    "h": "Thomists or phenomenologists"
+   },
+   "yes": {
+    "h": "Logicians",
+    "d": "of the school of Frege and Russell; Quine, talking with Carnap"
+   }
+  },
+  {
+   "at": "2.1",
+   "type": "big",
+   "kicker": "Quine · <i>On What There Is</i> · 1948",
+   "h": "What is there? Everything.",
+   "small": "the hard part is knowing what counts as everything"
+  },
+  {
+   "at": "2.4",
+   "type": "term",
+   "term": "Ontological commitment",
+   "def": "a theory is committed to whatever its quantified variables must be able to range over for it to be true"
+  },
+  {
+   "at": "3.1",
+   "type": "thesis",
+   "left": "to be",
+   "right": "to be the value of a variable",
+   "small": "if physics needs to say there are numbers, I am committed to numbers"
+  },
+  {
+   "at": "3.3",
+   "type": "chain",
+   "kicker": "<i>Two Dogmas of Empiricism</i> · 1951",
+   "nodes": [
+    {
+     "h": "analytic / synthetic",
+     "small": "Carnap’s boundary, under attack"
+    },
+    {
+     "h": "metaphysics",
+     "small": "the abstract part of our theories"
+    }
+   ],
+   "arrows": [
+    "→ no boundary →"
+   ],
+   "small": "it stops being nonsense"
+  },
+  {
+   "at": "4.1",
+   "type": "mega",
+   "kicker": "Peter Strawson · Oxford · 1959",
+   "word": "<i>Individuals</i>",
+   "h2": "an essay in descriptive metaphysics",
+   "small": "a subtitle that was a provocation"
+  },
+  {
+   "at": "4.2",
+   "type": "compare",
+   "a": {
+    "h": "REVISIONARY",
+    "small": "corrects our conceptual scheme · Leibniz"
+   },
+   "b": {
+    "h": "DESCRIPTIVE",
+    "small": "describes it · Aristotle, Kant"
+   },
+   "sym": true
+  },
+  {
+   "at": "4.3",
+   "type": "chips",
+   "kicker": "The basic particulars",
+   "items": [
+    "material bodies",
+    "persons"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "Saul Kripke · Princeton · 1970",
+   "h": "<i>Naming and Necessity</i>",
+   "small": "the decisive turn"
+  },
+  {
+   "at": "5.2",
+   "type": "term",
+   "kicker": "Against “proper name = description”",
+   "term": "Rigid designator",
+   "def": "designates the same individual in every possible world"
+  },
+  {
+   "at": "5.3",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "might not have been the teacher of Alexander…",
+   "tag": "…but could not have failed to be Aristotle"
+  },
+  {
+   "at": "6.1",
+   "type": "thesis",
+   "left": "water",
+   "right": "H₂O",
+   "small": "discovered by chemistry through experiments; if true, it is necessary",
+   "tag": "necessary truths known a posteriori"
+  },
+  {
+   "at": "6.3",
+   "type": "chain",
+   "kicker": "Essentialism returns",
+   "nodes": [
+    {
+     "h": "Aristotle",
+     "small": "and the scholastics"
+    },
+    {
+     "h": "Kripke"
+    }
+   ],
+   "arrows": [
+    "→ returns →"
+   ],
+   "small": "things have essential properties"
+  },
+  {
+   "at": "6.4",
+   "type": "vs",
+   "kicker": "Possible worlds, according to Kripke",
+   "no": {
+    "h": "Discovered with a telescope"
+   },
+   "yes": {
+    "h": "Stipulated",
+    "d": "when we describe how things might have been"
+   }
+  },
+  {
+   "at": "7.1",
+   "type": "term",
+   "kicker": "David Lewis · 1986 · much further",
+   "term": "Modal realism",
+   "def": "possible worlds really exist, as concrete as our own, though isolated from it"
+  },
+  {
+   "at": "7.3",
+   "type": "words",
+   "kicker": "“Actual,” an indexical term",
+   "items": [
+    "here",
+    "now",
+    "actual"
+   ]
+  },
+  {
+   "at": "7.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "An incredulous stare",
+   "a": {
+    "h": "COST",
+    "small": "an incredible thesis"
+   },
+   "b": {
+    "h": "BENEFIT",
+    "small": "theoretical, according to Lewis"
+   },
+   "small": "almost no one follows him all the way; almost everyone argues with him"
+  },
+  {
+   "at": "8.1",
+   "type": "checks",
+   "h2": "Good news for realism",
+   "items": [
+    "a nature that does not depend on how we name it",
+    "science discovers essences, not just regularities"
+   ]
+  },
+  {
+   "at": "8.2",
+   "type": "pills",
+   "kicker": "Do not confuse the vocabularies",
+   "h2": "Kripke: a <em>modal</em> essentialism",
+   "pills": [
+    "necessary properties",
+    "in every possible world in which the thing exists"
+   ]
+  },
+  {
+   "at": "8.4",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "essence: the substantial form",
+   "tag": "the inner principle that makes a thing be what it is and act as it acts"
+  },
+  {
+   "at": "8.5",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "KRIPKE",
+    "small": "says what is necessary"
+   },
+   "b": {
+    "h": "ARISTOTLE",
+    "small": "asks why it is so"
+   }
+  },
+  {
+   "at": "8.6",
+   "type": "pills",
+   "strike": [
+    "being = the value of a variable",
+    "concrete worlds without a common cause"
+   ],
+   "h2": "being: <em>the act</em> that makes each being exist",
+   "pills": [
+    "the possible is grounded in the real",
+    "in the potencies of things",
+    "ultimately, in God"
+   ]
+  },
+  {
+   "at": "9.1",
+   "type": "chain",
+   "kicker": "Notice the irony",
+   "nodes": [
+    {
+     "h": "Frege",
+     "small": "and Russell create logic"
+    },
+    {
+     "h": "Vienna",
+     "small": "uses it against metaphysics"
+    },
+    {
+     "h": "Quine…",
+     "small": "Kripke and Lewis ask again"
+    }
+   ]
+  },
+  {
+   "at": "9.3",
+   "type": "big",
+   "h": "Aristotle’s questions come back",
+   "small": "next week: the Thomists of the twentieth century"
+  }
+ ]
+}

@@ -1,0 +1,330 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s7-03.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.4",
+   "img": "e-5.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.2",
+   "img": "esc-locke.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "e-29.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "academia/sem-7.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "e-27.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.5",
+   "img": "e-23.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "academia/s7-03.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.5",
+   "img": "esc-hume.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.1",
+   "img": "e-5.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.7",
+   "img": "e-28.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.9",
+   "img": "e-23.jpg",
+   "move": "up"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "timeline",
+   "kicker": "George Berkeley · 1685–1753 · Trinity College, Dublín",
+   "points": [
+    {
+     "y": "1709",
+     "t": "Nueva teoría de la visión"
+    },
+    {
+     "y": "1710",
+     "t": "Tratado sobre los principios"
+    },
+    {
+     "y": "1713",
+     "t": "Tres diálogos entre Hilas y Filonús"
+    }
+   ],
+   "small": "leyó a Locke y a Malebranche"
+  },
+  {
+   "at": "1.3",
+   "type": "chips",
+   "kicker": "Una vida entre dos orillas",
+   "items": [
+    "Irlanda",
+    "Bermudas",
+    "Rhode Island",
+    "Cloyne"
+   ],
+   "hl": [
+    3
+   ],
+   "small": "terminó como obispo anglicano de Cloyne"
+  },
+  {
+   "at": "1.4",
+   "type": "mega",
+   "kicker": "Su filosofía",
+   "word": "inmaterialismo",
+   "small": "en defensa del sentido común, contra escépticos y ateos"
+  },
+  {
+   "at": "2.2",
+   "type": "big",
+   "kicker": "Desde Locke: si solo conocemos ideas…",
+   "h": "¿Con qué derecho afirmamos una materia no percibida?"
+  },
+  {
+   "at": "2.3",
+   "type": "compare",
+   "a": {
+    "h": "Locke",
+    "small": "la sustancia material: un «no sé qué»"
+   },
+   "b": {
+    "h": "Berkeley",
+    "small": "no es nada: su noción es contradictoria"
+   },
+   "arrow": "el paso siguiente"
+  },
+  {
+   "at": "3.1",
+   "type": "vs",
+   "kicker": "Contra las ideas abstractas",
+   "no": {
+    "h": "Un triángulo en general",
+    "d": "ni rectángulo ni oblicuo,<br>ni equilátero ni escaleno"
+   },
+   "yes": {
+    "h": "Toda idea es particular",
+    "d": "general solo como signo<br>de otras semejantes"
+   }
+  },
+  {
+   "at": "3.4",
+   "type": "big",
+   "kicker": "La abstracción más vacía de todas",
+   "h": "la materia",
+   "small": "extensión sin color ni dureza, que existe sin que nadie la perciba"
+  },
+  {
+   "at": "4.1",
+   "type": "mega",
+   "kicker": "Su tesis central",
+   "word": "esse est percipi",
+   "h2": "el ser de las cosas sensibles es ser percibidas"
+  },
+  {
+   "at": "4.2",
+   "type": "pills",
+   "kicker": "«La mesa en que escribo existe»",
+   "strike": [
+    "existencia absoluta de cosas no pensadas"
+   ],
+   "pills": [
+    "la veo y la toco",
+    "si volviera, podría percibirla",
+    "otro espíritu la percibe"
+   ]
+  },
+  {
+   "at": "4.4",
+   "type": "thesis",
+   "left": "esse",
+   "right": "percipi · percipere",
+   "small": "existir es ser percibido o percibir: también existen los espíritus"
+  },
+  {
+   "at": "5.1",
+   "type": "compare",
+   "kicker": "Segundo golpe",
+   "a": {
+    "h": "Primarias",
+    "small": "extensión · figura"
+   },
+   "b": {
+    "h": "Secundarias",
+    "small": "color · resistencia"
+   },
+   "arrow": "inseparables",
+   "note": "no hay figura sin color",
+   "small": "si los colores están solo en la mente, la figura también"
+  },
+  {
+   "at": "5.3",
+   "type": "words",
+   "kicker": "La relatividad vale también para…",
+   "items": [
+    "el calor",
+    "el tamaño",
+    "la velocidad"
+   ],
+   "small": "cambian según el observador"
+  },
+  {
+   "at": "5.4",
+   "type": "quote",
+   "src": "Berkeley",
+   "text": "Una idea solo puede parecerse a otra idea.",
+   "tag": "no hay copia de algo que, por definición, nunca se percibe"
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "Berkeley responde que no",
+   "h": "¿Desaparece el árbol<br>cuando nadie mira?"
+  },
+  {
+   "at": "6.3",
+   "type": "checks",
+   "h2": "Las ideas de los sentidos…",
+   "items": [
+    "no dependen de mi voluntad",
+    "son más fuertes, vivas y ordenadas",
+    "su causa no es materia inerte, sino un espíritu"
+   ]
+  },
+  {
+   "at": "6.5",
+   "type": "term",
+   "kicker": "Las leyes de la naturaleza",
+   "term": "el lenguaje de Dios",
+   "def": "reglas fijas; las cosas persisten porque una mente infinita las percibe"
+  },
+  {
+   "at": "7.1",
+   "type": "quote",
+   "src": "Samuel Johnson, según Boswell",
+   "text": "Así lo refuto.",
+   "tag": "y pateó una piedra"
+  },
+  {
+   "at": "7.3",
+   "type": "vs",
+   "kicker": "Pero eso no refuta nada",
+   "no": {
+    "h": "Materia imperceptible",
+    "d": "lo único que Berkeley niega"
+   },
+   "yes": {
+    "h": "Piedra, dureza, dolor",
+    "d": "todo eso lo acepta"
+   }
+  },
+  {
+   "at": "7.4",
+   "type": "chain",
+   "kicker": "Crítica de la causalidad física",
+   "nodes": [
+    {
+     "h": "Cuerpo"
+    },
+    {
+     "h": "Cuerpo"
+    }
+   ],
+   "arrows": [
+    "signo regular de"
+   ],
+   "small": "los cuerpos no causan nada"
+  },
+  {
+   "at": "7.5",
+   "type": "sage",
+   "id": "hume",
+   "h2": "aplicará la crítica también a la sustancia espiritual",
+   "tag": "la que Berkeley había dejado en pie"
+  },
+  {
+   "at": "8.1",
+   "type": "list",
+   "kicker": "Lo que un realista agradece",
+   "items": [
+    "<b>coherencia</b>: si solo conocemos ideas, la materia de Locke sobra",
+    "<b>acierto</b>: una materia desnuda es una abstracción"
+   ]
+  },
+  {
+   "at": "8.4",
+   "type": "vs",
+   "kicker": "El realista discute la premisa, no la conclusión",
+   "no": {
+    "h": "Percepciones",
+    "d": "como lo primero conocido"
+   },
+   "yes": {
+    "h": "Cosas percibidas",
+    "d": "la piedra, el árbol,<br>el pie que duele"
+   }
+  },
+  {
+   "at": "8.7",
+   "type": "thesis",
+   "left": "esse",
+   "op": "≠",
+   "right": "percipi",
+   "small": "el ser de la piedra es ser: existe y actúa sobre nosotros",
+   "tag": "percibir es siempre percibir algo que no es el propio percibir"
+  },
+  {
+   "at": "8.8",
+   "type": "quote",
+   "src": "Étienne Gilson · <i>El realismo metódico</i>",
+   "text": "Quien empieza encerrado en el pensamiento ya no sale de él; quien empieza por las cosas no necesita demostrar que existen."
+  },
+  {
+   "at": "8.9",
+   "type": "compare",
+   "kicker": "Dios como causa",
+   "a": {
+    "h": "Berkeley",
+    "small": "Dios, el único agente"
+   },
+   "b": {
+    "h": "Tomás",
+    "small": "las criaturas, verdaderas causas"
+   }
+  }
+ ]
+}

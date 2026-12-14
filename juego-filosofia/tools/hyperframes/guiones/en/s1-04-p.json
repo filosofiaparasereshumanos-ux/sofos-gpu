@@ -1,0 +1,822 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s1-04.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "e-13.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.1",
+   "img": "e-34.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.7",
+   "img": "e-26.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "obras/nataraja.jpg",
+   "move": "out"
+  },
+  {
+   "at": "3.6",
+   "img": "esc-buda.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "e-13.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.6",
+   "img": "esc-gargi.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "e-31.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-shankara.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.3",
+   "img": "e-23.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "e-26.jpg",
+   "move": "out"
+  },
+  {
+   "at": "7.8",
+   "img": "esc-platon.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-buda.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.7",
+   "img": "esc-b-dhammapada.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.4",
+   "img": "e-37.jpg",
+   "move": "r"
+  },
+  {
+   "at": "10.1",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.1",
+   "img": "esc-buda.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.1",
+   "img": "esc-nagarjuna.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.4",
+   "img": "esc-schopenhauer.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.6",
+   "img": "esc-parmenides.jpg",
+   "move": "up"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.1",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "14.6",
+   "img": "esc-tomas.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "15.7",
+   "img": "academia/sem-1.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "A fact that amazes any philologist",
+   "h": "Handed down by memory,<br>without being written",
+   "small": "the hymns of the Rigveda, around the 2nd millennium BC, for many centuries"
+  },
+  {
+   "at": "1.3",
+   "type": "pills",
+   "kicker": "Recitation techniques",
+   "h2": "the text has reached us intact",
+   "pills": [
+    "word by word",
+    "syllable by syllable",
+    "extraordinary fidelity"
+   ]
+  },
+  {
+   "at": "1.4",
+   "type": "term",
+   "kicker": "What the Vedas are called",
+   "term": "śruti",
+   "def": "“what is heard”: not the work of an author, but something heard by the ancient seers, the rishis"
+  },
+  {
+   "at": "1.5",
+   "type": "list",
+   "kicker": "More than a thousand hymns in ten books",
+   "h2": "Gods who are forces of the cosmos",
+   "items": [
+    "Agni, the fire of sacrifice",
+    "Indra, the warrior of the storm",
+    "Varuna, the guardian of ṛta"
+   ]
+  },
+  {
+   "at": "1.7",
+   "type": "mega",
+   "kicker": "The true order of the world",
+   "word": "ṛta",
+   "h2": "stars · seasons · rightness of conduct"
+  },
+  {
+   "at": "2.1",
+   "type": "quote",
+   "src": "Rigveda · first book",
+   "text": "What is one, the sages call by many names.",
+   "tag": "behind the multitude of gods, a single reality"
+  },
+  {
+   "at": "2.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The hymn of creation · neither… nor…",
+   "a": {
+    "h": "ásat",
+    "small": "non-being"
+   },
+   "b": {
+    "h": "sát",
+    "small": "being"
+   },
+   "small": "the origin lies even before the distinction between being and non-being"
+  },
+  {
+   "at": "2.7",
+   "type": "eq",
+   "kicker": "It breathed without air, by its own impulse",
+   "terms": [
+    {
+     "gr": "tad ékam",
+     "me": "that One"
+    },
+    {
+     "gr": "tapas",
+     "me": "ardor, heat · later, ascetic effort"
+    }
+   ],
+   "result": {
+    "gr": "everything",
+    "me": "is born from the One"
+   }
+  },
+  {
+   "at": "2.9",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "kāma",
+     "small": "desire"
+    },
+    {
+     "h": "seed",
+     "small": "of mind"
+    },
+    {
+     "h": "the bond",
+     "small": "of being with non-being"
+    }
+   ],
+   "arrows": [
+    "first",
+    "the sages find"
+   ],
+   "small": "and at the end, doubt: perhaps not even the one who watches from on high knows"
+  },
+  {
+   "at": "3.1",
+   "type": "words",
+   "kicker": "The hymn of the Purusha, the cosmic Man",
+   "big": "a thousand heads, eyes and feet",
+   "items": [
+    "his mind → the moon",
+    "his eye → the sun",
+    "his breath → the wind"
+   ]
+  },
+  {
+   "at": "3.4",
+   "type": "steps",
+   "src": "From his body, the estates",
+   "items": [
+    "feet: the servants",
+    "thighs: the producers",
+    "arms: the warriors",
+    "mouth: the brahmins"
+   ]
+  },
+  {
+   "at": "3.5",
+   "type": "compare",
+   "a": {
+    "h": "Varnas",
+    "small": "symbolic foundation of the estates"
+   },
+   "b": {
+    "h": "Castes",
+    "small": "the later system"
+   },
+   "arrow": "hardened"
+  },
+  {
+   "at": "3.6",
+   "type": "sage",
+   "id": "buda",
+   "h2": "No one is a brahmin by birth, but by his deeds",
+   "tag": "India debated this order very early · in the 20th century, its Constitution abolished untouchability"
+  },
+  {
+   "at": "4.1",
+   "type": "mega",
+   "kicker": "Brihadaranyaka and Chandogya · 7th–5th c. BC",
+   "word": "Vedanta",
+   "h2": "“the end of the Veda”",
+   "small": "they close the collection and are considered its culmination"
+  },
+  {
+   "at": "4.3",
+   "type": "compare",
+   "kicker": "What saves",
+   "a": {
+    "h": "Ritual",
+    "small": "the well-performed sacrifice"
+   },
+   "b": {
+    "h": "Knowledge",
+    "small": "understanding what is real"
+   },
+   "arrow": "the center of gravity shifts"
+  },
+  {
+   "at": "4.5",
+   "type": "list",
+   "kicker": "Three ideas that will mark all of India",
+   "items": [
+    "<b>saṃsāra</b>: the cycle of rebirths",
+    "<b>karman</b>: every action bears its fruit",
+    "<b>mokṣa</b>: liberation from that cycle"
+   ]
+  },
+  {
+   "at": "4.6",
+   "type": "sage",
+   "id": "gargi",
+   "h2": "On what is space itself woven?",
+   "tag": "at Janaka’s court, Yajñavalkya warns her not to ask beyond what is proper"
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "Chandogya · a masterpiece of pedagogy",
+   "h": "Shvetaketu comes home<br>thinking himself wise",
+   "small": "at twenty-four, after studying all the Vedas"
+  },
+  {
+   "at": "5.3",
+   "type": "quote",
+   "src": "Uddalaka to his son",
+   "text": "That teaching by which the unheard becomes heard and the unknown becomes known.",
+   "tag": "the son has no idea what he is talking about"
+  },
+  {
+   "at": "5.5",
+   "type": "thesis",
+   "left": "the pots",
+   "op": "=",
+   "right": "names and forms",
+   "small": "by knowing one lump of clay, one knows everything made of clay",
+   "tag": "what is true is the clay"
+  },
+  {
+   "at": "5.6",
+   "type": "quote",
+   "src": "Uddalaka · the central thesis",
+   "text": "In the beginning, my dear, this was being alone, one without a second."
+  },
+  {
+   "at": "5.7",
+   "type": "chain",
+   "kicker": "How could being be born from non-being?",
+   "nodes": [
+    {
+     "h": "being, one"
+    },
+    {
+     "h": "“May I be many”"
+    },
+    {
+     "h": "heat, water",
+     "small": "and food"
+    }
+   ],
+   "arrows": [
+    "thought",
+    "sent forth"
+   ]
+  },
+  {
+   "at": "6.1",
+   "type": "term",
+   "kicker": "Śaṅkara, 8th century · Advaita",
+   "term": "non-duality",
+   "def": "the Atman is identical to Brahman without remainder; the world’s multiplicity is appearance, māyā"
+  },
+  {
+   "at": "6.3",
+   "type": "big",
+   "kicker": "Rāmānuja, 11th–12th centuries · qualified non-duality",
+   "h": "Brahman, the inner soul<br>of your soul",
+   "small": "souls and world real and distinct, but inseparable from him, as the body from the soul"
+  },
+  {
+   "at": "6.4",
+   "type": "vs",
+   "kicker": "Madhva, 13th century · a clear duality",
+   "no": {
+    "h": "“you are that”",
+    "d": "tat tvam asi"
+   },
+   "yes": {
+    "h": "“you are not that”",
+    "d": "dividing the words differently"
+   }
+  },
+  {
+   "at": "6.5",
+   "type": "chips",
+   "kicker": "“What the Upanishads say”",
+   "items": [
+    "Śaṅkara",
+    "Rāmānuja",
+    "Madhva"
+   ],
+   "small": "a millennia-long discussion, as rich as that of the commentators on Aristotle"
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "Yajñavalkya and his wife Maitreyi",
+   "h": "Not riches, but<br>what will make her immortal",
+   "small": "before withdrawing to the forest"
+  },
+  {
+   "at": "7.4",
+   "type": "checks",
+   "h2": "One does not love…",
+   "items": [
+    "the husband for the husband’s sake",
+    "the children for the children’s sake",
+    "but for the Atman: to be seen, heard, meditated"
+   ]
+  },
+  {
+   "at": "7.5",
+   "type": "mega",
+   "kicker": "How can one know the knower?",
+   "word": "neti neti",
+   "h2": "“not this, not this”",
+   "small": "it is neither this nor that"
+  },
+  {
+   "at": "7.8",
+   "type": "list",
+   "kicker": "Katha Upanishad · as in the <i>Phaedrus</i>",
+   "items": [
+    "the Atman: lord of the chariot",
+    "the body: the chariot",
+    "the understanding: the charioteer",
+    "the mind: the reins",
+    "the senses: the horses"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "sage",
+   "id": "buda",
+   "h2": "Siddhartha Gautama, of the Śākya clan",
+   "tag": "at the foot of the Himalayas · died around 400 BC, according to many specialists"
+  },
+  {
+   "at": "8.4",
+   "type": "chips",
+   "kicker": "Raised in luxury, on his outings he saw",
+   "items": [
+    "an old man",
+    "a sick man",
+    "a dead man",
+    "an ascetic"
+   ],
+   "small": "and sought a way out"
+  },
+  {
+   "at": "8.5",
+   "type": "compare",
+   "a": {
+    "h": "Extreme austerity",
+    "small": "until he nearly died"
+   },
+   "b": {
+    "h": "bodhi",
+    "small": "awakening, at Bodh Gaya"
+   },
+   "arrow": "not the way either"
+  },
+  {
+   "at": "8.7",
+   "type": "big",
+   "kicker": "Sarnath, near Benares",
+   "h": "The wheel of the teaching<br>is set in motion",
+   "small": "handed down by memory; written in Pali, in Sri Lanka, around the 1st c. BC"
+  },
+  {
+   "at": "9.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two extremes not to be followed",
+   "a": {
+    "h": "Pleasures",
+    "small": "low and vulgar devotion"
+   },
+   "b": {
+    "h": "Self-mortification",
+    "small": "painful and useless"
+   },
+   "small": "between them, the middle way"
+  },
+  {
+   "at": "9.3",
+   "type": "pills",
+   "kicker": "Dukkha: the unsatisfactoriness of all that is conditioned",
+   "strike": [
+    "only physical pain"
+   ],
+   "pills": [
+    "being born",
+    "aging",
+    "falling ill",
+    "dying",
+    "joined to what we do not love",
+    "separated from what we love"
+   ]
+  },
+  {
+   "at": "9.5",
+   "type": "words",
+   "kicker": "The origin: thirst",
+   "big": "taṇhā",
+   "items": [
+    "for pleasures",
+    "for existence",
+    "for non-existence"
+   ]
+  },
+  {
+   "at": "9.6",
+   "type": "mega",
+   "kicker": "Cessation",
+   "word": "nirvāṇa",
+   "h2": "“extinguishing”: a flame without fuel",
+   "small": "the eightfold path: ethical conduct, discipline of the mind, wisdom"
+  },
+  {
+   "at": "10.1",
+   "type": "list",
+   "kicker": "Non-self · the five aggregates",
+   "items": [
+    "bodily form",
+    "sensations",
+    "perceptions",
+    "mental formations",
+    "consciousness"
+   ]
+  },
+  {
+   "at": "10.3",
+   "type": "chain",
+   "kicker": "Of each aggregate, the same question",
+   "nodes": [
+    {
+     "h": "impermanent"
+    },
+    {
+     "h": "suffering"
+    },
+    {
+     "h": "“this is my self”?",
+     "small": "No."
+    }
+   ]
+  },
+  {
+   "at": "10.10",
+   "type": "big",
+   "kicker": "Another piece of the argument",
+   "h": "“Be thus,” we would say<br>to the body",
+   "small": "if it were the self, it would obey us; but we cannot"
+  },
+  {
+   "at": "10.11",
+   "type": "thesis",
+   "left": "conditions arise",
+   "op": "→",
+   "right": "the thing arises",
+   "small": "dependent origination: it ceases when they cease"
+  },
+  {
+   "at": "10.12",
+   "type": "chips",
+   "kicker": "Nagasena to King Milinda: “chariot”",
+   "items": [
+    "wheels",
+    "axle",
+    "body"
+   ],
+   "small": "the name designates no thing apart from the parts"
+  },
+  {
+   "at": "11.1",
+   "type": "list",
+   "kicker": "The Buddha’s silences",
+   "h2": "He refuses to answer whether…",
+   "items": [
+    "the world is eternal",
+    "the soul is the same as the body",
+    "the awakened one exists after death"
+   ]
+  },
+  {
+   "at": "11.3",
+   "type": "big",
+   "kicker": "The parable of the poisoned arrow",
+   "h": "He will die before<br>he finds out",
+   "small": "who shot it, what caste, what wood the bow: questions that do not liberate"
+  },
+  {
+   "at": "11.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "A practical lesson",
+    "small": "not all questions are equally urgent"
+   },
+   "b": {
+    "h": "Implicit answers",
+    "small": "who suffers, who remembers, who is liberated?"
+   },
+   "small": "what a realist philosopher will notice"
+  },
+  {
+   "at": "11.8",
+   "type": "big",
+   "h": "Metaphysics, thrown out the door,<br>comes back through the window"
+  },
+  {
+   "at": "12.1",
+   "type": "chips",
+   "kicker": "An immense reception",
+   "items": [
+    "Southeast Asia",
+    "Tibet",
+    "China",
+    "Japan"
+   ],
+   "small": "Nāgārjuna thought through the emptiness of all things"
+  },
+  {
+   "at": "12.3",
+   "type": "pills",
+   "kicker": "Six great orthodox systems",
+   "h2": "in India, among them…",
+   "pills": [
+    "Nyaya: logic and theory of knowledge",
+    "Vedanta"
+   ]
+  },
+  {
+   "at": "12.4",
+   "type": "sage",
+   "id": "schopenhauer",
+   "h2": "The Upanishads, consolation of his life and of his death",
+   "tag": "he read them in a Latin translation from the early 19th century"
+  },
+  {
+   "at": "12.5",
+   "type": "sage",
+   "id": "hume",
+   "h2": "The self, a bundle of perceptions",
+   "tag": "many compare it with the doctrine of non-self"
+  },
+  {
+   "at": "12.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Inevitably compared with the Greeks",
+   "a": {
+    "h": "Uddalaka",
+    "small": "being is not born from non-being: Parmenides"
+   },
+   "b": {
+    "h": "The Buddha",
+    "small": "impermanence: Heraclitus"
+   }
+  },
+  {
+   "at": "13.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "The assessment from realism",
+   "tag": "with respect for traditions that have shaped hundreds of millions of people"
+  },
+  {
+   "at": "13.3",
+   "type": "quote",
+   "src": "Thomas Aquinas · beginning his study of God",
+   "text": "We cannot know of God what he is, but rather what he is not.",
+   "tag": "the hymn is right, and neti neti has a direct echo here: the negative way"
+  },
+  {
+   "at": "13.6",
+   "type": "chain",
+   "kicker": "Uddalaka is right",
+   "nodes": [
+    {
+     "h": "being does not come",
+     "small": "from non-being"
+    },
+    {
+     "h": "there are beings",
+     "small": "that begin"
+    },
+    {
+     "h": "a Being",
+     "small": "that does not begin"
+    }
+   ],
+   "arrows": [
+    "if",
+    "there must be"
+   ]
+  },
+  {
+   "at": "13.8",
+   "type": "quote",
+   "src": "Thomas Aquinas",
+   "text": "God is in all things, and innermostly.",
+   "tag": "because he continually gives them being"
+  },
+  {
+   "at": "14.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "To be intimately present is not to be identical",
+   "a": {
+    "h": "God",
+    "small": "is his own being"
+   },
+   "b": {
+    "h": "Creatures",
+    "small": "have being by participation"
+   },
+   "small": "as red-hot iron has the heat of fire without being fire"
+  },
+  {
+   "at": "14.4",
+   "type": "checks",
+   "h2": "That is why…",
+   "items": [
+    "God enters into the composition of nothing",
+    "the creature never becomes God",
+    "though it is called to union with him"
+   ]
+  },
+  {
+   "at": "14.5",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Śaṅkara",
+    "d": "the world, appearance"
+   },
+   "yes": {
+    "h": "Rāmānuja",
+    "d": "souls and world real: closer to realism"
+   }
+  },
+  {
+   "at": "14.6",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "no created good",
+   "op": "≠",
+   "right": "satisfies the will",
+   "small": "its object is the universal good, found only in God",
+   "tag": "the Buddha’s lucidity about the thirst that clings to what passes away"
+  },
+  {
+   "at": "14.8",
+   "type": "compare",
+   "kicker": "The problem is not desire, but its direction",
+   "a": {
+    "h": "Extinguish it",
+    "small": "the Buddha’s answer"
+   },
+   "b": {
+    "h": "Order it",
+    "small": "toward the good that does not pass away"
+   },
+   "arrow": "the realist answer"
+  },
+  {
+   "at": "15.1",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "A syllable is not just its letters",
+   "tag": "<i>Metaphysics</i> VII: the form, cause of being"
+  },
+  {
+   "at": "15.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "The chariot",
+    "small": "an aggregate of parts: accidental unity"
+   },
+   "b": {
+    "h": "The living being",
+    "small": "its soul makes one body that grows, senses and understands"
+   },
+   "small": "a living being is not an aggregate"
+  },
+  {
+   "at": "15.7",
+   "type": "quote",
+   "src": "Boethius, a definition Thomas adopts",
+   "text": "An individual substance of a rational nature.",
+   "tag": "the person"
+  },
+  {
+   "at": "15.8",
+   "type": "big",
+   "kicker": "That all changes does not prove there is no one",
+   "h": "A subject endures<br>through change",
+   "small": "otherwise, who remembers, promises, is responsible and comes to be liberated?"
+  }
+ ],
+ "fin": "Now, read the hymn of creation and Uddalaka with your own eyes."
+}

@@ -1,0 +1,841 @@
+{
+  "bg": [
+    {
+      "at": "1.1",
+      "img": "e-29.jpg",
+      "move": "in"
+    },
+    {
+      "at": "1.5",
+      "img": "academia/s8-06.jpg",
+      "move": "l"
+    },
+    {
+      "at": "2.1",
+      "img": "e-27.jpg",
+      "move": "up"
+    },
+    {
+      "at": "2.5",
+      "img": "esc-mill.jpg",
+      "move": "r"
+    },
+    {
+      "at": "3.1",
+      "img": "e-34.jpg",
+      "move": "zoom"
+    },
+    {
+      "at": "3.9",
+      "img": "e-22.jpg",
+      "move": "l"
+    },
+    {
+      "at": "4.3",
+      "img": "e-18.jpg",
+      "move": "in"
+    },
+    {
+      "at": "5.3",
+      "img": "e-6.jpg",
+      "move": "l"
+    },
+    {
+      "at": "6.1",
+      "img": "esc-russell.jpg",
+      "move": "in"
+    },
+    {
+      "at": "6.6",
+      "img": "e-37.jpg",
+      "move": "out"
+    },
+    {
+      "at": "7.1",
+      "img": "e-5.jpg",
+      "move": "up"
+    },
+    {
+      "at": "7.6",
+      "img": "esc-hegel.jpg",
+      "move": "r"
+    },
+    {
+      "at": "8.4",
+      "img": "esc-wittgenstein.jpg",
+      "move": "in"
+    },
+    {
+      "at": "8.8",
+      "img": "e-7.jpg",
+      "move": "out"
+    },
+    {
+      "at": "9.7",
+      "img": "e-39.jpg",
+      "move": "up"
+    },
+    {
+      "at": "9.10",
+      "img": "academia/sem-8.jpg",
+      "move": "l"
+    },
+    {
+      "at": "10.6",
+      "img": "e-26.jpg",
+      "move": "in"
+    },
+    {
+      "at": "11.2",
+      "img": "esc-godel.jpg",
+      "move": "l"
+    },
+    {
+      "at": "11.7",
+      "img": "esc-heidegger.jpg",
+      "move": "r"
+    },
+    {
+      "at": "12.1",
+      "img": "e-38.jpg",
+      "move": "up"
+    },
+    {
+      "at": "12.5",
+      "img": "e-25.jpg",
+      "move": "in"
+    },
+    {
+      "at": "13.1",
+      "img": "esc-tomas.jpg",
+      "move": "in"
+    },
+    {
+      "at": "14.2",
+      "img": "e-3.jpg",
+      "move": "out"
+    },
+    {
+      "at": "14.6",
+      "img": "esc-tomas.jpg",
+      "move": "r"
+    },
+    {
+      "at": "15.1",
+      "img": "esc-aristoteles.jpg",
+      "move": "up"
+    },
+    {
+      "at": "15.5",
+      "img": "e-23.jpg",
+      "move": "in"
+    }
+  ],
+  "beats": [
+    {
+      "at": "1.1",
+      "type": "big",
+      "kicker": "Gottlob Frege · Wismar, 1848",
+      "h": "Un hombre al que casi<br>nadie leyó en vida",
+      "small": "toda su carrera, profesor de matemáticas en la pequeña universidad de Jena"
+    },
+    {
+      "at": "1.3",
+      "type": "term",
+      "kicker": "Su proyecto",
+      "term": "Logicismo",
+      "def": "la aritmética no se apoya en la intuición ni en la experiencia, sino solo en la lógica"
+    },
+    {
+      "at": "1.5",
+      "type": "words",
+      "kicker": "Conceptografía · 1879",
+      "big": "<i>Begriffsschrift</i>",
+      "items": [
+        "«para todo x»",
+        "«existe un x»",
+        "«todo número tiene un sucesor»"
+      ],
+      "small": "un lenguaje de fórmulas «para el pensar puro»"
+    },
+    {
+      "at": "1.7",
+      "type": "timeline",
+      "kicker": "La mayor renovación desde Aristóteles",
+      "points": [
+        {
+          "y": "1848",
+          "t": "nace en Wismar"
+        },
+        {
+          "y": "1879",
+          "t": "Conceptografía"
+        },
+        {
+          "y": "1925",
+          "t": "muere olvidado"
+        }
+      ],
+      "small": "las reseñas fueron frías"
+    },
+    {
+      "at": "2.1",
+      "type": "list",
+      "kicker": "<i>Los fundamentos de la aritmética</i> · 1884",
+      "h2": "Tres principios para saber de memoria",
+      "items": [
+        "separar lo psicológico de lo lógico, lo subjetivo de lo objetivo",
+        "la palabra, en el contexto de una proposición",
+        "no confundir concepto y objeto"
+      ]
+    },
+    {
+      "at": "2.5",
+      "type": "sage",
+      "id": "mill",
+      "h2": "Psicologismo: los números, generalizaciones de piedras o galletas",
+      "tag": "blanco de las burlas de Frege"
+    },
+    {
+      "at": "2.7",
+      "type": "vs",
+      "no": {
+        "h": "En mi cabeza",
+        "d": "o en un montón de guijarros"
+      },
+      "yes": {
+        "h": "Objetivo",
+        "d": "2 + 2 = 4 no depende de mi cerebro"
+      },
+      "kicker": "Sin proponérselo, Frege suena realista"
+    },
+    {
+      "at": "3.1",
+      "type": "big",
+      "kicker": "El texto de la fuente · 1892",
+      "h": "<i>Sobre sentido<br>y referencia</i>",
+      "small": "Frege parte de un enigma"
+    },
+    {
+      "at": "3.3",
+      "type": "vs",
+      "soft": true,
+      "no": {
+        "h": "a = a",
+        "d": "trivial"
+      },
+      "yes": {
+        "h": "a = b",
+        "d": "puede ser un descubrimiento"
+      },
+      "kicker": "El lucero de la mañana y el de la tarde"
+    },
+    {
+      "at": "3.6",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Dos cosas en cada signo",
+      "a": {
+        "h": "Bedeutung",
+        "small": "referencia · el objeto: el planeta Venus"
+      },
+      "b": {
+        "h": "Sinn",
+        "small": "sentido · el modo de darse el objeto"
+      },
+      "small": "<i>Art des Gegebenseins</i>"
+    },
+    {
+      "at": "3.9",
+      "type": "term",
+      "kicker": "Ojo con la traducción",
+      "term": "Bedeutung",
+      "def": "en alemán corriente, «significado»; en Frege, un término técnico: la referencia"
+    },
+    {
+      "at": "3.10",
+      "type": "checks",
+      "h2": "Puede haber…",
+      "items": [
+        "misma referencia, distinto sentido",
+        "sentido sin referencia",
+        "«el cuerpo celeste más alejado de la Tierra»"
+      ]
+    },
+    {
+      "at": "4.1",
+      "type": "term",
+      "kicker": "Un tercer elemento",
+      "term": "Vorstellung",
+      "def": "la representación: la imagen interior, cargada de recuerdos y sentimientos, que cada uno asocia a una palabra"
+    },
+    {
+      "at": "4.3",
+      "type": "steps",
+      "src": "La analogía del telescopio",
+      "items": [
+        "la Luna · referencia",
+        "la imagen en el tubo · sentido, parcial pero objetivo",
+        "la imagen en la retina · representación privada"
+      ]
+    },
+    {
+      "at": "4.7",
+      "type": "compare",
+      "sym": true,
+      "kicker": "En los enunciados completos",
+      "a": {
+        "h": "Gedanke",
+        "small": "sentido: el pensamiento, compartido por muchos"
+      },
+      "b": {
+        "h": "Valor de verdad",
+        "small": "referencia: lo verdadero o lo falso"
+      }
+    },
+    {
+      "at": "4.10",
+      "type": "vs",
+      "soft": true,
+      "kicker": "¿Tiene referencia Ulises?",
+      "no": {
+        "h": "La <i>Odisea</i> como poema",
+        "d": "no lo exige"
+      },
+      "yes": {
+        "h": "¿Ocurrió?",
+        "d": "sí lo exige: porque buscamos la verdad"
+      }
+    },
+    {
+      "at": "5.1",
+      "type": "big",
+      "kicker": "<i>El pensamiento</i> · 1918",
+      "h": "Un «tercer reino»",
+      "small": "los pensamientos no serían ni físicos ni mentales"
+    },
+    {
+      "at": "5.3",
+      "type": "big",
+      "kicker": "Junio de 1902",
+      "h": "Las <i>Leyes fundamentales</i>,<br>en imprenta",
+      "small": "llega la carta de un joven inglés: Bertrand Russell"
+    },
+    {
+      "at": "5.4",
+      "type": "thesis",
+      "left": "R ∈ R",
+      "op": "⟺",
+      "right": "R ∉ R",
+      "small": "la clase de todas las clases que no se pertenecen a sí mismas",
+      "tag": "una contradicción en el sistema"
+    },
+    {
+      "at": "5.6",
+      "type": "quote",
+      "src": "Frege responde a Russell",
+      "text": "El descubrimiento me ha sorprendido y casi consternado: hace vacilar el fundamento sobre el que pensaba construir la aritmética.",
+      "tag": "Russell: un caso único de entrega a la verdad por encima del propio prestigio"
+    },
+    {
+      "at": "6.1",
+      "type": "sage",
+      "id": "russell",
+      "h2": "<i>Principia Mathematica</i>, 1910–1913",
+      "tag": "con Whitehead: las matemáticas, reconstruidas desde la lógica"
+    },
+    {
+      "at": "6.2",
+      "type": "words",
+      "kicker": "<i>Sobre el denotar</i> · Mind, 1905",
+      "items": [
+        "«un hombre»",
+        "«todo hombre»",
+        "«el actual rey de Francia»"
+      ],
+      "small": "Frank Ramsey: «un paradigma de la filosofía»"
+    },
+    {
+      "at": "6.4",
+      "type": "vs",
+      "no": {
+        "h": "Meinong",
+        "d": "el cuadrado redondo: un objeto que no existe"
+      },
+      "yes": {
+        "h": "Russell",
+        "d": "intolerable: viola el principio de no contradicción"
+      }
+    },
+    {
+      "at": "6.6",
+      "type": "term",
+      "kicker": "La solución audaz",
+      "term": "Símbolo incompleto",
+      "def": "las descripciones definidas no son nombres: desaparecen al analizar la proposición entera"
+    },
+    {
+      "at": "7.1",
+      "type": "chain",
+      "kicker": "«El actual rey de Francia es calvo»",
+      "nodes": [
+        {
+          "h": "al menos un x",
+          "small": "es rey de Francia"
+        },
+        {
+          "h": "a lo sumo uno"
+        },
+        {
+          "h": "ese x es calvo"
+        }
+      ],
+      "small": "no hay rey de Francia: la proposición es <b>falsa</b>, no absurda"
+    },
+    {
+      "at": "7.4",
+      "type": "compare",
+      "kicker": "Primer acertijo · Jorge IV",
+      "a": {
+        "h": "¿Scott es el autor de <i>Waverley</i>?",
+        "small": "lo que el rey quería saber"
+      },
+      "b": {
+        "h": "¿Scott es Scott?",
+        "small": "ridículo"
+      },
+      "arrow": "si sustituimos"
+    },
+    {
+      "at": "7.6",
+      "type": "big",
+      "kicker": "Segundo acertijo · el tercero excluido",
+      "h": "Ni entre los calvos<br>ni entre los no calvos",
+      "small": "Russell bromea: los hegelianos concluirán que lleva peluca"
+    },
+    {
+      "at": "7.7",
+      "type": "vs",
+      "soft": true,
+      "kicker": "La clave: el alcance",
+      "no": {
+        "h": "Ocurrencia primaria",
+        "d": "hay un rey de Francia no calvo: falso"
+      },
+      "yes": {
+        "h": "Ocurrencia secundaria",
+        "d": "no es verdad que haya un rey de Francia calvo: verdadero"
+      }
+    },
+    {
+      "at": "8.1",
+      "type": "compare",
+      "sym": true,
+      "kicker": "La gramática engaña",
+      "a": {
+        "h": "Sócrates",
+        "small": "un sujeto"
+      },
+      "b": {
+        "h": "el rey de Francia",
+        "small": "parece sujeto; lógicamente, no lo es"
+      },
+      "small": "la forma superficial puede ocultar la forma lógica"
+    },
+    {
+      "at": "8.4",
+      "type": "sage",
+      "id": "wittgenstein",
+      "h2": "El tercer protagonista, el más extraño",
+      "tag": "Viena, 1889: una de las familias más ricas del Imperio"
+    },
+    {
+      "at": "8.6",
+      "type": "chain",
+      "nodes": [
+        {
+          "h": "Mánchester",
+          "small": "ingeniería aeronáutica"
+        },
+        {
+          "h": "Jena",
+          "small": "visita a Frege"
+        },
+        {
+          "h": "Cambridge",
+          "small": "1911, con Russell"
+        }
+      ],
+      "small": "en pocos meses, el alumno discutía al maestro de igual a igual"
+    },
+    {
+      "at": "8.8",
+      "type": "timeline",
+      "kicker": "Nace el Tractatus",
+      "points": [
+        {
+          "y": "Guerra",
+          "t": "cuadernos"
+        },
+        {
+          "y": "1918",
+          "t": "manuscrito"
+        },
+        {
+          "y": "Italia",
+          "t": "prisionero"
+        }
+      ],
+      "small": "voluntario en el ejército austríaco"
+    },
+    {
+      "at": "9.1",
+      "type": "big",
+      "kicker": "1921 en alemán · 1922 bilingüe",
+      "h": "Proposiciones numeradas",
+      "small": "1.1 comenta 1; 1.11 comenta 1.1 · siete tesis · prólogo de Russell, «un malentendido»"
+    },
+    {
+      "at": "9.7",
+      "type": "compare",
+      "sym": true,
+      "kicker": "El mundo: hechos, no cosas",
+      "a": {
+        "h": "Sachverhalt",
+        "small": "estado de cosas: combinación de objetos"
+      },
+      "b": {
+        "h": "Tatsache",
+        "small": "hecho: existencia de estados de cosas"
+      }
+    },
+    {
+      "at": "9.9",
+      "type": "big",
+      "kicker": "La proposición es un <i>Bild</i>",
+      "h": "Una maqueta<br>en un tribunal",
+      "small": "un accidente de tráfico reproducido: según se cuenta, inspiró a Wittgenstein"
+    },
+    {
+      "at": "9.10",
+      "type": "compare",
+      "sym": true,
+      "kicker": "La clave del libro",
+      "a": {
+        "h": "decir",
+        "small": "<i>sagen</i> · la proposición figura"
+      },
+      "b": {
+        "h": "mostrar",
+        "small": "<i>zeigen</i> · la forma lógica se muestra"
+      },
+      "small": "figura y figurado comparten una forma lógica que no puede figurarse"
+    },
+    {
+      "at": "10.1",
+      "type": "thesis",
+      "left": "tautología",
+      "op": "=",
+      "right": "andamiaje",
+      "small": "no dice nada sobre el mundo: muestra su andamiaje"
+    },
+    {
+      "at": "10.3",
+      "type": "pills",
+      "kicker": "No falsas, sino «unsinnig»",
+      "h2": "intentan decir lo que solo se muestra",
+      "pills": [
+        "ética",
+        "estética",
+        "metafísica"
+      ]
+    },
+    {
+      "at": "10.4",
+      "type": "quote",
+      "src": "<i>Tractatus</i> 5.6",
+      "text": "Los límites de mi lenguaje significan los límites de mi mundo."
+    },
+    {
+      "at": "10.6",
+      "type": "big",
+      "kicker": "Lee con cuidado el final",
+      "h": "Los problemas vitales,<br>ni siquiera rozados",
+      "small": "lo místico no es cómo sea el mundo, sino que sea"
+    },
+    {
+      "at": "10.9",
+      "type": "compare",
+      "kicker": "Carta a Ludwig von Ficker",
+      "a": {
+        "h": "lo escrito",
+        "small": "una parte"
+      },
+      "b": {
+        "h": "lo no escrito",
+        "small": "la parte importante"
+      },
+      "arrow": "dos partes",
+      "small": "el sentido del libro, decía, es <b>ético</b>"
+    },
+    {
+      "at": "10.11",
+      "type": "big",
+      "kicker": "El límite",
+      "h": "No para burlarse:<br>para proteger",
+      "small": "pero los lectores de Viena no lo entendieron así"
+    },
+    {
+      "at": "11.2",
+      "type": "chips",
+      "kicker": "Los jueves de Schlick · desde 1924",
+      "items": [
+        "Moritz Schlick",
+        "Otto Neurath",
+        "Rudolf Carnap",
+        "Hans Hahn",
+        "Friedrich Waismann",
+        "Herbert Feigl",
+        "Kurt Gödel"
+      ],
+      "hl": [
+        0
+      ],
+      "small": "científicos y filósofos; a veces, un joven lógico"
+    },
+    {
+      "at": "11.3",
+      "type": "big",
+      "kicker": "Manifiesto de 1929",
+      "h": "La concepción<br>científica del mundo",
+      "small": "el <i>Tractatus</i>, leído casi línea por línea como programa contra la metafísica"
+    },
+    {
+      "at": "11.5",
+      "type": "chain",
+      "kicker": "Rudolf Carnap",
+      "nodes": [
+        {
+          "h": "1928",
+          "small": "<i>La construcción lógica del mundo</i>"
+        },
+        {
+          "h": "1932",
+          "small": "ataque frontal en <i>Erkenntnis</i>"
+        }
+      ],
+      "small": "todo concepto científico, a partir de vivencias elementales"
+    },
+    {
+      "at": "11.7",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Dos clases de pseudoproposiciones",
+      "a": {
+        "h": "Palabras vacías",
+        "small": "sin significado verificable: «principio», «Dios»"
+      },
+      "b": {
+        "h": "Sintaxis rota",
+        "small": "«César es un número primo»"
+      },
+      "small": "la frase de Heidegger sobre la nada sería del segundo tipo"
+    },
+    {
+      "at": "12.1",
+      "type": "big",
+      "kicker": "Se derrumbó desde dentro",
+      "h": "El criterio no pasa<br>su propio examen",
+      "small": "ni tautología ni verificable por la experiencia: según su criterio, carece de sentido"
+    },
+    {
+      "at": "12.3",
+      "type": "compare",
+      "kicker": "Ayer · <i>Lenguaje, verdad y lógica</i>, 1936",
+      "a": {
+        "h": "Verificación",
+        "small": "demasiado exigente"
+      },
+      "b": {
+        "h": "Verificabilidad débil",
+        "small": "casi cualquier frase pasa el examen"
+      },
+      "arrow": "se debilita"
+    },
+    {
+      "at": "12.4",
+      "type": "vs",
+      "soft": true,
+      "kicker": "Popper · <i>La lógica de la investigación</i>, 1934",
+      "no": {
+        "h": "Verificación",
+        "d": "las leyes universales de la ciencia no son verificables"
+      },
+      "yes": {
+        "h": "Falsabilidad",
+        "d": "separa ciencia de no ciencia, no sentido de sinsentido"
+      }
+    },
+    {
+      "at": "12.5",
+      "type": "list",
+      "kicker": "Más golpes",
+      "items": [
+        "Quine, 1951: contra lo analítico y lo sintético",
+        "1936: Schlick, asesinado por un antiguo alumno",
+        "el nazismo dispersa al grupo hacia Estados Unidos"
+      ]
+    },
+    {
+      "at": "12.7",
+      "type": "quote",
+      "src": "John Passmore · 1967",
+      "text": "El positivismo lógico está muerto, o tan muerto como puede llegar a estarlo un movimiento filosófico."
+    },
+    {
+      "at": "13.1",
+      "type": "sage",
+      "id": "tomas",
+      "h2": "La valoración: primero, reconocer lo verdadero",
+      "tag": "el antipsicologismo de Frege: el realista lo suscribe sin reservas"
+    },
+    {
+      "at": "13.4",
+      "type": "chain",
+      "kicker": "Un antecedente · <i>Peri hermeneias</i>",
+      "nodes": [
+        {
+          "h": "palabras"
+        },
+        {
+          "h": "afecciones del alma"
+        },
+        {
+          "h": "cosas"
+        }
+      ],
+      "arrows": [
+        "signos de",
+        "semejanzas de"
+      ],
+      "small": "Aristóteles, al comienzo del libro"
+    },
+    {
+      "at": "13.6",
+      "type": "quote",
+      "src": "Tomás de Aquino · <i>Suma de teología</i>",
+      "text": "Las voces son signos de los conceptos, y los conceptos son semejanzas de las cosas.",
+      "tag": "los nombres significan las cosas mediante los conceptos"
+    },
+    {
+      "at": "13.7",
+      "type": "quote",
+      "src": "<i>Suma de teología</i> I, q. 13, a. 4",
+      "text": "La significan bajo muchas y diversas razones.",
+      "tag": "los nombres de Dios no son sinónimos: casi la solución del lucero"
+    },
+    {
+      "at": "13.10",
+      "type": "thesis",
+      "id": "tomas",
+      "left": "una res",
+      "op": "·",
+      "right": "muchas rationes",
+      "small": "un solo Venus, muchos modos de darse"
+    },
+    {
+      "at": "14.2",
+      "type": "compare",
+      "sym": true,
+      "kicker": "También Russell recoge algo antiguo",
+      "a": {
+        "h": "¿Si es?",
+        "small": "Aristóteles, <i>Segundos analíticos</i>"
+      },
+      "b": {
+        "h": "¿Qué es?",
+        "small": "puedo entender qué es un fénix sin saber si existe"
+      },
+      "small": "la descripción del rey de Francia tiene sentido, pero no alcanza a nadie"
+    },
+    {
+      "at": "14.4",
+      "type": "big",
+      "kicker": "Lo que el realista corrige",
+      "h": "¿Existir = que un concepto<br>tenga al menos un caso?",
+      "small": "«la negación del número cero», escribe Frege"
+    },
+    {
+      "at": "14.6",
+      "type": "quote",
+      "src": "Tomás de Aquino · <i>Suma</i> I, q. 3, a. 4, ad 2",
+      "text": "El ser se dice de dos modos: uno significa el acto de ser; otro, la composición de la proposición que el alma forma uniendo el predicado al sujeto."
+    },
+    {
+      "at": "14.9",
+      "type": "vs",
+      "soft": true,
+      "no": {
+        "h": "El cuantificador",
+        "d": "captura la composición de la proposición"
+      },
+      "yes": {
+        "h": "El <i>esse</i>",
+        "d": "acto de todos los actos: se le escapa"
+      }
+    },
+    {
+      "at": "15.1",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Positivismo: un error de principio",
+      "a": {
+        "h": "El que niega",
+        "small": "la no contradicción: apenas habla, la usa (<i>Metafísica</i> IV)"
+      },
+      "b": {
+        "h": "El verificacionista",
+        "small": "apenas enuncia su criterio, lo refuta"
+      }
+    },
+    {
+      "at": "15.3",
+      "type": "big",
+      "kicker": "Reducir el sentido a lo que se ve y se mide",
+      "h": "Una decisión metafísica<br>disfrazada de análisis",
+      "small": "con Wittgenstein, en cambio, cabe más simpatía"
+    },
+    {
+      "at": "15.5",
+      "type": "quote",
+      "src": "<i>Cuestiones sobre la potencia</i>, q. 7, a. 5, ad 14",
+      "text": "Lo último del conocimiento humano acerca de Dios es saber que no lo sabemos.",
+      "tag": "hay un límite del decir"
+    },
+    {
+      "at": "15.8",
+      "type": "term",
+      "kicker": "Pero ese saber no es mudo",
+      "term": "Analogía",
+      "def": "permite hablar con verdad, aunque imperfectamente, de lo que nos supera"
+    },
+    {
+      "at": "15.10",
+      "type": "chain",
+      "kicker": "Entre dos extremos",
+      "nodes": [
+        {
+          "h": "decirlo todo"
+        },
+        {
+          "h": "el decir humilde",
+          "small": "del metafísico"
+        },
+        {
+          "h": "callarlo todo"
+        }
+      ]
+    }
+  ],
+  "fin": "Ahora, a leer a Frege, Russell, Wittgenstein y Carnap con un lápiz en la mano."
+}

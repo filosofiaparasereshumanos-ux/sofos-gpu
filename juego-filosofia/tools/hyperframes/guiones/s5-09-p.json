@@ -1,0 +1,778 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s5-09.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.6",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "e-25.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.5",
+   "img": "academia/sem-5.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-agustin.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-avicena.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.5",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "e-29.jpg",
+   "move": "up"
+  },
+  {
+   "at": "5.6",
+   "img": "e-23.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "e-30.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "cos-campo-profundo.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.4",
+   "img": "e-38.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "e-31.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.6",
+   "img": "esc-socrates.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.1",
+   "img": "e-27.jpg",
+   "move": "l"
+  },
+  {
+   "at": "10.3",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "11.1",
+   "img": "e-35.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.1",
+   "img": "obras/piedad.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.1",
+   "img": "e-4.jpg",
+   "move": "l"
+  },
+  {
+   "at": "13.6",
+   "img": "e-7.jpg",
+   "move": "out"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.1",
+   "img": "academia/s5-09.jpg",
+   "move": "up"
+  },
+  {
+   "at": "15.4",
+   "img": "esc-tomas.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "Un problema de textos",
+   "h": "Murió joven<br>y dejó casi todo inacabado",
+   "small": "a los cuarenta y dos o cuarenta y tres años"
+  },
+  {
+   "at": "1.3",
+   "type": "list",
+   "kicker": "Su comentario a las <i>Sentencias</i>",
+   "items": [
+    "<i>Lectura</i> · lecciones de Oxford, hacia 1298",
+    "<i>Ordinatio</i> · la revisión, con añadidos de discípulos",
+    "<i>Reportationes</i> · apuntes de sus clases en París"
+   ]
+  },
+  {
+   "at": "1.4",
+   "type": "vs",
+   "kicker": "<i>Gramática especulativa</i>",
+   "no": {
+    "h": "Escoto",
+    "d": "la atribución de siglos"
+   },
+   "yes": {
+    "h": "Tomás de Erfurt",
+    "d": "su verdadero autor"
+   }
+  },
+  {
+   "at": "1.6",
+   "type": "sage",
+   "id": "heidegger",
+   "h2": "Su tesis de habilitación, en 1915, sobre ese texto",
+   "tag": "creyendo que era de Escoto"
+  },
+  {
+   "at": "1.7",
+   "type": "big",
+   "kicker": "Desde 1950 · la edición crítica en el Vaticano",
+   "h": "Desconfía de<br>los manuales viejos",
+   "small": "muchas citas venían de textos espurios"
+  },
+  {
+   "at": "2.1",
+   "type": "compare",
+   "kicker": "Junio de 1303 · una crisis política",
+   "sym": true,
+   "a": {
+    "h": "Felipe el Hermoso",
+    "small": "rey de Francia"
+   },
+   "b": {
+    "h": "Bonifacio VIII",
+    "small": "el papa"
+   },
+   "small": "una apelación contra el papa a un concilio: Escoto se niega a firmar"
+  },
+  {
+   "at": "2.3",
+   "type": "timeline",
+   "kicker": "Una vida breve",
+   "points": [
+    {
+     "y": "1303",
+     "t": "sale de Francia"
+    },
+    {
+     "y": "1305",
+     "t": "maestro"
+    },
+    {
+     "y": "1307",
+     "t": "Colonia"
+    },
+    {
+     "y": "1308",
+     "t": "muere, 8 nov."
+    }
+   ]
+  },
+  {
+   "at": "2.5",
+   "type": "vs",
+   "kicker": "Su interlocutor constante",
+   "soft": true,
+   "no": {
+    "h": "Tomás",
+    "d": ""
+   },
+   "yes": {
+    "h": "Enrique de Gante",
+    "d": "maestro secular de París, décadas de 1270 y 1280"
+   }
+  },
+  {
+   "at": "2.6",
+   "type": "pills",
+   "kicker": "Lo que defendía Enrique",
+   "pills": [
+    "analogía del ente",
+    "iluminación divina",
+    "distinción intencional"
+   ],
+   "h2": "Escoto discute con él con una precisión implacable"
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "<i>Ordinatio</i>, distinción 3, cuestión 4",
+   "h": "Contra la iluminación<br>de Enrique",
+   "small": "heredera de Agustín y de Buenaventura"
+  },
+  {
+   "at": "3.3",
+   "type": "checks",
+   "h2": "Certeza natural sin luz especial",
+   "items": [
+    "los primeros principios: los términos muestran la verdad",
+    "lo conocido por experiencia",
+    "nuestros propios actos: entiendo, estoy despierto"
+   ]
+  },
+  {
+   "at": "3.5",
+   "type": "quote",
+   "src": "Escoto · un principio que reposa en el alma",
+   "text": "Lo que sucede en la mayoría de los casos por una causa no libre es su efecto natural.",
+   "tag": "una teoría temprana de la inducción"
+  },
+  {
+   "at": "3.8",
+   "type": "vs",
+   "kicker": "El Doctor sutil, defensor de la razón natural",
+   "soft": true,
+   "no": {
+    "h": "Agustinismo",
+    "d": "de su época"
+   },
+   "yes": {
+    "h": "Realismo aristotélico",
+    "d": "aquí, Escoto es su aliado"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "duo",
+   "a": "averroes",
+   "b": "avicena",
+   "small": "¿el tema de la metafísica es Dios?",
+   "big": "No: el ente en cuanto ente"
+  },
+  {
+   "at": "4.4",
+   "type": "compare",
+   "kicker": "Dios: no el sujeto, sino la culminación",
+   "sym": true,
+   "a": {
+    "h": "Finito",
+    "small": ""
+   },
+   "b": {
+    "h": "Infinito",
+    "small": ""
+   },
+   "small": "el ente abarca ambos: una doctrina de los trascendentales más rica"
+  },
+  {
+   "at": "4.5",
+   "type": "words",
+   "kicker": "Además del uno, lo verdadero y el bien",
+   "big": "trascendentales disyuntivos",
+   "items": [
+    "finito o infinito",
+    "necesario o contingente",
+    "causa o causado"
+   ],
+   "small": "juntos agotan el ente"
+  },
+  {
+   "at": "4.6",
+   "type": "pills",
+   "kicker": "Perfecciones puras",
+   "pills": [
+    "la sabiduría",
+    "la voluntad"
+   ],
+   "h2": "sin ninguna imperfección en su concepto · la metafísica, ciencia trascendental"
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "Número 39 · la univocidad",
+   "h": "Un argumento<br>metodológico"
+  },
+  {
+   "at": "5.3",
+   "type": "steps",
+   "src": "Toda investigación metafísica sobre Dios",
+   "items": [
+    "tomar la razón formal: la sabiduría",
+    "quitarle la imperfección de las criaturas",
+    "atribuirla a Dios en grado sumo"
+   ]
+  },
+  {
+   "at": "5.4",
+   "type": "thesis",
+   "left": "concepto conservado",
+   "op": "=",
+   "right": "concepto tomado",
+   "small": "si fuera otro, no sabríamos de qué hablamos"
+  },
+  {
+   "at": "5.6",
+   "type": "compare",
+   "a": {
+    "h": "Las criaturas",
+    "small": "de ellas formamos todo concepto"
+   },
+   "b": {
+    "h": "Dios",
+    "small": "en esta vida no lo vemos"
+   },
+   "arrow": "núcleo común",
+   "small": "sin él, la teología natural sería imposible"
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "h": "Si el concepto es común,<br>¿cómo se distinguen?",
+   "small": "Escoto responde con el modo intrínseco · piensa en la blancura"
+  },
+  {
+   "at": "6.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Grado diez",
+    "small": "blancura"
+   },
+   "b": {
+    "h": "Grado tres",
+    "small": "blancura"
+   },
+   "small": "el grado no añade otra cualidad: es un modo de la blancura misma"
+  },
+  {
+   "at": "6.5",
+   "type": "term",
+   "kicker": "La infinitud de Dios",
+   "term": "modo intrínseco",
+   "def": "no un atributo añadido: por eso «ente infinito» es el concepto más perfecto y simple de Dios"
+  },
+  {
+   "at": "6.7",
+   "type": "pills",
+   "kicker": "No unívoco en todo",
+   "strike": [
+    "nivelación de lo real"
+   ],
+   "pills": [
+    "univocidad técnica",
+    "y limitada"
+   ],
+   "h2": "no vale para las diferencias últimas ni sus propiedades"
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "<i>Tratado del primer principio</i> · <i>Ordinatio</i>",
+   "h": "La prueba más elaborada<br>de la Edad Media"
+  },
+  {
+   "at": "7.2",
+   "type": "vs",
+   "kicker": "Un punto de partida modal",
+   "no": {
+    "h": "Algo se mueve",
+    "d": ""
+   },
+   "yes": {
+    "h": "Algo es producible",
+    "d": "posible: vale aunque el mundo no existiera"
+   }
+  },
+  {
+   "at": "7.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Accidental",
+    "small": "abuelo, padre, hijo: el padre engendra aunque el abuelo haya muerto"
+   },
+   "b": {
+    "h": "Esencial",
+    "small": "la mano mueve el bastón y el bastón la piedra"
+   },
+   "small": "dos órdenes de causas"
+  },
+  {
+   "at": "7.5",
+   "type": "list",
+   "kicker": "Una serie esencial infinita es imposible",
+   "h2": "Hay algo primero…",
+   "items": [
+    "en la eficiencia",
+    "en la finalidad",
+    "en la eminencia",
+    "y ese primero es uno e infinito"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "big",
+   "kicker": "<i>Ordinatio</i> II, distinción 3 · seis respuestas",
+   "h": "¿Qué hace que<br>este individuo sea este?"
+  },
+  {
+   "at": "8.3",
+   "type": "checks",
+   "no": true,
+   "h2": "Lo que rechaza",
+   "items": [
+    "la naturaleza, individual por sí: no podría ser común",
+    "una doble negación, como Enrique: no constituye algo positivo"
+   ]
+  },
+  {
+   "at": "8.5",
+   "type": "pills",
+   "kicker": "Comunes y repetibles",
+   "strike": [
+    "la existencia",
+    "la cantidad",
+    "la materia"
+   ],
+   "pills": [
+    "no individúan"
+   ]
+  },
+  {
+   "at": "8.6",
+   "type": "duo",
+   "a": "socrates",
+   "b": "platon",
+   "small": "lo que los distingue debe ser",
+   "big": "positivo, intrínseco, incomunicable"
+  },
+  {
+   "at": "8.7",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "No añade",
+    "small": "un contenido nuevo a la naturaleza"
+   },
+   "b": {
+    "h": "La hace esta",
+    "small": "inteligible en sí misma"
+   },
+   "small": "en esta vida no la captamos con un concepto propio"
+  },
+  {
+   "at": "9.1",
+   "type": "compare",
+   "kicker": "Una innovación de enorme futuro",
+   "sym": true,
+   "a": {
+    "h": "Abstractivo",
+    "small": "la naturaleza, prescindiendo de si existe"
+   },
+   "b": {
+    "h": "Intuitivo",
+    "small": "la cosa existente y presente"
+   }
+  },
+  {
+   "at": "9.3",
+   "type": "list",
+   "kicker": "Dónde lo aplica",
+   "items": [
+    "la visión beatífica, que debe ser intuitiva",
+    "con dudas: alguna intuición imperfecta de lo singular presente"
+   ]
+  },
+  {
+   "at": "9.5",
+   "type": "sage",
+   "id": "ockham",
+   "h2": "Hará de esta distinción el centro de su teoría del conocimiento",
+   "tag": "la semana próxima"
+  },
+  {
+   "at": "9.6",
+   "type": "big",
+   "kicker": "La coherencia de Escoto",
+   "h": "Si el individuo es real,<br>debe poder conocerse",
+   "small": "una de las raíces de la atención moderna a lo singular y existente"
+  },
+  {
+   "at": "10.1",
+   "type": "mega",
+   "kicker": "Cuestiones sobre la <i>Metafísica</i> IX, 15",
+   "word": "contingencia sincrónica",
+   "h2": "una idea más audaz"
+  },
+  {
+   "at": "10.3",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "Lo que es no puede no ser mientras es",
+   "tag": "la contingencia solo aparece en el tiempo"
+  },
+  {
+   "at": "10.4",
+   "type": "vs",
+   "kicker": "En el mismo instante, la potencia de lo contrario",
+   "no": {
+    "h": "Poder cambiar después",
+    "d": ""
+   },
+   "yes": {
+    "h": "No estar determinado ahora",
+    "d": "eso es la libertad"
+   }
+  },
+  {
+   "at": "10.6",
+   "type": "checks",
+   "h2": "Consecuencias",
+   "items": [
+    "el mundo es contingente porque Dios quiere libremente",
+    "la felicidad, en el amor más que en la visión",
+    "la voluntad, la potencia más noble"
+   ]
+  },
+  {
+   "at": "11.1",
+   "type": "big",
+   "kicker": "<i>Ordinatio</i> III, distinción 37",
+   "h": "Dos sentidos de<br>la ley natural"
+  },
+  {
+   "at": "11.3",
+   "type": "term",
+   "kicker": "Sentido estricto · primera tabla",
+   "term": "evidentes por sus términos",
+   "def": "y lo que se sigue necesariamente de ellos: que Dios debe ser amado"
+  },
+  {
+   "at": "11.5",
+   "type": "compare",
+   "kicker": "Sentido amplio · segunda tabla",
+   "a": {
+    "h": "No matar, no robar",
+    "small": "muy acordes, no necesarios"
+   },
+   "b": {
+    "h": "Dispensables",
+    "small": "los casos del Antiguo Testamento"
+   },
+   "arrow": "Dios podría"
+  },
+  {
+   "at": "11.7",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Voluntarismo peligroso",
+    "d": "lo que muchos han visto"
+   },
+   "yes": {
+    "h": "Voluntad ordenada",
+    "d": "Dios nunca quiere contra su sabiduría"
+   }
+  },
+  {
+   "at": "12.1",
+   "type": "big",
+   "kicker": "Una influencia decisiva",
+   "h": "La Inmaculada<br>Concepción",
+   "small": "Tomás y Buenaventura, con Bernardo: santificada después de su concepción"
+  },
+  {
+   "at": "12.3",
+   "type": "compare",
+   "kicker": "Escoto da la vuelta al argumento",
+   "a": {
+    "h": "Liberar",
+    "small": "del pecado contraído"
+   },
+   "b": {
+    "h": "Preservar",
+    "small": "de contraerlo"
+   },
+   "arrow": "redención más perfecta",
+   "small": "María, preservada desde el primer instante"
+  },
+  {
+   "at": "12.6",
+   "type": "eq",
+   "kicker": "Una fórmula posterior, no suya",
+   "terms": [
+    {
+     "gr": "pudo",
+     "me": "Dios pudo hacerlo"
+    },
+    {
+     "gr": "convenía",
+     "me": "convenía hacerlo"
+    }
+   ],
+   "result": {
+    "gr": "lo hizo",
+    "me": "definido como dogma en 1854"
+   }
+  },
+  {
+   "at": "12.8",
+   "type": "thesis",
+   "left": "máxima perfección",
+   "op": "+",
+   "right": "libertad divina",
+   "small": "convertida en criterio de razonamiento",
+   "tag": "el estilo de Escoto"
+  },
+  {
+   "at": "13.1",
+   "type": "big",
+   "kicker": "Siglos XVI y XVII",
+   "h": "Tal vez la escuela<br>más numerosa",
+   "small": "en las universidades europeas"
+  },
+  {
+   "at": "13.3",
+   "type": "mega",
+   "kicker": "La burla de los humanistas",
+   "word": "dunce",
+   "h2": "«tonto», en inglés, del nombre de Duns"
+  },
+  {
+   "at": "13.4",
+   "type": "quote",
+   "src": "Gerard Manley Hopkins, jesuita · un soneto",
+   "text": "El más finamente veteado desenredador de lo real.",
+   "tag": "Peirce, fundador del pragmatismo, tomó de él la haecceidad"
+  },
+  {
+   "at": "13.6",
+   "type": "vs",
+   "kicker": "¿Origen de la modernidad secular?",
+   "no": {
+    "h": "Univocidad de la realidad",
+    "d": "Dios y criaturas en un mismo plano"
+   },
+   "yes": {
+    "h": "Univocidad del concepto",
+    "d": "lo que responden los especialistas"
+   }
+  },
+  {
+   "at": "14.1",
+   "type": "big",
+   "kicker": "La valoración realista",
+   "h": "La primera objeción<br>viene de Aristóteles"
+  },
+  {
+   "at": "14.3",
+   "type": "quote",
+   "src": "Aristóteles · <i>Metafísica</i> III",
+   "text": "No es posible que el ente ni el uno sean un género.",
+   "tag": "las diferencias también son"
+  },
+  {
+   "at": "14.4",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "El ente se dice de muchas maneras, pero en relación con una sola",
+   "tag": "<i>Metafísica</i> IV"
+  },
+  {
+   "at": "14.5",
+   "type": "pills",
+   "kicker": "Tomás · <i>Suma</i> I, q. 13",
+   "strike": [
+    "unívocamente",
+    "puramente equívoco"
+   ],
+   "pills": [
+    "analogía",
+    "proporción"
+   ]
+  },
+  {
+   "at": "14.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Escoto pide",
+    "small": "un concepto común"
+   },
+   "b": {
+    "h": "La analogía da",
+    "small": "sin aplanar el ser"
+   },
+   "small": "el ente: la captación de un acto que cada cosa ejerce a su medida"
+  },
+  {
+   "at": "15.1",
+   "type": "checks",
+   "h2": "La intuición de la <i>haecceitas</i>",
+   "items": [
+    "el individuo no es un caso indiferente de la especie",
+    "su dignidad es irreductible"
+   ]
+  },
+  {
+   "at": "15.3",
+   "type": "compare",
+   "kicker": "Sin una formalidad nueva",
+   "sym": true,
+   "a": {
+    "h": "Muchos",
+    "small": "la materia cuantificada"
+   },
+   "b": {
+    "h": "Este",
+    "small": "su acto de ser; en las personas, la subsistencia racional"
+   }
+  },
+  {
+   "at": "15.4",
+   "type": "quote",
+   "src": "Tomás · <i>Suma</i> I-II",
+   "text": "La raíz de la libertad es la voluntad como sujeto, pero como causa es la razón.",
+   "tag": "ningún bien finito es el bien total"
+  },
+  {
+   "at": "15.6",
+   "type": "chain",
+   "kicker": "Lo que el realismo conserva",
+   "nodes": [
+    {
+     "h": "la libertad"
+    },
+    {
+     "h": "el individuo"
+    },
+    {
+     "h": "hablar de Dios"
+    }
+   ],
+   "small": "sin separar la voluntad de la razón ni el concepto del ser"
+  }
+ ],
+ "fin": "Ahora, a leer a Escoto en la Ordinatio: su argumento de la univocidad, paso a paso."
+}

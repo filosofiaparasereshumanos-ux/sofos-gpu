@@ -1,0 +1,42 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s2-04.jpg", "move": "in" },
+    { "at": "2.1", "img": "esc-socrates.jpg", "move": "l" },
+    { "at": "3.1", "img": "e-29.jpg", "move": "r" },
+    { "at": "4.1", "img": "e-26.jpg", "move": "up" },
+    { "at": "5.2", "img": "e-27.jpg", "move": "in" },
+    { "at": "6.1", "img": "e-1.jpg", "move": "l" },
+    { "at": "7.1", "img": "e-30.jpg", "move": "up" },
+    { "at": "8.1", "img": "esc-aristoteles.jpg", "move": "l" },
+    { "at": "8.6", "img": "esc-tomas.jpg", "move": "r" },
+    { "at": "9.1", "img": "academia/sem-2.jpg", "move": "in" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "mega", "kicker": "Si las Ideas no se ven, ¿cómo las conocemos?", "word": "ψυχή", "h2": "psyché · el alma", "small": "lo que piensa, elige y conoce: lo que somos de verdad" },
+    { "at": "1.4", "type": "chips", "kicker": "Esta semana, cuatro diálogos", "items": [ "<i>Menón</i>", "<i>Fedón</i>", "<i>Fedro</i>", "<i>Banquete</i>" ] },
+    { "at": "1.5", "type": "list", "kicker": "Tres doctrinas unidas", "items": [ "la reminiscencia", "la inmortalidad del alma", "Eros, camino hacia la belleza" ] },
+    { "at": "2.1", "type": "compare", "kicker": "<i>Menón</i> · ¿puede enseñarse la virtud?", "a": { "h": "No lo conozco", "small": "no sé qué buscar" }, "b": { "h": "Lo encuentro", "small": "no sé que era eso" }, "small": "la paradoja: ¿cómo buscarás lo que no conoces?" },
+    { "at": "2.4", "type": "checks", "h2": "Un relato de sacerdotes y poetas: el alma…", "items": [ "es inmortal", "ha nacido muchas veces", "lo ha visto todo" ] },
+    { "at": "2.5", "type": "mega", "kicker": "Aprender no es otra cosa que recordar", "word": "ἀνάμνησις", "h2": "anamnesis · reminiscencia" },
+    { "at": "3.1", "type": "big", "kicker": "La prueba: un joven esclavo que nunca estudió geometría", "h": "¿Cómo duplicar un cuadrado?", "small": "obtener uno del doble de superficie" },
+    { "at": "3.3", "type": "vs", "no": { "h": "Duplicar el lado", "d": "error: el área se cuadruplica" }, "yes": { "h": "Reconocer la ignorancia", "d": "eso ya es un avance" } },
+    { "at": "3.5", "type": "thesis", "left": "el doble", "op": "→", "right": "sobre la diagonal", "small": "lo descubre él, sin que Sócrates le dé la respuesta", "tag": "la verdad estaba en él: las preguntas solo la despertaron" },
+    { "at": "4.1", "type": "quote", "src": "<i>Fedón</i> · las últimas horas de Sócrates", "text": "Filosofar es ejercitarse en morir.", "tag": "apartar el alma, en lo posible, de las distracciones del cuerpo" },
+    { "at": "4.3", "type": "list", "kicker": "Argumentos de la inmortalidad", "items": [ "<b>los contrarios</b> · lo vivo nace de lo muerto, y al revés", "<b>la reminiscencia</b>", "<b>la afinidad</b> · el alma se parece a las Ideas", "<b>la vida</b> · el alma no admite su contrario, la muerte" ] },
+    { "at": "5.1", "type": "big", "kicker": "Simmias y Cebes objetan con fuerza", "h": "Las premisas deben examinarse más", "small": "lo reconoce el propio Sócrates" },
+    { "at": "5.2", "type": "words", "kicker": "<i>República</i> y <i>Fedro</i> · tres partes del alma", "items": [ "razón", "irascible<br><i>el honor</i>", "apetitiva<br><i>los placeres</i>" ] },
+    { "at": "5.3", "type": "pills", "kicker": "<i>Fedro</i> · el mito del auriga", "h2": "un carro tirado por dos caballos alados", "pills": [ "el <b>auriga</b> conduce", "uno <b>noble</b> y dócil", "otro <b>rebelde</b>, que tira hacia abajo" ] },
+    { "at": "6.1", "type": "big", "kicker": "<i>Banquete</i> · en casa del poeta Agatón", "h": "Discursos en elogio de Eros", "small": "Aristófanes: seres dobles, partidos en dos, que buscan su mitad" },
+    { "at": "6.3", "type": "term", "kicker": "El discurso decisivo: Sócrates repite a una sabia de Mantinea", "term": "Diotima", "def": "¿existió o es una creación de Platón? Se discute" },
+    { "at": "6.5", "type": "eq", "kicker": "Eros no es un dios, sino un daímon, un intermediario", "terms": [ { "gr": "Πόρος", "tr": "Poros", "me": "el recurso" }, { "gr": "Πενία", "tr": "Penía", "me": "la pobreza" } ], "result": { "gr": "Ἔρως", "tr": "Eros", "me": "su hijo" } },
+    { "at": "7.1", "type": "compare", "kicker": "Eros, como el filósofo, está en medio", "a": { "h": "Ignorancia" }, "b": { "h": "Sabiduría" }, "arrow": "carencia y búsqueda", "small": "desea lo bello porque no lo tiene" },
+    { "at": "7.2", "type": "list", "kicker": "La escala del amor · Diotima", "items": [ "un cuerpo bello", "la belleza de todos los cuerpos", "la de las almas", "la de las leyes y costumbres", "la de los saberes", "<b>lo bello en sí</b>: no nace ni perece" ] },
+    { "at": "8.1", "type": "checks", "h2": "Desde el realismo, verdades que guardar:", "items": [ "el alma es real y superior al cuerpo en dignidad", "la inteligencia no se reduce a sensación", "el amor puede elevarnos a la belleza misma" ] },
+    { "at": "8.3", "type": "vs", "kicker": "Pero el realista discrepa", "no": { "h": "Recordar Ideas vistas en otra vida" }, "yes": { "h": "Abstraer lo universal", "d": "de lo que muestran los sentidos: aprender es descubrir" } },
+    { "at": "8.5", "type": "compare", "a": { "h": "Auriga y carro", "small": "un alma encerrada en un cuerpo" }, "b": { "h": "Unidad", "small": "el alma es la forma del cuerpo" }, "small": "la persona es el compuesto entero" },
+    { "at": "8.6", "type": "sage", "id": "tomas", "h2": "el alma intelectual sobrevive a la muerte, y el cuerpo le pertenece de verdad, no como una cárcel", "tag": "se salvan la inmortalidad y la dignidad del cuerpo" },
+    { "at": "9.1", "type": "steps", "src": "La unidad de estas doctrinas", "items": [ "los sentidos dan ocasión", "el alma recuerda las Ideas", "Eros eleva a lo bello en sí" ] },
+    { "at": "9.3", "type": "vs", "kicker": "«Amor platónico»", "no": { "h": "Un amor sin deseo", "d": "simplificación muy posterior" }, "yes": { "h": "El deseo se educa y se eleva", "d": "para Platón" } },
+    { "at": "9.4", "type": "big", "kicker": "La próxima semana", "h": "Platón critica su propia teoría" }
+  ]
+}

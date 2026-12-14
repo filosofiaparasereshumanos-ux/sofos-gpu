@@ -1,0 +1,341 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s5-01.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "e-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "academia/sem-5.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.4",
+   "img": "esc-averroes.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-23.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "e-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.5",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "e-38.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "academia/s5-01.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "chips",
+   "kicker": "Last semester: the Church Fathers and early Scholasticism",
+   "items": [
+    "Augustine",
+    "Boethius",
+    "Anselm",
+    "universals",
+    "Avicenna",
+    "Averroes",
+    "Maimonides"
+   ],
+   "hl": [
+    3
+   ]
+  },
+  {
+   "at": "1.3",
+   "type": "mega",
+   "kicker": "It all flows together in Paris and Oxford",
+   "word": "13th century",
+   "h2": "High Scholasticism",
+   "small": "the classical age of medieval metaphysics"
+  },
+  {
+   "at": "2.1",
+   "type": "term",
+   "kicker": "1 · An institution: the university",
+   "term": "universitas",
+   "def": "any corporation; here, a guild of masters and students defending its rights"
+  },
+  {
+   "at": "2.3",
+   "type": "chips",
+   "kicker": "Taking shape around 1200",
+   "items": [
+    "Bologna · law",
+    "Paris · theology and arts",
+    "Oxford · shortly after"
+   ],
+   "hl": [
+    1
+   ]
+  },
+  {
+   "at": "2.4",
+   "type": "timeline",
+   "kicker": "The University of Paris",
+   "points": [
+    {
+     "y": "1215",
+     "t": "statutes from the legate Robert of Courçon"
+    },
+    {
+     "y": "1231",
+     "t": "Gregory IX confirms its autonomy"
+    }
+   ],
+   "small": "the bull “<i>Parens scientiarum</i>”: mother of the sciences"
+  },
+  {
+   "at": "3.1",
+   "type": "compare",
+   "kicker": "The arts faculty, the point of entry",
+   "a": {
+    "h": "ARTS",
+    "small": "logic · natural philosophy · Aristotle"
+   },
+   "b": {
+    "h": "THEOLOGY",
+    "small": "and also law and medicine"
+   },
+   "arrow": "above"
+  },
+  {
+   "at": "3.4",
+   "type": "mega",
+   "kicker": "The theology textbook · c. 1155",
+   "word": "Sentences",
+   "h2": "by Peter Lombard, in four books",
+   "small": "every candidate for master had to comment on them:<br>hence the “commentaries on the Sentences”"
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "2 · The translations",
+   "h": "Almost all of Aristotle returns",
+   "small": "between the 12th and 13th centuries"
+  },
+  {
+   "at": "4.3",
+   "type": "timeline",
+   "kicker": "The translators",
+   "points": [
+    {
+     "y": "12th c.",
+     "t": "James of Venice, from the Greek"
+    },
+    {
+     "y": "Toledo",
+     "t": "Gerard of Cremona, from the Arabic"
+    },
+    {
+     "y": "1220–1230",
+     "t": "Michael Scot: Averroes into Latin"
+    },
+    {
+     "y": "1260s–1270s",
+     "t": "Moerbeke, from the Greek"
+    }
+   ]
+  },
+  {
+   "at": "4.4",
+   "type": "duo",
+   "a": "avicena",
+   "b": "averroes",
+   "small": "along with Aristotle came",
+   "big": "whom you already know"
+  },
+  {
+   "at": "5.1",
+   "type": "checks",
+   "no": true,
+   "h2": "The new Aristotle looked <em>dangerous</em>",
+   "items": [
+    "the world is eternal",
+    "his God seems not to know individual things",
+    "nor to govern individual things"
+   ]
+  },
+  {
+   "at": "5.2",
+   "type": "timeline",
+   "kicker": "Suspicion and bans",
+   "points": [
+    {
+     "y": "1210",
+     "t": "a Paris synod forbids teaching his natural philosophy"
+    },
+    {
+     "y": "1215",
+     "t": "the ban is repeated"
+    },
+    {
+     "y": "1231",
+     "t": "Gregory IX: examine and purge"
+    }
+   ]
+  },
+  {
+   "at": "5.3",
+   "type": "big",
+   "kicker": "1255 · Paris arts faculty",
+   "h": "But reality won out",
+   "small": "reading almost all of Aristotle becomes compulsory"
+  },
+  {
+   "at": "6.1",
+   "type": "pills",
+   "kicker": "3 · The mendicant orders",
+   "h2": "Francis of Assisi · Dominic de Guzmán",
+   "pills": [
+    "poverty",
+    "alms",
+    "in the cities",
+    "preaching"
+   ]
+  },
+  {
+   "at": "6.3",
+   "type": "timeline",
+   "kicker": "Two new orders",
+   "points": [
+    {
+     "y": "1216",
+     "t": "the Dominican order is confirmed"
+    },
+    {
+     "y": "1223",
+     "t": "the Franciscan rule is approved"
+    }
+   ]
+  },
+  {
+   "at": "6.4",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Friars",
+     "small": "enter the university"
+    },
+    {
+     "h": "Professorships",
+     "small": "won early on"
+    },
+    {
+     "h": "Conflict",
+     "small": "with the secular masters"
+    }
+   ],
+   "small": "the 1250s"
+  },
+  {
+   "at": "6.5",
+   "type": "compare",
+   "kicker": "Almost all the protagonists are friars",
+   "a": {
+    "h": "DOMINICANS",
+    "small": "Albert · Thomas"
+   },
+   "b": {
+    "h": "FRANCISCANS",
+    "small": "Bonaventure · Scotus · Ockham"
+   },
+   "sym": true
+  },
+  {
+   "at": "7.1",
+   "type": "pills",
+   "kicker": "4 · A method",
+   "h2": "teaching took two forms",
+   "pills": [
+    "<b>lectio</b> · commentary on a text",
+    "<b>disputatio</b> · public debate"
+   ]
+  },
+  {
+   "at": "7.3",
+   "type": "mega",
+   "kicker": "From the disputatio comes",
+   "word": "quaestio",
+   "h2": "the disputed question",
+   "small": "a yes-or-no question: “whether God exists”"
+  },
+  {
+   "at": "7.5",
+   "type": "list",
+   "kicker": "How an article is built",
+   "items": [
+    "<b>Objections</b> for the opposite thesis",
+    "<b>“On the contrary”</b>: an argument from authority",
+    "<b>The master’s answer</b>: the body of the article",
+    "<b>Reply</b> to each objection"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "checks",
+   "h2": "What this method demands",
+   "items": [
+    "taking your opponent’s best arguments seriously",
+    "before answering",
+    "weighing reasons and authorities"
+   ]
+  },
+  {
+   "at": "8.2",
+   "type": "term",
+   "kicker": "Quodlibetal disputations",
+   "term": "quodlibet",
+   "def": "“whatever you like”: anyone could ask anything"
+  },
+  {
+   "at": "8.3",
+   "type": "chips",
+   "kicker": "This semester",
+   "items": [
+    "Albert the Great",
+    "Thomas Aquinas · 5 weeks",
+    "Bonaventure",
+    "Duns Scotus",
+    "Ockham"
+   ],
+   "hl": [
+    1
+   ]
+  },
+  {
+   "at": "8.4",
+   "type": "big",
+   "kicker": "The common thread",
+   "h": "Being, essence<br>and analogy"
+  }
+ ]
+}

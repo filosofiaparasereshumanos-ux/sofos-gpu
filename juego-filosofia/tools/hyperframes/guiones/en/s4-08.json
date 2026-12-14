@@ -1,0 +1,358 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s4-08.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.2",
+   "img": "esc-platon.jpg",
+   "move": "r"
+  },
+  {
+   "at": "1.3",
+   "img": "e-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.1",
+   "img": "academia/sem-4.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-anselmo.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.4",
+   "img": "e-23.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.1",
+   "img": "e-22.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "e-24.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.4",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "e-37.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "7.3",
+   "img": "esc-ockham.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.5",
+   "img": "academia/sem-4.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "e-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.3",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "9.1",
+   "img": "e-22.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.4",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.8",
+   "img": "e-37.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "duo",
+   "a": "socrates",
+   "b": "platon",
+   "small": "“human being”: something real, common to both…",
+   "big": "…or just a handy word?"
+  },
+  {
+   "at": "1.3",
+   "type": "big",
+   "kicker": "11th and 12th centuries · the dispute over universals",
+   "h": "What counts as real?",
+   "small": "a question that set the schools on fire"
+  },
+  {
+   "at": "2.1",
+   "type": "list",
+   "kicker": "Three main positions (the history was more nuanced)",
+   "items": [
+    "<b>realism</b> · universals are realities",
+    "<b>nominalism</b> · only individuals; universals are names",
+    "<b>intermediate positions</b> · between the two"
+   ]
+  },
+  {
+   "at": "2.5",
+   "type": "big",
+   "kicker": "John of Salisbury · <i>Metalogicon</i>, 1159",
+   "h": "Growing old arguing without making progress",
+   "small": "he already lists many different opinions, and mocks them"
+  },
+  {
+   "at": "3.1",
+   "type": "mega",
+   "kicker": "One extreme · Roscelin of Compiègne, Abelard’s teacher",
+   "word": "flatus vocis",
+   "h2": "“a puff of the voice”",
+   "small": "so Anselm accuses him; almost none of his writings survive"
+  },
+  {
+   "at": "3.4",
+   "type": "chain",
+   "kicker": "If only individuals exist, what becomes of the Trinity?",
+   "nodes": [
+    {
+     "h": "Father"
+    },
+    {
+     "h": "Son"
+    },
+    {
+     "h": "Spirit"
+    }
+   ],
+   "arrows": [
+    "·",
+    "·"
+   ],
+   "small": "three separate realities? · Soissons, 1092: he recants in the face of the charge of tritheism"
+  },
+  {
+   "at": "4.1",
+   "type": "term",
+   "kicker": "The other extreme · William of Champeaux, a master in Paris",
+   "term": "Strong realism",
+   "def": "The same essence, human being, is wholly present in each individual; individuals differ only by their accidents."
+  },
+  {
+   "at": "4.2",
+   "type": "checks",
+   "no": true,
+   "h2": "Abelard: if the same essence is wholly in Socrates and in Plato…",
+   "items": [
+    "one and the same thing would be in two places",
+    "“animal” would be at once rational and irrational",
+    "William had to revise his theory"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "Le Pallet, Brittany · 1079",
+   "h": "Peter Abelard",
+   "small": "the most brilliant dialectician of his century"
+  },
+  {
+   "at": "5.2",
+   "type": "chips",
+   "kicker": "Abelard and Heloise, one of the most learned women of her time",
+   "items": [
+    "<i>History of My Calamities</i>",
+    "the letters with Heloise"
+   ],
+   "small": "a story that ended with both in religious life"
+  },
+  {
+   "at": "5.4",
+   "type": "timeline",
+   "kicker": "At the urging of Bernard of Clairvaux",
+   "points": [
+    {
+     "y": "1121",
+     "t": "condemned at Soissons"
+    },
+    {
+     "y": "c. 1140",
+     "t": "condemned at Sens"
+    }
+   ]
+  },
+  {
+   "at": "6.1",
+   "type": "chain",
+   "kicker": "A subtle solution, following Aristotle",
+   "nodes": [
+    {
+     "h": "Universal",
+     "small": "what is predicated of many"
+    },
+    {
+     "h": "Words",
+     "small": "the only things predicated of many"
+    }
+   ],
+   "arrows": [
+    "→ only →"
+   ]
+  },
+  {
+   "at": "6.4",
+   "type": "vs",
+   "kicker": "Universals are words, but…",
+   "no": {
+    "h": "As sounds",
+    "d": "as Roscelin seemed to say"
+   },
+   "yes": {
+    "h": "Insofar as they signify",
+    "d": "meaningful words"
+   }
+  },
+  {
+   "at": "6.5",
+   "type": "mega",
+   "kicker": "Meaningful words",
+   "word": "sermones",
+   "h2": "sermonism",
+   "small": "that does not make them arbitrary"
+  },
+  {
+   "at": "7.1",
+   "type": "term",
+   "kicker": "The real foundation of universal names",
+   "term": "Status",
+   "def": "The being-a-man in which Socrates and Plato agree: not one more thing, but the cause by which the same name is imposed on both."
+  },
+  {
+   "at": "7.3",
+   "type": "sage",
+   "id": "ockham",
+   "h2": "An anticipation of his nominalism?",
+   "tag": "the mind forms a common concept: a confused image of many"
+  },
+  {
+   "at": "7.5",
+   "type": "mega",
+   "kicker": "Abelard · “Yes and No”",
+   "word": "Sic et non",
+   "h2": "authorities in apparent contradiction",
+   "small": "reason resolves them: a seed of the scholastic method"
+  },
+  {
+   "at": "8.1",
+   "type": "big",
+   "kicker": "Around the cathedral of Chartres",
+   "h": "A humanism that reads the <i>Timaeus</i>",
+   "small": "Plato’s, with passion"
+  },
+  {
+   "at": "8.2",
+   "type": "quote",
+   "src": "Bernard of Chartres, according to John of Salisbury",
+   "text": "We are like dwarfs sitting on the shoulders of giants."
+  },
+  {
+   "at": "8.3",
+   "type": "chips",
+   "kicker": "Explaining creation with physics and mathematics",
+   "items": [
+    "Thierry of Chartres",
+    "William of Conches",
+    "Gilbert of Poitiers"
+   ]
+  },
+  {
+   "at": "8.4",
+   "type": "big",
+   "kicker": "A school or a label? Debated. But…",
+   "h": "Nature has an order that reason can investigate"
+  },
+  {
+   "at": "9.1",
+   "type": "duo",
+   "a": "aristoteles",
+   "b": "tomas",
+   "small": "two realisms that are often confused",
+   "big": "distinguish"
+  },
+  {
+   "at": "9.2",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two realisms",
+   "a": {
+    "h": "Extreme",
+    "small": "William: a single identical thing in all"
+   },
+   "b": {
+    "h": "Moderate",
+    "small": "Aristotle, developed by Thomas"
+   },
+   "small": "Abelard’s objections against the first are sound"
+  },
+  {
+   "at": "9.4",
+   "type": "list",
+   "kicker": "Moderate realism",
+   "items": [
+    "in reality only individuals exist",
+    "in each, a real nature: humanity",
+    "similar in both, without being numerically one"
+   ]
+  },
+  {
+   "at": "9.6",
+   "type": "chain",
+   "kicker": "By abstraction",
+   "nodes": [
+    {
+     "h": "Things",
+     "small": "the foundation"
+    },
+    {
+     "h": "The intellect",
+     "small": "removes what is individual"
+    },
+    {
+     "h": "The universal",
+     "small": "as such, in the mind"
+    }
+   ]
+  },
+  {
+   "at": "9.8",
+   "type": "compare",
+   "kicker": "A door Ockham will walk through",
+   "a": {
+    "h": "Abelard",
+    "small": "the status: more than a nominalist"
+   },
+   "b": {
+    "h": "Ockham",
+    "small": "only names applied to individuals"
+   },
+   "note": "⚠ science loses its real object"
+  }
+ ]
+}

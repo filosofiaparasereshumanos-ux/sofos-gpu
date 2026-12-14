@@ -1,0 +1,355 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s8-03.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "e-27.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "e-37.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "e-2.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-descartes.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.2",
+   "img": "esc-agustin.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "e-7.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.2",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-stein.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.4",
+   "img": "e-37.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.7",
+   "img": "esc-tomas.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-stein.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.3",
+   "img": "academia/sem-8.jpg",
+   "move": "up"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "compare",
+   "a": {
+    "h": "Nietzsche",
+    "small": "the end of the true world"
+   },
+   "b": {
+    "h": "Husserl",
+    "small": "philosophy as a rigorous science"
+   },
+   "arrow": "the opposite",
+   "small": "a mathematician turned philosopher"
+  },
+  {
+   "at": "1.2",
+   "type": "timeline",
+   "kicker": "Edmund Husserl",
+   "points": [
+    {
+     "y": "1859",
+     "t": "born in Moravia"
+    },
+    {
+     "y": "Vienna",
+     "t": "student of Brentano"
+    },
+    {
+     "y": "1900–1901",
+     "t": "Logical Investigations"
+    }
+   ],
+   "small": "the work that inaugurates phenomenology"
+  },
+  {
+   "at": "1.3",
+   "type": "big",
+   "kicker": "His motto",
+   "h": "Back to the things themselves"
+  },
+  {
+   "at": "2.1",
+   "type": "vs",
+   "no": {
+    "h": "Reducing it to theories",
+    "d": "psychological or physical explanations"
+   },
+   "yes": {
+    "h": "Describing what is given",
+    "d": "just as it is given to consciousness"
+   }
+  },
+  {
+   "at": "2.2",
+   "type": "mega",
+   "word": "φαινόμενον",
+   "h2": "phainómenon · that which appears",
+   "small": "what structure does experience itself have?<br>perceiving · remembering · imagining · judging"
+  },
+  {
+   "at": "3.1",
+   "type": "term",
+   "kicker": "From Brentano, deepened by Husserl",
+   "term": "Intentionality",
+   "def": "all consciousness is consciousness of something"
+  },
+  {
+   "at": "3.3",
+   "type": "vs",
+   "no": {
+    "h": "A box with images",
+    "d": "an empty seeing, a fearing in general"
+   },
+   "yes": {
+    "h": "An aiming toward the world",
+    "d": "seeing something, fearing something"
+   }
+  },
+  {
+   "at": "3.5",
+   "type": "compare",
+   "a": {
+    "h": "νόησις",
+    "small": "noesis · the act"
+   },
+   "b": {
+    "h": "νόημα",
+    "small": "noema · the object as it is meant"
+   },
+   "arrow": "aims at"
+  },
+  {
+   "at": "4.1",
+   "type": "mega",
+   "kicker": "A methodical gesture",
+   "word": "ἐποχή",
+   "h2": "epoché · suspension of judgment",
+   "small": "the word of the Greek skeptics"
+  },
+  {
+   "at": "4.2",
+   "type": "pills",
+   "kicker": "<i>Ideas</i> · 1913",
+   "h2": "bracketing the <em>natural thesis</em>",
+   "pills": [
+    "( the world exists out there )"
+   ]
+  },
+  {
+   "at": "4.3",
+   "type": "thesis",
+   "left": "epoché",
+   "op": "→",
+   "right": "reduction",
+   "small": "the world is not denied: we look at how it is given to us",
+   "tag": "the phenomenological reduction"
+  },
+  {
+   "at": "5.1",
+   "type": "compare",
+   "kicker": "<i>Cartesian Meditations</i> · Paris, 1929",
+   "a": {
+    "h": "Descartes",
+    "small": "the self, a thinking substance"
+   },
+   "b": {
+    "h": "Husserl",
+    "small": "the self, a pole of lived experiences open to the world and to others"
+   },
+   "arrow": "corrects"
+  },
+  {
+   "at": "5.2",
+   "type": "sage",
+   "id": "agustin",
+   "quote": "Do not go outside, return into yourself; truth dwells in the inner self.",
+   "tag": "Husserl closes his meditations with him"
+  },
+  {
+   "at": "6.1",
+   "type": "timeline",
+   "kicker": "The last work",
+   "points": [
+    {
+     "y": "1928",
+     "t": "emeritus"
+    },
+    {
+     "y": "Nazism",
+     "t": "stripped of his rights"
+    },
+    {
+     "y": "1936",
+     "t": "The Crisis of European Sciences"
+    }
+   ],
+   "small": "banned from academic activity for his Jewish origin"
+  },
+  {
+   "at": "6.2",
+   "type": "list",
+   "kicker": "Before the formulas: the lifeworld",
+   "items": [
+    "colors",
+    "bodies",
+    "other people",
+    "tasks"
+   ]
+  },
+  {
+   "at": "6.3",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "lifeworld",
+     "small": "the soil"
+    },
+    {
+     "h": "sciences",
+     "small": "mathematical models"
+    }
+   ],
+   "arrows": [
+    "→ are born →"
+   ],
+   "small": "and forget it when they take their models for the only reality"
+  },
+  {
+   "at": "7.1",
+   "type": "sage",
+   "id": "stein",
+   "h2": "Husserl’s student and assistant in Freiburg",
+   "tag": "1917 · On the Problem of Empathy"
+  },
+  {
+   "at": "7.3",
+   "type": "big",
+   "kicker": "Empathy · neither inference nor contagion",
+   "h": "The other’s pain is truly given to me, but not as mine"
+  },
+  {
+   "at": "8.1",
+   "type": "duo",
+   "a": "aristoteles",
+   "b": "tomas",
+   "small": "realism thanks Husserl for",
+   "big": "respect for what is given"
+  },
+  {
+   "at": "8.3",
+   "type": "quote",
+   "src": "an old scholastic teaching",
+   "text": "To know is to become the other as other.",
+   "tag": "aiming at what is not oneself"
+  },
+  {
+   "at": "8.4",
+   "type": "chain",
+   "kicker": "But the realist stops short at the epoché",
+   "nodes": [
+    {
+     "h": "epoché",
+     "small": "a seemingly neutral gesture"
+    },
+    {
+     "h": "transcendental idealism",
+     "small": "the world receives its sense from consciousness"
+    }
+   ],
+   "arrows": [
+    "→ from <i>Ideas</i> on →"
+   ]
+  },
+  {
+   "at": "8.6",
+   "type": "thesis",
+   "left": "the first thing",
+   "op": "=",
+   "right": "existence",
+   "small": "the first thing the intellect grasps",
+   "tag": "not a thesis that can be suspended"
+  },
+  {
+   "at": "8.7",
+   "type": "chips",
+   "kicker": "Göttingen disciples who did not follow him",
+   "items": [
+    "Edith Stein",
+    "Roman Ingarden"
+   ],
+   "small": "Stein looks to Thomas Aquinas for a path more faithful to reality"
+  },
+  {
+   "at": "9.1",
+   "type": "duo",
+   "a": "stein",
+   "b": "tomas",
+   "small": "converted in 1922, she unites phenomenology and scholasticism in",
+   "big": "Finite and Eternal Being"
+  },
+  {
+   "at": "9.2",
+   "type": "big",
+   "kicker": "In the Carmel",
+   "h": "Teresa Benedicta of the Cross",
+   "small": "murdered at Auschwitz, August 1942"
+  },
+  {
+   "at": "9.3",
+   "type": "compare",
+   "a": {
+    "h": "modern philosophy"
+   },
+   "b": {
+    "h": "classical metaphysics"
+   },
+   "arrow": "dialogue",
+   "small": "next week, another of Husserl’s students: Heidegger"
+  }
+ ]
+}

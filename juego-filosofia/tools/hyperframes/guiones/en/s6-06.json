@@ -1,0 +1,369 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s6-06.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.4",
+   "img": "esc-descartes.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-27.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "e-34.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-anselmo.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-38.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.1",
+   "img": "e-18.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "e-24.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-tomas.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.4",
+   "img": "e-39.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.6",
+   "img": "esc-tomas.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.1",
+   "img": "e-24.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.3",
+   "img": "academia/sem-6.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "Last week: I exist as long as I think",
+   "h": "But he is shut up inside his mind.",
+   "small": "how can I know there is a world outside it?"
+  },
+  {
+   "at": "1.4",
+   "type": "thesis",
+   "left": "clear and distinct",
+   "right": "true",
+   "small": "Third Meditation: a general rule"
+  },
+  {
+   "at": "1.5",
+   "type": "vs",
+   "kicker": "A threatened rule",
+   "no": {
+    "h": "Evil genius",
+    "d": "the suspicion still stands"
+   },
+   "yes": {
+    "h": "A God who does not deceive",
+    "d": "that is why he needs God"
+   }
+  },
+  {
+   "at": "2.1",
+   "type": "compare",
+   "kicker": "The terms · <i>Principles of Philosophy</i>",
+   "a": {
+    "h": "Clear",
+    "small": "present and manifest to an attentive mind"
+   },
+   "b": {
+    "h": "Distinct",
+    "small": "besides, so separated that it contains nothing that is not clear"
+   },
+   "small": "as we see clearly what is before our eyes"
+  },
+  {
+   "at": "2.4",
+   "type": "vs",
+   "kicker": "An intense pain",
+   "no": {
+    "h": "Distinct",
+    "d": "if I confuse it with an obscure judgment about its cause"
+   },
+   "yes": {
+    "h": "Clear"
+   }
+  },
+  {
+   "at": "3.1",
+   "type": "words",
+   "kicker": "First proof · the idea of God",
+   "big": "substance",
+   "items": [
+    "infinite",
+    "eternal",
+    "omniscient",
+    "omnipotent"
+   ]
+  },
+  {
+   "at": "3.3",
+   "type": "thesis",
+   "left": "cause",
+   "op": "≥",
+   "right": "effect",
+   "small": "at least as much reality in the cause as in its effect",
+   "tag": "this holds also for the content of ideas"
+  },
+  {
+   "at": "3.4",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "I",
+     "small": "finite: I doubt and desire"
+    },
+    {
+     "h": "Its idea",
+     "small": "of an infinite being"
+    },
+    {
+     "h": "God",
+     "small": "the craftsman’s mark"
+    }
+   ],
+   "arrows": [
+    "not the cause",
+    "comes from"
+   ]
+  },
+  {
+   "at": "4.1",
+   "type": "duo",
+   "a": "anselmo",
+   "b": "descartes",
+   "small": "Fifth Meditation · like the triangle and its two right angles…",
+   "big": "existence cannot be separated from the perfect being"
+  },
+  {
+   "at": "4.2",
+   "type": "big",
+   "h": "God is perfect: he does not deceive",
+   "small": "deception stems from some defect"
+  },
+  {
+   "at": "4.3",
+   "type": "chain",
+   "kicker": "The Cartesian circle · Arnauld",
+   "nodes": [
+    {
+     "h": "Clarity and distinctness",
+     "small": "proves God"
+    },
+    {
+     "h": "God",
+     "small": "guarantees clarity and distinctness"
+    }
+   ],
+   "arrows": [
+    "⇄"
+   ],
+   "small": "whether that circle is fatal is still debated"
+  },
+  {
+   "at": "5.1",
+   "type": "chain",
+   "kicker": "If God does not deceive, where does error come from?",
+   "nodes": [
+    {
+     "h": "Intellect",
+     "small": "limited"
+    },
+    {
+     "h": "Will",
+     "small": "in a certain way infinite"
+    }
+   ],
+   "arrows": [
+    "disproportion"
+   ],
+   "small": "Fourth Meditation"
+  },
+  {
+   "at": "5.3",
+   "type": "big",
+   "kicker": "Error: the will affirms what it does not see clearly",
+   "h": "The remedy: suspend judgment",
+   "small": "as long as there is no evidence"
+  },
+  {
+   "at": "6.1",
+   "type": "chain",
+   "kicker": "Sixth Meditation",
+   "nodes": [
+    {
+     "h": "I conceive",
+     "small": "the mind without the body, the body without the mind"
+    },
+    {
+     "h": "God can",
+     "small": "make them exist separately"
+    },
+    {
+     "h": "Real distinction"
+    }
+   ]
+  },
+  {
+   "at": "6.3",
+   "type": "compare",
+   "kicker": "Two created substances",
+   "a": {
+    "h": "Thinking thing",
+    "small": "attribute: thought"
+   },
+   "b": {
+    "h": "Extended thing",
+    "small": "length, breadth and depth"
+   },
+   "sym": true
+  },
+  {
+   "at": "6.4",
+   "type": "pills",
+   "kicker": "The whole physical world, animals included",
+   "h2": "is explained mechanically",
+   "pills": [
+    "shape",
+    "motion"
+   ]
+  },
+  {
+   "at": "7.1",
+   "type": "mega",
+   "kicker": "A young woman of twenty-four",
+   "word": "Elisabeth",
+   "h2": "of Bohemia, princess of the Palatinate",
+   "small": "in exile in The Hague"
+  },
+  {
+   "at": "7.2",
+   "type": "big",
+   "kicker": "May 1643 · letter to Descartes",
+   "h": "How can the soul move the body?",
+   "small": "if it is only a thinking substance"
+  },
+  {
+   "at": "7.3",
+   "type": "pills",
+   "kicker": "All motion seems to require…",
+   "pills": [
+    "contact",
+    "extension"
+   ],
+   "h2": "and the soul, according to him, lacks both"
+  },
+  {
+   "at": "8.1",
+   "type": "checks",
+   "h2": "From Thomas’s realism, a merit",
+   "items": [
+    "grounding science in God",
+    "defending the spirituality of the soul against materialism"
+   ]
+  },
+  {
+   "at": "8.2",
+   "type": "vs",
+   "kicker": "But the path has a cost",
+   "no": {
+    "h": "Innate idea of God",
+    "d": "Descartes’s starting point"
+   },
+   "yes": {
+    "h": "From his effects",
+    "d": "Thomas: through sensible things, as in the five ways"
+   }
+  },
+  {
+   "at": "8.4",
+   "type": "list",
+   "kicker": "The order is reversed",
+   "items": [
+    "Descartes: God guarantees that the world exists",
+    "the real is left hanging on a demonstration",
+    "the realist: things first, and from them to God"
+   ]
+  },
+  {
+   "at": "8.6",
+   "type": "compare",
+   "a": {
+    "h": "Dualism",
+    "small": "two substances: the unity of the human being breaks"
+   },
+   "b": {
+    "h": "Unity",
+    "small": "Thomas: the soul is the form of the body"
+   },
+   "note": "Elisabeth’s question does not arise in the same way",
+   "small": "Gilson and Maritain: the root of many modern problems",
+   "sym": true
+  },
+  {
+   "at": "9.1",
+   "type": "term",
+   "kicker": "Descartes’s reply",
+   "term": "Primitive notion",
+   "def": "The union of soul and body is understood not by the pure intellect, but by the senses and ordinary life."
+  },
+  {
+   "at": "9.2",
+   "type": "quote",
+   "src": "Elisabeth of Bohemia, not satisfied",
+   "text": "I find it easier to grant matter and extension to the soul than to understand how an immaterial being moves a body."
+  },
+  {
+   "at": "9.3",
+   "type": "timeline",
+   "kicker": "A correspondence",
+   "points": [
+    {
+     "y": "1643",
+     "t": "Elisabeth’s first letter"
+    },
+    {
+     "y": "1650",
+     "t": "Descartes’s death in Stockholm"
+    }
+   ],
+   "small": "the problem remains open: Spinoza, Leibniz and Malebranche"
+  }
+ ]
+}

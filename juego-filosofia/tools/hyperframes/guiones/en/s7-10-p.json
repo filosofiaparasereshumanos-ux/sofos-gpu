@@ -1,0 +1,804 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "esc-hegel.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.4",
+   "img": "e-6.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "academia/s7-10.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.5",
+   "img": "e-28.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-spinoza.jpg",
+   "move": "out"
+  },
+  {
+   "at": "3.4",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "4.1",
+   "img": "obras/noche-estrellada.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-27.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.7",
+   "img": "e-25.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.10",
+   "img": "esc-marx.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "e-2.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.5",
+   "img": "obras/libertad.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.1",
+   "img": "e-37.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.1",
+   "img": "e-29.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "10.1",
+   "img": "e-39.jpg",
+   "move": "up"
+  },
+  {
+   "at": "10.6",
+   "img": "esc-kant.jpg",
+   "move": "l"
+  },
+  {
+   "at": "11.1",
+   "img": "e-6.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.1",
+   "img": "obras/venus-milo.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.3",
+   "img": "e-23.jpg",
+   "move": "up"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-feuerbach.jpg",
+   "move": "l"
+  },
+  {
+   "at": "13.4",
+   "img": "esc-marx.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "out"
+  },
+  {
+   "at": "14.9",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.6",
+   "img": "esc-parmenides.jpg",
+   "move": "l"
+  },
+  {
+   "at": "16.1",
+   "img": "esc-b-suma.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "16.8",
+   "img": "academia/sem-7.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "sage",
+   "id": "hegel",
+   "h2": "A late bloomer: Stuttgart, 1770",
+   "tag": "at Tübingen, with Schelling and Hölderlin, they called him “the old man”"
+  },
+  {
+   "at": "1.4",
+   "type": "compare",
+   "kicker": "A slow career",
+   "a": {
+    "h": "Schelling",
+    "small": "famous at twenty-three"
+   },
+   "b": {
+    "h": "Hegel",
+    "small": "at thirty, no published work"
+   },
+   "sym": true,
+   "small": "tutor in Bern and Frankfurt"
+  },
+  {
+   "at": "1.6",
+   "type": "timeline",
+   "kicker": "Jena",
+   "points": [
+    {
+     "y": "1801",
+     "t": "Fichte and Schelling"
+    },
+    {
+     "y": "1806",
+     "t": "Napoleon"
+    },
+    {
+     "y": "1807",
+     "t": "Phenomenology"
+    }
+   ],
+   "small": "in his first writing he still took Schelling’s side"
+  },
+  {
+   "at": "1.8",
+   "type": "big",
+   "kicker": "Letter to Niethammer",
+   "h": "The emperor,<br>that world soul",
+   "small": "riding out to reconnoiter"
+  },
+  {
+   "at": "2.1",
+   "type": "chain",
+   "kicker": "The <i>Phenomenology of Spirit</i>",
+   "nodes": [
+    {
+     "h": "natural consciousness"
+    },
+    {
+     "h": "successive shapes"
+    },
+    {
+     "h": "absolute knowing"
+    }
+   ],
+   "arrows": [
+    "a ladder",
+    "→"
+   ],
+   "small": "a coming-of-age novel: it learns, at its own expense, that its truth was not"
+  },
+  {
+   "at": "2.4",
+   "type": "words",
+   "kicker": "The journey",
+   "items": [
+    "the path of doubt",
+    "or better, of despair"
+   ]
+  },
+  {
+   "at": "2.5",
+   "type": "steps",
+   "src": "An image from plant life",
+   "items": [
+    "the bud",
+    "the blossom “refutes” it",
+    "the fruit"
+   ],
+   "small": "all necessary moments of an organic unity"
+  },
+  {
+   "at": "2.8",
+   "type": "big",
+   "h": "The life of the whole"
+  },
+  {
+   "at": "3.1",
+   "type": "thesis",
+   "left": "the true",
+   "op": "=",
+   "right": "substance and subject",
+   "small": "not only substance, but also subject",
+   "tag": "the central thesis of the preface"
+  },
+  {
+   "at": "3.2",
+   "type": "list",
+   "kicker": "Three absolutes",
+   "items": [
+    "<b>Spinoza</b>: infinite, motionless substance",
+    "<b>Schelling</b>: indifferent identity",
+    "<b>Hegel</b>: posits itself, becomes other, returns to itself"
+   ]
+  },
+  {
+   "at": "3.5",
+   "type": "quote",
+   "src": "Hegel · <i>Phenomenology</i>, preface",
+   "text": "The true is the whole.",
+   "tag": "the absolute is essentially result: only at the end is it what it truly is"
+  },
+  {
+   "at": "3.7",
+   "type": "pills",
+   "kicker": "Against a sugary idea of God",
+   "strike": [
+    "a play of love with itself"
+   ],
+   "pills": [
+    "the seriousness",
+    "the pain",
+    "the patience",
+    "the labor of the negative"
+   ]
+  },
+  {
+   "at": "3.8",
+   "type": "big",
+   "kicker": "The life of spirit",
+   "h": "It does not shrink from death:<br>it endures it",
+   "small": "and maintains itself in it"
+  },
+  {
+   "at": "4.1",
+   "type": "words",
+   "kicker": "Sense-certainty",
+   "big": "believes itself the richest",
+   "items": [
+    "this",
+    "here",
+    "now"
+   ]
+  },
+  {
+   "at": "4.3",
+   "type": "chain",
+   "kicker": "A simple experiment",
+   "nodes": [
+    {
+     "h": "“now is night”"
+    },
+    {
+     "h": "we write it down"
+    },
+    {
+     "h": "at noon",
+     "small": "it has gone stale"
+    }
+   ],
+   "arrows": [
+    "→",
+    "→"
+   ]
+  },
+  {
+   "at": "4.7",
+   "type": "term",
+   "kicker": "The now is preserved",
+   "term": "Universal",
+   "def": "neither night nor day, but indifferent to both; likewise the here and the this"
+  },
+  {
+   "at": "4.9",
+   "type": "vs",
+   "kicker": "Language, more truthful than opinion",
+   "no": {
+    "h": "The singular",
+    "d": "what we mean"
+   },
+   "yes": {
+    "h": "The universal",
+    "d": "what we say"
+   }
+  },
+  {
+   "at": "4.10",
+   "type": "big",
+   "h": "The ineffable is not the deepest,<br>but the poorest",
+   "small": "all knowing is already mediated by concepts"
+  },
+  {
+   "at": "5.1",
+   "type": "chain",
+   "kicker": "Self-consciousness",
+   "nodes": [
+    {
+     "h": "desire",
+     "small": "consumes the object"
+    },
+    {
+     "h": "the object reappears"
+    },
+    {
+     "h": "another self-consciousness"
+    }
+   ],
+   "arrows": [
+    "→",
+    "satisfaction in"
+   ],
+   "small": "it needs to be recognized"
+  },
+  {
+   "at": "5.6",
+   "type": "quote",
+   "src": "Hegel · <i>Phenomenology</i>",
+   "text": "An I that is a we, and a we that is an I."
+  },
+  {
+   "at": "5.7",
+   "type": "big",
+   "kicker": "Recognition begins with violence",
+   "h": "A life-and-death<br>struggle",
+   "small": "to prove one is not bound to natural life"
+  },
+  {
+   "at": "5.9",
+   "type": "compare",
+   "a": {
+    "h": "Risks his life",
+    "small": "master"
+   },
+   "b": {
+    "h": "Fears death",
+    "small": "gives way: servant"
+   },
+   "sym": true,
+   "small": "whoever does not risk his life does not attain the truth of recognition"
+  },
+  {
+   "at": "6.1",
+   "type": "vs",
+   "soft": true,
+   "kicker": "The relationship is reversed",
+   "no": {
+    "h": "The master",
+    "d": "only enjoys; depends on someone else’s labor"
+   },
+   "yes": {
+    "h": "The servant",
+    "d": "anguish before death shook him through and through"
+   }
+  },
+  {
+   "at": "6.5",
+   "type": "quote",
+   "src": "Hegel quotes Scripture",
+   "text": "The fear of the lord is the beginning of wisdom."
+  },
+  {
+   "at": "6.6",
+   "type": "term",
+   "kicker": "And besides, he works",
+   "term": "Labor",
+   "def": "desire held in check, vanishing held back: labor forms"
+  },
+  {
+   "at": "6.8",
+   "type": "thesis",
+   "left": "truth of the master",
+   "op": "=",
+   "right": "the servant",
+   "small": "giving form to things, he sees himself in something permanent and discovers his independence"
+  },
+  {
+   "at": "6.10",
+   "type": "chips",
+   "kicker": "Its readers",
+   "items": [
+    "Marx: labor in history",
+    "Kojève: French philosophy"
+   ]
+  },
+  {
+   "at": "7.1",
+   "type": "list",
+   "kicker": "Shapes taken from history",
+   "items": [
+    "<b>Stoicism</b>: free in thought",
+    "<b>unhappy consciousness</b>: medieval piety",
+    "<b>reason</b>, and <b>spirit</b>: the life of a people"
+   ]
+  },
+  {
+   "at": "7.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two readings",
+   "a": {
+    "h": "<i>Antigone</i>",
+    "small": "law of the family against law of the city"
+   },
+   "b": {
+    "h": "Revolution",
+    "small": "absolute freedom without mediation → the Terror"
+   },
+   "small": "a death with no more meaning than cutting off a head of cabbage"
+  },
+  {
+   "at": "7.6",
+   "type": "steps",
+   "src": "The end of the journey",
+   "items": [
+    "Kantian morality",
+    "religion",
+    "absolute knowing"
+   ],
+   "small": "spirit knows itself as spirit"
+  },
+  {
+   "at": "8.1",
+   "type": "vs",
+   "kicker": "Determinate negation",
+   "no": {
+    "h": "Empty nothingness",
+    "d": "the skeptic: only loss"
+   },
+   "yes": {
+    "h": "Nothingness of something",
+    "d": "it has content: a step forward"
+   }
+  },
+  {
+   "at": "8.5",
+   "type": "list",
+   "kicker": "<i>Encyclopedia</i> · three sides of the logical",
+   "items": [
+    "<b>abstract</b>: the understanding fixes and separates",
+    "<b>dialectical</b>: the fixed passes into its opposite",
+    "<b>speculative</b>: the unity of opposites"
+   ]
+  },
+  {
+   "at": "8.9",
+   "type": "mega",
+   "kicker": "Sublation",
+   "word": "aufheben",
+   "h2": "to cancel and to preserve at once",
+   "small": "as if the German language were speculative"
+  },
+  {
+   "at": "9.1",
+   "type": "quote",
+   "src": "Hegel · <i>Science of Logic</i>, introduction",
+   "text": "The presentation of God as he is in his eternal essence, before the creation of nature and of a finite spirit.",
+   "tag": "the realm of pure thought, truth without a veil"
+  },
+  {
+   "at": "9.3",
+   "type": "eq",
+   "kicker": "The beginning",
+   "terms": [
+    {
+     "gr": "being",
+     "me": "pure, without determination"
+    },
+    {
+     "gr": "nothing",
+     "me": "the same as being"
+    }
+   ],
+   "result": {
+    "gr": "becoming",
+    "me": "the vanishing of each into the other"
+   }
+  },
+  {
+   "at": "9.4",
+   "type": "steps",
+   "src": "<i>Science of Logic</i>",
+   "items": [
+    "being: Dasein, quality, quantity, measure",
+    "essence: essence and appearance",
+    "concept: the absolute idea"
+   ]
+  },
+  {
+   "at": "10.1",
+   "type": "list",
+   "kicker": "<i>Encyclopedia</i>, 1817",
+   "items": [
+    "<b>logic</b>: the idea in and for itself",
+    "<b>nature</b>: the idea in its otherness",
+    "<b>spirit</b>: the idea returning to itself"
+   ]
+  },
+  {
+   "at": "10.2",
+   "type": "steps",
+   "src": "Objective spirit",
+   "items": [
+    "abstract right: person, property",
+    "<i>Moralität</i>: conscience, Kant",
+    "<i>Sittlichkeit</i>: family, society, state"
+   ]
+  },
+  {
+   "at": "10.6",
+   "type": "duo",
+   "a": "hegel",
+   "b": "kant",
+   "small": "duty for duty’s sake, an empty identity:",
+   "big": "content lies in institutions"
+  },
+  {
+   "at": "11.1",
+   "type": "quote",
+   "src": "Hegel · <i>Philosophy of Right</i>, 1820",
+   "text": "What is rational is actual and what is actual is rational.",
+   "tag": "to comprehend what is, because what is, is reason"
+  },
+  {
+   "at": "11.2",
+   "type": "big",
+   "h": "Philosophy is its own time<br>grasped in thoughts",
+   "small": "every individual is a child of his time"
+  },
+  {
+   "at": "11.3",
+   "type": "pills",
+   "kicker": "Philosophy always comes too late",
+   "strike": [
+    "to teach how the world ought to be"
+   ],
+   "pills": [
+    "when actuality has completed its formation",
+    "gray on gray: not rejuvenated, only understood"
+   ]
+  },
+  {
+   "at": "11.6",
+   "type": "big",
+   "kicker": "A famous image",
+   "h": "The owl of Minerva<br>flies at the falling of dusk"
+  },
+  {
+   "at": "12.1",
+   "type": "steps",
+   "src": "Absolute spirit",
+   "items": [
+    "art: sensible intuition",
+    "religion: representation",
+    "philosophy: concept"
+   ],
+   "small": "Greek sculpture · the incarnation and the Trinity"
+  },
+  {
+   "at": "12.5",
+   "type": "compare",
+   "a": {
+    "h": "Religion",
+    "small": "the same content"
+   },
+   "b": {
+    "h": "Philosophy",
+    "small": "in its highest form"
+   },
+   "arrow": "<i>Vorstellung</i> → concept",
+   "small": "art, in its highest vocation, is a thing of the past"
+  },
+  {
+   "at": "12.7",
+   "type": "vs",
+   "kicker": "The history of philosophy",
+   "no": {
+    "h": "A gallery of opinions",
+    "d": ""
+   },
+   "yes": {
+    "h": "Necessary development",
+    "d": "each system preserves a moment of the truth"
+   }
+  },
+  {
+   "at": "13.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "1831: the school splits",
+   "a": {
+    "h": "Right",
+    "small": "Christian and conservative"
+   },
+   "b": {
+    "h": "Left",
+    "small": "Strauss, Feuerbach, Bauer"
+   }
+  },
+  {
+   "at": "13.3",
+   "type": "sage",
+   "id": "feuerbach",
+   "h2": "God, the essence of man projected outside himself"
+  },
+  {
+   "at": "13.4",
+   "type": "sage",
+   "id": "marx",
+   "h2": "The dialectic, on its head: set it on its feet",
+   "tag": "afterword to <i>Capital</i>, 1873"
+  },
+  {
+   "at": "13.5",
+   "type": "sage",
+   "id": "kierkegaard",
+   "h2": "A system that explains everything except the existence of the one who thinks it"
+  },
+  {
+   "at": "13.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "20th century",
+   "a": {
+    "h": "Accused",
+    "small": "of justifying the power of the state"
+   },
+   "b": {
+    "h": "Admired",
+    "small": "philosopher of history and of recognition"
+   },
+   "small": "few philosophies have aroused so much love and so much hostility"
+  },
+  {
+   "at": "14.1",
+   "type": "checks",
+   "h2": "Hegel sees profound truths",
+   "items": [
+    "truth has the form of a totality",
+    "reality is dynamic",
+    "we make ourselves in relation to others",
+    "ethical life, in concrete communities"
+   ]
+  },
+  {
+   "at": "14.7",
+   "type": "duo",
+   "a": "hegel",
+   "b": "aristoteles",
+   "small": "against immediate knowledge, they agree:",
+   "big": "what we say is universal"
+  },
+  {
+   "at": "14.9",
+   "type": "big",
+   "kicker": "The first page of the <i>Logic</i>",
+   "h": "For Hegel, being<br>is what is emptiest"
+  },
+  {
+   "at": "14.11",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Aquinas distinguishes what Hegel confuses",
+   "a": {
+    "h": "Common being",
+    "small": "the most abstract: adds nothing"
+   },
+   "b": {
+    "h": "Divine being",
+    "small": "admits no addition: it is fullness"
+   },
+   "small": "<i>Summa Theologiae</i> I, q. 3, a. 4, ad 1"
+  },
+  {
+   "at": "15.1",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "esse",
+   "op": "=",
+   "right": "the most perfect",
+   "small": "related to all things as act: the actuality of every form",
+   "tag": "I, q. 4, a. 1, ad 3"
+  },
+  {
+   "at": "15.5",
+   "type": "big",
+   "h": "Becoming does not require<br>being and nothing to be identified"
+  },
+  {
+   "at": "15.6",
+   "type": "compare",
+   "kicker": "Aristotle facing Parmenides · <i>Physics</i> I, 8",
+   "a": {
+    "h": "Potency",
+    "small": "what can be"
+   },
+   "b": {
+    "h": "Act",
+    "small": "what comes to be"
+   },
+   "arrow": "not from absolute nothingness"
+  },
+  {
+   "at": "15.7",
+   "type": "quote",
+   "src": "Aristotle · <i>Metaphysics</i> IV, 3",
+   "text": "It is impossible for the same thing to belong and not to belong at the same time to the same thing and in the same respect.",
+   "tag": "it holds for being before it holds for logic"
+  },
+  {
+   "at": "16.1",
+   "type": "vs",
+   "kicker": "I, q. 9, a. 1",
+   "no": {
+    "h": "An absolute that is result",
+    "d": "thinking and being identified"
+   },
+   "yes": {
+    "h": "Pure act",
+    "d": "unchangeable; creates freely"
+   }
+  },
+  {
+   "at": "16.5",
+   "type": "big",
+   "kicker": "Cornelio Fabro · <i>Introduction to Modern Atheism</i>, 1964",
+   "h": "The culmination of the modern<br>principle of immanence"
+  },
+  {
+   "at": "16.6",
+   "type": "chain",
+   "kicker": "The realist welcomes his sense of totality",
+   "nodes": [
+    {
+     "h": "being"
+    },
+    {
+     "h": "thought"
+    }
+   ],
+   "arrows": [
+    "foundation of"
+   ],
+   "small": "not a product of thought, but its foundation"
+  },
+  {
+   "at": "16.7",
+   "type": "big",
+   "kicker": "History matters, and greatly",
+   "h": "But it is not the final tribunal",
+   "small": "above it, a truth and a good that judge it"
+  },
+  {
+   "at": "16.8",
+   "type": "term",
+   "kicker": "We close the semester",
+   "term": "The exertion of the concept",
+   "def": "what Hegel’s texts ask for: patient reading"
+  }
+ ],
+ "fin": "Now read Hegel patiently: the Phenomenology, the Logic and the preface to the Philosophy of Right."
+}

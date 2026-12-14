@@ -1,0 +1,765 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s2-10.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "e-1.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-38.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "up"
+  },
+  {
+   "at": "4.1",
+   "img": "e-15.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "e-25.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.4",
+   "img": "e-32.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.1",
+   "img": "e-31.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "obras/laocoonte.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.3",
+   "img": "esc-solon.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "e-27.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.6",
+   "img": "academia/sem-2.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.1",
+   "img": "e-28.jpg",
+   "move": "r"
+  },
+  {
+   "at": "10.1",
+   "img": "obras/discobolo.jpg",
+   "move": "l"
+  },
+  {
+   "at": "10.6",
+   "img": "e-29.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.1",
+   "img": "e-37.jpg",
+   "move": "out"
+  },
+  {
+   "at": "12.3",
+   "img": "e-1.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.7",
+   "img": "obras/ronda-noche.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.1",
+   "img": "e-2.jpg",
+   "move": "up"
+  },
+  {
+   "at": "14.1",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "14.4",
+   "img": "esc-kant.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.5",
+   "img": "e-7.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.6",
+   "img": "esc-b-suma.jpg",
+   "move": "up"
+  },
+  {
+   "at": "16.1",
+   "img": "e-24.jpg",
+   "move": "r"
+  },
+  {
+   "at": "16.7",
+   "img": "e-23.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "chips",
+   "kicker": "Three ethics under his name",
+   "items": [
+    "<i>Nicomachean Ethics</i>",
+    "<i>Eudemian Ethics</i>",
+    "<i>Magna Moralia</i>"
+   ],
+   "hl": [
+    0
+   ],
+   "small": "the Nicomachean, ten books: Nicomachus, his son or his father?"
+  },
+  {
+   "at": "1.3",
+   "type": "big",
+   "kicker": "The <i>Politics</i>, in eight books, continues",
+   "h": "Ethics and politics:<br>one practical science",
+   "small": "of the human good, which he calls politics"
+  },
+  {
+   "at": "1.5",
+   "type": "compare",
+   "kicker": "The good of the city, greater and more complete",
+   "a": {
+    "h": "For one person",
+    "small": "worth securing"
+   },
+   "b": {
+    "h": "For a whole people",
+    "small": "finer and more divine"
+   }
+  },
+  {
+   "at": "2.1",
+   "type": "steps",
+   "src": "Everything aims at some good, and ends are ordered",
+   "items": [
+    "bridle-making",
+    "horsemanship",
+    "generalship",
+    "victory"
+   ]
+  },
+  {
+   "at": "2.4",
+   "type": "big",
+   "kicker": "Without an ultimate end",
+   "h": "Desire would go on to infinity,<br>empty and futile",
+   "small": "like archers with a target, we will better hit the mark"
+  },
+  {
+   "at": "2.6",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "An abstract duty",
+    "d": "nor a calculation of consequences"
+   },
+   "yes": {
+    "h": "The structure of action",
+    "d": "we always act for something: the end is already written in"
+   }
+  },
+  {
+   "at": "3.1",
+   "type": "checks",
+   "no": true,
+   "h2": "The young are not good students of politics",
+   "items": [
+    "they lack experience of life",
+    "they tend to follow their passions"
+   ]
+  },
+  {
+   "at": "3.3",
+   "type": "big",
+   "kicker": "The end of this science",
+   "h": "Not knowledge,<br>but action",
+   "small": "young in years or immature in character: the defect is the same"
+  },
+  {
+   "at": "3.5",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Geometry",
+    "small": "is learned through reasoning"
+   },
+   "b": {
+    "h": "Ethics",
+    "small": "requires a taste educated for the noble"
+   },
+   "small": "arguments alone do not make good those who do not want to be good"
+  },
+  {
+   "at": "4.1",
+   "type": "list",
+   "kicker": "Book I, 5 · three kinds of life",
+   "items": [
+    "pleasure: a life for cattle, like Sardanapalus",
+    "honor: the refined and active",
+    "money-making: a forced life"
+   ]
+  },
+  {
+   "at": "4.4",
+   "type": "vs",
+   "kicker": "Honor seems superficial",
+   "no": {
+    "h": "It depends on those who give it"
+   },
+   "yes": {
+    "h": "The good we seek",
+    "d": "something of one’s own, hard to take away"
+   }
+  },
+  {
+   "at": "4.5",
+   "type": "thesis",
+   "left": "virtue",
+   "op": ">",
+   "right": "honor",
+   "small": "they want to be honored by the prudent and for their virtue"
+  },
+  {
+   "at": "4.6",
+   "type": "pills",
+   "kicker": "And besides",
+   "pills": [
+    "wealth: useful for something else",
+    "the contemplative life: saved for the end"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "term",
+   "kicker": "Book I, 7 · first criterion",
+   "term": "téleion",
+   "def": "complete, final: always wanted for its own sake, never for something else"
+  },
+  {
+   "at": "5.3",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "honor, pleasure, intelligence, virtue",
+     "small": "for their own sake and for happiness"
+    },
+    {
+     "h": "happiness",
+     "small": "never for anything else"
+    }
+   ]
+  },
+  {
+   "at": "5.4",
+   "type": "mega",
+   "kicker": "Second criterion",
+   "word": "αὐτάρκης",
+   "h2": "aútarkes · self-sufficient",
+   "small": "not for one living alone: parents, children, wife, friends, fellow citizens"
+  },
+  {
+   "at": "6.1",
+   "type": "list",
+   "kicker": "The function argument",
+   "h2": "And the human being, born idle?",
+   "items": [
+    "the carpenter and the shoemaker have a function",
+    "so do the eye, the hand and the foot"
+   ]
+  },
+  {
+   "at": "6.4",
+   "type": "steps",
+   "src": "Excluding what we share",
+   "items": [
+    "nutrition and growth: plants",
+    "sensation: the horse, the ox",
+    "the active life of reason: what is proper"
+   ]
+  },
+  {
+   "at": "6.7",
+   "type": "compare",
+   "a": {
+    "h": "Lyre player",
+    "small": "playing the lyre"
+   },
+   "b": {
+    "h": "Good lyre player",
+    "small": "playing it well"
+   },
+   "arrow": "well",
+   "small": "the human good: activity of the soul in accordance with virtue"
+  },
+  {
+   "at": "6.8",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Heavily criticized",
+    "d": "does it move from the exclusive to the good?"
+   },
+   "yes": {
+    "h": "A powerful intuition",
+    "d": "each thing fulfills itself by bringing what it is to fullness"
+   }
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "Happiness is fragile",
+   "h": "Priam saw his sons die<br>and his city fall",
+   "small": "no one calls happy someone who ends like that"
+  },
+  {
+   "at": "7.3",
+   "type": "sage",
+   "id": "solon",
+   "h2": "No one should be called happy while he is alive",
+   "tag": "the saying attributed to him"
+  },
+  {
+   "at": "7.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A balanced answer",
+   "a": {
+    "h": "Small misfortunes",
+    "small": "do not change a life"
+   },
+   "b": {
+    "h": "Great and numerous ones",
+    "small": "weigh it down and spoil it"
+   }
+  },
+  {
+   "at": "7.6",
+   "type": "quote",
+   "src": "Aristotle · <i>Nicomachean Ethics</i> I",
+   "text": "Even in them nobility shines through, when someone bears many great misfortunes calmly, not out of insensitivity but out of nobility and greatness of soul."
+  },
+  {
+   "at": "7.7",
+   "type": "big",
+   "kicker": "Thomas Aquinas will underline it",
+   "h": "“Happy, but happy<br>as human beings”",
+   "small": "never wretched, though not blessed either, like Priam"
+  },
+  {
+   "at": "8.1",
+   "type": "chain",
+   "kicker": "To understand virtue, divide the soul",
+   "nodes": [
+    {
+     "h": "vegetative",
+     "small": "does not share in reason"
+    },
+    {
+     "h": "desires and passions",
+     "small": "listen to reason, as to a father"
+    },
+    {
+     "h": "rational"
+    }
+   ]
+  },
+  {
+   "at": "8.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two kinds of virtue",
+   "a": {
+    "h": "Intellectual",
+    "small": "wisdom, prudence: teaching and time"
+   },
+   "b": {
+    "h": "Moral",
+    "small": "courage, temperance: by habit"
+   }
+  },
+  {
+   "at": "8.6",
+   "type": "eq",
+   "kicker": "Two nearly identical words",
+   "terms": [
+    {
+     "gr": "ἦθος",
+     "tr": "êthos",
+     "me": "character"
+    },
+    {
+     "gr": "ἔθος",
+     "tr": "éthos",
+     "me": "custom"
+    }
+   ],
+   "result": {
+    "gr": "character",
+    "me": "custom become nature"
+   }
+  },
+  {
+   "at": "8.8",
+   "type": "big",
+   "kicker": "No moral virtue is natural",
+   "h": "A stone does not get used<br>to going up",
+   "small": "even if thrown up ten thousand times"
+  },
+  {
+   "at": "9.1",
+   "type": "big",
+   "kicker": "A circle · book II, 4",
+   "h": "How can we do just things<br>before we are just?"
+  },
+  {
+   "at": "9.3",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "A just action",
+    "d": "in content, like writing something grammatical by chance"
+   },
+   "yes": {
+    "h": "A just agent",
+    "d": "the virtuous act requires more"
+   }
+  },
+  {
+   "at": "9.4",
+   "type": "checks",
+   "h2": "Three conditions of the virtuous act",
+   "items": [
+    "acting knowing what one is doing",
+    "choosing the action, and for its own sake",
+    "from a firm and unshakable disposition"
+   ]
+  },
+  {
+   "at": "9.6",
+   "type": "pills",
+   "kicker": "Some irony",
+   "h2": "taking refuge in theory and thinking oneself good",
+   "pills": [
+    "listening attentively to the doctor",
+    "doing none of what he says"
+   ]
+  },
+  {
+   "at": "10.1",
+   "type": "compare",
+   "kicker": "The mean and the trainer",
+   "a": {
+    "h": "According to the thing",
+    "small": "between ten minas and two: six"
+   },
+   "b": {
+    "h": "Relative to us",
+    "small": "too little for Milo, too much for the beginner"
+   }
+  },
+  {
+   "at": "10.4",
+   "type": "list",
+   "kicker": "To feel the passions…",
+   "items": [
+    "when one should",
+    "about what one should",
+    "toward whom one should",
+    "for the reason and in the way one should"
+   ]
+  },
+  {
+   "at": "10.6",
+   "type": "vs",
+   "soft": true,
+   "kicker": "The Pythagoreans",
+   "no": {
+    "h": "Evil, unlimited",
+    "d": "one can go wrong in many ways"
+   },
+   "yes": {
+    "h": "Good, limited",
+    "d": "one gets it right in only one"
+   }
+  },
+  {
+   "at": "10.8",
+   "type": "thesis",
+   "left": "a mean",
+   "op": "·",
+   "right": "a summit",
+   "small": "a mean in essence; in what is best and right, an extreme"
+  },
+  {
+   "at": "11.1",
+   "type": "big",
+   "kicker": "Book III · who is responsible for a bad character?",
+   "h": "Not to know that acts form habits is senseless",
+   "small": "whoever acts knowingly becomes unjust voluntarily"
+  },
+  {
+   "at": "11.5",
+   "type": "chain",
+   "kicker": "The thrown stone",
+   "nodes": [
+    {
+     "h": "throwing it",
+     "small": "was in your power"
+    },
+    {
+     "h": "once thrown",
+     "small": "it cannot be taken back"
+    }
+   ],
+   "small": "as a sick man is not cured because he wishes it"
+  },
+  {
+   "at": "11.7",
+   "type": "checks",
+   "h2": "Responsible for their character",
+   "items": [
+    "at the beginning, they could have not become so",
+    "now, only with long effort",
+    "education weighs heavily, but does not dissolve responsibility"
+   ]
+  },
+  {
+   "at": "12.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Book VI · prudence is not…",
+   "a": {
+    "h": "Science",
+    "small": "what can be done can be otherwise"
+   },
+   "b": {
+    "h": "Art",
+    "small": "production has its end outside; acting well is the end"
+   }
+  },
+  {
+   "at": "12.3",
+   "type": "big",
+   "kicker": "His model: Pericles",
+   "h": "Seeing what is good<br>for oneself and for others",
+   "small": "the young: good mathematicians, but not prudent: they lack experience"
+  },
+  {
+   "at": "12.5",
+   "type": "sage",
+   "id": "socrates",
+   "h2": "Wrong: the virtues are not knowledge. Right: they do not exist without reason",
+   "tag": "he was partly right"
+  },
+  {
+   "at": "12.7",
+   "type": "quote",
+   "src": "Aristotle · <i>Nicomachean Ethics</i> VIII–IX · friendship",
+   "text": "Without friends no one would choose to live, even if he had all the other goods.",
+   "tag": "a friend is another self"
+  },
+  {
+   "at": "13.1",
+   "type": "chain",
+   "kicker": "<i>Politics</i> I · the genesis of the city",
+   "nodes": [
+    {
+     "h": "household"
+    },
+    {
+     "h": "village"
+    },
+    {
+     "h": "city"
+    }
+   ],
+   "small": "it is natural: the end of the earlier communities, and nature is an end"
+  },
+  {
+   "at": "13.4",
+   "type": "big",
+   "kicker": "The city, prior by nature",
+   "h": "A separated hand<br>is a hand only in name",
+   "small": "as the whole is prior to the part"
+  },
+  {
+   "at": "13.5",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Without law and justice",
+    "d": "the worst: he has weapons, intelligence and virtue"
+   },
+   "yes": {
+    "h": "At his best",
+    "d": "the best of animals"
+   }
+  },
+  {
+   "at": "13.6",
+   "type": "quote",
+   "src": "Aristotle · <i>Politics</i> III",
+   "text": "Whoever asks that the law should rule asks that God and reason should rule; whoever asks that a man should rule adds a wild beast.",
+   "tag": "because desire is a wild beast"
+  },
+  {
+   "at": "14.1",
+   "type": "timeline",
+   "kicker": "The Latin reception",
+   "points": [
+    {
+     "y": "around 1246",
+     "t": "Grosseteste"
+    },
+    {
+     "y": "Albert, Thomas",
+     "t": "comment on it"
+    },
+    {
+     "y": "around 1260",
+     "t": "Moerbeke"
+    }
+   ],
+   "small": "the political community is natural, not merely a consequence of sin"
+  },
+  {
+   "at": "14.4",
+   "type": "sage",
+   "id": "kant",
+   "h2": "In modernity, virtue was eclipsed by duty and utilitarianism"
+  },
+  {
+   "at": "14.5",
+   "type": "compare",
+   "kicker": "Back to virtue",
+   "a": {
+    "h": "1958 · Anscombe",
+    "small": "modern moral philosophy lost its footing"
+   },
+   "b": {
+    "h": "1981 · MacIntyre",
+    "small": "<i>After Virtue</i>"
+   },
+   "small": "today, one of the great living currents"
+  },
+  {
+   "at": "15.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "The Ethics: one of the truest books about human life",
+   "tag": "he commented on the <i>Ethics</i> and the <i>Politics</i>"
+  },
+  {
+   "at": "15.2",
+   "type": "list",
+   "kicker": "What realism makes its own",
+   "items": [
+    "happiness, the fulfillment of nature",
+    "virtue, a habit",
+    "prudence, wisdom about the concrete",
+    "friendship and the city",
+    "the social and political animal"
+   ]
+  },
+  {
+   "at": "15.4",
+   "type": "big",
+   "kicker": "<i>Summa contra Gentiles</i> III, 48",
+   "h": "The happiness of this life<br>is imperfect",
+   "small": "Aristotle knew it: “happy, but happy as human beings”"
+  },
+  {
+   "at": "15.6",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "perfect happiness",
+   "op": "=",
+   "right": "vision of the divine essence",
+   "tag": "<i>Summa</i> I-II, q. 3, a. 8"
+  },
+  {
+   "at": "16.1",
+   "type": "vs",
+   "kicker": "Errors to correct",
+   "no": {
+    "h": "Aristotle",
+    "d": "natural slavery; women inferior in deliberation"
+   },
+   "yes": {
+    "h": "Thomas’s principles",
+    "d": "contradict that inherited language"
+   }
+  },
+  {
+   "at": "16.4",
+   "type": "quote",
+   "src": "Thomas Aquinas · <i>Summa</i> I, q. 93, a. 4, ad 1",
+   "text": "The image of God is found in man and woman alike."
+  },
+  {
+   "at": "16.5",
+   "type": "big",
+   "kicker": "<i>Summa</i> I-II, q. 94, a. 5, ad 3",
+   "h": "Servitude was not<br>introduced by nature",
+   "small": "but by human reason, for the benefit of human life"
+  },
+  {
+   "at": "16.6",
+   "type": "thesis",
+   "left": "rational nature",
+   "op": "→",
+   "right": "dignity",
+   "small": "no human being is the instrument of another"
+  },
+  {
+   "at": "16.7",
+   "type": "pills",
+   "kicker": "Thomas completes Aristotle’s ethics",
+   "h2": "grace does not destroy nature: it perfects it",
+   "pills": [
+    "the natural law",
+    "the infused virtues"
+   ]
+  }
+ ],
+ "fin": "Now, read Aristotle’s Nicomachean Ethics and Politics at your own pace."
+}

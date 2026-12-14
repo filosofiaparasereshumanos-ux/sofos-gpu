@@ -1,0 +1,836 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-5.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.7",
+   "img": "esc-leibniz.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-21.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.6",
+   "img": "e-23.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "3.7",
+   "img": "e-29.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "academia/s6-09.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "e-37.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.8",
+   "img": "e-35.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "e-30.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.4",
+   "img": "obras/jardin-delicias.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-platon.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.4",
+   "img": "e-2.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.1",
+   "img": "obras/gran-ola.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.4",
+   "img": "e-22.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.1",
+   "img": "e-38.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.1",
+   "img": "e-29.jpg",
+   "move": "out"
+  },
+  {
+   "at": "11.1",
+   "img": "esc-descartes.jpg",
+   "move": "r"
+  },
+  {
+   "at": "11.6",
+   "img": "esc-tomas.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.1",
+   "img": "esc-kant.jpg",
+   "move": "up"
+  },
+  {
+   "at": "12.6",
+   "img": "esc-schopenhauer.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.7",
+   "img": "e-6.jpg",
+   "move": "r"
+  },
+  {
+   "at": "13.1",
+   "img": "e-39.jpg",
+   "move": "out"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-agustin.jpg",
+   "move": "l"
+  },
+  {
+   "at": "14.5",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.6",
+   "img": "e-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "16.5",
+   "img": "e-23.jpg",
+   "move": "r"
+  },
+  {
+   "at": "16.7",
+   "img": "academia/sem-6.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "chain",
+   "kicker": "Born of a conversation and a bereavement",
+   "nodes": [
+    {
+     "h": "Sophia Charlotte",
+     "small": "queen of Prussia"
+    },
+    {
+     "h": "Leibniz"
+    },
+    {
+     "h": "Bayle",
+     "small": "<i>Historical and Critical Dictionary</i>"
+    }
+   ],
+   "arrows": [
+    "talks with",
+    "they read together"
+   ],
+   "small": "Bayle: a Protestant refugee in Rotterdam, the most incisive of his time"
+  },
+  {
+   "at": "1.4",
+   "type": "timeline",
+   "kicker": "The reply they had discussed",
+   "points": [
+    {
+     "y": "1705",
+     "t": "she dies"
+    },
+    {
+     "y": "1706",
+     "t": "Bayle dies"
+    },
+    {
+     "y": "1710",
+     "t": "Theodicy"
+    }
+   ],
+   "small": "Amsterdam, in French, without the author’s name"
+  },
+  {
+   "at": "1.7",
+   "type": "list",
+   "kicker": "The structure of the book",
+   "items": [
+    "conformity of faith with reason",
+    "three parts",
+    "appendices: <i>The Cause of God</i>, in Latin"
+   ]
+  },
+  {
+   "at": "1.8",
+   "type": "big",
+   "kicker": "His only long book published in his lifetime",
+   "h": "The most widely read work<br>of the 18th century"
+  },
+  {
+   "at": "2.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Bayle · Manichaeans and Paulicians",
+   "a": {
+    "h": "Two principles",
+    "small": "one good, one evil"
+   },
+   "b": {
+    "h": "One God",
+    "small": "good and omnipotent"
+   },
+   "small": "by the natural light alone, does the first explain evil better?"
+  },
+  {
+   "at": "2.4",
+   "type": "term",
+   "kicker": "Bayle was not a Manichaean",
+   "term": "fideist",
+   "def": "reason cannot answer the objections against faith: one must subdue it and believe anyway"
+  },
+  {
+   "at": "2.6",
+   "type": "vs",
+   "kicker": "Leibniz rejects that divorce",
+   "no": {
+    "h": "Against reason",
+    "d": "it would be contradictory"
+   },
+   "yes": {
+    "h": "Above reason",
+    "d": "the mysteries: we cannot comprehend them"
+   }
+  },
+  {
+   "at": "2.9",
+   "type": "big",
+   "kicker": "A deeply traditional confidence",
+   "h": "The objections<br>must be answerable",
+   "small": "even if we cannot explain everything · Thomas, <i>Summa contra Gentiles</i>"
+  },
+  {
+   "at": "3.1",
+   "type": "term",
+   "kicker": "<i>Monadology</i> § 43 · the divine intellect",
+   "term": "region of eternal truths",
+   "def": "where all possible essences are"
+  },
+  {
+   "at": "3.3",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "possibles",
+     "small": "not all together"
+    },
+    {
+     "h": "compossibles",
+     "small": "coexist without contradiction"
+    },
+    {
+     "h": "possible world",
+     "small": "a complete series, with its history"
+    }
+   ],
+   "small": "and there are infinitely many"
+  },
+  {
+   "at": "3.7",
+   "type": "quote",
+   "src": "<i>On the Ultimate Origination of Things</i> · 1697",
+   "text": "Each possible has a certain demand to exist, proportional to its perfection.",
+   "tag": "as if the possibles struggled for existence"
+  },
+  {
+   "at": "3.8",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Blind competition",
+    "d": "it is not"
+   },
+   "yes": {
+    "h": "In the mind of God",
+    "d": "his wisdom decides it"
+   },
+   "kicker": "Creation as a problem of maxima"
+  },
+  {
+   "at": "4.1",
+   "type": "list",
+   "kicker": "<i>Theodicy</i> § 8 · the central argument",
+   "items": [
+    "supreme wisdom and infinite goodness",
+    "could not fail to choose the best",
+    "a lesser evil is a kind of good"
+   ]
+  },
+  {
+   "at": "4.4",
+   "type": "compare",
+   "kicker": "The comparison with mathematics",
+   "a": {
+    "h": "No maximum or minimum",
+    "small": "everything equally, or nothing"
+   },
+   "b": {
+    "h": "No optimal world",
+    "small": "God would not have created any"
+   },
+   "arrow": "in the same way"
+  },
+  {
+   "at": "4.6",
+   "type": "vs",
+   "no": {
+    "h": "The most pleasant",
+    "d": "for us"
+   },
+   "yes": {
+    "h": "The richest and simplest",
+    "d": "most variety with most order; most phenomena with simplest laws"
+   }
+  },
+  {
+   "at": "5.1",
+   "type": "words",
+   "kicker": "And evil? Three kinds",
+   "items": [
+    "metaphysical: imperfection",
+    "physical: suffering",
+    "moral: sin"
+   ]
+  },
+  {
+   "at": "5.6",
+   "type": "big",
+   "kicker": "The common root: the creature’s limitation",
+   "h": "God cannot<br>create another God",
+   "small": "from that limitation error and guilt can arise"
+  },
+  {
+   "at": "5.8",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A classic distinction from theology",
+   "a": {
+    "h": "Antecedent will",
+    "small": "wills every good and rejects every evil in itself"
+   },
+   "b": {
+    "h": "Consequent will",
+    "small": "considering everything together, wills the best"
+   }
+  },
+  {
+   "at": "5.11",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Moral evil",
+    "d": "he never wills it: he only permits it"
+   },
+   "yes": {
+    "h": "Physical evil",
+    "d": "he can will it as a means: punishment or correction"
+   },
+   "small": "a condition of the best whole, which includes free creatures"
+  },
+  {
+   "at": "6.1",
+   "type": "pills",
+   "kicker": "Aesthetic arguments",
+   "h2": "what enhances the whole",
+   "pills": [
+    "a little bitterness",
+    "shadows",
+    "a well-placed dissonance"
+   ]
+  },
+  {
+   "at": "6.3",
+   "type": "quote",
+   "src": "<i>Theodicy</i> § 9",
+   "text": "If the least evil that happens in the world were missing, it would no longer be this world.",
+   "tag": "all things counted and all things weighed, it was found the best"
+  },
+  {
+   "at": "6.4",
+   "type": "compare",
+   "kicker": "A large painting",
+   "a": {
+    "h": "Up close",
+    "small": "meaningless blotches: we judge from a corner"
+   },
+   "b": {
+    "h": "The whole",
+    "small": "the painter’s art"
+   },
+   "arrow": "whoever saw it all"
+  },
+  {
+   "at": "7.1",
+   "type": "chain",
+   "kicker": "A myth in the style of Plato",
+   "nodes": [
+    {
+     "h": "Sextus Tarquinius",
+     "small": "consults Apollo"
+    },
+    {
+     "h": "“you will be unhappy”"
+    },
+    {
+     "h": "Jupiter",
+     "small": "offers him the chance to renounce Rome: he refuses"
+    }
+   ]
+  },
+  {
+   "at": "7.4",
+   "type": "words",
+   "kicker": "Theodorus and Pallas Athena · the palace of the destinies",
+   "big": "each hall, a world",
+   "items": [
+    "Sextus happy in Corinth",
+    "Sextus king of Thrace",
+    "a different Sextus in each"
+   ]
+  },
+  {
+   "at": "7.6",
+   "type": "steps",
+   "src": "A pyramid with a summit and no base",
+   "items": [
+    "worse worlds, without end",
+    "better worlds",
+    "the summit: the real world"
+   ]
+  },
+  {
+   "at": "7.7",
+   "type": "big",
+   "kicker": "In the highest hall",
+   "h": "Jupiter did not make Sextus wicked:<br>he chose that world",
+   "small": "his crime will bring the Roman republic and great goods"
+  },
+  {
+   "at": "8.1",
+   "type": "big",
+   "kicker": "November 1, 1755, All Saints’ Day",
+   "h": "Lisbon: earthquake,<br>tsunami and fires",
+   "small": "tens of thousands dead, many at Mass"
+  },
+  {
+   "at": "8.4",
+   "type": "quote",
+   "src": "Voltaire · <i>Poem on the Lisbon Disaster</i>",
+   "text": "Deluded philosophers who cry “all is well.”",
+   "tag": "in 1759, <i>Candide</i>"
+  },
+  {
+   "at": "8.6",
+   "type": "vs",
+   "kicker": "Doctor Pangloss",
+   "no": {
+    "h": "Noses for spectacles",
+    "d": "a naive finalism"
+   },
+   "yes": {
+    "h": "Leibniz",
+    "d": "never held it"
+   }
+  },
+  {
+   "at": "8.8",
+   "type": "big",
+   "kicker": "Candide’s final advice",
+   "h": "We must cultivate<br>our garden",
+   "small": "a practical answer hard to dismiss"
+  },
+  {
+   "at": "9.1",
+   "type": "thesis",
+   "id": "leibniz",
+   "left": "predicate",
+   "op": "⊂",
+   "right": "subject",
+   "small": "in every true proposition",
+   "tag": "<i>Discourse on Metaphysics</i>, 1686"
+  },
+  {
+   "at": "9.3",
+   "type": "mega",
+   "kicker": "A scholastic formula, extended to all truths",
+   "word": "praedicatum inest subiecto",
+   "small": "the individual substance has a complete notion"
+  },
+  {
+   "at": "9.6",
+   "type": "chips",
+   "kicker": "God looks at the notion of Alexander",
+   "items": [
+    "he will defeat Darius",
+    "he will defeat Porus",
+    "natural death or poison?"
+   ],
+   "small": "what we know only from history"
+  },
+  {
+   "at": "9.7",
+   "type": "big",
+   "kicker": "Arnauld is scandalized",
+   "h": "If everything is in Adam’s notion,<br>who is free?",
+   "small": "neither God in creating, nor Adam in his acts"
+  },
+  {
+   "at": "10.1",
+   "type": "vs",
+   "soft": true,
+   "kicker": "The certain and the necessary",
+   "no": {
+    "h": "Absolute necessity",
+    "d": "the contrary implies contradiction"
+   },
+   "yes": {
+    "h": "Hypothetical necessity",
+    "d": "given that God chose this world"
+   }
+  },
+  {
+   "at": "10.3",
+   "type": "big",
+   "kicker": "Certain, not necessary",
+   "h": "Caesar will cross the Rubicon",
+   "small": "but the contrary implies no contradiction in itself"
+  },
+  {
+   "at": "10.4",
+   "type": "chain",
+   "kicker": "<i>On Freedom</i>",
+   "nodes": [
+    {
+     "h": "necessary",
+     "small": "finite steps"
+    },
+    {
+     "h": "identities"
+    }
+   ],
+   "arrows": [
+    "demonstrated down to"
+   ],
+   "small": "contingent ones require an infinite analysis"
+  },
+  {
+   "at": "10.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Incommensurables",
+    "small": "never a common measure"
+   },
+   "b": {
+    "h": "God",
+    "small": "sees the connection at a glance"
+   },
+   "small": "so too contingent truths"
+  },
+  {
+   "at": "10.8",
+   "type": "mega",
+   "kicker": "The reasons of God and of free creatures",
+   "word": "incline without necessitating",
+   "h2": "the strongest motive prevails, but does not compel"
+  },
+  {
+   "at": "11.1",
+   "type": "sage",
+   "id": "descartes",
+   "h2": "The eternal truths depend on God’s will",
+   "tag": "letter to Mersenne, 1630 · like a king’s laws"
+  },
+  {
+   "at": "11.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>Monadology</i> § 46 · Leibniz rejects it",
+   "a": {
+    "h": "Intellect",
+    "small": "necessary truths"
+   },
+   "b": {
+    "h": "Will",
+    "small": "only contingent ones: the choice of the best"
+   }
+  },
+  {
+   "at": "11.5",
+   "type": "big",
+   "kicker": "If they were an arbitrary decree",
+   "h": "God would not be wise,<br>and his goodness only a name"
+  },
+  {
+   "at": "11.6",
+   "type": "sage",
+   "id": "tomas",
+   "quote": "The contradictory is nothing.",
+   "h2": "the will follows the intellect",
+   "tag": "wisdom precedes the will, in order"
+  },
+  {
+   "at": "12.1",
+   "type": "chain",
+   "kicker": "A twofold legacy",
+   "nodes": [
+    {
+     "h": "Leibniz"
+    },
+    {
+     "h": "Wolff",
+     "small": "school system"
+    },
+    {
+     "h": "Kant",
+     "small": "trained in it"
+    }
+   ],
+   "small": "reason and fact: Hume, Kant, the logic of possible worlds"
+  },
+  {
+   "at": "12.4",
+   "type": "timeline",
+   "kicker": "Against optimism, a harsh reaction",
+   "points": [
+    {
+     "y": "1791",
+     "t": "Kant"
+    },
+    {
+     "y": "1880",
+     "t": "Dostoevsky"
+    }
+   ],
+   "small": "the failure of every philosophical attempt at theodicy"
+  },
+  {
+   "at": "12.6",
+   "type": "sage",
+   "id": "schopenhauer",
+   "h2": "This is the worst of all possible worlds",
+   "tag": "the worst that could exist without ceasing to exist"
+  },
+  {
+   "at": "12.7",
+   "type": "quote",
+   "src": "Ivan · <i>The Brothers Karamazov</i>",
+   "text": "If the final harmony requires the suffering of a single innocent child, I respectfully return my ticket."
+  },
+  {
+   "at": "13.1",
+   "type": "big",
+   "kicker": "First objection · is there an optimum?",
+   "h": "For every world, a better one,<br>as for every number?",
+   "small": "then, by § 8, God would have created nothing; yet we exist"
+  },
+  {
+   "at": "13.5",
+   "type": "compare",
+   "kicker": "Second · as necessary as in Spinoza?",
+   "a": {
+    "h": "Metaphysical",
+    "small": "he could not choose otherwise"
+   },
+   "b": {
+    "h": "Moral",
+    "small": "he could choose the worse; his wisdom will not"
+   },
+   "arrow": "not this, but"
+  },
+  {
+   "at": "13.7",
+   "type": "big",
+   "kicker": "Third · human freedom",
+   "h": "Do I decide,<br>or unfold a program?",
+   "small": "all three point to sufficient reason applied without reservation"
+  },
+  {
+   "at": "14.1",
+   "type": "checks",
+   "h2": "The realist assessment: grounds for gratitude",
+   "items": [
+    "evil is neither a substance nor a principle",
+    "it arises from limitation and defection",
+    "God draws good out of evil"
+   ]
+  },
+  {
+   "at": "14.4",
+   "type": "quote",
+   "src": "Augustine, quoted by Thomas · <i>Summa</i> I, q. 2, a. 3",
+   "text": "God would not permit any evil in his works unless he were so omnipotent and good that he could bring good even out of evil."
+  },
+  {
+   "at": "14.5",
+   "type": "list",
+   "kicker": "<i>Summa</i> I, q. 22, a. 2",
+   "h2": "If God permitted no evil…",
+   "items": [
+    "many goods would disappear",
+    "no patience in the one who suffers",
+    "nor justice that punishes wrongdoing"
+   ]
+  },
+  {
+   "at": "14.6",
+   "type": "duo",
+   "a": "leibniz",
+   "b": "tomas",
+   "small": "fully Thomist:",
+   "big": "eternal truths depend on the divine intellect"
+  },
+  {
+   "at": "15.1",
+   "type": "list",
+   "kicker": "But the realist corrects",
+   "h2": "on three points",
+   "items": [
+    "the best world",
+    "metaphysical evil",
+    "truth and the person"
+   ]
+  },
+  {
+   "at": "15.3",
+   "type": "sage",
+   "id": "tomas",
+   "quote": "God could make other things, or add them, and there would be another, better universe.",
+   "tag": "I, q. 25, a. 6 · there is no best possible world"
+  },
+  {
+   "at": "15.4",
+   "type": "vs",
+   "kicker": "Infinite goodness has no created maximum",
+   "no": {
+    "h": "Deduction",
+    "d": "choosing the optimum by necessity"
+   },
+   "yes": {
+    "h": "Gift",
+    "d": "God creates with perfect freedom"
+   }
+  },
+  {
+   "at": "15.6",
+   "type": "big",
+   "kicker": "Second",
+   "h": "Being finite<br>is not an evil"
+  },
+  {
+   "at": "15.8",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>Summa</i> I, q. 48 · privation of a due good",
+   "a": {
+    "h": "Blindness",
+    "small": "in an animal: evil"
+   },
+   "b": {
+    "h": "No sight",
+    "small": "in a stone: mere absence"
+   },
+   "small": "calling finitude evil casts a shadow over creation"
+  },
+  {
+   "at": "16.1",
+   "type": "vs",
+   "kicker": "Third · truth",
+   "no": {
+    "h": "Inclusion",
+    "d": "of one concept in another"
+   },
+   "yes": {
+    "h": "Adequation",
+    "d": "the intellect and the thing · <i>Disputed Questions on Truth</i> 1"
+   }
+  },
+  {
+   "at": "16.4",
+   "type": "term",
+   "kicker": "The person is not a notion that unfolds",
+   "term": "ineffable",
+   "def": "the individual exists and acts freely in time: no concept exhausts it"
+  },
+  {
+   "at": "16.5",
+   "type": "big",
+   "kicker": "Faced with Ivan Karamazov",
+   "h": "The child’s pain<br>is not a figure in an account"
+  },
+  {
+   "at": "16.6",
+   "type": "chain",
+   "kicker": "What realism answers",
+   "nodes": [
+    {
+     "h": "Job",
+     "small": "providence exceeds us"
+    },
+    {
+     "h": "the cross",
+     "small": "God bore evil, not contemplating it from outside"
+    }
+   ]
+  },
+  {
+   "at": "16.7",
+   "type": "compare",
+   "a": {
+    "h": "Leibniz",
+    "small": "justifying God before reason"
+   },
+   "b": {
+    "h": "The realist",
+    "small": "admires the effort"
+   },
+   "arrow": "but",
+   "small": "the final judge is not the philosopher"
+  }
+ ],
+ "fin": "Now read the first part of the Theodicy and the Monadology with your own eyes."
+}

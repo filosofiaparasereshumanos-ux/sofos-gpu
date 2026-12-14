@@ -1,0 +1,36 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s1-03.jpg", "move": "in" },
+    { "at": "2.1", "img": "e-14.jpg", "move": "up" },
+    { "at": "3.1", "img": "obras/tutankamon.jpg", "move": "out" },
+    { "at": "4.1", "img": "esc-ptahhotep.jpg", "move": "r" },
+    { "at": "5.1", "img": "e-14.jpg", "move": "in" },
+    { "at": "5.3", "img": "esc-heraclito.jpg", "move": "l" },
+    { "at": "6.1", "img": "obras/nefertiti.jpg", "move": "in" },
+    { "at": "7.1", "img": "esc-platon.jpg", "move": "r" },
+    { "at": "7.3", "img": "esc-ptahhotep.jpg", "move": "out" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "pills", "kicker": "El valle del Nilo · tres mil años", "h2": "una civilización que pensó con enorme profundidad…", "pills": [ "el orden", "la justicia", "la vida después de la muerte" ] },
+    { "at": "1.2", "type": "words", "kicker": "Su concepto central", "big": "Maat", "items": [ "verdad", "justicia", "equilibrio", "orden del cosmos" ] },
+    { "at": "2.2", "type": "big", "kicker": "Se representaba como una diosa", "h": "con una pluma de avestruz" },
+    { "at": "2.3", "type": "vs", "kicker": "El faraón debe mantener Maat", "no": { "h": "Isfet", "d": "el caos" }, "yes": { "h": "Maat", "d": "el orden" } },
+    { "at": "2.4", "type": "checks", "h2": "Cada persona debe vivir según Maat", "items": [ "decir la verdad", "no oprimir", "compartir con el que tiene hambre" ] },
+    { "at": "2.5", "type": "thesis", "left": "orden natural", "op": "=", "right": "orden moral", "small": "el mismo principio sostiene el curso del sol y la conducta justa" },
+    { "at": "2.6", "type": "chain", "kicker": "Esa unidad reaparecerá", "nodes": [ { "h": "Maat", "small": "Egipto" }, { "h": "los estoicos" }, { "h": "la ley natural", "small": "escolástica" } ] },
+    { "at": "3.1", "type": "big", "kicker": "El Libro de los Muertos", "h": "El corazón, en la balanza", "small": "frente a la pluma de Maat" },
+    { "at": "3.2", "type": "checks", "no": true, "h2": "La confesión negativa", "items": [ "no he cometido injusticia", "no he robado", "no he matado", "no he causado lágrimas", "no he quitado la leche a los niños" ] },
+    { "at": "3.3", "type": "big", "h": "El valor de una vida<br>se mide por su conducta" },
+    { "at": "4.1", "type": "term", "kicker": "La sabiduría escrita", "term": "sebayt", "def": "«enseñanza» o «instrucción»: un maestro o un padre aconseja" },
+    { "at": "4.2", "type": "sage", "id": "ptahhotep", "h2": "La <i>Instrucción de Ptahhotep</i>", "tag": "atribuida a un visir del Imperio Antiguo · manuscritos posteriores" },
+    { "at": "4.3", "type": "quote", "src": "Ptahhotep, a su hijo", "text": "No te enorgullezcas de tu saber; consulta al ignorante como al sabio… ningún artista posee la perfección.", "tag": "una lección de humildad intelectual" },
+    { "at": "5.1", "type": "big", "kicker": "La Teología menfita", "h": "La Piedra de Shabaka", "small": "hacia el siglo VIII a.C. · pretende copiar un original antiguo" },
+    { "at": "5.2", "type": "chain", "kicker": "Ptah crea el mundo", "nodes": [ { "h": "el corazón", "small": "concibe" }, { "h": "la lengua", "small": "nombra" }, { "h": "las cosas", "small": "existen" } ] },
+    { "at": "5.3", "type": "duo", "a": "heraclito", "b": "juan", "small": "crear por la palabra", "big": "el logos" },
+    { "at": "6.1", "type": "mega", "kicker": "Diálogo de un hombre cansado de la vida con su…", "word": "ba", "h2": "su alma", "small": "un debate interior sobre el sufrimiento y la muerte" },
+    { "at": "6.2", "type": "compare", "kicker": "¿Quizás el primer diálogo filosófico?", "a": { "h": "una voz" }, "b": { "h": "otra voz" }, "arrow": "razonan", "small": "¿vale la pena vivir?" },
+    { "at": "7.1", "type": "chips", "kicker": "¿Viajaron a Egipto?", "items": [ "Tales", "Pitágoras", "Platón" ], "small": "según Heródoto y Diógenes Laercio" },
+    { "at": "7.2", "type": "vs", "no": { "h": "Cada viaje", "d": "no podemos comprobarlo" }, "yes": { "h": "La admiración", "d": "Grecia miró a Egipto con admiración" } },
+    { "at": "7.3", "type": "sage", "id": "ptahhotep", "h2": "El mundo de África te espera", "tag": "en el juego · con otros sabios del continente" }
+  ]
+}

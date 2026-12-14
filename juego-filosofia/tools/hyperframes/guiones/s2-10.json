@@ -1,0 +1,43 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s2-10.jpg", "move": "in" },
+    { "at": "2.1", "img": "esc-aristoteles.jpg", "move": "l" },
+    { "at": "3.1", "img": "e-1.jpg", "move": "up" },
+    { "at": "4.1", "img": "e-38.jpg", "move": "r" },
+    { "at": "4.3", "img": "esc-socrates.jpg", "move": "l" },
+    { "at": "5.1", "img": "e-25.jpg", "move": "in" },
+    { "at": "6.1", "img": "e-27.jpg", "move": "out" },
+    { "at": "6.3", "img": "e-34.jpg", "move": "in" },
+    { "at": "7.1", "img": "e-1.jpg", "move": "r" },
+    { "at": "7.6", "img": "academia/sem-2.jpg", "move": "up" },
+    { "at": "8.2", "img": "obras/escuela-atenas.jpg", "move": "zoom" },
+    { "at": "8.3", "img": "e-2.jpg", "move": "in" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "big", "kicker": "La pregunta práctica", "h": "¿Cómo vivir?", "small": "ética y política: una sola investigación sobre el bien humano" },
+    { "at": "1.3", "type": "vs", "soft": true, "kicker": "<i>Ética a Nicómaco</i> · cada materia, su exactitud", "no": { "h": "La exactitud de las matemáticas" }, "yes": { "h": "La verdad a grandes rasgos", "d": "basta en los asuntos humanos" } },
+    { "at": "1.4", "type": "pills", "strike": [ "saber qué es la virtud" ], "h2": "se estudia ética para…", "pills": [ "llegar a ser <b>buenos</b>" ] },
+    { "at": "2.1", "type": "mega", "kicker": "El bien supremo, querido por sí mismo", "word": "εὐδαιμονία", "h2": "eudaimonía · felicidad", "small": "o mejor: vida lograda, plenitud" },
+    { "at": "2.3", "type": "chips", "kicker": "Pero ¿qué es? Unos la ponen en…", "items": [ "el placer", "los honores", "la riqueza" ] },
+    { "at": "2.4", "type": "chain", "kicker": "ἔργον · ergon · la función propia", "nodes": [ { "h": "El flautista", "small": "se realiza tocando bien la flauta" }, { "h": "El ser humano", "small": "ejerciendo bien la razón" } ], "arrows": [ "así" ] },
+    { "at": "3.1", "type": "quote", "src": "Aristóteles · la definición de felicidad", "text": "Una actividad del alma conforme a la virtud, y si las virtudes son varias, conforme a la mejor y más perfecta, en una vida completa.", "tag": "una golondrina no hace verano, ni un solo día" },
+    { "at": "3.3", "type": "checks", "h2": "Tres rasgos de la felicidad", "items": [ "es actividad, no un estado de ánimo", "es excelencia · ἀρετή, areté", "abarca una vida entera" ] },
+    { "at": "3.4", "type": "pills", "kicker": "Requiere también bienes exteriores", "pills": [ "<b>amigos</b>", "algo de <b>fortuna</b>" ], "h2": "es difícil ser feliz en la desgracia extrema" },
+    { "at": "4.1", "type": "big", "kicker": "La virtud no es innata ni contraria a la naturaleza", "h": "Se perfecciona por el hábito", "small": "somos aptos para recibirla" },
+    { "at": "4.2", "type": "list", "kicker": "Nos hacemos…", "items": [ "justos, practicando la justicia", "valientes, practicando la valentía", "citaristas, tocando la cítara" ] },
+    { "at": "4.3", "type": "mega", "kicker": "Contra Sócrates: no basta saber qué es el bien", "word": "ἀκρασία", "h2": "akrasía · debilidad de la voluntad", "small": "saber lo mejor y hacer lo peor: hay que formar el carácter" },
+    { "at": "5.1", "type": "term", "kicker": "La virtud moral · un hábito selectivo", "term": "término medio", "def": "relativo a nosotros, determinado por la razón, como lo determinaría el hombre prudente" },
+    { "at": "5.2", "type": "chain", "nodes": [ { "h": "Cobardía" }, { "h": "Valentía", "small": "el medio" }, { "h": "Temeridad" } ], "arrows": [ "·", "·" ], "small": "la generosidad, entre la tacañería y el derroche" },
+    { "at": "5.3", "type": "vs", "kicker": "Pero cuidado", "no": { "h": "Mediocridad", "d": "ni promedio aritmético" }, "yes": { "h": "Un punto de excelencia", "d": "según persona y situación; el asesinato no tiene medio" } },
+    { "at": "6.1", "type": "mega", "kicker": "La clave", "word": "φρόνησις", "h2": "phrónesis · prudencia", "small": "deliberar bien sobre lo que conviene para vivir bien en conjunto<br>sin ella no hay virtud moral, ni ella sin virtud moral" },
+    { "at": "6.3", "type": "compare", "sym": true, "kicker": "Libro X · la vida más feliz", "a": { "h": "Vida contemplativa", "small": "el intelecto, lo más divino en nosotros: como el motor inmóvil" }, "b": { "h": "Vida práctica", "small": "las virtudes" }, "small": "¿cómo se articulan? Uno de los grandes debates de interpretación" },
+    { "at": "7.1", "type": "eq", "kicker": "<i>Política</i> · el ser humano es por naturaleza…", "terms": [ { "gr": "ζῷον", "tr": "zóon", "me": "animal" }, { "gr": "πολιτικόν", "tr": "politikón", "me": "político, de la ciudad" } ] },
+    { "at": "7.2", "type": "big", "kicker": "El único animal con logos: expresa lo justo y lo injusto", "h": "Sin ciudad, o bestia o dios" },
+    { "at": "7.4", "type": "thesis", "left": "vivir", "op": "→", "right": "vivir bien", "small": "la ciudad nace para vivir, pero existe para vivir bien" },
+    { "at": "7.5", "type": "compare", "sym": true, "kicker": "Regímenes", "a": { "h": "Rectos", "small": "buscan el bien común" }, "b": { "h": "Desviados", "small": "buscan el de los gobernantes" } },
+    { "at": "7.6", "type": "checks", "no": true, "h2": "Defendió tesis que hoy rechazamos", "items": [ "la esclavitud natural", "la subordinación de las mujeres" ] },
+    { "at": "8.1", "type": "list", "kicker": "Cerramos el segundo semestre", "items": [ "los sofistas y Sócrates en el ágora", "Platón, de la caverna a la khôra", "Aristóteles: las formas en las cosas", "acto y potencia · la sustancia", "el pensamiento que se piensa a sí mismo" ] },
+    { "at": "8.3", "type": "chips", "kicker": "En el semestre tres", "items": [ "estoicos", "epicúreos", "escépticos", "Plotino" ], "hl": [3], "small": "fundirá a Platón y Aristóteles en una nueva síntesis" },
+    { "at": "8.4", "type": "big", "kicker": "Ahora te espera", "h": "el examen del semestre", "small": "mucho ánimo" }
+  ]
+}

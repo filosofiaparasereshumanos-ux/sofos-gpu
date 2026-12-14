@@ -1,0 +1,40 @@
+{
+  "bg": [
+    {"at": "1.1", "img": "academia/s6-03.jpg", "move": "in"},
+    {"at": "1.3", "img": "esc-agustin.jpg", "move": "r"},
+    {"at": "2.1", "img": "e-23.jpg", "move": "l"},
+    {"at": "3.1", "img": "e-27.jpg", "move": "up"},
+    {"at": "4.1", "img": "e-34.jpg", "move": "in"},
+    {"at": "5.3", "img": "e-35.jpg", "move": "l"},
+    {"at": "6.1", "img": "esc-teresa.jpg", "move": "r"},
+    {"at": "6.2", "img": "esc-tomas.jpg", "move": "in"},
+    {"at": "7.1", "img": "e-37.jpg", "move": "up"},
+    {"at": "8.1", "img": "e-3.jpg", "move": "l"},
+    {"at": "8.3", "img": "esc-leibniz.jpg", "move": "out"}
+  ],
+  "beats": [
+    {"at": "1.2", "type": "compare", "kicker": "Un problema antiguo", "a": {"h": "Dios", "small": "lo sabe todo de antemano;<br>todo depende de su causalidad"}, "b": {"h": "Libertad", "small": "¿cómo es posible?"}, "arrow": "¿?"},
+    {"at": "1.3", "type": "chips", "kicker": "Ya lo discutieron", "items": ["Agustín contra Pelagio", "Boecio", "Tomás", "Escoto"], "small": "Boecio, en <i>La consolación de la filosofía</i>"},
+    {"at": "1.4", "type": "big", "kicker": "Fines del siglo XVI: el problema estalla", "h": "Jesuitas frente a dominicos"},
+    {"at": "2.1", "type": "timeline", "kicker": "Recuerda el contexto", "points": [{"y": "1525", "t": "Lutero, <em>Sobre el siervo albedrío</em>"}, {"y": "1547", "t": "el Concilio de Trento responde"}]},
+    {"at": "2.3", "type": "compare", "a": {"h": "Lutero", "small": "la voluntad no coopera en su salvación"}, "b": {"h": "Trento", "small": "el ser humano coopera con la gracia"}, "small": "el libre albedrío no se extinguió con el pecado;<br>la gracia puede rechazarse"},
+    {"at": "2.4", "type": "big", "kicker": "Pero Trento no explicó…", "h": "¿Cómo se combinan la acción eficaz de Dios y la libertad humana?", "small": "una tarea para los teólogos"},
+    {"at": "3.1", "type": "mega", "kicker": "Luis de Molina, jesuita · Évora · Lisboa, 1588", "word": "Concordia", "h2": "del libre albedrío con los dones de la gracia, la presciencia, la providencia, la predestinación y la reprobación"},
+    {"at": "3.2", "type": "term", "kicker": "Una definición exigente", "term": "Libre albedrío", "def": "Puestos todos los requisitos para obrar, el agente puede obrar o no obrar, o hacer una cosa o su contraria."},
+    {"at": "4.1", "type": "chain", "kicker": "Tres ciencias en Dios", "nodes": [{"h": "Natural", "small": "lo posible y lo necesario"}, {"h": "Media", "small": "lo que cada uno haría"}, {"h": "Libre", "small": "lo que de hecho sucederá"}]},
+    {"at": "4.4", "type": "vs", "kicker": "Ciencia media: qué haría cada criatura libre", "no": {"h": "Lo causa"}, "yes": {"h": "Lo sabe", "d": "por la penetración infinita de su entendimiento"}},
+    {"at": "5.1", "type": "list", "kicker": "Con esa ciencia, Dios elige…", "items": ["qué circunstancias crear", "qué gracias ofrecer", "sabiendo cómo respondería cada uno"]},
+    {"at": "5.2", "type": "vs", "kicker": "La gracia resulta eficaz porque…", "no": {"h": "Determina la voluntad"}, "yes": {"h": "Se da donde será aceptada", "d": "providencia completa, libertad intacta"}},
+    {"at": "5.3", "type": "chain", "kicker": "Primer libro de Samuel · David en Queilá", "nodes": [{"h": "Si se queda", "small": "lo entregarán a Saúl"}, {"h": "Se marcha"}, {"h": "Nunca ocurre"}], "small": "Dios conoce condicionales que no se realizan"},
+    {"at": "6.1", "type": "mega", "kicker": "Los dominicos responden con dureza", "word": "Báñez", "h2": "Domingo Báñez, catedrático en Salamanca", "small": "confesor de Teresa de Ávila"},
+    {"at": "6.2", "type": "thesis", "id": "tomas", "left": "potencia", "op": "→", "right": "acto", "small": "ninguna criatura pasa sin ser movida por Dios, causa primera", "tag": "Báñez se presenta como fiel intérprete de Tomás"},
+    {"at": "6.3", "type": "term", "term": "Premoción física", "def": "Dios mueve la voluntad, y la gracia es eficaz por sí misma."},
+    {"at": "6.4", "type": "compare", "a": {"h": "Báñez", "small": "Dios mueve a la voluntad a obrar libremente, según su modo"}, "b": {"h": "Jesuitas", "small": "una necesidad disfrazada"}, "arrow": "réplica", "sym": true},
+    {"at": "7.1", "type": "list", "kicker": "Los dominicos acusan a Molina", "h2": "Primero:", "items": ["Dios dependería de las criaturas", "su saber sobre lo que harían sería anterior a su voluntad"]},
+    {"at": "7.3", "type": "big", "kicker": "Segundo: ¿y el fundamento?", "h": "¿Qué hace verdadero lo que yo elegiría?", "small": "en una situación que nunca existirá"},
+    {"at": "7.4", "type": "chips", "kicker": "Siglo XX · la objeción del fundamento", "items": ["Robert Adams", "Alvin Plantinga"], "small": "Adams renueva la objeción; Plantinga y otros reviven el molinismo"},
+    {"at": "8.1", "type": "timeline", "kicker": "Congregación de los Auxilios · las ayudas de la gracia", "points": [{"y": "1597", "t": "Clemente VIII la crea en Roma"}, {"y": "1607", "t": "Pablo V la cierra"}], "small": "casi diez años de sesiones"},
+    {"at": "8.2", "type": "pills", "kicker": "1607 · sin condenar a nadie", "strike": ["acusarse de herejía"], "h2": "ambas escuelas pueden seguir enseñando", "pills": ["jesuitas", "dominicos"]},
+    {"at": "8.3", "type": "duo", "a": "leibniz", "b": "pascal", "small": "la pregunta queda abierta; volverá con", "big": "la <i>Teodicea</i> y los jansenistas"}
+  ]
+}

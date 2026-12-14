@@ -1,0 +1,352 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s7-08.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "esc-kant.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-25.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.4",
+   "img": "academia/sem-7.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "e-38.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "e-25.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "e-31.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.1",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "e-23.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "8.2",
+   "img": "academia/s7-08.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.6",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.9",
+   "img": "e-23.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "timeline",
+   "kicker": "La razón práctica: la razón también manda",
+   "points": [
+    {
+     "y": "1785",
+     "t": "Fundamentación"
+    },
+    {
+     "y": "1788",
+     "t": "Crítica de la razón práctica"
+    },
+    {
+     "y": "1797",
+     "t": "Metafísica de las costumbres"
+    }
+   ]
+  },
+  {
+   "at": "1.3",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "¿Qué nos hace felices?",
+    "d": "no es su pregunta"
+   },
+   "yes": {
+    "h": "¿Qué debemos hacer?",
+    "d": "un principio válido para<br>todo ser racional"
+   }
+  },
+  {
+   "at": "2.1",
+   "type": "quote",
+   "src": "Kant · <i>Fundamentación</i>",
+   "text": "Ni en el mundo ni fuera de él puede pensarse nada bueno sin restricción, salvo una buena voluntad."
+  },
+  {
+   "at": "2.2",
+   "type": "pills",
+   "kicker": "Pueden servir al mal",
+   "pills": [
+    "la inteligencia",
+    "el valor",
+    "la riqueza"
+   ],
+   "h2": "la buena voluntad es buena por su querer, no por lo que consigue"
+  },
+  {
+   "at": "2.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Conforme al deber",
+    "small": "el comerciante que no engaña a un niño… por su reputación"
+   },
+   "b": {
+    "h": "Por deber",
+    "small": "lo único con auténtico valor moral"
+   }
+  },
+  {
+   "at": "3.1",
+   "type": "term",
+   "kicker": "La razón manda mediante imperativos",
+   "term": "imperativo hipotético",
+   "def": "si quieres tal fin, haz tal cosa: «si quieres aprobar, estudia»; obliga solo a quien quiere ese fin"
+  },
+  {
+   "at": "3.5",
+   "type": "quote",
+   "src": "El imperativo categórico · primera fórmula",
+   "text": "Obra solo según aquella máxima por la cual puedas querer al mismo tiempo que se convierta en ley universal.",
+   "tag": "manda sin condiciones"
+  },
+  {
+   "at": "3.7",
+   "type": "big",
+   "kicker": "Máxima: el principio subjetivo de tu acción",
+   "h": "¿Podrías querer que todos actuaran así?",
+   "small": "sin contradicción"
+  },
+  {
+   "at": "4.1",
+   "type": "chain",
+   "kicker": "El ejemplo clásico: la falsa promesa",
+   "nodes": [
+    {
+     "h": "Necesito dinero"
+    },
+    {
+     "h": "Prometo devolverlo",
+     "small": "aunque sé que no podré"
+    }
+   ]
+  },
+  {
+   "at": "4.3",
+   "type": "steps",
+   "src": "Si universalizo esa máxima…",
+   "items": [
+    "todos prometen en falso",
+    "nadie cree en promesas",
+    "la máxima se destruye"
+   ]
+  },
+  {
+   "at": "4.4",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Cálculo de consecuencias",
+    "d": "no es eso"
+   },
+   "yes": {
+    "h": "Contradicción en la voluntad",
+    "d": "la regla para todos,<br>la excepción para sí"
+   }
+  },
+  {
+   "at": "5.1",
+   "type": "quote",
+   "src": "Fórmula de la humanidad",
+   "text": "Trata a la humanidad, en tu persona y en la de cualquier otro, siempre al mismo tiempo como fin y nunca solamente como medio."
+  },
+  {
+   "at": "5.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Cosas",
+    "small": "tienen precio"
+   },
+   "b": {
+    "h": "Personas",
+    "small": "tienen dignidad"
+   }
+  },
+  {
+   "at": "5.4",
+   "type": "vs",
+   "kicker": "Fórmula de la autonomía",
+   "no": {
+    "h": "Heteronomía",
+    "d": "ley de fuera: placer,<br>miedo, autoridad"
+   },
+   "yes": {
+    "h": "Autonomía",
+    "d": "la voluntad, legisladora universal:<br>un reino de los fines"
+   }
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "Pero ¿somos libres?",
+   "h": "En los fenómenos, ni probarla ni refutarla",
+   "small": "allí todo está determinado por causas"
+  },
+  {
+   "at": "6.3",
+   "type": "mega",
+   "kicker": "La conciencia de la ley moral",
+   "word": "hecho de la razón",
+   "h2": "si sé que debo, sé que puedo obedecer"
+  },
+  {
+   "at": "6.5",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Ley moral",
+    "small": "por ella conocemos la libertad"
+   },
+   "b": {
+    "h": "Libertad",
+    "small": "por ella existe la ley moral"
+   },
+   "small": "la piedra angular de todo el edificio de la razón"
+  },
+  {
+   "at": "7.1",
+   "type": "eq",
+   "kicker": "La razón práctica busca el sumo bien",
+   "terms": [
+    {
+     "gr": "virtud"
+    },
+    {
+     "gr": "felicidad",
+     "me": "proporcionada a ella"
+    }
+   ],
+   "result": {
+    "gr": "sumo bien",
+    "me": "en este mundo no se da"
+   }
+  },
+  {
+   "at": "7.3",
+   "type": "list",
+   "kicker": "Postulados de la razón práctica",
+   "items": [
+    "<b>inmortalidad del alma</b> · progreso infinito hacia la santidad",
+    "<b>existencia de Dios</b> · armoniza naturaleza y moralidad",
+    "no son conocimientos: <b>una fe de la razón</b>"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "quote",
+   "src": "Kant · final de la <i>Crítica de la razón práctica</i>",
+   "text": "Dos cosas llenan el ánimo de admiración y respeto siempre nuevos: el cielo estrellado sobre mí y la ley moral en mí.",
+   "tag": "una placa lo recuerda en la catedral de Kaliningrado, la antigua Königsberg"
+  },
+  {
+   "at": "8.2",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "¿Rigorista?",
+    "small": "no mentir ni al asesino que pregunta por tu amigo"
+   },
+   "b": {
+    "h": "Dignidad",
+    "small": "en el corazón de los derechos humanos"
+   }
+  },
+  {
+   "at": "9.1",
+   "type": "checks",
+   "h2": "Un realista admiraría, y Tomás suscribiría:",
+   "items": [
+    "la dignidad de la persona, nunca solo un medio",
+    "la seriedad del deber, que no se compra con la utilidad"
+   ]
+  },
+  {
+   "at": "9.4",
+   "type": "big",
+   "kicker": "Pero el realismo discrepa en la raíz",
+   "h": "¿Buscar la propia plenitud contamina la moral?",
+   "small": "Kant separa el deber del bien y de la felicidad"
+  },
+  {
+   "at": "9.6",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "ley natural: participación de la ley eterna en la criatura racional",
+   "tag": "la razón no inventa el bien: lo descubre en lo que somos"
+  },
+  {
+   "at": "9.8",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Autonomía",
+    "small": "la razón se da a sí misma la ley"
+   },
+   "b": {
+    "h": "Realismo",
+    "small": "razonables, pero no la fuente última de la norma"
+   }
+  },
+  {
+   "at": "9.9",
+   "type": "vs",
+   "no": {
+    "h": "Dios al final",
+    "d": "un postulado que<br>garantiza la recompensa"
+   },
+   "yes": {
+    "h": "Dios al principio",
+    "d": "creador y fin último,<br>cognoscible por la razón"
+   }
+  }
+ ]
+}

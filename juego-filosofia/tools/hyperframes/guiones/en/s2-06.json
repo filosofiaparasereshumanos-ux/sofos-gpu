@@ -1,0 +1,324 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s2-06.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "obras/escuela-atenas.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "2.1",
+   "img": "e-18.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.3",
+   "img": "e-2.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-ciceron.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.3",
+   "img": "academia/sem-2.jpg",
+   "move": "up"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-platon.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "e-28.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-socrates.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "e-29.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.5",
+   "img": "esc-kant.jpg",
+   "move": "l"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "born in Stagira, on the Chalcidice peninsula",
+   "tag": "in northern Greece"
+  },
+  {
+   "at": "1.2",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Nicomachus",
+     "small": "his father, physician to the king of Macedonia"
+    },
+    {
+     "h": "Aristotle",
+     "small": "a taste for observing living things"
+    }
+   ],
+   "arrows": [
+    "perhaps →"
+   ]
+  },
+  {
+   "at": "1.3",
+   "type": "timeline",
+   "kicker": "At the Academy, some twenty years",
+   "points": [
+    {
+     "y": "age 17",
+     "t": "comes to Athens"
+    },
+    {
+     "y": "348/347",
+     "t": "Plato dies"
+    }
+   ],
+   "small": "not a passive disciple: he wrote dialogues, now lost,<br>and debated the theory of Ideas from within"
+  },
+  {
+   "at": "2.1",
+   "type": "list",
+   "kicker": "With Plato dead, he leaves Athens",
+   "items": [
+    "the Academy passes to his nephew Speusippus",
+    "Assos, in Asia Minor, with Hermias",
+    "Lesbos: biological research with Theophrastus"
+   ]
+  },
+  {
+   "at": "2.3",
+   "type": "big",
+   "kicker": "Around 343 BC, Philip of Macedon summons him",
+   "h": "Teacher of Alexander",
+   "small": "about thirteen; his real influence we do not know well"
+  },
+  {
+   "at": "3.1",
+   "type": "term",
+   "kicker": "Around 335 · back in Athens",
+   "term": "the Lyceum",
+   "def": "a gymnasium dedicated to Apollo Lyceus"
+  },
+  {
+   "at": "3.2",
+   "type": "mega",
+   "kicker": "The Peripatetics",
+   "word": "περίπατος",
+   "h2": "peripatos · the covered walkway",
+   "small": "tradition prefers to imagine him lecturing while walking"
+  },
+  {
+   "at": "3.3",
+   "type": "pills",
+   "kicker": "At the Lyceum",
+   "pills": [
+    "a <b>library</b>",
+    "<b>collective</b> research",
+    "<b>158</b> constitutions collected"
+   ]
+  },
+  {
+   "at": "3.4",
+   "type": "timeline",
+   "kicker": "The end",
+   "points": [
+    {
+     "y": "323",
+     "t": "Alexander dies"
+    },
+    {
+     "y": "Chalcis",
+     "t": "on Euboea"
+    },
+    {
+     "y": "322",
+     "t": "Aristotle dies"
+    }
+   ],
+   "small": "the anti-Macedonian climate pushes him to withdraw"
+  },
+  {
+   "at": "4.1",
+   "type": "sage",
+   "id": "ciceron",
+   "h2": "praised the style of the dialogues Aristotle published",
+   "tag": "now lost almost entirely"
+  },
+  {
+   "at": "4.3",
+   "type": "chain",
+   "kicker": "What we have",
+   "nodes": [
+    {
+     "h": "School writings",
+     "small": "notes for his lectures"
+    },
+    {
+     "h": "Andronicus of Rhodes",
+     "small": "by tradition, their editor (1st c. BC)"
+    }
+   ],
+   "arrows": [
+    "much later"
+   ],
+   "small": "hence his dry and sometimes repetitive prose"
+  },
+  {
+   "at": "4.5",
+   "type": "term",
+   "kicker": "Immanuel Bekker’s edition · 1831",
+   "term": "1003a21",
+   "def": "page, column and line: <i>Metaphysics</i> 1003a21"
+  },
+  {
+   "at": "5.1",
+   "type": "quote",
+   "src": "Aristotle · <i>Nicomachean Ethics</i>",
+   "text": "Although friends and truth are both dear to us, it is a sacred duty to prefer the truth.",
+   "tag": "he respected Plato"
+  },
+  {
+   "at": "5.2",
+   "type": "big",
+   "kicker": "<i>Metaphysics</i>, books I, XIII and XIV",
+   "h": "Separate, the Ideas explain neither being nor motion"
+  },
+  {
+   "at": "5.3",
+   "type": "pills",
+   "strike": [
+    "models",
+    "participation"
+   ],
+   "h2": "“to speak emptily and to use poetic metaphors”",
+   "pills": [
+    "and takes up the <b>third man</b>"
+   ]
+  },
+  {
+   "at": "6.1",
+   "type": "vs",
+   "kicker": "The alternative: forms in things",
+   "no": {
+    "h": "In a world apart"
+   },
+   "yes": {
+    "h": "In each horse",
+    "d": "the form of horse"
+   }
+  },
+  {
+   "at": "6.3",
+   "type": "term",
+   "kicker": "<i>Categories</i> · what exists in the first sense",
+   "term": "primary substance",
+   "def": "the concrete individual: this human being, this horse"
+  },
+  {
+   "at": "6.4",
+   "type": "thesis",
+   "left": "species and genus",
+   "op": "are said of",
+   "right": "each individual",
+   "small": "secondary substances: they do not exist separately from it",
+   "tag": "the Platonic hierarchy, inverted"
+  },
+  {
+   "at": "7.1",
+   "type": "list",
+   "kicker": "Ten categories · ways of saying something of something",
+   "items": [
+    "substance · quantity",
+    "quality · relation",
+    "place · time",
+    "position · state or having",
+    "action · passion"
+   ]
+  },
+  {
+   "at": "7.2",
+   "type": "chips",
+   "kicker": "Socrates…",
+   "items": [
+    "is a human being",
+    "is so tall",
+    "is pale",
+    "older than Plato",
+    "in the agora",
+    "yesterday",
+    "sitting",
+    "wearing shoes"
+   ],
+   "hl": [
+    0
+   ],
+   "small": "… cutting, being cut"
+  },
+  {
+   "at": "7.3",
+   "type": "big",
+   "kicker": "The last nine are accidents",
+   "h": "They exist in substance",
+   "small": "the table will run through the Middle Ages and reach, transformed, all the way to Kant"
+  },
+  {
+   "at": "8.1",
+   "type": "mega",
+   "kicker": "Founder of logic, which he called analytics",
+   "word": "ὄργανον",
+   "h2": "Organon · instrument",
+   "small": "the name his followers gave his logical works"
+  },
+  {
+   "at": "8.2",
+   "type": "term",
+   "kicker": "<i>Prior Analytics</i>",
+   "term": "syllogism",
+   "def": "certain things being laid down, something other follows necessarily"
+  },
+  {
+   "at": "8.3",
+   "type": "list",
+   "h2": "validity depends on form, not on content",
+   "items": [
+    "every animal is mortal",
+    "every human being is an animal",
+    "<b>therefore</b> every human being is mortal"
+   ]
+  },
+  {
+   "at": "8.5",
+   "type": "sage",
+   "id": "kant",
+   "h2": "believed this logic was complete",
+   "tag": "Frege, in the 19th century, opened up a new one"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+  "bg": [
+    {"at": "1.2", "img": "academia/s6-01.jpg", "move": "in"},
+    {"at": "2.1", "img": "e-4.jpg", "move": "up"},
+    {"at": "3.1", "img": "e-29.jpg", "move": "r"},
+    {"at": "4.1", "img": "e-26.jpg", "move": "l"},
+    {"at": "5.1", "img": "e-34.jpg", "move": "in"},
+    {"at": "5.3", "img": "esc-copernico.jpg", "move": "l"},
+    {"at": "6.1", "img": "esc-platon.jpg", "move": "r"},
+    {"at": "7.1", "img": "esc-pico.jpg", "move": "in"},
+    {"at": "7.3", "img": "obras/creacion-adan.jpg", "move": "zoom"},
+    {"at": "8.1", "img": "esc-aristoteles.jpg", "move": "l"},
+    {"at": "8.5", "img": "academia/sem-6.jpg", "move": "out"}
+  ],
+  "beats": [
+    {"at": "1.2", "type": "chain", "kicker": "El semestre anterior: la alta escolástica", "nodes": [{"h": "Tomás", "small": "la gran síntesis"}, {"h": "Duns Escoto", "small": "univocidad del ente"}, {"h": "Ockham", "small": "la navaja"}], "small": "menos demostraciones para la razón natural, más peso para la fe"},
+    {"at": "1.3", "type": "chips", "kicker": "La metafísica después de la crisis", "items": ["Salamanca", "Descartes", "Spinoza", "Leibniz"], "hl": [0], "small": "primero renace con una escolástica nueva; luego cambia de piel"},
+    {"at": "1.4", "type": "big", "kicker": "Siglo XV", "h": "Un cardenal alemán<br>y los humanistas de Florencia"},
+    {"at": "2.1", "type": "timeline", "kicker": "Nicolás de Cusa", "points": [{"y": "1401", "t": "nace en Kues"}, {"y": "1437", "t": "regreso de Constantinopla"}, {"y": "1440", "t": "<em>La docta ignorancia</em>"}, {"y": "1464", "t": "muere cardenal"}]},
+    {"at": "2.3", "type": "big", "kicker": "Una aparente paradoja", "h": "El saber más alto:<br>saber que no sabemos"},
+    {"at": "2.4", "type": "vs", "no": {"h": "Escepticismo"}, "yes": {"h": "Conciencia precisa", "d": "entre lo finito y lo infinito no hay proporción"}},
+    {"at": "3.1", "type": "steps", "src": "Un polígono inscrito en un círculo", "small": "si multiplicas sus lados…", "items": ["más lados", "cada vez más parecido", "nunca coincide con el círculo"]},
+    {"at": "3.4", "type": "list", "kicker": "Nuestro entendimiento ante la verdad", "items": ["avanza por grados", "conjetura", "se aproxima", "pero nunca la abarca del todo"]},
+    {"at": "3.5", "type": "compare", "a": {"h": "POLÍGONO", "small": "nuestro saber"}, "b": {"h": "CÍRCULO", "small": "la verdad"}, "small": "reconocer esa distancia sin desesperar:<br><b>la docta ignorancia</b>"},
+    {"at": "4.1", "type": "mega", "kicker": "De ahí nace la", "word": "coincidencia", "h2": "de los opuestos", "small": "en las cosas finitas siempre hay más y menos"},
+    {"at": "4.3", "type": "thesis", "left": "máximo", "right": "mínimo", "small": "en el máximo absoluto, que es Dios, no cabe más ni menos"},
+    {"at": "4.4", "type": "chain", "kicker": "Otra vez la geometría", "nodes": [{"h": "Círculo", "small": "se agranda"}, {"h": "∞", "small": "hasta el infinito"}, {"h": "Recta", "small": "su circunferencia"}]},
+    {"at": "4.5", "type": "compare", "kicker": "Lo que la razón excluye, en el infinito se reúne", "a": {"h": "Razón discursiva", "small": "reconoce sus límites"}, "b": {"h": "Visión intelectual", "small": "así se llega a Dios"}, "arrow": "más allá"},
+    {"at": "5.1", "type": "list", "kicker": "Consecuencias cosmológicas audaces", "h2": "Si solo Dios es el máximo absoluto…", "items": ["el universo no tiene un centro fijo", "ni unos límites precisos", "la Tierra no tiene por qué ser el centro inmóvil"]},
+    {"at": "5.3", "type": "compare", "a": {"h": "Cosmos cerrado", "small": "y jerárquico"}, "b": {"h": "Universo", "small": "sin centro fijo"}, "arrow": "Cusa lo agrieta", "small": "no es aún el sistema de Copérnico, un siglo después.<br>Giordano Bruno lo leerá con entusiasmo."},
+    {"at": "6.1", "type": "chain", "kicker": "Mientras tanto, en Florencia", "nodes": [{"h": "Cosme de Médici", "small": "protege a"}, {"h": "Ficino", "small": "traduce al latín"}, {"h": "Platón · Plotino", "small": "diálogos (1484) · <i>Enéadas</i>"}]},
+    {"at": "6.2", "type": "thesis", "left": "platonismo", "op": "↔", "right": "cristianismo", "small": "Ficino quiere mostrar que convergen"},
+    {"at": "6.3", "type": "pills", "kicker": "<i>Teología platónica</i>", "h2": "el alma, en el <em>centro</em> del universo", "pills": ["<b>inmortal</b>", "vínculo entre lo <b>corporal</b> y lo <b>divino</b>"]},
+    {"at": "6.4", "type": "term", "term": "Platonismo florentino", "def": "Platón leído en griego, y no solo a través de Agustín o del Pseudo Dionisio"},
+    {"at": "7.1", "type": "sage", "id": "pico", "h2": "1486: novecientas tesis para una gran disputa en Roma", "tag": "suspendida por el papa Inocencio VIII · su introducción: <i>Sobre la dignidad del hombre</i>"},
+    {"at": "7.3", "type": "steps", "src": "Dios a Adán: ni lugar fijo ni rostro propio", "small": "…para que él mismo se forme según su elección", "items": ["degenerar hasta las bestias", "elegir", "elevarse hasta lo divino"]},
+    {"at": "7.4", "type": "vs", "kicker": "La dignidad humana", "no": {"h": "Un puesto fijo", "d": "en la jerarquía"}, "yes": {"h": "La libertad", "d": "de elegir el propio puesto"}},
+    {"at": "8.1", "type": "big", "kicker": "Pietro Pomponazzi · Padua y Bolonia", "h": "Otra cara del Renacimiento:<br>el aristotelismo crítico"},
+    {"at": "8.2", "type": "chain", "kicker": "<i>Sobre la inmortalidad del alma</i> · 1516", "nodes": [{"h": "Razón", "small": "siguiendo a Aristóteles"}, {"h": "Imágenes", "small": "el entendimiento depende de ellas"}, {"h": "Sin prueba", "small": "de que el alma sea inmortal"}]},
+    {"at": "8.3", "type": "pills", "kicker": "Pomponazzi", "h2": "decía aceptarla <em>por la fe</em>", "pills": ["el libro fue <b>quemado</b> en Venecia"]},
+    {"at": "8.5", "type": "big", "kicker": "La pregunta de todo el semestre", "h": "¿Hasta dónde llega la razón?", "small": "cuando habla de Dios, del alma y de la libertad"}
+  ]
+}

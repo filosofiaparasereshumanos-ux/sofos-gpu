@@ -1,0 +1,808 @@
+{
+  "bg": [
+    {
+      "at": "1.1",
+      "img": "esc-kant.jpg",
+      "move": "in"
+    },
+    {
+      "at": "1.3",
+      "img": "esc-rousseau.jpg",
+      "move": "l"
+    },
+    {
+      "at": "1.5",
+      "img": "e-31.jpg",
+      "move": "up"
+    },
+    {
+      "at": "1.6",
+      "img": "academia/s7-08.jpg",
+      "move": "r"
+    },
+    {
+      "at": "2.5",
+      "img": "e-27.jpg",
+      "move": "zoom"
+    },
+    {
+      "at": "3.1",
+      "img": "e-30.jpg",
+      "move": "in"
+    },
+    {
+      "at": "4.1",
+      "img": "e-25.jpg",
+      "move": "l"
+    },
+    {
+      "at": "4.8",
+      "img": "e-32.jpg",
+      "move": "r"
+    },
+    {
+      "at": "5.1",
+      "img": "esc-kant.jpg",
+      "move": "up"
+    },
+    {
+      "at": "5.8",
+      "img": "e-35.jpg",
+      "move": "in"
+    },
+    {
+      "at": "6.1",
+      "img": "e-38.jpg",
+      "move": "out"
+    },
+    {
+      "at": "6.7",
+      "img": "e-37.jpg",
+      "move": "zoom"
+    },
+    {
+      "at": "7.1",
+      "img": "e-34.jpg",
+      "move": "l"
+    },
+    {
+      "at": "8.1",
+      "img": "e-31.jpg",
+      "move": "r"
+    },
+    {
+      "at": "8.5",
+      "img": "obras/creacion-adan.jpg",
+      "move": "in"
+    },
+    {
+      "at": "9.1",
+      "img": "e-1.jpg",
+      "move": "up"
+    },
+    {
+      "at": "9.9",
+      "img": "obras/escuela-atenas.jpg",
+      "move": "zoom"
+    },
+    {
+      "at": "10.1",
+      "img": "academia/sem-7.jpg",
+      "move": "out"
+    },
+    {
+      "at": "10.4",
+      "img": "e-25.jpg",
+      "move": "l"
+    },
+    {
+      "at": "11.1",
+      "img": "e-23.jpg",
+      "move": "in"
+    },
+    {
+      "at": "12.1",
+      "img": "esc-schiller.jpg",
+      "move": "r"
+    },
+    {
+      "at": "12.4",
+      "img": "esc-hegel.jpg",
+      "move": "l"
+    },
+    {
+      "at": "12.7",
+      "img": "obras/libertad.jpg",
+      "move": "up"
+    },
+    {
+      "at": "13.1",
+      "img": "esc-tomas.jpg",
+      "move": "in"
+    },
+    {
+      "at": "14.1",
+      "img": "esc-aristoteles.jpg",
+      "move": "r"
+    },
+    {
+      "at": "15.1",
+      "img": "esc-b-suma.jpg",
+      "move": "zoom"
+    }
+  ],
+  "beats": [
+    {
+      "at": "1.1",
+      "type": "compare",
+      "kicker": "De dónde viene su ética",
+      "a": {
+        "h": "Hutcheson",
+        "small": "un sentido moral, sentimiento natural"
+      },
+      "b": {
+        "h": "Rousseau",
+        "small": "la lectura que lo transformó"
+      },
+      "arrow": "en su juventud"
+    },
+    {
+      "at": "1.4",
+      "type": "sage",
+      "id": "rousseau",
+      "h2": "«Aprendí a honrar a los hombres»",
+      "tag": "notas de hacia 1764: antes despreciaba al pueblo ignorante"
+    },
+    {
+      "at": "1.5",
+      "type": "vs",
+      "kicker": "La convicción central",
+      "no": {
+        "h": "Talento y cultura",
+        "d": ""
+      },
+      "yes": {
+        "h": "La voluntad",
+        "d": "algo que todos tienen"
+      }
+    },
+    {
+      "at": "1.6",
+      "type": "timeline",
+      "kicker": "Veinte años después",
+      "points": [
+        {
+          "y": "1764",
+          "t": "notas · Rousseau"
+        },
+        {
+          "y": "1785",
+          "t": "Fundamentación"
+        },
+        {
+          "y": "1788",
+          "t": "Razón práctica"
+        }
+      ],
+      "small": "un libro breve, de los más leídos de la historia de la ética"
+    },
+    {
+      "at": "2.1",
+      "type": "steps",
+      "src": "La <i>Fundamentación</i> · tres secciones",
+      "items": [
+        "del conocimiento moral común…",
+        "… a una metafísica de las costumbres",
+        "… a una crítica de la razón práctica"
+      ],
+      "small": "no enseña nada nuevo: hace explícito lo que sabe la persona honrada"
+    },
+    {
+      "at": "2.5",
+      "type": "big",
+      "kicker": "¿Por qué metafísica?",
+      "h": "«No mentirás» vale<br>para todo ser racional",
+      "small": "la ley moral, si es ley, vale con necesidad absoluta"
+    },
+    {
+      "at": "2.8",
+      "type": "vs",
+      "kicker": "El principio de la moral",
+      "no": {
+        "h": "Naturaleza humana",
+        "d": "ni las circunstancias"
+      },
+      "yes": {
+        "h": "A priori",
+        "d": "en los conceptos de la razón pura"
+      }
+    },
+    {
+      "at": "3.1",
+      "type": "list",
+      "kicker": "Dos clases de bienes",
+      "items": [
+        "<b>dones de la naturaleza</b>: inteligencia, valor, constancia",
+        "<b>dones de la fortuna</b>: poder, riqueza, salud, felicidad",
+        "con una voluntad mala, pueden volverse malísimos"
+      ]
+    },
+    {
+      "at": "3.4",
+      "type": "big",
+      "kicker": "Un ejemplo",
+      "h": "La sangre fría<br>de un malvado",
+      "small": "lo hace más peligroso y más abominable"
+    },
+    {
+      "at": "3.5",
+      "type": "big",
+      "kicker": "La buena voluntad",
+      "h": "Brillaría por sí misma<br>como una joya",
+      "small": "buena en sí, no por lo que logra, aunque no realizara nada"
+    },
+    {
+      "at": "3.7",
+      "type": "compare",
+      "kicker": "Un argumento curioso",
+      "a": {
+        "h": "Instinto",
+        "small": "lleva mejor a la felicidad"
+      },
+      "b": {
+        "h": "Razón",
+        "small": "producir una voluntad buena en sí misma"
+      },
+      "arrow": "otro destino"
+    },
+    {
+      "at": "4.1",
+      "type": "list",
+      "kicker": "En el deber · cuatro casos",
+      "items": [
+        "contrarias al deber",
+        "conformes, por interés: el comerciante",
+        "conformes, por inclinación: conservar la vida",
+        "<b>por deber</b>"
+      ]
+    },
+    {
+      "at": "4.8",
+      "type": "compare",
+      "kicker": "El filántropo",
+      "a": {
+        "h": "Con compasión",
+        "small": "amable, digno de elogio, sin valor moral"
+      },
+      "b": {
+        "h": "Sin inclinación",
+        "small": "ayuda solo por deber"
+      },
+      "arrow": "la tristeza apaga su compasión"
+    },
+    {
+      "at": "4.12",
+      "type": "big",
+      "h": "Por primera vez,<br>auténtico valor moral",
+      "small": "según Kant"
+    },
+    {
+      "at": "5.1",
+      "type": "list",
+      "kicker": "Tres proposiciones",
+      "items": [
+        "valor moral: obrar por deber",
+        "el valor está en la máxima, no en el propósito",
+        "deber: necesidad de una acción por respeto a la ley"
+      ]
+    },
+    {
+      "at": "5.4",
+      "type": "term",
+      "term": "Maxime",
+      "def": "el principio subjetivo del querer: «no prestaré dinero a quien no conozco»"
+    },
+    {
+      "at": "5.6",
+      "type": "term",
+      "term": "Achtung",
+      "def": "respeto: no nace de los sentidos; lo produce la razón al humillar el amor propio"
+    },
+    {
+      "at": "5.8",
+      "type": "vs",
+      "kicker": "Amar al enemigo",
+      "no": {
+        "h": "Amor patológico",
+        "d": "inclinación: no puede mandarse"
+      },
+      "yes": {
+        "h": "Amor práctico",
+        "d": "hacer el bien por deber, aunque no lo sintamos"
+      }
+    },
+    {
+      "at": "6.1",
+      "type": "list",
+      "kicker": "Tres imperativos",
+      "items": [
+        "<b>técnicos</b>: reglas de la habilidad",
+        "<b>pragmáticos</b>: consejos de la prudencia",
+        "<b>categórico</b>: mandatos de la moralidad"
+      ]
+    },
+    {
+      "at": "6.3",
+      "type": "big",
+      "kicker": "Si quieres curar, usa este medicamento",
+      "h": "Sirve al médico<br>y al envenenador"
+    },
+    {
+      "at": "6.4",
+      "type": "compare",
+      "sym": true,
+      "a": {
+        "h": "Hipotéticos",
+        "small": "dependen de un fin que se quiere"
+      },
+      "b": {
+        "h": "Categórico",
+        "small": "manda sin condición"
+      }
+    },
+    {
+      "at": "6.7",
+      "type": "vs",
+      "soft": true,
+      "kicker": "¿Por qué no la felicidad?",
+      "no": {
+        "h": "Ideal de la razón",
+        "d": ""
+      },
+      "yes": {
+        "h": "Ideal de la imaginación",
+        "d": "nadie sabe con certeza qué lo haría feliz"
+      }
+    },
+    {
+      "at": "6.9",
+      "type": "words",
+      "kicker": "¿Qué te haría feliz?",
+      "items": [
+        "riqueza → envidias",
+        "conocimiento → males que hoy no ves",
+        "larga vida → quizá una larga miseria"
+      ]
+    },
+    {
+      "at": "6.16",
+      "type": "compare",
+      "sym": true,
+      "a": {
+        "h": "Prudencia",
+        "small": "vale casi siempre"
+      },
+      "b": {
+        "h": "Imperativo categórico",
+        "small": "sin condición alguna"
+      }
+    },
+    {
+      "at": "7.1",
+      "type": "quote",
+      "src": "Fórmula de la ley de la naturaleza",
+      "text": "Obra como si la máxima de tu acción fuera a convertirse, por tu voluntad, en ley universal de la naturaleza."
+    },
+    {
+      "at": "7.2",
+      "type": "chips",
+      "kicker": "Cuatro ejemplos",
+      "items": [
+        "el suicidio por amor de sí",
+        "la falsa promesa",
+        "los talentos oxidados",
+        "no ayudar a nadie"
+      ]
+    },
+    {
+      "at": "7.7",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Ni siquiera pensable",
+      "a": {
+        "h": "Falsa promesa",
+        "small": "universalizada, la promesa desaparece"
+      },
+      "b": {
+        "h": "Deberes perfectos",
+        "small": "estrictos"
+      }
+    },
+    {
+      "at": "7.9",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Pensable, pero no querible",
+      "a": {
+        "h": "No ayudar",
+        "small": "me privaría de la ayuda que necesitaré"
+      },
+      "b": {
+        "h": "Deberes imperfectos",
+        "small": "amplios: margen en el modo"
+      }
+    },
+    {
+      "at": "8.1",
+      "type": "big",
+      "kicker": "Segunda fórmula",
+      "h": "¿Algo con valor absoluto<br>en sí mismo?"
+    },
+    {
+      "at": "8.2",
+      "type": "vs",
+      "soft": true,
+      "no": {
+        "h": "Cosas",
+        "d": "valor relativo, como medios"
+      },
+      "yes": {
+        "h": "Personas",
+        "d": "fines en sí mismos"
+      }
+    },
+    {
+      "at": "8.5",
+      "type": "mega",
+      "kicker": "El reino de los fines",
+      "word": "Würde",
+      "h2": "dignidad: por encima de todo precio",
+      "small": "lo que tiene precio puede sustituirse por algo equivalente"
+    },
+    {
+      "at": "8.9",
+      "type": "words",
+      "kicker": "Precio y dignidad",
+      "items": [
+        "habilidad · precio de mercado",
+        "ingenio, buen humor · precio de afecto",
+        "fidelidad, benevolencia · dignidad"
+      ]
+    },
+    {
+      "at": "9.1",
+      "type": "eq",
+      "kicker": "Tercera fórmula",
+      "terms": [
+        {
+          "gr": "αὐτός",
+          "tr": "autós",
+          "me": "uno mismo"
+        },
+        {
+          "gr": "νόμος",
+          "tr": "nómos",
+          "me": "ley"
+        }
+      ],
+      "result": {
+        "gr": "autonomía",
+        "me": "darse a sí mismo la ley"
+      }
+    },
+    {
+      "at": "9.4",
+      "type": "big",
+      "h": "Sometido a una ley<br>que él mismo se da",
+      "small": "por eso es digno"
+    },
+    {
+      "at": "9.6",
+      "type": "pills",
+      "kicker": "Heteronomía: la ley viene de otra parte",
+      "h2": "según Kant, toda la moral anterior",
+      "pills": [
+        "felicidad",
+        "sentimiento moral",
+        "perfección",
+        "voluntad de Dios"
+      ]
+    },
+    {
+      "at": "9.9",
+      "type": "term",
+      "kicker": "Una comunidad ideal",
+      "term": "Reino de los fines",
+      "def": "cada ser racional es a la vez legislador y súbdito"
+    },
+    {
+      "at": "10.1",
+      "type": "compare",
+      "kicker": "<i>Crítica de la razón práctica</i>, 1788",
+      "a": {
+        "h": "Fundamentación",
+        "small": "deducir la ley de la libertad"
+      },
+      "b": {
+        "h": "Segunda Crítica",
+        "small": "partir de la conciencia de la ley"
+      },
+      "arrow": "cambia el camino"
+    },
+    {
+      "at": "10.3",
+      "type": "term",
+      "term": "Faktum der Vernunft",
+      "def": "hecho de la razón: no empírico; la razón lo encuentra en sí y no lo deriva de nada"
+    },
+    {
+      "at": "10.4",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Un ejemplo muy vivo",
+      "a": {
+        "h": "La horca",
+        "small": "¿resistirías el placer? Sí"
+      },
+      "b": {
+        "h": "El príncipe",
+        "small": "¿falso testimonio? Quizá no… pero podría"
+      }
+    },
+    {
+      "at": "10.10",
+      "type": "thesis",
+      "left": "debo",
+      "op": "→",
+      "right": "puedo",
+      "small": "la libertad, razón de ser de la ley; la ley, razón por la que la conocemos",
+      "tag": "juzga que puede algo porque sabe que debe"
+    },
+    {
+      "at": "11.1",
+      "type": "eq",
+      "kicker": "El objeto total",
+      "terms": [
+        {
+          "gr": "virtud",
+          "me": ""
+        },
+        {
+          "gr": "felicidad",
+          "me": "proporcionada"
+        }
+      ],
+      "result": {
+        "gr": "sumo bien",
+        "me": ""
+      }
+    },
+    {
+      "at": "11.2",
+      "type": "vs",
+      "soft": true,
+      "kicker": "Una antinomia",
+      "no": {
+        "h": "La virtud",
+        "d": "no produce la felicidad en este mundo"
+      },
+      "yes": {
+        "h": "La felicidad",
+        "d": "buscarla no produce virtud"
+      }
+    },
+    {
+      "at": "11.3",
+      "type": "list",
+      "kicker": "Dos postulados",
+      "items": [
+        "santidad inalcanzable → progreso infinito → <b>inmortalidad</b>",
+        "proporción virtud-felicidad → <b>Dios</b>"
+      ]
+    },
+    {
+      "at": "11.6",
+      "type": "term",
+      "term": "Postulado",
+      "def": "no es un teorema: no se prueba teóricamente, pero va unido a una ley práctica"
+    },
+    {
+      "at": "11.7",
+      "type": "compare",
+      "a": {
+        "h": "Primera Crítica",
+        "small": "lo deja pensable"
+      },
+      "b": {
+        "h": "Segunda Crítica",
+        "small": "lo afirma en lo práctico"
+      },
+      "arrow": "<i>Vernunftglaube</i> · fe racional",
+      "small": "la primacía de la razón práctica"
+    },
+    {
+      "at": "12.1",
+      "type": "sage",
+      "id": "schiller",
+      "quote": "Sirvo con gusto a mis amigos, pero, ay, lo hago con inclinación.",
+      "tag": "un epigrama burlón"
+    },
+    {
+      "at": "12.3",
+      "type": "big",
+      "kicker": "La única solución, concluye",
+      "h": "Despreciarlos y obrar<br>con repugnancia"
+    },
+    {
+      "at": "12.4",
+      "type": "sage",
+      "id": "hegel",
+      "h2": "Formalismo vacío: la prueba no dice nada del contenido"
+    },
+    {
+      "at": "12.5",
+      "type": "compare",
+      "kicker": "Benjamin Constant, 1797",
+      "a": {
+        "h": "El asesino pregunta",
+        "small": "¿dónde está tu amigo?"
+      },
+      "b": {
+        "h": "Kant",
+        "small": "la veracidad es un deber formal hacia cualquiera"
+      },
+      "arrow": "¿mentir?"
+    },
+    {
+      "at": "12.7",
+      "type": "quote",
+      "src": "Ley fundamental alemana, 1949",
+      "text": "La dignidad humana es intangible.",
+      "tag": "la idea kantiana entró en las constituciones"
+    },
+    {
+      "at": "13.1",
+      "type": "sage",
+      "id": "tomas",
+      "h2": "El realismo reconoce verdades de primer orden",
+      "tag": "la persona tiene una dignidad sin precio"
+    },
+    {
+      "at": "13.4",
+      "type": "quote",
+      "src": "Tomás · <i>Suma de teología</i> I, q. 29, a. 3",
+      "text": "La persona significa lo más perfecto de toda la naturaleza.",
+      "tag": "y es gobernada por sí misma (<i>Suma contra gentiles</i> III, 112)"
+    },
+    {
+      "at": "13.7",
+      "type": "checks",
+      "h2": "También tomista",
+      "items": [
+        "la universalidad: la regla de oro",
+        "la intención: el acto exterior depende de la voluntad"
+      ]
+    },
+    {
+      "at": "13.11",
+      "type": "duo",
+      "a": "tomas",
+      "b": "agustin",
+      "small": "la mentira nunca es lícita, pero sí",
+      "big": "ocultar prudentemente la verdad"
+    },
+    {
+      "at": "13.15",
+      "type": "big",
+      "h": "Entre mentir y entregar<br>al inocente hay salidas"
+    },
+    {
+      "at": "14.1",
+      "type": "sage",
+      "id": "aristoteles",
+      "quote": "Es templado quien se abstiene de los placeres y se alegra de ello.",
+      "tag": "<i>Ética a Nicómaco</i> II, 3"
+    },
+    {
+      "at": "14.2",
+      "type": "big",
+      "kicker": "<i>Ética a Nicómaco</i> I, 8",
+      "h": "¿Justo, sin complacerse<br>en la justicia?",
+      "small": "la virtud incluye el gozo"
+    },
+    {
+      "at": "14.3",
+      "type": "chain",
+      "kicker": "I-II, q. 24, a. 3",
+      "nodes": [
+        {
+          "h": "voluntad"
+        },
+        {
+          "h": "apetito sensible"
+        },
+        {
+          "h": "bien moral perfecto"
+        }
+      ],
+      "arrows": [
+        "y también",
+        "→"
+      ]
+    },
+    {
+      "at": "14.6",
+      "type": "vs",
+      "kicker": "El filántropo alegre",
+      "no": {
+        "h": "Moralmente inferior",
+        "d": ""
+      },
+      "yes": {
+        "h": "Más perfecto",
+        "d": "su afectividad está educada por la virtud"
+      }
+    },
+    {
+      "at": "14.7",
+      "type": "compare",
+      "sym": true,
+      "a": {
+        "h": "Kant ve bien",
+        "small": "sin sentimiento, el deber obliga"
+      },
+      "b": {
+        "h": "Pero",
+        "small": "eso no es el caso ejemplar"
+      },
+      "small": "el ideal no es el hombre dividido, sino el hombre integrado"
+    },
+    {
+      "at": "15.1",
+      "type": "steps",
+      "src": "Felicidad y ley natural · I-II, q. 1-5 y 94",
+      "items": [
+        "todos quieren la felicidad",
+        "hacer el bien, evitar el mal",
+        "los bienes en las inclinaciones"
+      ]
+    },
+    {
+      "at": "15.7",
+      "type": "term",
+      "kicker": "I-II, q. 90, a. 4",
+      "term": "Ley",
+      "def": "no una forma vacía, sino una ordenación de la razón al bien común"
+    },
+    {
+      "at": "15.10",
+      "type": "compare",
+      "kicker": "I-II, q. 91, a. 2",
+      "a": {
+        "h": "Autonomía",
+        "small": "la razón crea la ley"
+      },
+      "b": {
+        "h": "Participada",
+        "small": "providente para sí y para los demás"
+      },
+      "sym": true,
+      "small": "la razón reconoce la ley como participación de la ley eterna"
+    },
+    {
+      "at": "15.15",
+      "type": "compare",
+      "a": {
+        "h": "Kant",
+        "small": "Dios, al final, como postulado"
+      },
+      "b": {
+        "h": "Tomás",
+        "small": "Dios, al principio, fuente del orden"
+      },
+      "sym": true,
+      "small": "Kant vio la grandeza del deber; el realismo le devuelve su raíz: el bien"
+    }
+  ],
+  "fin": "Ahora lee la Fundamentación de Kant: la buena voluntad, el filántropo y la dignidad."
+}

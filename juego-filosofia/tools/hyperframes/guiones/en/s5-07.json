@@ -1,0 +1,289 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s5-07.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.4",
+   "img": "e-26.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "e-25.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "e-34.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "academia/sem-5.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "e-25.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.4",
+   "img": "esc-king.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "e-23.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "academia/s5-07.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.3",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "Second part of the <i>Summa Theologiae</i>",
+   "h": "The movement of the human being toward God",
+   "small": "it begins with happiness"
+  },
+  {
+   "at": "1.2",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Every agent",
+     "small": "acts for an end"
+    },
+    {
+     "h": "An ultimate end"
+    }
+   ],
+   "arrows": [
+    "there must be →"
+   ],
+   "small": "what does happiness consist in?"
+  },
+  {
+   "at": "1.4",
+   "type": "pills",
+   "kicker": "None is enough",
+   "strike": [
+    "wealth",
+    "honors",
+    "fame",
+    "power",
+    "bodily goods",
+    "pleasure"
+   ],
+   "h2": "not even goods of the soul",
+   "pills": [
+    "only the <b>universal good</b> satisfies the will: God"
+   ]
+  },
+  {
+   "at": "1.5",
+   "type": "mega",
+   "kicker": "Perfect happiness",
+   "word": "vision",
+   "h2": "of the divine essence"
+  },
+  {
+   "at": "2.1",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "in this life, an imperfect happiness",
+   "tag": "activity in accordance with virtue"
+  },
+  {
+   "at": "2.3",
+   "type": "term",
+   "kicker": "Virtues are habits",
+   "term": "habit",
+   "def": "a stable disposition that perfects our powers"
+  },
+  {
+   "at": "2.4",
+   "type": "chips",
+   "kicker": "Cardinal virtues · a mean according to right reason",
+   "items": [
+    "prudence",
+    "justice",
+    "fortitude",
+    "temperance"
+   ]
+  },
+  {
+   "at": "2.5",
+   "type": "pills",
+   "kicker": "Theological virtues",
+   "h2": "not acquired by repetition: infused by God",
+   "pills": [
+    "faith",
+    "hope",
+    "charity"
+   ]
+  },
+  {
+   "at": "3.1",
+   "type": "quote",
+   "src": "Thomas · the treatise on law",
+   "text": "An ordinance of reason for the common good, promulgated by the one who has care of the community."
+  },
+  {
+   "at": "3.3",
+   "type": "chips",
+   "kicker": "Four elements of law",
+   "items": [
+    "a work of reason",
+    "the common good",
+    "legitimate authority",
+    "made known"
+   ],
+   "small": "not mere will, nor the good of a faction"
+  },
+  {
+   "at": "4.1",
+   "type": "term",
+   "kicker": "There are several levels",
+   "term": "eternal law",
+   "def": "the plan of divine wisdom that directs all things"
+  },
+  {
+   "at": "4.3",
+   "type": "compare",
+   "a": {
+    "h": "eternal law"
+   },
+   "b": {
+    "h": "natural law",
+    "small": "in the rational creature"
+   },
+   "arrow": "participation",
+   "small": "provident for ourselves and for others ·<br>the light of reason: what is good and what is evil"
+  },
+  {
+   "at": "5.1",
+   "type": "thesis",
+   "left": "do good",
+   "op": "·",
+   "right": "avoid evil",
+   "small": "the first precept of the natural law",
+   "tag": "self-evident to practical reason, as non-contradiction is to theoretical reason"
+  },
+  {
+   "at": "5.3",
+   "type": "steps",
+   "src": "The precepts follow our inclinations",
+   "small": "with all beings · with the animals · proper to reason",
+   "items": [
+    "preserving life",
+    "union of man and woman, raising children",
+    "knowing the truth about God, living in society"
+   ]
+  },
+  {
+   "at": "6.1",
+   "type": "list",
+   "kicker": "Human law derives from natural law",
+   "items": [
+    "<b>by conclusion</b>: “do not kill” from “do no harm”",
+    "<b>by determination</b>: the penalty set for a crime"
+   ]
+  },
+  {
+   "at": "6.2",
+   "type": "sage",
+   "id": "agustin",
+   "quote": "A law that is not just does not seem to be a law.",
+   "h2": "an unjust law is a corruption of law",
+   "tag": "it does not bind in conscience · quoted by Thomas"
+  },
+  {
+   "at": "6.4",
+   "type": "sage",
+   "id": "king",
+   "h2": "cited this doctrine",
+   "tag": "letter from Birmingham Jail · 1963"
+  },
+  {
+   "at": "7.1",
+   "type": "compare",
+   "kicker": "Faith and reason · two kinds of truths about God",
+   "a": {
+    "h": "exceed reason",
+    "small": "the Trinity"
+   },
+   "b": {
+    "h": "within its reach",
+    "small": "that God exists and is one"
+   },
+   "small": "<i>Summa contra Gentiles</i>",
+   "sym": true
+  },
+  {
+   "at": "7.3",
+   "type": "pills",
+   "kicker": "Even these it was fitting to reveal",
+   "h2": "by reason alone they would be reached",
+   "pills": [
+    "by few",
+    "after a long time",
+    "mixed with errors"
+   ]
+  },
+  {
+   "at": "7.4",
+   "type": "term",
+   "term": "preambles of faith",
+   "def": "truths that reason can demonstrate and that faith presupposes"
+  },
+  {
+   "at": "7.5",
+   "type": "big",
+   "h": "Reason does not contradict faith",
+   "small": "both come from God"
+  },
+  {
+   "at": "7.6",
+   "type": "quote",
+   "src": "Thomas · <i>Summa Theologiae</i>",
+   "text": "Grace does not destroy nature, but perfects it."
+  },
+  {
+   "at": "8.1",
+   "type": "list",
+   "kicker": "Lively debates",
+   "items": [
+    "does natural law need God in order to bind?",
+    "Grisez and Finnis: a new theory, centered on basic goods",
+    "other Thomists consider it unfaithful to Thomas"
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "mega",
+   "kicker": "End of 1273 · according to his earliest witnesses",
+   "word": "straw",
+   "h2": "all he had written, compared with what he had seen",
+   "small": "Thomas stops writing"
+  }
+ ]
+}

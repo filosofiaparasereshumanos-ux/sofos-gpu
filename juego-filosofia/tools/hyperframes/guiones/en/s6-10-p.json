@@ -1,0 +1,870 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "esc-pascal.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "esc-euclides.jpg",
+   "move": "r"
+  },
+  {
+   "at": "1.5",
+   "img": "e-18.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.1",
+   "img": "e-23.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.2",
+   "img": "esc-agustin.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.4",
+   "img": "e-5.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-b-pensamientos.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.1",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "4.7",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "5.1",
+   "img": "e-37.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "academia/s6-10.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.6",
+   "img": "e-29.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-descartes.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.1",
+   "img": "e-38.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-diderot.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.4",
+   "img": "esc-wjames.jpg",
+   "move": "r"
+  },
+  {
+   "at": "10.1",
+   "img": "e-23.jpg",
+   "move": "up"
+  },
+  {
+   "at": "10.3",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.1",
+   "img": "e-5.jpg",
+   "move": "out"
+  },
+  {
+   "at": "12.1",
+   "img": "esc-algazali.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.3",
+   "img": "e-16.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.5",
+   "img": "e-34.jpg",
+   "move": "up"
+  },
+  {
+   "at": "13.1",
+   "img": "e-35.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-hume.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.6",
+   "img": "e-39.jpg",
+   "move": "out"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.5",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "16.3",
+   "img": "e-3.jpg",
+   "move": "r"
+  },
+  {
+   "at": "16.6",
+   "img": "academia/sem-6.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "He lost his mother at the age of three",
+   "h": "His father, Étienne,<br>educates him personally",
+   "small": "a cultured magistrate fond of mathematics"
+  },
+  {
+   "at": "1.3",
+   "type": "list",
+   "kicker": "According to his sister Gilberte",
+   "items": [
+    "at 12: Euclid, with bars and circles on the floor",
+    "at 19: a calculating machine for his father"
+   ]
+  },
+  {
+   "at": "1.5",
+   "type": "timeline",
+   "kicker": "The scientist",
+   "points": [
+    {
+     "y": "1648",
+     "t": "Puy de Dôme"
+    },
+    {
+     "y": "1654",
+     "t": "letters with Fermat"
+    }
+   ],
+   "small": "air weighs less at altitude; the calculus of probabilities is born"
+  },
+  {
+   "at": "2.1",
+   "type": "term",
+   "kicker": "An abbey of reformed Cistercian nuns near Paris",
+   "term": "Port-Royal",
+   "def": "center of Jansenism"
+  },
+  {
+   "at": "2.2",
+   "type": "mega",
+   "kicker": "Cornelius Jansen, 1640",
+   "word": "Augustinus",
+   "h2": "a very strict reading of Augustine",
+   "small": "grace, predestination, fallen nature"
+  },
+  {
+   "at": "2.3",
+   "type": "timeline",
+   "kicker": "The storm",
+   "points": [
+    {
+     "y": "1640",
+     "t": "Augustinus"
+    },
+    {
+     "y": "1653",
+     "t": "five propositions"
+    },
+    {
+     "y": "1656",
+     "t": "Arnauld censured"
+    }
+   ]
+  },
+  {
+   "at": "2.4",
+   "type": "pills",
+   "kicker": "<i>Provincial Letters</i> · 1656–1657, under a pseudonym",
+   "h2": "eighteen letters against the casuists",
+   "pills": [
+    "brilliant irony",
+    "by dint of distinctions",
+    "almost everything permissible"
+   ]
+  },
+  {
+   "at": "2.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "It is only fair to note",
+   "a": {
+    "h": "Lax propositions",
+    "small": "the Church condemned them"
+   },
+   "b": {
+    "h": "The <i>Provincial Letters</i>",
+    "small": "also on the Index"
+   }
+  },
+  {
+   "at": "3.1",
+   "type": "chain",
+   "kicker": "He dies in 1662, at thirty-nine",
+   "nodes": [
+    {
+     "h": "fragments",
+     "small": "hundreds, in bundles"
+    },
+    {
+     "h": "an apology",
+     "small": "for the Christian religion"
+    },
+    {
+     "h": "the libertines",
+     "small": "elegant skeptics"
+    }
+   ],
+   "arrows": [
+    "for",
+    "addressed to"
+   ]
+  },
+  {
+   "at": "3.3",
+   "type": "timeline",
+   "kicker": "<i>Pensées</i>",
+   "points": [
+    {
+     "y": "1662",
+     "t": "dies"
+    },
+    {
+     "y": "1670",
+     "t": "Port-Royal publishes"
+    },
+    {
+     "y": "today",
+     "t": "Lafuma numbering"
+    }
+   ],
+   "small": "a fragmentary, nervous style, sometimes a single line"
+  },
+  {
+   "at": "3.6",
+   "type": "steps",
+   "src": "The project",
+   "items": [
+    "man’s greatness and misery",
+    "so he will wish religion to be true",
+    "show that it is"
+   ]
+  },
+  {
+   "at": "3.7",
+   "type": "vs",
+   "no": {
+    "h": "Metaphysical proofs",
+    "d": "not the place to begin"
+   },
+   "yes": {
+    "h": "Man",
+    "d": "who looks at himself and does not understand himself"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "Fragment 199",
+   "h": "The disproportion<br>of man",
+   "small": "one of the summits of French prose"
+  },
+  {
+   "at": "4.2",
+   "type": "quote",
+   "src": "Pascal · looking upward",
+   "text": "An infinite sphere whose center is everywhere and whose circumference is nowhere.",
+   "tag": "the visible world: an imperceptible speck in nature"
+  },
+  {
+   "at": "4.3",
+   "type": "steps",
+   "src": "And downward, a mite · what is man?",
+   "items": [
+    "a nothing with respect to the infinite",
+    "a middle between nothing and everything",
+    "an all with respect to nothing"
+   ]
+  },
+  {
+   "at": "4.6",
+   "type": "quote",
+   "src": "Fragment 201 · the new Copernican cosmos",
+   "text": "The eternal silence of these infinite spaces terrifies me."
+  },
+  {
+   "at": "4.7",
+   "type": "compare",
+   "kicker": "Fragment 200",
+   "a": {
+    "h": "The universe",
+    "small": "knows nothing"
+   },
+   "b": {
+    "h": "A thinking reed",
+    "small": "the weakest, but it knows it dies"
+   },
+   "arrow": "is greater"
+  },
+  {
+   "at": "5.1",
+   "type": "term",
+   "kicker": "Fragment 136 · the relentless moralist",
+   "term": "diversion",
+   "def": "in the etymological sense, turning one’s gaze away"
+  },
+  {
+   "at": "5.3",
+   "type": "quote",
+   "src": "Pascal · <i>Pensées</i>",
+   "text": "All the unhappiness of human beings comes from one single thing: not knowing how to stay quietly in a room.",
+   "tag": "we seek not the hare, but the hunt"
+  },
+  {
+   "at": "5.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Fragment 131 · what a chimera is man?",
+   "a": {
+    "h": "Glory",
+    "small": "judge of all things, repository of truth"
+   },
+   "b": {
+    "h": "Refuse",
+    "small": "feeble earthworm, sewer of uncertainty"
+   }
+  },
+  {
+   "at": "5.7",
+   "type": "big",
+   "kicker": "Neither skeptics nor dogmatists: a lost greatness and a fall",
+   "h": "Man infinitely<br>surpasses man"
+  },
+  {
+   "at": "6.1",
+   "type": "vs",
+   "kicker": "The heart, a misunderstood word",
+   "no": {
+    "h": "Sentimentality",
+    "d": "not that"
+   },
+   "yes": {
+    "h": "Immediate knowledge",
+    "d": "a faculty"
+   }
+  },
+  {
+   "at": "6.3",
+   "type": "list",
+   "kicker": "Fragment 110 · through the heart we know",
+   "h2": "first principles",
+   "items": [
+    "there is space",
+    "time",
+    "motion",
+    "numbers"
+   ]
+  },
+  {
+   "at": "6.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Principles",
+    "small": "are felt"
+   },
+   "b": {
+    "h": "Propositions",
+    "small": "are concluded"
+   },
+   "small": "the skeptic labors in vain; reason rests on the heart"
+  },
+  {
+   "at": "6.6",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Fragment 512 · two kinds of mind",
+   "no": {
+    "h": "Geometry",
+    "d": "clear principles remote from ordinary use; rigor"
+   },
+   "yes": {
+    "h": "Finesse",
+    "d": "grasps the subtle at a glance: good sight"
+   },
+   "small": "a great physician, a good judge, an attentive friend exercise it"
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "Fragment 190 · metaphysical proofs",
+   "h": "An hour later<br>he fears he was mistaken",
+   "small": "remote and complicated: they make little impression"
+  },
+  {
+   "at": "7.3",
+   "type": "vs",
+   "kicker": "Fragment 449",
+   "no": {
+    "h": "Author of geometric truths",
+    "d": "the portion of pagans and Epicureans"
+   },
+   "yes": {
+    "h": "God of love and consolation",
+    "d": "fills the souls of those he possesses"
+   }
+  },
+  {
+   "at": "7.5",
+   "type": "mega",
+   "kicker": "Against Descartes, two dry words",
+   "word": "useless and uncertain"
+  },
+  {
+   "at": "8.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Fragment 418 · “infinity, nothing”",
+   "a": {
+    "h": "Heads",
+    "small": "God exists"
+   },
+   "b": {
+    "h": "Tails",
+    "small": "he does not exist"
+   },
+   "small": "with a libertine who demands proofs: reason cannot decide"
+  },
+  {
+   "at": "8.5",
+   "type": "term",
+   "kicker": "You cannot abstain",
+   "term": "embarked",
+   "def": "to live is already to act as if God existed or as if he did not"
+  },
+  {
+   "at": "8.7",
+   "type": "thesis",
+   "left": "infinitely happy life",
+   "op": ">",
+   "right": "something finite",
+   "small": "if you win, you win everything; if you lose, nothing comparable",
+   "tag": "even if the odds were low"
+  },
+  {
+   "at": "8.9",
+   "type": "chain",
+   "kicker": "“I cannot believe”",
+   "nodes": [
+    {
+     "h": "imitate",
+     "small": "those who began as you did"
+    },
+    {
+     "h": "holy water, Masses",
+     "small": "act as if believing"
+    },
+    {
+     "h": "“it will tame you”"
+    }
+   ]
+  },
+  {
+   "at": "9.1",
+   "type": "sage",
+   "id": "diderot",
+   "h2": "A Muslim imam could reason the same way",
+   "tag": "and one cannot believe at will: a calculated faith would be self-interested"
+  },
+  {
+   "at": "9.4",
+   "type": "sage",
+   "id": "wjames",
+   "h2": "<i>The Will to Believe</i>",
+   "tag": "a living, forced, momentous option: the right to choose"
+  },
+  {
+   "at": "9.5",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Reading Pascal in context",
+   "no": {
+    "h": "A proof of God",
+    "d": "nor the center of the apology"
+   },
+   "yes": {
+    "h": "A wake-up call",
+    "d": "for one who sees his misery and resists out of indifference"
+   }
+  },
+  {
+   "at": "9.8",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "practice",
+     "small": "does not manufacture faith"
+    },
+    {
+     "h": "removes obstacles",
+     "small": "the passions"
+    },
+    {
+     "h": "grace acts"
+    }
+   ],
+   "small": "its aim is to awaken the search"
+  },
+  {
+   "at": "10.1",
+   "type": "timeline",
+   "kicker": "Nicolas Malebranche",
+   "points": [
+    {
+     "y": "1638",
+     "t": "Paris"
+    },
+    {
+     "y": "1660",
+     "t": "the Oratory"
+    },
+    {
+     "y": "1664",
+     "t": "reads Descartes"
+    }
+   ],
+   "small": "Bérulle’s congregation, steeped in Augustine"
+  },
+  {
+   "at": "10.3",
+   "type": "big",
+   "kicker": "The <i>Treatise on Man</i>, in a bookshop",
+   "h": "Such palpitations<br>he had to stop to breathe",
+   "small": "according to his biographer, Father André"
+  },
+  {
+   "at": "10.5",
+   "type": "timeline",
+   "kicker": "His works",
+   "points": [
+    {
+     "y": "1674",
+     "t": "The Search"
+    },
+    {
+     "y": "1680",
+     "t": "Nature and Grace"
+    },
+    {
+     "y": "1688",
+     "t": "Dialogues"
+    },
+    {
+     "y": "1715",
+     "t": "dies"
+    }
+   ],
+   "small": "years of controversy with Arnauld"
+  },
+  {
+   "at": "11.1",
+   "type": "list",
+   "kicker": "<i>The Search</i>, book VI · three steps",
+   "h2": "True cause: a perceived necessary connection",
+   "items": [
+    "the definition",
+    "bodies are not causes",
+    "the soul does not move the body"
+   ]
+  },
+  {
+   "at": "11.3",
+   "type": "chain",
+   "kicker": "Bodies",
+   "nodes": [
+    {
+     "h": "extension",
+     "small": "passive"
+    },
+    {
+     "h": "continuous creation",
+     "small": "at every instant"
+    },
+    {
+     "h": "to move = to create",
+     "small": "in successive places: only God"
+    }
+   ]
+  },
+  {
+   "at": "11.5",
+   "type": "big",
+   "kicker": "Nerves and animal spirits I do not even know",
+   "h": "How could I cause<br>what I do not know how to do?"
+  },
+  {
+   "at": "11.8",
+   "type": "compare",
+   "a": {
+    "h": "Creatures",
+    "small": "occasional causes"
+   },
+   "b": {
+    "h": "God",
+    "small": "the only necessary connection: acts by general and simple laws"
+   },
+   "arrow": "on the occasion of"
+  },
+  {
+   "at": "12.1",
+   "type": "quote",
+   "src": "Al-Ghazali · <i>The Incoherence of the Philosophers</i>, 11th c.",
+   "text": "It is not the fire that burns the cotton, but God who creates the burning on the occasion of the contact.",
+   "tag": "regularity: the custom God follows"
+  },
+  {
+   "at": "12.3",
+   "type": "big",
+   "kicker": "Ash’arite theologians · Thomas, <i>Summa contra Gentiles</i>",
+   "h": "“Those who speak<br>in the law of the Moors”"
+  },
+  {
+   "at": "12.4",
+   "type": "chips",
+   "kicker": "Cartesians before Malebranche",
+   "items": [
+    "La Forge",
+    "Cordemoy",
+    "Geulincx"
+   ]
+  },
+  {
+   "at": "12.5",
+   "type": "vs",
+   "kicker": "Malebranche’s own mark: the simplicity of the ways",
+   "no": {
+    "h": "Particular volitions",
+    "d": "not how God acts"
+   },
+   "yes": {
+    "h": "General laws",
+    "d": "more worthy of his wisdom"
+   }
+  },
+  {
+   "at": "13.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The vision in God · ideas",
+   "a": {
+    "h": "Universal, eternal",
+    "small": "and immutable"
+   },
+   "b": {
+    "h": "Our soul",
+    "small": "particular and changing"
+   },
+   "small": "they cannot be modifications of the soul"
+  },
+  {
+   "at": "13.3",
+   "type": "thesis",
+   "left": "ideas",
+   "op": "→",
+   "right": "in the Word",
+   "small": "they do not come from bodies: we see all things in God",
+   "tag": "intelligible extension, the archetype of bodies"
+  },
+  {
+   "at": "13.6",
+   "type": "compare",
+   "kicker": "Arnauld, 1683 · <i>On True and False Ideas</i>",
+   "a": {
+    "h": "Intermediate objects",
+    "small": "that we see"
+   },
+   "b": {
+    "h": "Our perceptions",
+    "small": "by which we know things"
+   },
+   "arrow": "not this, but"
+  },
+  {
+   "at": "13.7",
+   "type": "big",
+   "kicker": "Very close to Thomas’s realism",
+   "h": "The species: that by which<br>we know, not what we know"
+  },
+  {
+   "at": "14.1",
+   "type": "big",
+   "kicker": "A paradoxical fate",
+   "h": "He wanted to exalt God;<br>he served those who did without him"
+  },
+  {
+   "at": "14.3",
+   "type": "sage",
+   "id": "hume",
+   "h2": "No necessary connection, not even between will and arm",
+   "tag": "<i>Enquiry</i>, section VII · but he did not rise to God"
+  },
+  {
+   "at": "14.4",
+   "type": "thesis",
+   "left": "necessary connection",
+   "op": "←",
+   "right": "habit",
+   "small": "of seeing one fact follow another"
+  },
+  {
+   "at": "14.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The great rationalism of the 17th century closes",
+   "a": {
+    "h": "Pascal",
+    "small": "distrusts geometric reason"
+   },
+   "b": {
+    "h": "Malebranche",
+    "small": "trusts it so much he empties the world of causes"
+   },
+   "small": "next semester: empiricism takes up both legacies"
+  },
+  {
+   "at": "15.1",
+   "type": "checks",
+   "h2": "Assessment · what is true in Pascal",
+   "items": [
+    "the greatness of thought",
+    "the misery of diversion",
+    "a description that has not aged"
+   ]
+  },
+  {
+   "at": "15.3",
+   "type": "eq",
+   "kicker": "Principles that are not demonstrated",
+   "terms": [
+    {
+     "gr": "νοῦς",
+     "tr": "noûs",
+     "me": "Aristotle, <i>Posterior Analytics</i> II, 19"
+    },
+    {
+     "gr": "per se nota",
+     "me": "Thomas: known through themselves"
+    }
+   ],
+   "result": {
+    "gr": "heart",
+    "me": "closely resembles that understanding"
+   }
+  },
+  {
+   "at": "15.5",
+   "type": "big",
+   "kicker": "But the realist does not oppose them",
+   "h": "The God of the philosophers<br>and the God of Abraham"
+  },
+  {
+   "at": "15.6",
+   "type": "sage",
+   "id": "tomas",
+   "quote": "Faith presupposes natural knowledge as grace presupposes nature.",
+   "tag": "I, q. 2, a. 2 · the five ways prepare for faith: the same God"
+  },
+  {
+   "at": "16.1",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Malebranche",
+   "no": {
+    "h": "Occasionalism",
+    "d": "Thomas already discussed and rejected it"
+   },
+   "yes": {
+    "h": "Total dependence",
+    "d": "of creatures on God: admirable"
+   }
+  },
+  {
+   "at": "16.3",
+   "type": "quote",
+   "src": "Thomas · <i>Summa contra Gentiles</i> III, 69",
+   "text": "To take away from things their proper actions is to belittle the divine goodness."
+  },
+  {
+   "at": "16.4",
+   "type": "list",
+   "kicker": "<i>Summa</i> I, q. 105, a. 5 · if creatures did not act",
+   "items": [
+    "their powers would be useless",
+    "God would seem powerless to communicate causality"
+   ]
+  },
+  {
+   "at": "16.5",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "Not for lack of power, but from the abundance of his goodness",
+   "tag": "I, q. 22, a. 3 · the dignity of being causes"
+  },
+  {
+   "at": "16.6",
+   "type": "compare",
+   "a": {
+    "h": "The teacher",
+    "small": "who forms teachers is greater"
+   },
+   "b": {
+    "h": "Realism",
+    "small": "receives causality from God"
+   },
+   "arrow": "so",
+   "small": "it does not compete with God for causality"
+  }
+ ],
+ "fin": "Now read Pascal’s Memorial, the reed and the wager, and Malebranche, with your own eyes."
+}

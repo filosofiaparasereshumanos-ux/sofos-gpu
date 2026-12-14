@@ -1,0 +1,364 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s7-09.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "esc-kant.jpg",
+   "move": "r"
+  },
+  {
+   "at": "1.4",
+   "img": "e-6.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.1",
+   "img": "academia/sem-7.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "e-38.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "e-6.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.4",
+   "img": "e-28.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.2",
+   "img": "e-30.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "esc-hegel.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.3",
+   "img": "esc-kierkegaard.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.6",
+   "img": "e-23.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.1",
+   "img": "academia/s7-09.jpg",
+   "move": "zoom"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "big",
+   "kicker": "An awkward piece: the thing in itself",
+   "h": "How can it cause sensations if it is unknowable?",
+   "small": "causality holds only for appearances"
+  },
+  {
+   "at": "1.3",
+   "type": "quote",
+   "src": "Friedrich Heinrich Jacobi · 1787",
+   "text": "Without the thing in itself one could not enter Kant’s system, and with it one could not remain inside."
+  },
+  {
+   "at": "1.4",
+   "type": "mega",
+   "kicker": "Eliminate it and seek a single principle",
+   "word": "German idealism"
+  },
+  {
+   "at": "2.1",
+   "type": "timeline",
+   "kicker": "Johann Gottlieb Fichte · 1762–1814",
+   "points": [
+    {
+     "y": "1762",
+     "t": "Saxony, a poor family"
+    },
+    {
+     "y": "1792",
+     "t": "his anonymous Attempt is attributed to Kant"
+    },
+    {
+     "y": "1794",
+     "t": "chair at Jena"
+    }
+   ]
+  },
+  {
+   "at": "2.3",
+   "type": "term",
+   "kicker": "His system, set out at Jena",
+   "term": "doctrine of science",
+   "def": "the science that grounds all the others"
+  },
+  {
+   "at": "3.1",
+   "type": "vs",
+   "soft": true,
+   "kicker": "The starting point: the I",
+   "no": {
+    "h": "The empirical self",
+    "d": "that of each person"
+   },
+   "yes": {
+    "h": "Pure activity",
+    "d": "consciousness posits<br>itself"
+   }
+  },
+  {
+   "at": "3.3",
+   "type": "eq",
+   "kicker": "Original act: the I is what it does in positing itself",
+   "terms": [
+    {
+     "gr": "Tat",
+     "me": "deed, act"
+    },
+    {
+     "gr": "Handlung",
+     "me": "action"
+    }
+   ],
+   "result": {
+    "gr": "Tathandlung",
+    "me": "original act"
+   }
+  },
+  {
+   "at": "3.4",
+   "type": "list",
+   "kicker": "Three principles",
+   "items": [
+    "the I posits itself",
+    "the I opposes to itself a not-I",
+    "within the I, divisible I against divisible not-I",
+    "from this: theory of knowledge and of action"
+   ]
+  },
+  {
+   "at": "4.1",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Not-I",
+     "small": "an obstacle"
+    },
+    {
+     "h": "I",
+     "small": "realizes itself as freedom"
+    }
+   ],
+   "arrows": [
+    "so that it may act"
+   ],
+   "small": "the world is the material of our duty"
+  },
+  {
+   "at": "4.2",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The philosophy one chooses depends on who one is",
+   "a": {
+    "h": "Dogmatist",
+    "small": "starts from the thing: fatalism"
+   },
+   "b": {
+    "h": "Idealist",
+    "small": "starts from the free I: freedom"
+   }
+  },
+  {
+   "at": "4.4",
+   "type": "pills",
+   "kicker": "1799",
+   "pills": [
+    "Kant: this doctrine is not his",
+    "accused of atheism, Fichte loses his chair"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "chips",
+   "kicker": "Schelling · 1775–1854 · a precocious genius",
+   "items": [
+    "Hegel",
+    "Hölderlin",
+    "Schelling"
+   ],
+   "hl": [
+    2
+   ],
+   "small": "classmates at the Tübingen seminary · teaching at Jena at twenty-three"
+  },
+  {
+   "at": "5.3",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "Fichte",
+     "small": "the master"
+    },
+    {
+     "h": "Schelling",
+     "small": "the disciple"
+    }
+   ],
+   "arrows": [
+    "reproach"
+   ],
+   "small": "he turned nature into a mere obstacle for the I"
+  },
+  {
+   "at": "5.4",
+   "type": "steps",
+   "src": "Nature: a living, productive activity",
+   "small": "not dead matter: it organizes itself",
+   "items": [
+    "matter and light",
+    "organism",
+    "consciousness"
+   ]
+  },
+  {
+   "at": "6.1",
+   "type": "thesis",
+   "left": "nature",
+   "right": "visible spirit",
+   "small": "and spirit, invisible nature"
+  },
+  {
+   "at": "6.2",
+   "type": "compare",
+   "a": {
+    "h": "Nature",
+    "small": "arrives at consciousness"
+   },
+   "b": {
+    "h": "Subject",
+    "small": "becomes objective (1800)"
+   },
+   "note": "culminates in art: the conscious and the unconscious united",
+   "small": "philosophy of nature · <i>System of Transcendental Idealism</i>"
+  },
+  {
+   "at": "6.3",
+   "type": "term",
+   "kicker": "Philosophy of identity · around 1801",
+   "term": "the absolute",
+   "def": "the indifference of subject and object, of spirit and nature: the ground of everything"
+  },
+  {
+   "at": "7.1",
+   "type": "sage",
+   "id": "hegel",
+   "quote": "The night in which all cows are black.",
+   "tag": "1807: against an absolute of pure indifference · the friendship cooled"
+  },
+  {
+   "at": "7.3",
+   "type": "timeline",
+   "kicker": "Schelling kept on thinking",
+   "points": [
+    {
+     "y": "1809",
+     "t": "human freedom and the origin of evil"
+    },
+    {
+     "y": "1841 · Berlin",
+     "t": "Kierkegaard, Engels, Bakunin"
+    }
+   ],
+   "small": "he accuses Hegel of confusing what things are with the fact that they exist"
+  },
+  {
+   "at": "8.1",
+   "type": "checks",
+   "h2": "From realism, revealing insights:",
+   "items": [
+    "Fichte: activity and freedom in the human being",
+    "Schelling: nature living and ordered",
+    "like Aristotle: nature, a principle of motion"
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "vs",
+   "kicker": "The price of suppressing the thing in itself",
+   "no": {
+    "h": "What the I posits",
+    "d": "thought, the origin of being;<br>the world, material of duty"
+   },
+   "yes": {
+    "h": "Being comes first",
+    "d": "knowing is a way<br>of receiving it"
+   }
+  },
+  {
+   "at": "8.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "God and the world",
+   "a": {
+    "h": "Schelling",
+    "small": "the world, a phase of the absolute"
+   },
+   "b": {
+    "h": "Thomas",
+    "small": "the world, a creature made freely out of nothing"
+   }
+  },
+  {
+   "at": "8.7",
+   "type": "big",
+   "kicker": "Curiously, the late Schelling distinguishes…",
+   "h": "what things are ≠ that they exist",
+   "small": "a very Thomistic insight"
+  },
+  {
+   "at": "9.1",
+   "type": "chain",
+   "kicker": "The movement of these years",
+   "nodes": [
+    {
+     "h": "Kant",
+     "small": "limits"
+    },
+    {
+     "h": "Fichte · Schelling",
+     "small": "the I · the absolute"
+    },
+    {
+     "h": "Hegel",
+     "small": "its most ambitious form"
+    }
+   ],
+   "small": "idealism becomes metaphysics again: an explanation of the whole"
+  }
+ ]
+}

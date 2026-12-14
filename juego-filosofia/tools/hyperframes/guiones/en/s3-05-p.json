@@ -1,0 +1,813 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "esc-pirron.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.2",
+   "img": "e-13.jpg",
+   "move": "r"
+  },
+  {
+   "at": "1.4",
+   "img": "academia/s3-05.jpg",
+   "move": "l"
+  },
+  {
+   "at": "1.5",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.1",
+   "img": "e-22.jpg",
+   "move": "out"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-platon.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.3",
+   "img": "esc-socrates.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.7",
+   "img": "e-2.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "e-27.jpg",
+   "move": "up"
+  },
+  {
+   "at": "4.7",
+   "img": "e-30.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "e-25.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.3",
+   "img": "esc-ciceron.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.1",
+   "img": "academia/sem-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.6",
+   "img": "e-38.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.4",
+   "img": "esc-hipocrates.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.7",
+   "img": "esc-montaigne.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "e-39.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.6",
+   "img": "esc-galeno.jpg",
+   "move": "l"
+  },
+  {
+   "at": "10.1",
+   "img": "e-31.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.1",
+   "img": "e-18.jpg",
+   "move": "up"
+  },
+  {
+   "at": "12.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-agustin.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-tomas.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.1",
+   "img": "e-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.8",
+   "img": "esc-b-confesiones.jpg",
+   "move": "r"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "chain",
+   "kicker": "Pyrrho of Elis, according to Diogenes Laertius",
+   "nodes": [
+    {
+     "h": "painter"
+    },
+    {
+     "h": "Anaxarchus",
+     "small": "follower of Democritus"
+    },
+    {
+     "h": "India",
+     "small": "with Alexander the Great"
+    }
+   ],
+   "small": "gymnosophists, the naked sages, and Persian magi"
+  },
+  {
+   "at": "1.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Did they influence his search for undisturbedness?",
+   "a": {
+    "h": "Influence",
+    "small": "some scholars think"
+   },
+   "b": {
+    "h": "Legend",
+    "small": "others think"
+   }
+  },
+  {
+   "at": "1.4",
+   "type": "checks",
+   "h2": "Back in Elis",
+   "items": [
+    "he lives simply with his sister",
+    "they make him high priest",
+    "for his sake, philosophers are exempted from taxes"
+   ]
+  },
+  {
+   "at": "1.5",
+   "type": "big",
+   "kicker": "A storm at sea",
+   "h": "The pig that goes on<br>calmly eating",
+   "small": "so should the sage be · but a dog frightened him: “it is hard to strip off the human being”"
+  },
+  {
+   "at": "2.1",
+   "type": "term",
+   "kicker": "Pyrrho wrote nothing",
+   "term": "Silloi",
+   "def": "the satirical poems of his disciple Timon of Phlius against the dogmatic philosophers"
+  },
+  {
+   "at": "2.2",
+   "type": "list",
+   "kicker": "Aristocles, in Eusebius: to be happy, look at…",
+   "items": [
+    "what things are like by nature",
+    "how we should be disposed toward them",
+    "what will result from that disposition"
+   ]
+  },
+  {
+   "at": "2.4",
+   "type": "eq",
+   "kicker": "Things are…",
+   "terms": [
+    {
+     "gr": "ἀδιάφορα",
+     "tr": "adiáphora",
+     "me": "undifferentiable"
+    },
+    {
+     "gr": "ἀστάθμητα",
+     "tr": "astátmeta",
+     "me": "unmeasurable"
+    },
+    {
+     "gr": "ἀνεπίκριτα",
+     "tr": "anepíkrita",
+     "me": "undecidable"
+    }
+   ]
+  },
+  {
+   "at": "2.5",
+   "type": "big",
+   "kicker": "Trust neither sensations nor opinions",
+   "h": "“No more is<br>than is not”"
+  },
+  {
+   "at": "2.6",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Depending on the reading, more or less a skeptic",
+   "no": {
+    "h": "A metaphysics",
+    "d": "reality itself is indeterminate"
+   },
+   "yes": {
+    "h": "Our own limit",
+    "d": "we cannot determine it"
+   }
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "By another path: Plato’s Academy",
+   "h": "Arcesilaus of Pitane",
+   "small": "head from around 268 BC · he too wrote nothing"
+  },
+  {
+   "at": "3.3",
+   "type": "sage",
+   "id": "socrates",
+   "h2": "He recovers the Socrates who examines and refutes",
+   "tag": "but went further: he denied knowing anything, not even that he knew nothing (Cicero)"
+  },
+  {
+   "at": "3.6",
+   "type": "chain",
+   "kicker": "His method",
+   "nodes": [
+    {
+     "h": "a thesis"
+    },
+    {
+     "h": "for and against"
+    },
+    {
+     "h": "evenly balanced reasons"
+    }
+   ]
+  },
+  {
+   "at": "3.7",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Zeno’s Stoa",
+    "small": "the sage possesses knowledge"
+   },
+   "b": {
+    "h": "The skeptical Academy",
+    "small": "its great adversary"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "The battlefield",
+   "h": "The cataleptic<br>impression",
+   "small": "Zeno: it comes from what is real and could not come from what is not"
+  },
+  {
+   "at": "4.3",
+   "type": "quote",
+   "src": "Arcesilaus to the Stoics",
+   "text": "Show me a single true impression for which there could not be an indistinguishable false one."
+  },
+  {
+   "at": "4.5",
+   "type": "list",
+   "kicker": "And he piled up examples",
+   "items": [
+    "two twins",
+    "two eggs: not even Delos poultry farmers tell them apart",
+    "dreams, which seem like waking"
+   ]
+  },
+  {
+   "at": "4.7",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Heracles",
+    "small": "kills his children believing he sees those of Eurystheus"
+   },
+   "b": {
+    "h": "Oar and dove",
+    "small": "the oar broken in the water, the neck that changes color"
+   },
+   "small": "with the same conviction with which we see what we see"
+  },
+  {
+   "at": "4.9",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "The Stoics",
+    "small": "without assent one cannot act"
+   },
+   "b": {
+    "h": "Arcesilaus",
+    "small": "the reasonable is enough, to eúlogon"
+   },
+   "small": "Cicero: Zeno added the third clause to answer these objections"
+  },
+  {
+   "at": "5.1",
+   "type": "quote",
+   "src": "Carneades of Cyrene, 214 – 129 BC, parodying a line of verse",
+   "text": "If Chrysippus had not existed, I would not exist either.",
+   "tag": "the greatest dialectician of his century: formed by reading Chrysippus to refute him"
+  },
+  {
+   "at": "5.3",
+   "type": "sage",
+   "id": "ciceron",
+   "h2": "Carneades’s embassy to Rome, in 155",
+   "tag": "known from Lactantius, who draws on book III of the <i>Republic</i>"
+  },
+  {
+   "at": "5.4",
+   "type": "list",
+   "kicker": "Day one, praise; day two, against justice",
+   "items": [
+    "not natural: else all peoples would have the same laws",
+    "incompatible with prudence"
+   ]
+  },
+  {
+   "at": "5.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The shipwreck and the only plank",
+   "a": {
+    "h": "If he is prudent",
+    "small": "he takes it from the weaker man to save himself"
+   },
+   "b": {
+    "h": "If he is just",
+    "small": "he will die, but he will be a fool"
+   }
+  },
+  {
+   "at": "5.7",
+   "type": "big",
+   "kicker": "If Rome wanted to be just",
+   "h": "It would give back its conquests<br>and live in huts"
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "So as not to be paralyzed",
+   "h": "The persuasive",
+   "small": "to pithanón: Carneades, as Sextus Empiricus sets it out"
+  },
+  {
+   "at": "6.3",
+   "type": "steps",
+   "src": "Three degrees",
+   "items": [
+    "persuasive",
+    "uncontradicted · aperíspastos",
+    "examined in all its parts"
+   ]
+  },
+  {
+   "at": "6.6",
+   "type": "chain",
+   "kicker": "A dark room",
+   "nodes": [
+    {
+     "h": "a snake?",
+     "small": "he jumps over it"
+    },
+    {
+     "h": "examines",
+     "small": "it does not move; such a color, such a shape"
+    },
+    {
+     "h": "a rope"
+    }
+   ]
+  },
+  {
+   "at": "6.9",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Small decisions",
+    "small": "the first degree is enough"
+   },
+   "b": {
+    "h": "Serious decisions",
+    "small": "one must reach the third"
+   }
+  },
+  {
+   "at": "6.10",
+   "type": "big",
+   "kicker": "Clitomachus, his disciple",
+   "h": "Never found out what<br>his teacher thought",
+   "small": "around 90, Antiochus of Ascalon returns to dogmatism: end of the skeptical Academy"
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "Aenesidemus breaks with the Academy · according to Photius",
+   "h": "Stoics fighting<br>against Stoics",
+   "small": "he goes back to Pyrrho and founds Pyrrhonism, to which we owe the ten modes"
+  },
+  {
+   "at": "7.4",
+   "type": "chips",
+   "kicker": "Sextus Empiricus, a physician of the empirical school",
+   "items": [
+    "<i>Outlines of Pyrrhonism</i> · 3 books",
+    "<i>Against the Mathematicians</i>"
+   ],
+   "small": "it refused to speculate about hidden causes"
+  },
+  {
+   "at": "7.5",
+   "type": "timeline",
+   "kicker": "Works asleep in the West",
+   "points": [
+    {
+     "y": "Renaissance",
+     "t": "they awaken"
+    },
+    {
+     "y": "1562",
+     "t": "Estienne, in Latin"
+    }
+   ],
+   "small": "the impact was enormous"
+  },
+  {
+   "at": "7.7",
+   "type": "sage",
+   "id": "montaigne",
+   "quote": "What do I know?",
+   "h2": "Sayings of Sextus on the beams of his library",
+   "tag": "the skeptical crisis, one of the gateways to modern philosophy"
+  },
+  {
+   "at": "8.1",
+   "type": "big",
+   "kicker": "A classification worth memorizing",
+   "h": "Whoever searches finds,<br>denies, or keeps searching"
+  },
+  {
+   "at": "8.3",
+   "type": "list",
+   "items": [
+    "<b>dogmatists</b> · Aristotle, Epicurus, the Stoics",
+    "<b>Academics</b> · Clitomachus, Carneades: it cannot be attained",
+    "<b>skeptics</b> · keep searching"
+   ]
+  },
+  {
+   "at": "8.6",
+   "type": "vs",
+   "kicker": "Zetetic, ephectic, aporetic",
+   "no": {
+    "h": "The Academic",
+    "d": "also a dogmatist: he asserts that nothing can be known"
+   },
+   "yes": {
+    "h": "The skeptic",
+    "d": "does not even assert that: investigates, suspends, doubts"
+   }
+  },
+  {
+   "at": "8.9",
+   "type": "big",
+   "kicker": "Sextus speaks like a chronicler",
+   "h": "He reports what appears<br>to him now",
+   "small": "an admirable effort not to say more than one knows"
+  },
+  {
+   "at": "9.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "No beliefs at all? Sextus draws a distinction",
+   "a": {
+    "h": "What forces itself",
+    "small": "feeling hot or cold: he accepts it"
+   },
+   "b": {
+    "h": "The non-evident",
+    "small": "hidden nature: no dogma"
+   }
+  },
+  {
+   "at": "9.5",
+   "type": "pills",
+   "kicker": "His formulas",
+   "h2": "not assertions about reality: reports of his own state",
+   "pills": [
+    "“no more this than that”",
+    "“I determine nothing”"
+   ]
+  },
+  {
+   "at": "9.6",
+   "type": "chain",
+   "kicker": "Does “everything is indeterminate” refute itself?",
+   "nodes": [
+    {
+     "h": "a purgative"
+    },
+    {
+     "h": "expels the humors"
+    },
+    {
+     "h": "and is expelled",
+     "small": "itself"
+    }
+   ]
+  },
+  {
+   "at": "9.7",
+   "type": "big",
+   "h": "The ladder thrown away<br>after climbing up"
+  },
+  {
+   "at": "10.1",
+   "type": "checks",
+   "h2": "How does one live? By what appears",
+   "items": [
+    "the guidance of nature: perceiving and thinking",
+    "the compulsion of the feelings: hunger, thirst",
+    "the tradition of laws and customs",
+    "the teaching of the arts"
+   ]
+  },
+  {
+   "at": "10.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Without opinions, adoxástos · a twofold end",
+   "a": {
+    "h": "Undisturbedness",
+    "small": "in matters that depend on opinion"
+   },
+   "b": {
+    "h": "Metriopátheia",
+    "small": "moderate feeling in what forces itself on us"
+   }
+  },
+  {
+   "at": "10.5",
+   "type": "vs",
+   "no": {
+    "h": "“It is evil by nature”",
+    "d": "the opinion he does not add"
+   },
+   "yes": {
+    "h": "He suffers less",
+    "d": "he feels cold and pain like anyone else"
+   }
+  },
+  {
+   "at": "11.1",
+   "type": "list",
+   "kicker": "Ten modes of Aenesidemus, in three groups",
+   "items": [
+    "the one who judges: animals, people, senses, states",
+    "what is judged: quantities, mixtures",
+    "mixed: positions, customs"
+   ]
+  },
+  {
+   "at": "11.2",
+   "type": "compare",
+   "sym": true,
+   "kicker": "All reduce to relativity",
+   "a": {
+    "h": "Honey",
+    "small": "bitter to someone with jaundice"
+   },
+   "b": {
+    "h": "Lukewarm water",
+    "small": "hot to someone coming in from the cold"
+   }
+  },
+  {
+   "at": "11.4",
+   "type": "chain",
+   "kicker": "Agrippa: the most fearsome weapon",
+   "nodes": [
+    {
+     "h": "to infinity"
+    },
+    {
+     "h": "arbitrary hypothesis"
+    },
+    {
+     "h": "circle"
+    }
+   ],
+   "small": "every justification falls into one of the three"
+  },
+  {
+   "at": "11.6",
+   "type": "big",
+   "kicker": "Alive in contemporary epistemology",
+   "h": "The trilemma",
+   "small": "still the challenge for every theory of knowledge"
+  },
+  {
+   "at": "12.1",
+   "type": "compare",
+   "kicker": "Aristotle, before Pyrrho · <i>Metaphysics</i> IV",
+   "a": {
+    "h": "Demonstration",
+    "small": "impossible: it is the principle of all demonstration"
+   },
+   "b": {
+    "h": "Refutation",
+    "small": "enough for the opponent to say something meaningful"
+   },
+   "arrow": "non-contradiction",
+   "sym": true
+  },
+  {
+   "at": "12.3",
+   "type": "vs",
+   "no": {
+    "h": "Saying nothing",
+    "d": "he is like a plant"
+   },
+   "yes": {
+    "h": "Saying “man”",
+    "d": "already excludes what is not man"
+   }
+  },
+  {
+   "at": "12.5",
+   "type": "sage",
+   "id": "aristoteles",
+   "quote": "Why does the one who says everything is the same walk to Megara instead of staying put?",
+   "h2": "A practical argument of enormous force",
+   "tag": "and he does not throw himself into a well: action betrays a judgment"
+  },
+  {
+   "at": "13.1",
+   "type": "sage",
+   "id": "agustin",
+   "h2": "<i>Against the Academics</i>, 386",
+   "tag": "his first work after his conversion · as a young man he went through an Academic phase"
+  },
+  {
+   "at": "13.3",
+   "type": "list",
+   "kicker": "Truths the skeptic cannot deny",
+   "items": [
+    "disjunctions: “either there is one world or there is not”",
+    "mathematics: three times three is nine",
+    "appearances: “this seems white to me”"
+   ]
+  },
+  {
+   "at": "13.4",
+   "type": "compare",
+   "kicker": "The truthlike: like what?",
+   "a": {
+    "h": "Your brother",
+    "small": "“he looks like your father”"
+   },
+   "b": {
+    "h": "Your father",
+    "small": "whom he never saw"
+   },
+   "arrow": "how could he know?"
+  },
+  {
+   "at": "13.7",
+   "type": "thesis",
+   "id": "agustin",
+   "left": "if I am mistaken",
+   "op": "→",
+   "right": "I exist",
+   "small": "whoever does not exist cannot be mistaken",
+   "tag": "<i>City of God</i> · anticipates Descartes"
+  },
+  {
+   "at": "14.1",
+   "type": "pills",
+   "kicker": "Realist assessment: gratitude",
+   "pills": [
+    "intellectual humility",
+    "suspicion of hasty certainties",
+    "examining opposing reasons"
+   ]
+  },
+  {
+   "at": "14.4",
+   "type": "duo",
+   "a": "tomas",
+   "b": "aristoteles",
+   "small": "Thomas begins every article with the objections · <i>Metaphysics</i> III:",
+   "big": "work through the difficulties well"
+  },
+  {
+   "at": "14.5",
+   "type": "big",
+   "h": "Realism rejects<br>universal suspension"
+  },
+  {
+   "at": "14.6",
+   "type": "checks",
+   "h2": "Thomas: not deceived…",
+   "items": [
+    "sight, about color, except through a defect of the organ",
+    "the intellect, about the essence of things",
+    "nor about first principles"
+   ]
+  },
+  {
+   "at": "14.11",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "judgment",
+   "op": "→",
+   "right": "error possible",
+   "small": "but discovered only from a truth already possessed",
+   "tag": "I, q. 17, a. 2 · I, q. 85, a. 6"
+  },
+  {
+   "at": "15.1",
+   "type": "vs",
+   "kicker": "Agrippa does not defeat realism · I-II, q. 94, a. 2",
+   "no": {
+    "h": "Infinite or circular",
+    "d": "the chain of justifications"
+   },
+   "yes": {
+    "h": "Self-evident principles",
+    "d": "non-contradiction; and well-disposed senses"
+   }
+  },
+  {
+   "at": "15.5",
+   "type": "big",
+   "kicker": "Not an arbitrary hypothesis",
+   "h": "What imposes itself<br>on every intelligence"
+  },
+  {
+   "at": "15.6",
+   "type": "compare",
+   "kicker": "The skeptical promise has something deceptive about it",
+   "a": {
+    "h": "Suspension",
+    "small": "the soul does not rest in it"
+   },
+   "b": {
+    "h": "Truth",
+    "small": "what it is made for"
+   },
+   "arrow": "the soul seeks"
+  },
+  {
+   "at": "15.8",
+   "type": "sage",
+   "id": "agustin",
+   "quote": "The happy life is the joy that springs from the truth.",
+   "tag": "gaudium de veritate · <i>Confessions</i>"
+  },
+  {
+   "at": "15.9",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Searching makes sense because one can find",
+   "no": {
+    "h": "Ceasing to affirm",
+    "d": ""
+   },
+   "yes": {
+    "h": "Resting in what is true",
+    "d": "true serenity"
+   }
+  }
+ ],
+ "fin": "Now, to read Sextus Empiricus and Aristocles with your own eyes."
+}

@@ -1,0 +1,42 @@
+{
+  "bg": [
+    { "at": "1.2", "img": "esc-heidegger.jpg", "move": "in" },
+    { "at": "2.1", "img": "esc-platon.jpg", "move": "r" },
+    { "at": "3.1", "img": "academia/s8-04.jpg", "move": "up" },
+    { "at": "4.3", "img": "e-3.jpg", "move": "l" },
+    { "at": "5.1", "img": "e-27.jpg", "move": "in" },
+    { "at": "6.1", "img": "e-7.jpg", "move": "out" },
+    { "at": "7.1", "img": "e-37.jpg", "move": "l" },
+    { "at": "8.1", "img": "esc-aristoteles.jpg", "move": "in" },
+    { "at": "8.7", "img": "e-23.jpg", "move": "up" },
+    { "at": "9.1", "img": "esc-heidegger.jpg", "move": "r" }
+  ],
+  "beats": [
+    { "at": "1.2", "type": "timeline", "kicker": "Empezó estudiando teología", "points": [ { "y": "1889", "t": "nace en Messkirch" }, { "y": "1915", "t": "con Rickert" }, { "y": "1919", "t": "asistente de Husserl" } ], "small": "leyó a Brentano sobre los sentidos del ente en Aristóteles" },
+    { "at": "1.3", "type": "sage", "id": "heidegger", "h2": "<i>Ser y tiempo</i> · 1927, dedicado a Husserl", "tag": "de los libros más influyentes y difíciles del siglo XX" },
+    { "at": "1.4", "type": "pills", "kicker": "Un lenguaje extraño a propósito", "strike": [ "sujeto", "conciencia", "alma" ], "h2": "palabras que arrastran <em>prejuicios</em>", "pills": [ "impiden ver" ] },
+    { "at": "2.1", "type": "big", "kicker": "Platón · <i>Sofista</i>", "h": "Creían entender la palabra «ente»… y ahora están perplejos", "small": "nosotros ni siquiera sentimos esa perplejidad" },
+    { "at": "2.3", "type": "chain", "kicker": "La pregunta por el sentido del ser", "nodes": [ { "h": "Platón · Aristóteles", "small": "los movió" }, { "h": "olvido" }, { "h": "Heidegger", "small": "plantearla de nuevo" } ] },
+    { "at": "3.1", "type": "list", "kicker": "Tres prejuicios", "h2": "se dice que el ser es…", "items": [ "el concepto más universal", "indefinible", "evidente" ] },
+    { "at": "3.3", "type": "words", "kicker": "Heidegger responde", "items": [ "universal, luego <em>oscuro</em>", "indefinible: <em>no es un ente</em>", "evidente: <em>el enigma</em>" ], "small": "ya vivimos en una comprensión del ser que no sabemos explicar" },
+    { "at": "4.1", "type": "thesis", "left": "ser", "op": "≠", "right": "ente", "small": "la diferencia ontológica", "tag": "entes: cosas, personas, números · ser: lo que hace comprender al ente como ente" },
+    { "at": "4.3", "type": "compare", "kicker": "La metafísica pensó el ser como…", "a": { "h": "un ente supremo", "small": "o una propiedad muy general" }, "b": { "h": "olvido del ser" }, "small": "muchos tomistas discutirán esta acusación (semana ocho)" },
+    { "at": "5.1", "type": "big", "kicker": "¿Por dónde empezar?", "h": "Por el único ente que pregunta por el ser: nosotros" },
+    { "at": "5.3", "type": "mega", "word": "Dasein", "h2": "existencia · «ser ahí»", "small": "el ente al que en su ser le va este mismo ser" },
+    { "at": "5.5", "type": "vs", "kicker": "Su esencia está en su existencia", "no": { "h": "Una cosa", "d": "con propiedades fijas" }, "yes": { "h": "Un poder ser", "d": "siempre mío, que tiene que hacerse cargo de sí" } },
+    { "at": "6.1", "type": "pills", "strike": [ "un sujeto encerrado que luego busca el mundo" ], "h2": "<em>ser en el mundo</em>", "pills": [ "desde el principio" ] },
+    { "at": "6.3", "type": "compare", "kicker": "El martillo", "a": { "h": "A LA MANO", "small": "lo usamos sin mirarlo" }, "b": { "h": "AHÍ DELANTE", "small": "roto, lo vemos como cosa" }, "arrow": "se rompe" },
+    { "at": "6.6", "type": "big", "kicker": "La actitud teórica es derivada", "h": "El mundo: una red de referencias", "small": "no la suma de las cosas" },
+    { "at": "7.1", "type": "words", "kicker": "El uno · lo impersonal", "items": [ "se dice", "se opina", "se hace" ] },
+    { "at": "7.2", "type": "big", "kicker": "En la angustia", "h": "El mundo familiar se desfonda", "small": "el Dasein se descubre arrojado y responsable de sí" },
+    { "at": "7.3", "type": "compare", "kicker": "Su ser es el cuidado · su horizonte, la muerte", "a": { "h": "IMPROPIEDAD", "small": "dispersarse en el uno" }, "b": { "h": "PROPIEDAD", "small": "asumir la muerte con resolución" } },
+    { "at": "8.1", "type": "checks", "h2": "¿Y un realista? Le reconocería…", "items": [ "devolver al centro la pregunta por el ser", "el ser humano vive ya en el mundo, con los otros" ] },
+    { "at": "8.3", "type": "duo", "a": "aristoteles", "b": "descartes", "small": "en eso, más cerca de", "big": "Aristóteles que de Descartes" },
+    { "at": "8.5", "type": "thesis", "left": "ser", "right": "acto", "small": "y lo es antes de que nadie lo comprenda", "tag": "no se agota en la comprensión humana ni en el tiempo" },
+    { "at": "8.6", "type": "sage", "id": "aristoteles", "h2": "contemplar la verdad: la actividad más alta", "tag": "la actitud teórica no es derivada ni pobre" },
+    { "at": "8.7", "type": "list", "kicker": "Además", "items": [ "la libertad arraiga en una naturaleza dada, con un fin propio", "la muerte no es lo más propio: el alma espiritual la trasciende" ] },
+    { "at": "8.9", "type": "chips", "kicker": "¿Olvidó toda la metafísica el ser?", "items": [ "Gilson", "Fabro" ], "small": "lo examinaremos en la semana ocho" },
+    { "at": "9.1", "type": "chain", "kicker": "Temporalidad", "nodes": [ { "h": "futuro" }, { "h": "lo sido" }, { "h": "presente" } ], "arrows": [ "vuelve sobre", "abre" ], "small": "por eso ser y tiempo van juntos" },
+    { "at": "9.3", "type": "big", "kicker": "Un libro inconcluso", "h": "Pensar el ser desde el tiempo: la parte que nunca apareció", "small": "la semana próxima: el giro y el existencialismo francés" }
+  ]
+}

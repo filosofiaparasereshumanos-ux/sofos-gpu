@@ -1,0 +1,35 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s1-05.jpg", "move": "in" },
+    { "at": "2.1", "img": "esc-confucio.jpg", "move": "r" },
+    { "at": "3.1", "img": "e-12.jpg", "move": "up" },
+    { "at": "4.1", "img": "esc-laozi.jpg", "move": "l" },
+    { "at": "5.1", "img": "e-12.jpg", "move": "out" },
+    { "at": "6.1", "img": "esc-zhuangzi.jpg", "move": "in" },
+    { "at": "7.1", "img": "academia/sem-1.jpg", "move": "r" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "big", "kicker": "China · siglos VI–III a.C.", "h": "Las Cien Escuelas", "small": "en una época de guerras entre reinos" },
+    { "at": "1.2", "type": "duo", "a": "confucio", "b": "laozi", "small": "marcaron el Asia oriental", "big": "confucianismo<br>y taoísmo" },
+    { "at": "2.1", "type": "sage", "id": "confucio", "h2": "«maestro Kong»", "tag": "sus discípulos recogieron sus enseñanzas en las <i>Analectas</i>" },
+    { "at": "2.3", "type": "compare", "kicker": "Su pregunta", "a": { "h": "¿Qué es el cosmos?", "small": "no tanto…" }, "b": { "h": "¿Cómo vivir juntos?", "small": "…sino" }, "small": "su respuesta gira en torno a tres ideas" },
+    { "at": "2.5", "type": "term", "kicker": "1 · la humanidad", "term": "ren", "def": "la humanidad o benevolencia: tratar humanamente a los demás" },
+    { "at": "2.6", "type": "mega", "kicker": "2 · los ritos", "word": "li", "h2": "cortesía y respeto", "small": "las formas que dan cauce a las relaciones" },
+    { "at": "2.7", "type": "vs", "kicker": "3 · junzi, el ser humano noble o ejemplar", "no": { "h": "por nacimiento" }, "yes": { "h": "por su carácter" } },
+    { "at": "3.1", "type": "quote", "src": "Confucio, a un discípulo que pide una sola palabra", "text": "Shu, reciprocidad: lo que no deseas para ti, no lo hagas a los demás." },
+    { "at": "3.2", "type": "big", "h": "La regla de oro", "small": "una de sus primeras formulaciones" },
+    { "at": "3.3", "type": "checks", "no": true, "h2": "El estudio", "items": [ "aprender sin pensar es inútil", "pensar sin aprender es peligroso" ] },
+    { "at": "4.1", "type": "sage", "id": "laozi", "h2": "«el viejo maestro» · el <i>Daodejing</i>", "tag": "figura casi legendaria · un libro compuesto a lo largo de varios siglos" },
+    { "at": "4.3", "type": "quote", "src": "<i>Daodejing</i> · comienzo", "text": "El Dao que puede ser nombrado no es el Dao eterno; el nombre que puede ser nombrado no es el nombre eterno.", "tag": "pura metafísica" },
+    { "at": "5.1", "type": "mega", "kicker": "Dao · el camino", "word": "道", "h2": "el principio inefable", "small": "del que todo surge y al que todo vuelve" },
+    { "at": "5.2", "type": "big", "kicker": "No actúa forzando", "h": "Como el agua", "small": "lo más blando vence a lo más duro" },
+    { "at": "5.3", "type": "term", "term": "wu wei", "def": "la acción sin forzar, en armonía con el curso natural" },
+    { "at": "5.4", "type": "eq", "kicker": "Los opuestos no se destruyen: se generan mutuamente", "terms": [ { "gr": "yin" }, { "gr": "yang" } ] },
+    { "at": "6.1", "type": "sage", "id": "zhuangzi", "h2": "el taoísmo, llevado a una ironía genial", "tag": "siglo IV a.C." },
+    { "at": "6.2", "type": "big", "kicker": "El sueño de Zhuangzi", "h": "Una mariposa,<br>feliz revoloteando" },
+    { "at": "6.3", "type": "compare", "kicker": "Al despertar, no sabía si era…", "a": { "h": "Zhuangzi", "small": "que soñó ser mariposa" }, "b": { "h": "una mariposa", "small": "que soñaba ser Zhuangzi" }, "arrow": "¿o…?" },
+    { "at": "6.4", "type": "duo", "a": "zhuangzi", "b": "descartes", "small": "realidad y apariencia", "big": "siglos antes" },
+    { "at": "7.1", "type": "list", "kicker": "Diferencia de acento", "items": [ "<b>Confucio</b>: el orden humano, por la virtud y los ritos", "<b>Laozi</b>: el fundamento inefable de todo" ] },
+    { "at": "7.2", "type": "chips", "kicker": "Dos caras de la pregunta filosófica", "items": [ "Ética", "Metafísica" ], "small": "en el mundo de China del juego te esperan estos maestros" }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "bg": [
+    {
+      "at": "1.1",
+      "img": "academia/s5-02.jpg",
+      "move": "in"
+    },
+    {
+      "at": "2.1",
+      "img": "e-3.jpg",
+      "move": "l"
+    },
+    {
+      "at": "3.1",
+      "img": "e-18.jpg",
+      "move": "r"
+    },
+    {
+      "at": "4.1",
+      "img": "e-28.jpg",
+      "move": "up"
+    },
+    {
+      "at": "4.4",
+      "img": "esc-aristoteles.jpg",
+      "move": "l"
+    },
+    {
+      "at": "5.1",
+      "img": "e-26.jpg",
+      "move": "in"
+    },
+    {
+      "at": "6.1",
+      "img": "e-23.jpg",
+      "move": "out"
+    },
+    {
+      "at": "7.1",
+      "img": "esc-tomas.jpg",
+      "move": "r"
+    },
+    {
+      "at": "7.4",
+      "img": "e-26.jpg",
+      "move": "up"
+    },
+    {
+      "at": "8.1",
+      "img": "academia/s5-02.jpg",
+      "move": "out"
+    }
+  ],
+  "beats": [
+    {
+      "at": "1.1",
+      "type": "big",
+      "kicker": "Alberto Magno",
+      "h": "Lauingen, Suabia, hacia el año 1200",
+      "small": "al sur de Alemania · la fecha exacta se discute"
+    },
+    {
+      "at": "1.2",
+      "type": "timeline",
+      "kicker": "Una vida de fraile y maestro",
+      "points": [
+        {
+          "y": "Padua",
+          "t": "estudia e ingresa en los dominicos"
+        },
+        {
+          "y": "1245–1248",
+          "t": "maestro de teología en París"
+        },
+        {
+          "y": "Colonia",
+          "t": "organiza el estudio general de su orden"
+        },
+        {
+          "y": "Ratisbona",
+          "t": "obispo durante unos dos años"
+        },
+        {
+          "y": "1280",
+          "t": "muere en Colonia"
+        }
+      ]
+    },
+    {
+      "at": "1.5",
+      "type": "mega",
+      "kicker": "Ya sus contemporáneos lo llamaban",
+      "word": "Magno",
+      "h2": "«el Grande»",
+      "small": "y la tradición lo llamó Doctor universal"
+    },
+    {
+      "at": "2.1",
+      "type": "big",
+      "kicker": "Su proyecto",
+      "h": "Todo Aristóteles, inteligible para los latinos",
+      "small": "sus hermanos le pidieron un libro con la ciencia de la naturaleza completa"
+    },
+    {
+      "at": "2.3",
+      "type": "eq",
+      "kicker": "Las paráfrasis: de la lógica a la ética y la política",
+      "terms": [
+        {
+          "gr": "Aristóteles",
+          "me": "casi toda su obra"
+        },
+        {
+          "gr": "Avicena · Averroes",
+          "me": "y otras fuentes"
+        },
+        {
+          "gr": "digresiones",
+          "me": "largas y propias"
+        }
+      ]
+    },
+    {
+      "at": "3.1",
+      "type": "chips",
+      "kicker": "Alberto, naturalista",
+      "items": [
+        "los minerales",
+        "las plantas",
+        "los animales"
+      ],
+      "small": "observaciones propias · a veces corrige a los antiguos"
+    },
+    {
+      "at": "3.3",
+      "type": "vs",
+      "kicker": "La ciencia natural",
+      "no": {
+        "h": "Aceptar lo que se cuenta",
+        "d": "sin más"
+      },
+      "yes": {
+        "h": "Investigar las causas",
+        "d": "en las cosas naturales"
+      }
+    },
+    {
+      "at": "3.4",
+      "type": "timeline",
+      "kicker": "Reconocimientos",
+      "points": [
+        {
+          "y": "1931",
+          "t": "santo y doctor de la Iglesia"
+        },
+        {
+          "y": "1941",
+          "t": "Pío XII: patrono de las ciencias naturales"
+        }
+      ]
+    },
+    {
+      "at": "4.1",
+      "type": "quote",
+      "src": "Alberto · comentario <i>Sobre la generación y la corrupción</i>",
+      "text": "Cuando trato de las cosas naturales, los milagros de Dios no me conciernen: busco lo que la naturaleza puede hacer por sus propias causas.",
+      "tag": "una distinción de métodos"
+    },
+    {
+      "at": "4.3",
+      "type": "compare",
+      "a": {
+        "h": "CIENCIA NATURAL",
+        "small": "las causas propias"
+      },
+      "b": {
+        "h": "TEOLOGÍA",
+        "small": "los milagros de Dios"
+      },
+      "small": "no niega los milagros: delimita lo que corresponde a cada saber"
+    },
+    {
+      "at": "4.4",
+      "type": "vs",
+      "kicker": "Tampoco divinizaba a Aristóteles",
+      "no": {
+        "h": "Si fue un dios…",
+        "d": "nunca se equivocó"
+      },
+      "yes": {
+        "h": "Si fue un hombre…",
+        "d": "pudo equivocarse como nosotros"
+      },
+      "soft": true
+    },
+    {
+      "at": "5.1",
+      "type": "chips",
+      "kicker": "No es un aristotélico puro",
+      "items": [
+        "Pseudo-Dionisio · todo su corpus",
+        "<i>Libro de las causas</i> · paráfrasis"
+      ],
+      "small": "un tratado árabe que circulaba bajo el nombre de Aristóteles"
+    },
+    {
+      "at": "5.3",
+      "type": "chain",
+      "kicker": "De dónde viene el <i>Libro de las causas</i>",
+      "nodes": [
+        {
+          "h": "Proclo",
+          "small": "<i>Elementos de teología</i>"
+        },
+        {
+          "h": "Libro de las causas",
+          "small": "tratado árabe"
+        }
+      ],
+      "arrows": [
+        "deriva →"
+      ],
+      "small": "Tomás lo advirtió hacia 1272, tras leer a Proclo traducido por Moerbeke"
+    },
+    {
+      "at": "5.4",
+      "type": "pills",
+      "kicker": "La herencia neoplatónica",
+      "pills": [
+        "el ser que <b>fluye</b> desde el primer principio",
+        "el intelecto como <b>luz</b>"
+      ]
+    },
+    {
+      "at": "6.1",
+      "type": "quote",
+      "src": "Alberto · comentario a las cartas de Dionisio",
+      "text": "Algunos que, sin saber, quieren impugnar por todos los medios el uso de la filosofía… como animales brutos que blasfeman contra lo que ignoran.",
+      "tag": "defender la filosofía dentro de su propia orden"
+    },
+    {
+      "at": "6.3",
+      "type": "big",
+      "h": "La razón natural es un don de Dios",
+      "small": "renunciar a ella sería una ingratitud"
+    },
+    {
+      "at": "7.1",
+      "type": "sage",
+      "id": "tomas",
+      "h2": "Su influencia, 1: maestro de Tomás",
+      "tag": "en París y en Colonia"
+    },
+    {
+      "at": "7.3",
+      "type": "mega",
+      "kicker": "Según Guillermo de Tocco, primer biógrafo de Tomás",
+      "word": "«el buey mudo»",
+      "h2": "sus mugidos se oirían en todo el mundo",
+      "small": "leyenda edificante, no dato seguro"
+    },
+    {
+      "at": "7.4",
+      "type": "chain",
+      "kicker": "Su influencia, 2: una escuela dominica alemana",
+      "nodes": [
+        {
+          "h": "Alberto"
+        },
+        {
+          "h": "Teodorico de Freiberg"
+        },
+        {
+          "h": "Maestro Eckhart"
+        }
+      ],
+      "small": "de tono neoplatónico"
+    },
+    {
+      "at": "8.1",
+      "type": "checks",
+      "h2": "Gracias a Alberto, un Aristóteles <em>completo</em>",
+      "items": [
+        "leído junto a sus comentaristas árabes",
+        "sobre un fondo neoplatónico"
+      ]
+    },
+    {
+      "at": "8.2",
+      "type": "words",
+      "kicker": "Un método enciclopédico",
+      "items": [
+        "exponer",
+        "completar",
+        "armonizar"
+      ]
+    },
+    {
+      "at": "8.3",
+      "type": "compare",
+      "kicker": "Su discípulo hará algo distinto",
+      "a": {
+        "h": "ALBERTO",
+        "small": "parafrasear"
+      },
+      "b": {
+        "h": "TOMÁS",
+        "small": "una metafísica nueva, centrada en el ser"
+      },
+      "small": "Tomás de Aquino · las próximas cinco semanas"
+    }
+  ]
+}

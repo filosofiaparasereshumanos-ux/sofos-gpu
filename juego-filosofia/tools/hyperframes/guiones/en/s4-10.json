@@ -1,0 +1,341 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s4-10.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.2",
+   "img": "esc-averroes.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-16.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "academia/sem-4.jpg",
+   "move": "up"
+  },
+  {
+   "at": "4.1",
+   "img": "e-37.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "4.3",
+   "img": "e-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "e-22.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "academia/s4-10.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "e-26.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "7.5",
+   "img": "e-34.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-tomas.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.8",
+   "img": "e-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.1",
+   "img": "e-39.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.4",
+   "img": "academia/sem-4.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "duo",
+   "a": "averroes",
+   "b": "maimonides",
+   "small": "al-Andalus · 12th century",
+   "big": "two men from Córdoba"
+  },
+  {
+   "at": "1.2",
+   "type": "sage",
+   "id": "averroes",
+   "h2": "Ibn Rushd · born in Córdoba, into a family of jurists",
+   "tag": "a qadi, that is, a judge, and physician to the Almohad court"
+  },
+  {
+   "at": "1.4",
+   "type": "mega",
+   "kicker": "He commented on almost the entire work of Aristotle",
+   "word": "the Commentator",
+   "h2": "short, middle and long commentaries",
+   "small": "as Latin scholasticism called him, simply"
+  },
+  {
+   "at": "2.1",
+   "type": "quote",
+   "src": "Averroes · <i>The Incoherence of the Incoherence</i>",
+   "text": "Whoever denies causes denies reason and science.",
+   "tag": "a reply to al-Ghazali"
+  },
+  {
+   "at": "2.2",
+   "type": "big",
+   "kicker": "<i>Decisive Treatise</i> · does the law permit philosophizing?",
+   "h": "Religious law commands it",
+   "small": "the Quran invites us to reflect on beings as the work of the Creator"
+  },
+  {
+   "at": "2.4",
+   "type": "quote",
+   "src": "Averroes · his principle",
+   "text": "Truth does not contradict truth, but agrees with it and bears witness to it.",
+   "tag": "if a demonstration clashes with the literal sense, the text must be interpreted"
+  },
+  {
+   "at": "3.1",
+   "type": "steps",
+   "src": "Three kinds of people, by how they give assent",
+   "items": [
+    "rhetoric and images · the majority",
+    "dialectical arguments",
+    "demonstrations"
+   ]
+  },
+  {
+   "at": "3.2",
+   "type": "vs",
+   "kicker": "An aristocratic vision of knowledge, but…",
+   "no": {
+    "h": "Double truth"
+   },
+   "yes": {
+    "h": "A single truth",
+    "d": "told in different ways, to each according to his measure"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "term",
+   "kicker": "Long commentary on <i>On the Soul</i>",
+   "term": "Unity of the intellect",
+   "def": "The material intellect, which receives intelligibles, would be one and the same for all humanity. What remains of personal immortality?"
+  },
+  {
+   "at": "4.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Paris · the masters of arts",
+   "a": {
+    "h": "Siger of Brabant",
+    "small": "Aristotle in the light of Averroes"
+   },
+   "b": {
+    "h": "Thomas Aquinas",
+    "small": "<i>On the Unity of the Intellect</i>, 1270"
+   },
+   "small": "Thomas writes against them"
+  },
+  {
+   "at": "4.4",
+   "type": "timeline",
+   "kicker": "Bishop Étienne Tempier condemns theses of this kind",
+   "points": [
+    {
+     "y": "1270",
+     "t": "first condemnation"
+    },
+    {
+     "y": "1277",
+     "t": "again"
+    }
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "mega",
+   "kicker": "Prologue to the condemnation of 1277",
+   "word": "double truth",
+   "h2": "true according to philosophy, but not according to faith",
+   "small": "as if there were two contrary truths"
+  },
+  {
+   "at": "5.3",
+   "type": "list",
+   "kicker": "But be careful",
+   "items": [
+    "an accusation: Averroes defended the opposite",
+    "no known master openly held it",
+    "did their distinction conceal a double truth? Debated"
+   ]
+  },
+  {
+   "at": "6.1",
+   "type": "chain",
+   "kicker": "Moses ben Maimon · the family flees the Almohads",
+   "nodes": [
+    {
+     "h": "Córdoba",
+     "small": "c. 1138"
+    },
+    {
+     "h": "Fez"
+    },
+    {
+     "h": "Egypt",
+     "small": "court physician · leader of the Jewish community"
+    }
+   ]
+  },
+  {
+   "at": "6.3",
+   "type": "sage",
+   "id": "maimonides",
+   "h2": "<i>Guide for the Perplexed</i>: in Arabic, in Hebrew letters",
+   "tag": "for the believer trained in philosophy, bewildered by a God in human terms · also the <i>Mishneh Torah</i>"
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "Negative theology",
+   "h": "God is absolutely one and simple",
+   "small": "his attributes cannot be qualities added to his essence"
+  },
+  {
+   "at": "7.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Strictly speaking, we can say of God only…",
+   "a": {
+    "h": "What he is not",
+    "small": "negative attributes"
+   },
+   "b": {
+    "h": "What he does",
+    "small": "attributes of action"
+   },
+   "small": "without adding anything to his essence"
+  },
+  {
+   "at": "7.4",
+   "type": "quote",
+   "src": "The Psalm, quoted by Maimonides",
+   "text": "For you, silence is praise.",
+   "tag": "each negation demonstrated brings us closer to him"
+  },
+  {
+   "at": "7.5",
+   "type": "pills",
+   "kicker": "The origin of the world",
+   "strike": [
+    "eternity demonstrated",
+    "creation demonstrated"
+   ],
+   "h2": "Aristotle did not prove eternity: he accepts creation with Scripture",
+   "pills": [
+    "Thomas, who quotes him as “Rabbi Moses”: a very similar position"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "checks",
+   "h2": "For Thomas, Averroes is an ally in much",
+   "items": [
+    "there are causes in nature",
+    "reason reaches truths",
+    "truth is one"
+   ]
+  },
+  {
+   "at": "8.2",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "this man",
+   "op": "·",
+   "right": "understands",
+   "small": "it is I who think, not a separate intellect thinking through me",
+   "tag": "against the single intellect"
+  },
+  {
+   "at": "8.5",
+   "type": "checks",
+   "no": true,
+   "h2": "If the intellect were one for all, there would be no…",
+   "items": [
+    "personal thought",
+    "responsibility",
+    "immortality of each person"
+   ]
+  },
+  {
+   "at": "8.8",
+   "type": "duo",
+   "a": "tomas",
+   "b": "maimonides",
+   "small": "God is simple; we know him by what he is not and by his works",
+   "big": "in agreement"
+  },
+  {
+   "at": "8.9",
+   "type": "vs",
+   "soft": true,
+   "kicker": "But in the <i>Summa Theologiae</i>, quoting Rabbi Moses…",
+   "no": {
+    "h": "Only denying or naming effects"
+   },
+   "yes": {
+    "h": "Saying something true of God",
+    "d": "“good”, “living”: by analogy, though imperfectly"
+   }
+  },
+  {
+   "at": "9.1",
+   "type": "chips",
+   "kicker": "From the Areopagus to Córdoba · end of the fourth semester",
+   "items": [
+    "creation",
+    "person",
+    "eternity",
+    "essence",
+    "existence"
+   ],
+   "small": "Christians, Muslims and Jews put the Greek heritage to the test before revelation"
+  },
+  {
+   "at": "9.4",
+   "type": "list",
+   "kicker": "Semester five · the summit: high scholasticism",
+   "items": [
+    "Albert the Great",
+    "Thomas Aquinas",
+    "Bonaventure",
+    "John Duns Scotus",
+    "William of Ockham"
+   ]
+  }
+ ]
+}

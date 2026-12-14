@@ -1,0 +1,41 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s2-03.jpg", "move": "in" },
+    { "at": "2.1", "img": "e-30.jpg", "move": "l" },
+    { "at": "3.1", "img": "esc-parmenides.jpg", "move": "r" },
+    { "at": "4.1", "img": "e-1.jpg", "move": "up" },
+    { "at": "5.2", "img": "e-34.jpg", "move": "in" },
+    { "at": "6.1", "img": "e-29.jpg", "move": "r" },
+    { "at": "7.1", "img": "esc-platon.jpg", "move": "zoom" },
+    { "at": "8.1", "img": "academia/sem-2.jpg", "move": "out" },
+    { "at": "9.1", "img": "esc-aristoteles.jpg", "move": "l" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "vs", "kicker": "A Socratic question: what is justice?", "no": { "h": "Examples", "d": "this just act, that one" }, "yes": { "h": "That by which", "d": "all just acts are just" } },
+    { "at": "1.3", "type": "checks", "h2": "Plato: what we are looking for must be…", "items": [ "something real", "one", "always identical with itself" ] },
+    { "at": "1.4", "type": "mega", "kicker": "From the verb “to see”", "word": "εἶδος", "h2": "eidos · idea · look, form", "small": "the Platonic Ideas or Forms" },
+    { "at": "2.1", "type": "compare", "kicker": "<i>Phaedo</i> · the equal itself", "a": { "h": "Two pieces of wood", "small": "equal to one person; not to another" }, "b": { "h": "The equal itself", "small": "never appears unequal" } },
+    { "at": "2.5", "type": "chain", "nodes": [ { "h": "Almost equal things", "small": "we judge them deficient" }, { "h": "The equal itself", "small": "known, but not through the senses" } ], "arrows": [ "therefore" ], "small": "no sensible object achieves perfect equality" },
+    { "at": "3.1", "type": "vs", "soft": true, "kicker": "Plato reconciles his two predecessors", "no": { "h": "Sensible things", "d": "Heraclitean features: they come to be, change and perish" }, "yes": { "h": "Ideas", "d": "Parmenidean features: eternal, unchanging, one, intelligible" } },
+    { "at": "3.4", "type": "words", "kicker": "How are the two levels related?", "items": [ "μέθεξις<br><i>méthexis · participation</i>", "μίμησις<br><i>mímesis · imitation</i>" ] },
+    { "at": "3.6", "type": "quote", "src": "Plato · <i>Phaedo</i>", "text": "If something is beautiful, it is so for no other reason than that it participates in the beautiful itself.", "tag": "a deliberately simple answer, which he himself will call into question" },
+    { "at": "4.1", "type": "compare", "kicker": "<i>Republic</i>, books V to VII", "a": { "h": "δόξα", "small": "doxa · opinion: what is and is not" }, "b": { "h": "ἐπιστήμη", "small": "epistéme · knowledge: what fully is" }, "small": "lovers of spectacles love beautiful colors;<br>the philosopher loves the beautiful itself" },
+    { "at": "4.4", "type": "chips", "kicker": "Three images that shed light on one another", "items": [ "the sun", "the line", "the cave" ], "hl": [0] },
+    { "at": "5.2", "type": "thesis", "left": "the sun", "op": "∼", "right": "the Good", "small": "the sun gives visible things light and growth;<br>the Good gives intelligible things being known, being and essence", "tag": "the Idea of the Good" },
+    { "at": "5.3", "type": "quote", "src": "Plato · <i>Republic</i>", "text": "The Good is not essence, but lies still beyond essence, surpassing it in dignity and power.", "tag": "on this sentence Plotinus will build his doctrine of the One" },
+    { "at": "6.1", "type": "pills", "kicker": "The divided line", "pills": [ "the <b>visible</b>", "the <b>intelligible</b>" ], "h2": "two unequal parts, each cut again in the same proportion" },
+    { "at": "6.3", "type": "chain", "kicker": "In the visible", "nodes": [ { "h": "Images", "small": "shadows and reflections" }, { "h": "The objects", "small": "the things themselves" } ], "arrows": [ "→" ], "small": "εἰκασία · conjecture  →  πίστις · belief" },
+    { "at": "6.4", "type": "steps", "src": "The divided line: from the lowest knowing to the highest", "small": "at the top, the Ideas, through dialectic", "items": [ "εἰκασία<br>conjecture", "πίστις<br>belief", "διάνοια<br>mathematics", "νόησις<br>the Ideas" ] },
+    { "at": "7.1", "type": "list", "kicker": "The allegory of the cave", "items": [ "prisoners chained since childhood", "shadows cast on a wall", "objects carried in front of a fire", "they take the shadows for reality" ] },
+    { "at": "7.3", "type": "steps", "src": "The freed prisoner", "small": "only little by little does he see…", "items": [ "the fire dazzles", "the reflections", "the things", "the sun itself" ] },
+    { "at": "7.4", "type": "sage", "id": "socrates", "h2": "if he goes back to free the others, they will mock him and, if they could, kill him", "tag": "an obvious allusion" },
+    { "at": "8.1", "type": "mega", "kicker": "Education is a conversion", "word": "περιαγωγή", "h2": "periagogé", "small": "not putting sight into blind eyes, but turning the whole soul toward what is" },
+    { "at": "8.2", "type": "big", "kicker": "Beware of a simplistic two-worlds reading", "h": "Another place, or the intelligible structure of this world?", "small": "interpreters debate it" },
+    { "at": "8.4", "type": "duo", "a": "platon", "b": "aristoteles", "small": "Aristotle read him as a defender of", "big": "separation" },
+    { "at": "9.1", "type": "checks", "h2": "What would a realist say? Plato is right:", "items": [ "the intellect reaches the universal and necessary", "justice and equality are not mere conventions", "the Good is the source of being and intelligibility" ] },
+    { "at": "9.5", "type": "chain", "kicker": "Aristotle and Thomas: the universal is in things", "nodes": [ { "h": "Things", "small": "essences realized in them" }, { "h": "The intellect", "small": "abstracts them" } ], "arrows": [ "senses →" ] },
+    { "at": "9.7", "type": "vs", "no": { "h": "The perfectly equal, from another world" }, "yes": { "h": "Grasped in equal things", "d": "the intellect understands what equality is" } },
+    { "at": "9.8", "type": "thesis", "left": "the sensible", "op": "=", "right": "starting point", "small": "not a deceptive shadow, but the beginning of knowledge" },
+    { "at": "9.9", "type": "term", "kicker": "Thomas Aquinas", "term": "being", "def": "the act by which each thing exists: something no Idea on its own explains" }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "esc-parmenides.jpg",
+   "move": "r"
+  },
+  {
+   "at": "1.3",
+   "img": "academia/s2-07.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "e-28.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "up"
+  },
+  {
+   "at": "4.1",
+   "img": "academia/sem-2.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "obras/discobolo.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "e-18.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "e-34.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.3",
+   "img": "esc-galileo.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.4",
+   "img": "esc-newton.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "Parmenides’ challenge",
+   "h": "How is change possible?",
+   "small": "being would have to come from not-being"
+  },
+  {
+   "at": "1.2",
+   "type": "pills",
+   "kicker": "Plato’s response",
+   "pills": [
+    "truth, in the unchanging <b>Ideas</b>",
+    "the sensible, at the level of <b>opinion</b>"
+   ]
+  },
+  {
+   "at": "1.3",
+   "type": "mega",
+   "kicker": "Aristotle: a science of what changes",
+   "word": "φύσις",
+   "h2": "physis · nature",
+   "small": "the heavenly bodies, the elements, living things<br>not modern mathematical physics"
+  },
+  {
+   "at": "2.1",
+   "type": "term",
+   "kicker": "<i>Physics</i>, book II",
+   "term": "nature",
+   "def": "a principle and cause of motion and rest in that in which it belongs primarily and in its own right"
+  },
+  {
+   "at": "2.2",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "A bed",
+    "d": "does not make itself"
+   },
+   "yes": {
+    "h": "A tree",
+    "d": "grows by itself"
+   }
+  },
+  {
+   "at": "2.3",
+   "type": "chain",
+   "kicker": "An example from Antiphon",
+   "nodes": [
+    {
+     "h": "A buried bed",
+     "small": "made of wood"
+    },
+    {
+     "h": "A tree sprouts",
+     "small": "not a bed"
+    }
+   ]
+  },
+  {
+   "at": "2.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Natural beings",
+    "small": "the principle of change, within"
+   },
+   "b": {
+    "h": "Artifacts",
+    "small": "the principle, outside: the craftsman"
+   },
+   "arrow": "versus"
+  },
+  {
+   "at": "3.1",
+   "type": "words",
+   "kicker": "<i>Physics</i> I · every change presupposes…",
+   "items": [
+    "subject<br><i>the man</i>",
+    "form<br><i>the musical</i>",
+    "privation<br><i>the unmusical</i>"
+   ],
+   "small": "the subject remains; the form is acquired; privation is the starting point"
+  },
+  {
+   "at": "3.3",
+   "type": "vs",
+   "kicker": "Answer to Parmenides",
+   "no": {
+    "h": "From absolute not-being",
+    "d": "nothing comes from it"
+   },
+   "yes": {
+    "h": "From privation",
+    "d": "what is not in a certain sense, in a subject that remains"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "thesis",
+   "left": "the acorn",
+   "op": "=",
+   "right": "an oak in potency",
+   "small": "not yet an oak, but neither is it nothing<br>the marble is a statue in potency",
+   "tag": "act and potency · the decisive tool"
+  },
+  {
+   "at": "4.4",
+   "type": "quote",
+   "src": "Aristotle · motion",
+   "text": "The act of what is in potency, insofar as it is in potency.",
+   "tag": "an intermediate reality: the path from potency to act"
+  },
+  {
+   "at": "4.5",
+   "type": "mega",
+   "kicker": "Act",
+   "word": "ἐνέργεια",
+   "h2": "enérgeia · entelékheia",
+   "small": "the fullness of something already achieved"
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "To know is to know the why",
+   "h": "αἰτία · the cause",
+   "small": "is said in four ways"
+  },
+  {
+   "at": "5.3",
+   "type": "list",
+   "kicker": "A bronze statue",
+   "items": [
+    "<b>material</b> · the bronze",
+    "<b>formal</b> · its form or essence",
+    "<b>efficient</b> · the sculptor’s art",
+    "<b>final</b> · that for the sake of which it was made"
+   ]
+  },
+  {
+   "at": "6.1",
+   "type": "pills",
+   "kicker": "The final cause, the most disputed",
+   "h2": "nature acts for an end",
+   "pills": [
+    "sharp front teeth: <b>cutting</b>",
+    "broad molars: <b>chewing</b>",
+    "always or for the most part: <b>not by chance</b>"
+   ]
+  },
+  {
+   "at": "6.3",
+   "type": "vs",
+   "no": {
+    "h": "A nature that deliberates"
+   },
+   "yes": {
+    "h": "Like the master’s art",
+    "d": "which does not deliberate once he has mastered his trade"
+   }
+  },
+  {
+   "at": "6.4",
+   "type": "thesis",
+   "left": "form",
+   "op": "=",
+   "right": "end",
+   "small": "and source of motion: in natural beings they usually coincide",
+   "tag": "the acorn tends toward the form of the oak"
+  },
+  {
+   "at": "7.1",
+   "type": "list",
+   "kicker": "A cosmology",
+   "items": [
+    "a finite and eternal world",
+    "the earth motionless at the center",
+    "four elements, moving downward or upward",
+    "the ether, revolving eternally in the heavens"
+   ]
+  },
+  {
+   "at": "7.2",
+   "type": "term",
+   "kicker": "Time",
+   "term": "number of motion",
+   "def": "with respect to before and after"
+  },
+  {
+   "at": "7.3",
+   "type": "duo",
+   "a": "galileo",
+   "b": "newton",
+   "small": "dismantled this physics; modern science gave up",
+   "big": "final causes"
+  },
+  {
+   "at": "7.4",
+   "type": "big",
+   "kicker": "Philosophers of biology are still debating",
+   "h": "Can purpose be eliminated altogether?"
+  },
+  {
+   "at": "8.1",
+   "type": "chips",
+   "kicker": "This week’s tools",
+   "items": [
+    "subject, form, privation",
+    "act and potency",
+    "matter and form",
+    "the four causes"
+   ],
+   "small": "answering Parmenides without giving up reason or the senses"
+  },
+  {
+   "at": "8.3",
+   "type": "big",
+   "kicker": "The highest question",
+   "h": "Who studies being qua being?"
+  },
+  {
+   "at": "8.4",
+   "type": "compare",
+   "a": {
+    "h": "First philosophy",
+    "small": "as Aristotle called it"
+   },
+   "b": {
+    "h": "Metaphysics",
+    "small": "as the tradition called it"
+   }
+  }
+ ]
+}

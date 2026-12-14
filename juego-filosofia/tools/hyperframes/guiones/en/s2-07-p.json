@@ -1,0 +1,740 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s2-07.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.6",
+   "img": "e-29.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-b-republica.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.7",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-parmenides.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.4",
+   "img": "e-0.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.7",
+   "img": "obras/laocoonte.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "academia/sem-2.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.1",
+   "img": "e-37.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "obras/girasoles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.1",
+   "img": "e-25.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.1",
+   "img": "e-1.jpg",
+   "move": "r"
+  },
+  {
+   "at": "10.1",
+   "img": "e-34.jpg",
+   "move": "up"
+  },
+  {
+   "at": "11.1",
+   "img": "e-30.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.1",
+   "img": "e-31.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.5",
+   "img": "e-18.jpg",
+   "move": "out"
+  },
+  {
+   "at": "13.1",
+   "img": "e-2.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.1",
+   "img": "e-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "14.3",
+   "img": "esc-copernico.jpg",
+   "move": "l"
+  },
+  {
+   "at": "14.4",
+   "img": "esc-darwin.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.1",
+   "img": "e-4.jpg",
+   "move": "out"
+  },
+  {
+   "at": "15.3",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "16.1",
+   "img": "esc-b-suma.jpg",
+   "move": "up"
+  },
+  {
+   "at": "16.7",
+   "img": "e-39.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "chips",
+   "kicker": "<i>Lectures on Nature</i> · eight books",
+   "items": [
+    "<i>On the Heavens</i>",
+    "<i>On Generation and Corruption</i>",
+    "<i>Meteorology</i>",
+    "<i>On the Soul</i>",
+    "the biology"
+   ],
+   "small": "the <i>Physics</i> lays the foundations for all of them"
+  },
+  {
+   "at": "1.4",
+   "type": "pills",
+   "kicker": "It does not measure or calculate",
+   "h2": "it asks what is…",
+   "pills": [
+    "nature",
+    "change",
+    "place",
+    "the infinite",
+    "time"
+   ]
+  },
+  {
+   "at": "1.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Book II · the physicist and the mathematician",
+   "a": {
+    "h": "Mathematician",
+    "small": "separates figures from body and motion"
+   },
+   "b": {
+    "h": "Physicist",
+    "small": "cannot do that"
+   }
+  },
+  {
+   "at": "1.9",
+   "type": "term",
+   "kicker": "Simón",
+   "term": "the snub",
+   "def": "a concavity, but in a nose: physical definitions include matter"
+  },
+  {
+   "at": "2.1",
+   "type": "big",
+   "kicker": "A critical edge",
+   "h": "The Platonists separate<br>natural things",
+   "small": "as the mathematician separates figures"
+  },
+  {
+   "at": "2.4",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "The circle",
+    "d": "can be thought without bronze"
+   },
+   "yes": {
+    "h": "Flesh and bone",
+    "d": "cannot be thought without matter"
+   }
+  },
+  {
+   "at": "2.5",
+   "type": "thesis",
+   "left": "natural form",
+   "op": "in",
+   "right": "a matter",
+   "small": "the physicist knows both, as the doctor knows health and bile and phlegm"
+  },
+  {
+   "at": "2.7",
+   "type": "checks",
+   "h2": "A science of what changes",
+   "items": [
+    "without betraying the stability reason seeks",
+    "or the materiality the senses reveal"
+   ]
+  },
+  {
+   "at": "3.1",
+   "type": "sage",
+   "id": "parmenides",
+   "h2": "Is being one and motionless? Examining that is not investigating nature",
+   "tag": "with Parmenides and Melissus"
+  },
+  {
+   "at": "3.3",
+   "type": "big",
+   "kicker": "For the physicist",
+   "h": "Natural things<br>move",
+   "small": "this is evident by induction"
+  },
+  {
+   "at": "3.4",
+   "type": "words",
+   "kicker": "All predecessors posit contraries",
+   "items": [
+    "full · void",
+    "dense · rare",
+    "love · strife"
+   ],
+   "small": "every change goes from one contrary to the other, or to something in between"
+  },
+  {
+   "at": "3.6",
+   "type": "big",
+   "kicker": "Contraries are not enough",
+   "h": "A third thing is needed<br>to receive them",
+   "small": "love does not act on strife"
+  },
+  {
+   "at": "4.3",
+   "type": "list",
+   "kicker": "Chapter 7 · we say it in three ways",
+   "items": [
+    "the man becomes musical",
+    "the unmusical becomes musical",
+    "the unmusical man becomes a musical man"
+   ]
+  },
+  {
+   "at": "4.4",
+   "type": "vs",
+   "no": {
+    "h": "The unmusical",
+    "d": "disappears"
+   },
+   "yes": {
+    "h": "The man",
+    "d": "remains"
+   }
+  },
+  {
+   "at": "4.6",
+   "type": "mega",
+   "kicker": "The subject",
+   "word": "ὑποκείμενον",
+   "h2": "hypokeímenon · what lies underneath",
+   "small": "one in number, two in concept: man and unmusical"
+  },
+  {
+   "at": "4.7",
+   "type": "pills",
+   "kicker": "There is always a prior subject",
+   "h2": "nothing comes from nothing",
+   "pills": [
+    "seed → plant, animal",
+    "bronze → statue",
+    "stones → house"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Chapter 8 · the first philosophers’ dilemma",
+   "a": {
+    "h": "From what is",
+    "small": "no: it already is"
+   },
+   "b": {
+    "h": "From what is not",
+    "small": "no: nothing comes from nothing"
+   },
+   "small": "they went astray through inexperience"
+  },
+  {
+   "at": "5.4",
+   "type": "thesis",
+   "left": "unmusical",
+   "op": "→",
+   "right": "musical",
+   "small": "not as unmusical, but as a man: from what is not, incidentally",
+   "tag": "a doctor builds a house, but not as a doctor"
+  },
+  {
+   "at": "5.8",
+   "type": "big",
+   "kicker": "The decisive way out",
+   "h": "What comes to be comes<br>from what was in potency"
+  },
+  {
+   "at": "6.1",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Matter and privation are not the same",
+   "no": {
+    "h": "Privation",
+    "d": "not-being in itself"
+   },
+   "yes": {
+    "h": "Matter",
+    "d": "not-being incidentally; close to substance"
+   }
+  },
+  {
+   "at": "6.6",
+   "type": "quote",
+   "src": "Aristotle · <i>Physics</i> I, 9",
+   "text": "Matter desires form, as the female desires the male and the ugly the beautiful.",
+   "tag": "not conscious desires: potency is ordered to act"
+  },
+  {
+   "at": "6.9",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Prime matter, known only by analogy",
+   "a": {
+    "h": "bronze",
+    "small": "is to the statue"
+   },
+   "b": {
+    "h": "wood",
+    "small": "is to the bed"
+   },
+   "small": "something real or only a limit of the analysis?"
+  },
+  {
+   "at": "7.1",
+   "type": "vs",
+   "kicker": "Which is more truly nature?",
+   "no": {
+    "h": "Matter",
+    "d": "Antiphon: the buried bed sprouts as a tree"
+   },
+   "yes": {
+    "h": "Form",
+    "d": "each thing is called what it is when in act"
+   }
+  },
+  {
+   "at": "7.4",
+   "type": "big",
+   "kicker": "Form is what gets passed on",
+   "h": "Man is born from man;<br>a bed is not born from a bed"
+  },
+  {
+   "at": "7.6",
+   "type": "eq",
+   "kicker": "A play on words",
+   "terms": [
+    {
+     "gr": "φύω",
+     "tr": "phýo",
+     "me": "to grow, to sprout"
+    }
+   ],
+   "result": {
+    "gr": "φύσις",
+    "tr": "physis",
+    "me": "genesis, the path toward form"
+   }
+  },
+  {
+   "at": "8.1",
+   "type": "term",
+   "kicker": "A legal sense",
+   "term": "aitía",
+   "def": "what is responsible, the culprit: asking the why, tò dià tí"
+  },
+  {
+   "at": "8.4",
+   "type": "pills",
+   "kicker": "One thing, several causes",
+   "h2": "the statue, and not incidentally",
+   "pills": [
+    "the sculptor’s art",
+    "the bronze"
+   ]
+  },
+  {
+   "at": "8.6",
+   "type": "chain",
+   "kicker": "Reciprocal causes",
+   "nodes": [
+    {
+     "h": "exercise",
+     "small": "cause of fitness"
+    },
+    {
+     "h": "fitness",
+     "small": "end of exercise"
+    }
+   ],
+   "arrows": [
+    "⇄"
+   ]
+  },
+  {
+   "at": "8.7",
+   "type": "compare",
+   "a": {
+    "h": "The builder",
+    "small": "cause in potency"
+   },
+   "b": {
+    "h": "The builder building",
+    "small": "cause in act"
+   },
+   "arrow": "in act",
+   "small": "begins and ceases to be a cause together with his effect"
+  },
+  {
+   "at": "9.1",
+   "type": "list",
+   "kicker": "Before finality, chance",
+   "items": [
+    "he goes to the market for some other reason",
+    "he runs into his debtor, who pays him",
+    "had he known, he would have gone to collect"
+   ]
+  },
+  {
+   "at": "9.4",
+   "type": "mega",
+   "kicker": "Chance",
+   "word": "τύχη",
+   "h2": "týkhe",
+   "small": "not the absence of causes: both went for a reason"
+  },
+  {
+   "at": "9.6",
+   "type": "big",
+   "kicker": "What chance is",
+   "h": "The unforeseen crossing<br>of two causal lines",
+   "small": "chance only where there are ends: the incidental presupposes what is by itself"
+  },
+  {
+   "at": "10.1",
+   "type": "chain",
+   "kicker": "The great objection · Empedocles",
+   "nodes": [
+    {
+     "h": "the vapor rises"
+    },
+    {
+     "h": "cools"
+    },
+    {
+     "h": "falls"
+    }
+   ],
+   "small": "Zeus does not send rain so the wheat will grow: it is necessity"
+  },
+  {
+   "at": "10.4",
+   "type": "pills",
+   "kicker": "What about teeth?",
+   "h2": "by necessity, and the useful ones survived",
+   "pills": [
+    "sharp at the front",
+    "broad at the back",
+    "man-faced oxen: they perish"
+   ]
+  },
+  {
+   "at": "10.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A statistical argument",
+   "a": {
+    "h": "Chance",
+    "small": "does not happen always or for the most part"
+   },
+   "b": {
+    "h": "End",
+    "small": "what happens always or for the most part"
+   },
+   "small": "if they cannot be by chance, they are for an end"
+  },
+  {
+   "at": "11.1",
+   "type": "quote",
+   "src": "Aristotle · <i>Physics</i> II",
+   "text": "Art imitates nature, and in part completes what nature cannot finish.",
+   "tag": "if nature made a house, it would make it as art does"
+  },
+  {
+   "at": "11.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "The swallow",
+    "small": "builds its nest"
+   },
+   "b": {
+    "h": "The spider",
+    "small": "weaves its web"
+   },
+   "small": "they act for an end, without art or deliberation"
+  },
+  {
+   "at": "11.5",
+   "type": "big",
+   "kicker": "Nature errs too",
+   "h": "Monsters: failures<br>of what tended toward an end",
+   "small": "just as there are errors in grammar or medicine"
+  },
+  {
+   "at": "11.6",
+   "type": "vs",
+   "no": {
+    "h": "“We do not see deliberation”",
+    "d": "so there is no end: absurd"
+   },
+   "yes": {
+    "h": "Art does not deliberate either",
+    "d": "the shipbuilder’s art, inside the wood"
+   }
+  },
+  {
+   "at": "12.1",
+   "type": "term",
+   "kicker": "Chapter 9",
+   "term": "hypothetical necessity",
+   "def": "a wall needs stones below and wood above, but it exists to give shelter"
+  },
+  {
+   "at": "12.3",
+   "type": "thesis",
+   "left": "iron",
+   "op": "←",
+   "right": "cutting",
+   "small": "no saw because there is iron: there is iron because one wants to cut",
+   "tag": "necessity in the matter; the why in the end"
+  },
+  {
+   "at": "12.5",
+   "type": "checks",
+   "h2": "He does not deny matter: he integrates it",
+   "items": [
+    "a tooth needs hard material",
+    "the physicist must study it",
+    "but the material alone does not say what a tooth is"
+   ]
+  },
+  {
+   "at": "13.1",
+   "type": "big",
+   "kicker": "<i>Physics</i> III · word by word",
+   "h": "The actuality of what is in potency, <em>as such</em>"
+  },
+  {
+   "at": "13.4",
+   "type": "steps",
+   "src": "Motion, an incomplete act (<i>atelés</i>)",
+   "items": [
+    "bronze: in potency",
+    "being sculpted: not mere potency, not yet a statue",
+    "statue: in act"
+   ]
+  },
+  {
+   "at": "13.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "One in the mover and in the moved",
+   "a": {
+    "h": "Thebes → Athens"
+   },
+   "b": {
+    "h": "Athens → Thebes"
+   },
+   "small": "like teaching and learning: one activity, fulfilled in the learner"
+  },
+  {
+   "at": "14.1",
+   "type": "timeline",
+   "kicker": "Projectiles",
+   "points": [
+    {
+     "y": "6th c.",
+     "t": "Philoponus"
+    },
+    {
+     "y": "14th c.",
+     "t": "Buridan: impetus"
+    },
+    {
+     "y": "Galileo",
+     "t": "starts from there"
+    }
+   ],
+   "small": "a force impressed on the projectile"
+  },
+  {
+   "at": "14.3",
+   "type": "chips",
+   "kicker": "Geocentric cosmology falls",
+   "items": [
+    "Copernicus",
+    "Kepler",
+    "Newton"
+   ],
+   "small": "mathematics and experiment, without asking about final causes"
+  },
+  {
+   "at": "14.4",
+   "type": "sage",
+   "id": "darwin",
+   "h2": "Linnaeus and Cuvier, mere schoolboys next to old Aristotle",
+   "tag": "in a letter, shortly before his death"
+  },
+  {
+   "at": "14.6",
+   "type": "big",
+   "kicker": "The underlying notions did not die",
+   "h": "From <i>enérgeia</i>, act,<br>comes “energy”",
+   "small": "and potency, suggested to shed light on quantum mechanics"
+  },
+  {
+   "at": "15.1",
+   "type": "checks",
+   "no": true,
+   "h2": "What Aristotle got wrong",
+   "items": [
+    "the four elements",
+    "the ether",
+    "the natural downward motion",
+    "the motionless earth"
+   ]
+  },
+  {
+   "at": "15.3",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "Astronomical hypotheses are not demonstrated: another might save the appearances",
+   "tag": "<i>Summa</i> I, q. 32, a. 1, ad 2"
+  },
+  {
+   "at": "15.4",
+   "type": "vs",
+   "kicker": "Realism distinguishes levels",
+   "no": {
+    "h": "Astronomical hypotheses",
+    "d": "particular explanations"
+   },
+   "yes": {
+    "h": "Philosophy",
+    "d": "act and potency, matter and form, final cause"
+   }
+  },
+  {
+   "at": "15.5",
+   "type": "big",
+   "h": "No measurement refutes them:<br>every measurement presupposes them",
+   "small": "something that moves, from something toward something, and persists while it changes"
+  },
+  {
+   "at": "16.1",
+   "type": "quote",
+   "src": "Thomas Aquinas · commentary on the <i>Physics</i> II, lecture 14",
+   "text": "The plan of a certain art, namely the divine art, impressed on things, by which they themselves are moved toward a determinate end.",
+   "tag": "nature, with its source"
+  },
+  {
+   "at": "16.3",
+   "type": "chain",
+   "kicker": "The art inside the wood, with its author",
+   "nodes": [
+    {
+     "h": "the archer",
+     "small": "knows"
+    },
+    {
+     "h": "the arrow",
+     "small": "tends to the end"
+    }
+   ],
+   "arrows": [
+    "directs"
+   ],
+   "small": "fifth way · <i>Summa</i> I, q. 2, a. 3"
+  },
+  {
+   "at": "16.5",
+   "type": "compare",
+   "kicker": "The efficient cause, broadened",
+   "a": {
+    "h": "Aristotle",
+    "small": "how one thing is made from another"
+   },
+   "b": {
+    "h": "Thomas",
+    "small": "why there is anything: creation"
+   },
+   "small": "creation is not a change: it presupposes no prior subject"
+  },
+  {
+   "at": "16.7",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Honestly · <i>Summa</i> I, q. 46, a. 2",
+   "no": {
+    "h": "Demonstration",
+    "d": "does not refute the eternity of the world"
+   },
+   "yes": {
+    "h": "Faith",
+    "d": "by it we know the world had a beginning"
+   }
+  }
+ ],
+ "fin": "Now, read Aristotle’s Physics, especially its second book, with your own eyes."
+}

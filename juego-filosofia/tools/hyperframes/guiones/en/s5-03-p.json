@@ -1,0 +1,827 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s5-03.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "esc-avicena.jpg",
+   "move": "r"
+  },
+  {
+   "at": "1.6",
+   "img": "academia/sem-5.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "e-34.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.8",
+   "img": "esc-aristoteles.jpg",
+   "move": "out"
+  },
+  {
+   "at": "3.1",
+   "img": "e-29.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "e-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "obras/pensador.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-socrates.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "e-37.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-avicena.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.6",
+   "img": "esc-platon.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.1",
+   "img": "e-38.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.6",
+   "img": "obras/escuela-atenas.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "10.1",
+   "img": "e-26.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.2",
+   "img": "e-17.jpg",
+   "move": "r"
+  },
+  {
+   "at": "10.6",
+   "img": "e-23.jpg",
+   "move": "l"
+  },
+  {
+   "at": "11.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.2",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "13.1",
+   "img": "e-22.jpg",
+   "move": "up"
+  },
+  {
+   "at": "13.6",
+   "img": "e-7.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-kant.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.6",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-tomas.jpg",
+   "move": "up"
+  },
+  {
+   "at": "15.5",
+   "img": "esc-b-suma.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "Some thirty pages · enormously dense",
+   "h": "<i>On Being and Essence</i>",
+   "small": "Paris, 1252–1256: a bachelor not yet thirty"
+  },
+  {
+   "at": "1.3",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "A learned treatise",
+    "d": "for specialists"
+   },
+   "yes": {
+    "h": "A teaching text",
+    "d": "for his brothers: fixing the basic vocabulary"
+   }
+  },
+  {
+   "at": "1.5",
+   "type": "chips",
+   "kicker": "His sources, in almost every line",
+   "items": [
+    "Aristotle · the Philosopher",
+    "Averroes · the Commentator",
+    "Boethius",
+    "Avicenna · <i>First Philosophy</i>"
+   ],
+   "hl": [
+    3
+   ],
+   "small": "he quotes Avicenna more than anyone else"
+  },
+  {
+   "at": "1.6",
+   "type": "timeline",
+   "kicker": "Critical Leonine edition",
+   "points": [
+    {
+     "y": "1976",
+     "t": "published"
+    },
+    {
+     "y": "prologue",
+     "t": "and six chapters"
+    },
+    {
+     "y": "this week",
+     "t": "prologue and ch. 1–4"
+    }
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "quote",
+   "src": "Aristotle · <i>On the Heavens</i> · the prologue as a lesson in method",
+   "text": "A small error at the beginning becomes a great one at the end."
+  },
+  {
+   "at": "2.3",
+   "type": "big",
+   "kicker": "One degree off at the start",
+   "h": "A hundred kilometers later,<br>far from the destination"
+  },
+  {
+   "at": "2.4",
+   "type": "sage",
+   "id": "avicena",
+   "h2": "What the intellect first conceives: being and essence",
+   "tag": "before we know what a tree is, we already grasp that it is something"
+  },
+  {
+   "at": "2.7",
+   "type": "chain",
+   "kicker": "The announced order",
+   "nodes": [
+    {
+     "h": "the composite",
+     "small": "what is posterior"
+    },
+    {
+     "h": "the simple",
+     "small": "what is prior"
+    }
+   ],
+   "small": "from the meaning of <b>being</b> to that of <b>essence</b>"
+  },
+  {
+   "at": "2.8",
+   "type": "big",
+   "kicker": "A teaching principle",
+   "h": "Begin with what is<br>easiest for us",
+   "small": "as Aristotle taught at the beginning of the <i>Physics</i>"
+  },
+  {
+   "at": "3.1",
+   "type": "words",
+   "kicker": "<i>Metaphysics</i> V · being, first sense: the ten categories",
+   "items": [
+    "substance",
+    "quantity",
+    "quality",
+    "relation…"
+   ],
+   "small": "only what posits something in reality is a being"
+  },
+  {
+   "at": "3.4",
+   "type": "term",
+   "kicker": "Being, second sense",
+   "term": "truth of propositions",
+   "def": "anything about which a true affirmation can be formed"
+  },
+  {
+   "at": "3.5",
+   "type": "compare",
+   "kicker": "The example of blindness",
+   "a": {
+    "h": "Not a thing",
+    "small": "it is the lack of sight"
+   },
+   "b": {
+    "h": "But it is true",
+    "small": "“this man is blind”"
+   },
+   "sym": true
+  },
+  {
+   "at": "3.8",
+   "type": "checks",
+   "h2": "Second sense: the “is” of the copula",
+   "items": [
+    "what will be called a being of reason",
+    "essence is taken from the first sense",
+    "privations have no essence"
+   ]
+  },
+  {
+   "at": "4.1",
+   "type": "mega",
+   "kicker": "The names of essence · 1",
+   "word": "quid",
+   "h2": "quiddity",
+   "small": "what answers “what is it?” and what the definition expresses"
+  },
+  {
+   "at": "4.3",
+   "type": "eq",
+   "kicker": "Aristotle’s formula",
+   "terms": [
+    {
+     "gr": "τὸ τί ἦν εἶναι",
+     "tr": "to ti en einai"
+    }
+   ],
+   "result": {
+    "gr": "quod quid erat esse",
+    "me": "“what it was to be”"
+   }
+  },
+  {
+   "at": "4.4",
+   "type": "words",
+   "kicker": "More names of essence",
+   "items": [
+    "form · the <i>certitudo</i>",
+    "nature · operation"
+   ],
+   "small": "with Avicenna: the precise determination · nothing lacks an operation"
+  },
+  {
+   "at": "4.6",
+   "type": "thesis",
+   "left": "essentia",
+   "op": "←",
+   "right": "existence",
+   "small": "through it and in it a being has existence",
+   "tag": "essence is that in which existence is received"
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "Chapter two · composite substances",
+   "h": "What is the essence<br>of the human being?",
+   "small": "composed of soul and body"
+  },
+  {
+   "at": "5.2",
+   "type": "vs",
+   "no": {
+    "h": "Matter alone",
+    "d": "makes nothing known, places nothing in a genus or species"
+   },
+   "yes": {
+    "h": "The definition",
+    "d": "must make known"
+   }
+  },
+  {
+   "at": "5.3",
+   "type": "vs",
+   "no": {
+    "h": "Form alone",
+    "d": "some claimed so"
+   },
+   "yes": {
+    "h": "With matter",
+    "d": "otherwise natural would not differ from mathematical"
+   }
+  },
+  {
+   "at": "5.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Man without a body",
+    "small": "something else"
+   },
+   "b": {
+    "h": "Bronze without matter",
+    "small": "a geometric figure"
+   }
+  },
+  {
+   "at": "5.5",
+   "type": "eq",
+   "kicker": "Conclusion",
+   "terms": [
+    {
+     "gr": "matter"
+    },
+    {
+     "gr": "form"
+    }
+   ],
+   "result": {
+    "gr": "the composite",
+    "me": "its existence belongs to neither alone"
+   }
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "A difficulty",
+   "h": "Will essence not<br>always be individual?",
+   "small": "then there would be no universal definitions"
+  },
+  {
+   "at": "6.4",
+   "type": "term",
+   "kicker": "The precise distinction",
+   "term": "materia signata",
+   "def": "designated matter: considered under determinate dimensions"
+  },
+  {
+   "at": "6.6",
+   "type": "compare",
+   "a": {
+    "h": "Man",
+    "small": "flesh and bone in general"
+   },
+   "b": {
+    "h": "Socrates",
+    "small": "this flesh and this bone"
+   },
+   "arrow": "designate",
+   "small": "they differ as the undesignated and the designated"
+  },
+  {
+   "at": "6.8",
+   "type": "big",
+   "kicker": "Two identical drops of water",
+   "h": "Not what they are,<br>but in what they are it",
+   "small": "the same essence, two portions of matter"
+  },
+  {
+   "at": "7.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Naming the essence",
+   "a": {
+    "h": "as a whole",
+    "small": "“man”"
+   },
+   "b": {
+    "h": "as a part",
+    "small": "“humanity”"
+   },
+   "small": "a logical remark with metaphysical consequences"
+  },
+  {
+   "at": "7.3",
+   "type": "vs",
+   "no": {
+    "h": "“Socrates is humanity”",
+    "d": "the part excludes what is individual"
+   },
+   "yes": {
+    "h": "“Socrates is a man”",
+    "d": "the whole does not exclude individual features"
+   }
+  },
+  {
+   "at": "7.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "animal",
+    "small": "the whole sentient living thing, indeterminate"
+   },
+   "b": {
+    "h": "animality",
+    "small": "predicated of no individual"
+   }
+  },
+  {
+   "at": "7.7",
+   "type": "steps",
+   "src": "Predicated of the individual",
+   "items": [
+    "genus",
+    "species",
+    "difference"
+   ],
+   "small": "the whole essence, more or less determinate"
+  },
+  {
+   "at": "8.1",
+   "type": "sage",
+   "id": "avicena",
+   "quote": "Horseness is nothing but horseness.",
+   "tag": "chapter three · the nature considered absolutely"
+  },
+  {
+   "at": "8.3",
+   "type": "pills",
+   "kicker": "Human nature in itself",
+   "strike": [
+    "one",
+    "many"
+   ],
+   "h2": "only what enters its definition",
+   "pills": [
+    "rational",
+    "animal"
+   ]
+  },
+  {
+   "at": "8.6",
+   "type": "duo",
+   "a": "socrates",
+   "b": "platon",
+   "small": "if unity belonged to it of itself,",
+   "big": "it could not<br>be multiplied"
+  },
+  {
+   "at": "8.7",
+   "type": "big",
+   "kicker": "It abstracts from every mode of being, excluding none",
+   "h": "“Socrates is a man”",
+   "small": "attributes that nature to Socrates, not a concept"
+  },
+  {
+   "at": "9.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two modes of being of the nature",
+   "a": {
+    "h": "In singular things",
+    "small": "multiple and individuated"
+   },
+   "b": {
+    "h": "In the soul",
+    "small": "abstracted"
+   }
+  },
+  {
+   "at": "9.3",
+   "type": "list",
+   "kicker": "In the intellect, the nature…",
+   "items": [
+    "is free of individual conditions",
+    "relates uniformly to all individuals",
+    "is a likeness of all of them",
+    "leads to the knowledge of all of them"
+   ]
+  },
+  {
+   "at": "9.4",
+   "type": "chain",
+   "kicker": "So the species is born",
+   "nodes": [
+    {
+     "h": "notice the relation"
+    },
+    {
+     "h": "form the notion",
+     "small": "of species"
+    },
+    {
+     "h": "attribute it"
+    }
+   ],
+   "small": "the problem of universals, resolved"
+  },
+  {
+   "at": "9.6",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Against Plato",
+    "d": "the universal as such does not exist outside the mind"
+   },
+   "yes": {
+    "h": "Against nominalism",
+    "d": "not a mere name: its content is in things"
+   }
+  },
+  {
+   "at": "9.8",
+   "type": "mega",
+   "kicker": "Concepts grounded in things",
+   "word": "realism",
+   "h2": "moderate"
+  },
+  {
+   "at": "10.1",
+   "type": "chips",
+   "kicker": "Chapter four · the separate substances",
+   "items": [
+    "the human soul",
+    "the intelligences, or angels",
+    "the first cause"
+   ]
+  },
+  {
+   "at": "10.2",
+   "type": "big",
+   "kicker": "Avicebron · Solomon ibn Gabirol, <i>Fountain of Life</i>",
+   "h": "Everything created,<br>of matter and form",
+   "small": "even what is spiritual"
+  },
+  {
+   "at": "10.3",
+   "type": "vs",
+   "no": {
+    "h": "Spiritual matter",
+    "d": "Bonaventure and many Franciscans"
+   },
+   "yes": {
+    "h": "Thomas denies it",
+    "d": "no matter in angels"
+   }
+  },
+  {
+   "at": "10.5",
+   "type": "chain",
+   "kicker": "The proof: understanding",
+   "nodes": [
+    {
+     "h": "the actually intelligible",
+     "small": "separated from matter"
+    },
+    {
+     "h": "the substance that understands",
+     "small": "free of matter"
+    }
+   ]
+  },
+  {
+   "at": "10.6",
+   "type": "thesis",
+   "left": "species",
+   "op": "=",
+   "right": "individuals",
+   "small": "no matter to multiply them",
+   "tag": "each angel is unique in its species"
+  },
+  {
+   "at": "11.1",
+   "type": "big",
+   "kicker": "The central argument",
+   "h": "How do angels<br>differ from God?"
+  },
+  {
+   "at": "11.3",
+   "type": "words",
+   "kicker": "I can understand what is… and not know whether it exists",
+   "items": [
+    "a man",
+    "a phoenix"
+   ],
+   "small": "what does not belong to the essence comes from outside"
+  },
+  {
+   "at": "11.5",
+   "type": "thesis",
+   "left": "existence",
+   "op": "≠",
+   "right": "essence",
+   "small": "unless there is a thing whose essence is its very existence",
+   "tag": "and it can only be one"
+  },
+  {
+   "at": "11.7",
+   "type": "checks",
+   "no": true,
+   "h2": "What is existence alone is not multiplied by…",
+   "items": [
+    "the addition of a difference",
+    "being received in different matters",
+    "being separate as opposed to received"
+   ]
+  },
+  {
+   "at": "12.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Whatever belongs to a thing…",
+   "a": {
+    "h": "From its nature",
+    "small": "laughing, from being a man"
+   },
+   "b": {
+    "h": "From outside",
+    "small": "the air’s light, from the sun"
+   }
+  },
+  {
+   "at": "12.3",
+   "type": "big",
+   "kicker": "Impossible",
+   "h": "Nothing gives existence<br>to itself"
+  },
+  {
+   "at": "12.4",
+   "type": "chain",
+   "kicker": "Without going on to infinity",
+   "nodes": [
+    {
+     "h": "received existence",
+     "small": "from another"
+    },
+    {
+     "h": "first cause",
+     "small": "which is existence alone"
+    },
+    {
+     "h": "God"
+    }
+   ]
+  },
+  {
+   "at": "12.6",
+   "type": "eq",
+   "kicker": "Angels: simple as regards matter",
+   "terms": [
+    {
+     "gr": "essence",
+     "me": "potency"
+    },
+    {
+     "gr": "existence",
+     "me": "act"
+    }
+   ],
+   "result": {
+    "gr": "composed",
+    "me": "of potency and act"
+   }
+  },
+  {
+   "at": "13.1",
+   "type": "big",
+   "kicker": "Debates that continue today",
+   "h": "The structure<br>of the argument"
+  },
+  {
+   "at": "13.3",
+   "type": "compare",
+   "a": {
+    "h": "Phoenix",
+    "small": "existence is not in the concept"
+   },
+   "b": {
+    "h": "Unique existence",
+    "small": "here the real distinction is established"
+   },
+   "arrow": "Joseph Owens"
+  },
+  {
+   "at": "13.4",
+   "type": "big",
+   "kicker": "John Wippel",
+   "h": "The first step already<br>has real scope"
+  },
+  {
+   "at": "13.5",
+   "type": "vs",
+   "soft": true,
+   "kicker": "In the Middle Ages",
+   "no": {
+    "h": "Henry of Ghent, Godfrey of Fontaines",
+    "d": "denied or weakened it"
+   },
+   "yes": {
+    "h": "Giles of Rome",
+    "d": "defended it, as if separating two things"
+   }
+  },
+  {
+   "at": "13.6",
+   "type": "timeline",
+   "kicker": "Later",
+   "points": [
+    {
+     "y": "16th c.",
+     "t": "Suárez: of reason"
+    },
+    {
+     "y": "1914",
+     "t": "24 Thomistic theses"
+    }
+   ],
+   "small": "in Rome, the composition among the foundations of Thomism"
+  },
+  {
+   "at": "14.1",
+   "type": "sage",
+   "id": "kant",
+   "quote": "Being is obviously not a real predicate.",
+   "tag": "1781 · a hundred real thalers contain no more than a hundred possible ones"
+  },
+  {
+   "at": "14.3",
+   "type": "big",
+   "kicker": "Agreeing on the first point",
+   "h": "The opposite<br>conclusion",
+   "small": "existence is not a feature of the essence"
+  },
+  {
+   "at": "14.5",
+   "type": "duo",
+   "a": "kant",
+   "b": "tomas",
+   "small": "positing of an object in experience, versus",
+   "big": "the act that makes<br>the essence real"
+  },
+  {
+   "at": "14.6",
+   "type": "quote",
+   "src": "Aristotle · <i>Posterior Analytics</i> II, 7",
+   "text": "What man is is one thing and that man exists is another; being is not the essence of anything, because being is not a genus.",
+   "tag": "Thomas invents nothing against Aristotle"
+  },
+  {
+   "at": "15.1",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Limits of an early work",
+   "no": {
+    "h": "“Coming from outside”",
+    "d": "as if existence were one more accident"
+   },
+   "yes": {
+    "h": "Avicenna’s language",
+    "d": "to be made precise later"
+   }
+  },
+  {
+   "at": "15.3",
+   "type": "quote",
+   "src": "Thomas Aquinas · <i>Quodlibet</i> II",
+   "text": "Existence is an accident not because it is related to the substance in an accidental way, but because it is the actuality of every substance."
+  },
+  {
+   "at": "15.4",
+   "type": "big",
+   "kicker": "The separated soul",
+   "h": "It keeps its relation<br>to its body",
+   "small": "so it keeps its individuality"
+  },
+  {
+   "at": "15.5",
+   "type": "words",
+   "kicker": "A lasting achievement: the existence of things",
+   "items": [
+    "is not our doing",
+    "is not one more property",
+    "is a received act"
+   ],
+   "small": "pointing to the one who is existence itself"
+  }
+ ],
+ "fin": "Now read the prologue and chapter four of On Being and Essence with your own eyes."
+}

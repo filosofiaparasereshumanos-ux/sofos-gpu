@@ -1,0 +1,336 @@
+{
+  "bg": [
+    {
+      "at": "1.1",
+      "img": "academia/s5-05.jpg",
+      "move": "in"
+    },
+    {
+      "at": "1.3",
+      "img": "e-23.jpg",
+      "move": "up"
+    },
+    {
+      "at": "2.1",
+      "img": "esc-tomas.jpg",
+      "move": "r"
+    },
+    {
+      "at": "3.1",
+      "img": "e-34.jpg",
+      "move": "up"
+    },
+    {
+      "at": "4.1",
+      "img": "academia/sem-5.jpg",
+      "move": "l"
+    },
+    {
+      "at": "5.1",
+      "img": "e-28.jpg",
+      "move": "in"
+    },
+    {
+      "at": "6.1",
+      "img": "e-3.jpg",
+      "move": "out"
+    },
+    {
+      "at": "6.3",
+      "img": "e-34.jpg",
+      "move": "l"
+    },
+    {
+      "at": "7.1",
+      "img": "academia/s5-05.jpg",
+      "move": "out"
+    },
+    {
+      "at": "7.4",
+      "img": "esc-agustin.jpg",
+      "move": "r"
+    },
+    {
+      "at": "8.1",
+      "img": "e-26.jpg",
+      "move": "up"
+    },
+    {
+      "at": "8.4",
+      "img": "esc-maimonides.jpg",
+      "move": "l"
+    }
+  ],
+  "beats": [
+    {
+      "at": "1.1",
+      "type": "big",
+      "kicker": "<i>Suma Teológica</i> · 1265–1273",
+      "h": "Una obra para principiantes",
+      "small": "dejada inconclusa"
+    },
+    {
+      "at": "1.2",
+      "type": "list",
+      "kicker": "¿Existe Dios? Tres artículos",
+      "items": [
+        "¿es evidente por sí mismo?",
+        "¿puede demostrarse?",
+        "¿de hecho existe?"
+      ]
+    },
+    {
+      "at": "1.3",
+      "type": "mega",
+      "kicker": "Primera parte · cuestión 2 · artículo 3",
+      "word": "cinco vías",
+      "h2": "las célebres"
+    },
+    {
+      "at": "2.1",
+      "type": "vs",
+      "kicker": "«Dios existe»",
+      "no": {
+        "h": "Evidente para nosotros",
+        "d": "no conocemos la esencia de Dios"
+      },
+      "yes": {
+        "h": "Evidente en sí misma",
+        "d": "en Dios la esencia es su ser"
+      }
+    },
+    {
+      "at": "2.2",
+      "type": "chain",
+      "kicker": "Tomás no acepta este paso",
+      "nodes": [
+        {
+          "h": "el concepto",
+          "small": "aquello mayor que lo cual nada puede pensarse"
+        },
+        {
+          "h": "su existencia real"
+        }
+      ],
+      "arrows": [
+        "✕"
+      ]
+    },
+    {
+      "at": "2.3",
+      "type": "term",
+      "kicker": "Pero sí puede demostrarse",
+      "term": "demostración <i>quia</i>",
+      "def": "no a partir de su causa, que no tiene, sino a partir de sus efectos"
+    },
+    {
+      "at": "3.1",
+      "type": "big",
+      "kicker": "1ª vía · la más manifiesta",
+      "h": "El movimiento",
+      "small": "consta por los sentidos que algunas cosas se mueven"
+    },
+    {
+      "at": "3.3",
+      "type": "chain",
+      "nodes": [
+        {
+          "h": "potencia"
+        },
+        {
+          "h": "acto"
+        }
+      ],
+      "arrows": [
+        "moverse →"
+      ],
+      "small": "nada pasa por sí mismo de la potencia al acto:<br>todo lo que se mueve es movido por otro"
+    },
+    {
+      "at": "3.4",
+      "type": "quote",
+      "src": "1ª vía",
+      "text": "No se puede proceder al infinito… Luego hay un primer motor no movido por nadie, y este es el que todos entienden por Dios.",
+      "tag": "primer motor"
+    },
+    {
+      "at": "3.6",
+      "type": "big",
+      "kicker": "2ª vía · las causas eficientes",
+      "h": "El mismo razonamiento",
+      "small": "atención a un detalle decisivo…"
+    },
+    {
+      "at": "4.2",
+      "type": "chain",
+      "kicker": "Una serie de dependencia actual",
+      "nodes": [
+        {
+          "h": "la mano"
+        },
+        {
+          "h": "el bastón"
+        },
+        {
+          "h": "la piedra"
+        }
+      ],
+      "arrows": [
+        "mueve →",
+        "mueve →"
+      ],
+      "small": "no una cadena temporal hacia atrás"
+    },
+    {
+      "at": "4.3",
+      "type": "checks",
+      "h2": "¿Tuvo comienzo el mundo?",
+      "items": [
+        "la razón no puede demostrarlo",
+        "Tomás lo sostenía por la fe",
+        "las vías valen incluso en un mundo eterno"
+      ]
+    },
+    {
+      "at": "5.1",
+      "type": "compare",
+      "kicker": "3ª vía",
+      "a": {
+        "h": "POSIBLE",
+        "small": "se genera y se corrompe: puede ser y no ser"
+      },
+      "b": {
+        "h": "NECESARIO"
+      },
+      "sym": true
+    },
+    {
+      "at": "5.3",
+      "type": "list",
+      "kicker": "El razonamiento",
+      "items": [
+        "si todo pudiera no ser, alguna vez nada habría sido",
+        "y tampoco ahora habría nada",
+        "luego debe haber algo necesario",
+        "no se va al infinito: hay algo necesario por sí"
+      ]
+    },
+    {
+      "at": "5.5",
+      "type": "big",
+      "kicker": "El paso más discutido de las cinco vías",
+      "h": "De «puede no ser» a «alguna vez nada fue»",
+      "small": "críticos y defensores lo interpretan de maneras muy distintas"
+    },
+    {
+      "at": "6.1",
+      "type": "steps",
+      "src": "4ª vía · los grados",
+      "small": "cosas más y menos buenas, verdaderas o nobles…",
+      "items": [
+        "menos",
+        "más",
+        "un máximo, causa de todo el género"
+      ]
+    },
+    {
+      "at": "6.2",
+      "type": "duo",
+      "a": "platon",
+      "b": "aristoteles",
+      "small": "raíz platónica · cita a Aristóteles",
+      "big": "4ª vía"
+    },
+    {
+      "at": "6.3",
+      "type": "chain",
+      "kicker": "5ª vía · el gobierno del mundo",
+      "nodes": [
+        {
+          "h": "un fin",
+          "small": "cosas sin conocimiento obran por él"
+        },
+        {
+          "h": "no por azar",
+          "small": "siempre o casi siempre igual"
+        },
+        {
+          "h": "el arquero",
+          "small": "alguien inteligente las dirige"
+        }
+      ]
+    },
+    {
+      "at": "7.1",
+      "type": "list",
+      "kicker": "Cada vía concluye en…",
+      "items": [
+        "un primer motor",
+        "una primera causa",
+        "un ser necesario",
+        "un máximo",
+        "una inteligencia ordenadora"
+      ]
+    },
+    {
+      "at": "7.2",
+      "type": "chips",
+      "kicker": "Identificarlo con el Dios de la fe exige más cuestiones",
+      "items": [
+        "simplicidad",
+        "perfección",
+        "bondad",
+        "infinitud",
+        "inmutabilidad",
+        "eternidad",
+        "unidad"
+      ]
+    },
+    {
+      "at": "7.3",
+      "type": "pills",
+      "kicker": "Dos objeciones al comienzo del artículo",
+      "pills": [
+        "el <b>mal</b> en el mundo",
+        "la <b>naturaleza</b> parece bastarse a sí misma"
+      ]
+    },
+    {
+      "at": "7.4",
+      "type": "sage",
+      "id": "agustin",
+      "quote": "Dios no permitiría ningún mal si no fuera tan poderoso y bueno que pudiera sacar bien incluso del mal.",
+      "tag": "la respuesta de Tomás al mal"
+    },
+    {
+      "at": "8.1",
+      "type": "big",
+      "kicker": "¿Qué podemos decir de Dios?",
+      "h": "Más bien qué no es",
+      "small": "de Dios no podemos saber qué es"
+    },
+    {
+      "at": "8.3",
+      "type": "steps",
+      "src": "Siguiendo a Dionisio · tres caminos",
+      "items": [
+        "afirmar las perfecciones de las criaturas",
+        "negar de Dios todo límite",
+        "afirmarlas de modo eminente"
+      ]
+    },
+    {
+      "at": "8.4",
+      "type": "vs",
+      "kicker": "Los nombres divinos: bueno, sabio…",
+      "no": {
+        "h": "Solo negativamente",
+        "d": "Maimónides"
+      },
+      "yes": {
+        "h": "Con propiedad",
+        "d": "aunque nuestro modo de significarlos sea imperfecto"
+      }
+    }
+  ]
+}

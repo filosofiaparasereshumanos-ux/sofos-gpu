@@ -1,0 +1,812 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-8.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.4",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "e-31.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.4",
+   "img": "esc-lascasas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.1",
+   "img": "e-25.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.5",
+   "img": "e-9.jpg",
+   "move": "out"
+  },
+  {
+   "at": "4.2",
+   "img": "academia/s8-10.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.4",
+   "img": "esc-lascasas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-locke.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.6",
+   "img": "e-18.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.2",
+   "img": "e-30.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.5",
+   "img": "e-10.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.2",
+   "img": "e-8.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.1",
+   "img": "e-37.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.1",
+   "img": "academia/sem-8.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.2",
+   "img": "e-32.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.1",
+   "img": "e-7.jpg",
+   "move": "r"
+  },
+  {
+   "at": "10.7",
+   "img": "esc-descartes.jpg",
+   "move": "l"
+  },
+  {
+   "at": "11.2",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "11.5",
+   "img": "e-38.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.2",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.8",
+   "img": "e-35.jpg",
+   "move": "r"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-lascasas.jpg",
+   "move": "l"
+  },
+  {
+   "at": "13.8",
+   "img": "e-23.jpg",
+   "move": "out"
+  },
+  {
+   "at": "14.1",
+   "img": "e-39.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.2",
+   "img": "obras/escuela-atenas.jpg",
+   "move": "zoom"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "timeline",
+   "kicker": "A much older prehistory",
+   "points": [
+    {
+     "y": "1538",
+     "t": "Santo Domingo"
+    },
+    {
+     "y": "1551",
+     "t": "Lima and Mexico"
+    }
+   ],
+   "small": "universities in the Americas, only decades after the arrival of the Spaniards"
+  },
+  {
+   "at": "1.3",
+   "type": "list",
+   "kicker": "Alonso de la Vera Cruz, Augustinian",
+   "h2": "In Mexico, 1554–1557, the first books of philosophy printed on the continent",
+   "items": [
+    "a logic",
+    "a dialectic",
+    "a physics"
+   ]
+  },
+  {
+   "at": "1.5",
+   "type": "big",
+   "kicker": "Antonio Rubio, Jesuit",
+   "h": "The <i>Mexican Logic</i>,<br>a textbook at Alcalá",
+   "small": "at the beginning of the seventeenth century"
+  },
+  {
+   "at": "1.6",
+   "type": "compare",
+   "a": {
+    "h": "Received philosophy"
+   },
+   "b": {
+    "h": "Produced and exported it"
+   },
+   "arrow": "almost three centuries",
+   "small": "within the great Thomist and scholastic tradition"
+  },
+  {
+   "at": "2.1",
+   "type": "quote",
+   "src": "Antonio de Montesinos · Advent of 1511, Hispaniola",
+   "text": "Are these not men? Do they not have rational souls?",
+   "tag": "before the encomenderos: philosophy was born face to face with the conquest"
+  },
+  {
+   "at": "2.4",
+   "type": "sage",
+   "id": "lascasas",
+   "h2": "A young encomendero among the listeners",
+   "tag": "Ecclesiasticus: a sacrifice from goods stolen from the poor is like killing a son before his father"
+  },
+  {
+   "at": "2.6",
+   "type": "chips",
+   "kicker": "A Dominican: fifty years defending the Indians",
+   "items": [
+    "<i>Short Account of the Destruction of the Indies</i> · 1552",
+    "<i>Apologetic Summary History</i>"
+   ],
+   "small": "fully rational indigenous cultures · he died in 1566, at over eighty"
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "Salamanca · 1539",
+   "h": "Francisco de Vitoria,<br><i>On the Indians</i>",
+   "small": "by what right did the Spaniards rule the American lands?"
+  },
+  {
+   "at": "3.4",
+   "type": "checks",
+   "no": true,
+   "h2": "Illegitimate titles",
+   "items": [
+    "the emperor is not lord of the world",
+    "the pope has no temporal power over unbelievers",
+    "discovery gives no right over lands with owners",
+    "unbelief or sins do not take away dominion"
+   ]
+  },
+  {
+   "at": "3.5",
+   "type": "pills",
+   "kicker": "True lords, just like Christians",
+   "h2": "all of this requires the use of reason",
+   "pills": [
+    "cities",
+    "laws",
+    "magistrates",
+    "marriages",
+    "crafts",
+    "trade"
+   ]
+  },
+  {
+   "at": "3.7",
+   "type": "big",
+   "kicker": "Paul III · <i>Sublimis Deus</i> · 1537",
+   "h": "The Indians are<br>true men",
+   "small": "they cannot be deprived of their freedom or property · not everyone thought so"
+  },
+  {
+   "at": "4.2",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Valladolid · 1550 and 1551",
+   "a": {
+    "h": "Las Casas"
+   },
+   "b": {
+    "h": "Sepúlveda",
+    "small": "humanist"
+   },
+   "small": "Charles V convenes a board of theologians and jurists"
+  },
+  {
+   "at": "4.3",
+   "type": "term",
+   "kicker": "Sepúlveda, translator of Aristotle · <i>Politics</i> I",
+   "term": "Natural slavery",
+   "def": "because of their lesser rational capacity, some would be slaves by nature, and their subjection a good for them"
+  },
+  {
+   "at": "4.4",
+   "type": "sage",
+   "id": "lascasas",
+   "h2": "He answered for days, with Aristotle and Thomas",
+   "tag": "barbarians in the strict sense, lacking reason, are extremely rare, and the Indians are not such"
+  },
+  {
+   "at": "4.5",
+   "type": "thesis",
+   "left": "critique of the conquest",
+   "op": "←",
+   "right": "natural law",
+   "small": "no formal verdict: one of the first great debates on human rights",
+   "tag": "born within the scholastic tradition"
+  },
+  {
+   "at": "5.1",
+   "type": "chips",
+   "kicker": "With independence, in the nineteenth century",
+   "items": [
+    "the Enlightenment",
+    "the French idéologues",
+    "Auguste Comte’s positivism"
+   ],
+   "hl": [
+    2
+   ]
+  },
+  {
+   "at": "5.2",
+   "type": "sage",
+   "id": "locke",
+   "h2": "Andrés Bello · <i>Philosophy of the Understanding</i> (1881): a balanced path",
+   "tag": "argues with Locke, Berkeley, Reid and the idéologues with independent judgment"
+  },
+  {
+   "at": "5.4",
+   "type": "big",
+   "kicker": "<i>The Way to Study History</i> · 1848",
+   "h": "Judge for yourselves<br>and drink from the sources",
+   "small": "Bello, to young Chileans"
+  },
+  {
+   "at": "5.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "But positivism dominated",
+   "a": {
+    "h": "Mexico",
+    "small": "Barreda, <i>Civic Oration</i> (1867): liberty, order and progress"
+   },
+   "b": {
+    "h": "Brazil",
+    "small": "“Order and Progress,” on the flag of 1889"
+   }
+  },
+  {
+   "at": "5.7",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "The promise",
+    "d": "science and modernization"
+   },
+   "yes": {
+    "h": "The risk",
+    "d": "philosophy as sociology; morality as utility"
+   }
+  },
+  {
+   "at": "6.2",
+   "type": "vs",
+   "kicker": "José Enrique Rodó · <i>Ariel</i> · 1900",
+   "no": {
+    "h": "Caliban",
+    "d": "utilitarianism"
+   },
+   "yes": {
+    "h": "Ariel",
+    "d": "the disinterested spirit"
+   }
+  },
+  {
+   "at": "6.3",
+   "type": "chips",
+   "kicker": "Mexico · the Athenaeum of Youth",
+   "items": [
+    "Antonio Caso",
+    "José Vasconcelos",
+    "Pedro Henríquez Ureña",
+    "Alfonso Reyes"
+   ],
+   "hl": [
+    0
+   ],
+   "small": "Bergson and Boutroux against positivism · Caso: existence as economy, disinterest and charity"
+  },
+  {
+   "at": "6.5",
+   "type": "big",
+   "kicker": "José Carlos Mariátegui · <i>Seven Essays</i> · 1928",
+   "h": "The indigenous reality,<br>from an original Marxism"
+  },
+  {
+   "at": "6.6",
+   "type": "term",
+   "kicker": "Francisco Romero",
+   "term": "Philosophical normalcy",
+   "def": "philosophy stops being the hobby of a few: a regular activity, with chairs, journals and dialogue"
+  },
+  {
+   "at": "6.7",
+   "type": "big",
+   "kicker": "1938 · the Spanish transterrados",
+   "h": "José Gaos<br>arrives in Mexico",
+   "small": "a disciple of Ortega: he trained an entire generation"
+  },
+  {
+   "at": "7.2",
+   "type": "timeline",
+   "kicker": "Leopoldo Zea",
+   "points": [
+    {
+     "y": "1912",
+     "t": "born"
+    },
+    {
+     "y": "1943",
+     "t": "positivism"
+    },
+    {
+     "y": "1953",
+     "t": "consciousness"
+    },
+    {
+     "y": "2004",
+     "t": "dies"
+    }
+   ],
+   "small": "he studied at night while working in a telegraph office"
+  },
+  {
+   "at": "7.3",
+   "type": "vs",
+   "kicker": "<i>Positivism in Mexico</i> · 1943",
+   "no": {
+    "h": "Ideas in the air",
+    "d": "a copy of Comte"
+   },
+   "yes": {
+    "h": "Ideas in their circumstance",
+    "d": "the instrument of a bourgeoisie seeking order"
+   }
+  },
+  {
+   "at": "7.5",
+   "type": "big",
+   "kicker": "<i>America as Consciousness</i> · 1953",
+   "h": "A consciousness<br>searching for itself",
+   "small": "adopting and adapting what comes from elsewhere"
+  },
+  {
+   "at": "7.6",
+   "type": "compare",
+   "kicker": "His answer to Salazar Bondy",
+   "a": {
+    "h": "Does an American philosophy exist?"
+   },
+   "b": {
+    "h": "To philosophize",
+    "small": "to think authentically about one’s circumstance is to think about the human"
+   },
+   "arrow": "the problem is not…"
+  },
+  {
+   "at": "8.1",
+   "type": "pills",
+   "kicker": "Salazar Bondy · 1968",
+   "h2": "<i>Is There a Philosophy of Our America?</i> A harsh diagnosis",
+   "pills": [
+    "imitative",
+    "receptive",
+    "without a tradition of its own",
+    "cut off from the community",
+    "more up to date than thinking"
+   ]
+  },
+  {
+   "at": "8.4",
+   "type": "chain",
+   "kicker": "Why?",
+   "nodes": [
+    {
+     "h": "dependence"
+    },
+    {
+     "h": "culture of domination"
+    },
+    {
+     "h": "inauthentic thought",
+     "small": "with borrowed eyes"
+    }
+   ]
+  },
+  {
+   "at": "8.6",
+   "type": "vs",
+   "kicker": "The way out",
+   "no": {
+    "h": "Exotic themes"
+   },
+   "yes": {
+    "h": "Critical consciousness",
+    "d": "of domination"
+   }
+  },
+  {
+   "at": "8.7",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Salazar Bondy",
+    "small": "1968"
+   },
+   "b": {
+    "h": "Zea",
+    "small": "1969: <i>Latin American Philosophy as Philosophy, Plain and Simple</i>"
+   },
+   "small": "one of the most important debates in Spanish; a new movement will be born from it"
+  },
+  {
+   "at": "9.1",
+   "type": "chips",
+   "kicker": "Córdoba · 1971 · philosophy of liberation",
+   "items": [
+    "Enrique Dussel",
+    "Juan Carlos Scannone",
+    "Arturo Andrés Roig",
+    "Horacio Cerutti",
+    "Rodolfo Kusch"
+   ],
+   "hl": [
+    0
+   ],
+   "small": "young philosophers, in dialogue with Kusch"
+  },
+  {
+   "at": "9.2",
+   "type": "big",
+   "kicker": "Dussel · Mendoza, 1934 · Madrid and Paris",
+   "h": "Two years in Nazareth,<br>a carpenter among the poor",
+   "small": "alongside the priest Paul Gauthier: that experience marked his work"
+  },
+  {
+   "at": "9.4",
+   "type": "timeline",
+   "points": [
+    {
+     "y": "1973",
+     "t": "a bomb"
+    },
+    {
+     "y": "1975",
+     "t": "exile in Mexico"
+    },
+    {
+     "y": "2023",
+     "t": "dies"
+    }
+   ]
+  },
+  {
+   "at": "9.5",
+   "type": "words",
+   "kicker": "<i>Philosophy of Liberation</i> · 1977",
+   "items": [
+    "proximity",
+    "totality",
+    "mediations",
+    "exteriority",
+    "alienation",
+    "liberation"
+   ],
+   "small": "later, <i>Ethics of Liberation</i> (1998), in dialogue with Apel, Habermas and Ricoeur"
+  },
+  {
+   "at": "10.1",
+   "type": "big",
+   "kicker": "Levinas · <i>Totality and Infinity</i> · 1961",
+   "h": "The face of the other<br>calls to me",
+   "small": "an ethical demand prior to any system · Dussel carries it over into history"
+  },
+  {
+   "at": "10.3",
+   "type": "list",
+   "kicker": "What the “totality” treats as nonexistent",
+   "h2": "that exteriority is not one more part: it calls the system into question",
+   "items": [
+    "the poor",
+    "the oppressed woman",
+    "the indigenous person",
+    "the peripheral people"
+   ]
+  },
+  {
+   "at": "10.5",
+   "type": "eq",
+   "kicker": "The term recalls scholastic analogy",
+   "terms": [
+    {
+     "gr": "ana",
+     "me": "beyond"
+    },
+    {
+     "gr": "logos",
+     "me": "word"
+    }
+   ],
+   "result": {
+    "gr": "analectic",
+    "me": "listening to the word of the other, who comes from beyond the system"
+   }
+  },
+  {
+   "at": "10.7",
+   "type": "compare",
+   "kicker": "Frankfurt lectures · 1992",
+   "a": {
+    "h": "ego conquiro",
+    "small": "1492"
+   },
+   "b": {
+    "h": "ego cogito"
+   },
+   "arrow": "preceded the",
+   "small": "European modernity constituted itself by covering over the American other"
+  },
+  {
+   "at": "11.2",
+   "type": "list",
+   "kicker": "Other voices",
+   "items": [
+    "Scannone: popular wisdom, a hermeneutical locus",
+    "Kusch: European “being” and Andean “dwelling”",
+    "Roig: the anthropological a priori, holding ourselves valuable"
+   ]
+  },
+  {
+   "at": "11.5",
+   "type": "checks",
+   "no": true,
+   "h2": "Serious criticism",
+   "items": [
+    "a language sometimes more rhetorical than rigorous",
+    "reducing philosophy to political positioning",
+    "simplifying European history"
+   ]
+  },
+  {
+   "at": "11.6",
+   "type": "big",
+   "kicker": "1984 · the Holy See",
+   "h": "Against the uncritical<br>use of Marxism",
+   "small": "an instruction on liberation theology, distinct from this philosophy"
+  },
+  {
+   "at": "11.7",
+   "type": "big",
+   "kicker": "Today",
+   "h": "The analytic tradition,<br>without regional adjectives",
+   "small": "what many Latin American philosophers do"
+  },
+  {
+   "at": "12.2",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "The assessment · Bello is right: all truths touch one another",
+   "tag": "many truths in created intellects, measured by a single first truth (<i>Summa</i> I, q. 16, a. 6)"
+  },
+  {
+   "at": "12.7",
+   "type": "compare",
+   "kicker": "Zea is right",
+   "a": {
+    "h": "Closer",
+    "small": "to us"
+   },
+   "b": {
+    "h": "More knowable",
+    "small": "by nature"
+   },
+   "arrow": "Aristotle",
+   "small": "universality is not reached by fleeing one’s circumstance, but by thinking it through"
+  },
+  {
+   "at": "12.8",
+   "type": "big",
+   "kicker": "Dussel recalls a biblical truth",
+   "h": "The poor have a face<br>that calls to us",
+   "small": "and justice is measured by the excluded"
+  },
+  {
+   "at": "12.9",
+   "type": "quote",
+   "src": "Thomas · <i>Summa</i> II-II, q. 66, a. 7",
+   "text": "In a case of extreme need, all things are common.",
+   "tag": "none of this is foreign to realism"
+  },
+  {
+   "at": "13.1",
+   "type": "vs",
+   "kicker": "First correction",
+   "no": {
+    "h": "Only exteriority",
+    "d": "the other, outside the system"
+   },
+   "yes": {
+    "h": "A common nature",
+    "d": "he shares with me one and the same rational nature"
+   }
+  },
+  {
+   "at": "13.3",
+   "type": "sage",
+   "id": "lascasas",
+   "quote": "All the nations of the world are men, and of all men there is only one definition, that they are rational."
+  },
+  {
+   "at": "13.4",
+   "type": "quote",
+   "src": "Thomas · <i>Summa</i> I-II, q. 94, a. 4",
+   "text": "Natural law is the same for all, both as to rectitude and as to knowledge.",
+   "tag": "in its first principles"
+  },
+  {
+   "at": "13.7",
+   "type": "big",
+   "kicker": "Without a common nature",
+   "h": "Liberation becomes<br>a struggle of powers",
+   "small": "and exteriority, a pure otherness without measure"
+  },
+  {
+   "at": "13.8",
+   "type": "vs",
+   "kicker": "Second correction: 1492 is more complex",
+   "no": {
+    "h": "Only ego conquiro"
+   },
+   "yes": {
+    "h": "Salamanca and the Dominicans",
+    "d": "the most powerful defense of the Indians was born in Europe"
+   }
+  },
+  {
+   "at": "13.10",
+   "type": "compare",
+   "kicker": "With arguments from Thomas",
+   "a": {
+    "h": "Divine law",
+    "small": "comes from grace"
+   },
+   "b": {
+    "h": "Human law",
+    "small": "comes from natural reason"
+   },
+   "arrow": "does not abolish",
+   "small": "<i>Summa</i> II-II, q. 10, a. 10"
+  },
+  {
+   "at": "14.1",
+   "type": "chips",
+   "kicker": "The close of eight semesters",
+   "items": [
+    "wonder",
+    "the Ideas · act",
+    "the One",
+    "faith seeking understanding",
+    "esse",
+    "doubt · critique",
+    "spirit",
+    "the crisis and return of metaphysics"
+   ],
+   "hl": [
+    4
+   ]
+  },
+  {
+   "at": "14.3",
+   "type": "sage",
+   "id": "aristoteles",
+   "quote": "Being is said in many ways.",
+   "h2": "The thread, in a single short sentence",
+   "tag": "some said it in only one way and impoverished it; others despaired and fell silent"
+  },
+  {
+   "at": "14.5",
+   "type": "big",
+   "kicker": "Realism",
+   "h": "Being is said<br>by analogy",
+   "small": "the intellect, open to all that is, can know it, though it never exhausts it"
+  },
+  {
+   "at": "15.2",
+   "type": "quote",
+   "src": "Aristotle · <i>Metaphysics</i> I 2",
+   "text": "Men began to philosophize moved by wonder.",
+   "tag": "whoever wonders recognizes his ignorance and seeks knowledge for its own sake, not for usefulness"
+  },
+  {
+   "at": "15.3",
+   "type": "quote",
+   "src": "Thomas · <i>Summa contra Gentiles</i>, at the beginning",
+   "text": "The most perfect, the most sublime, the most useful and the most joyful.",
+   "tag": "the pursuit of wisdom: whoever gives himself to it already shares in true happiness"
+  },
+  {
+   "at": "15.5",
+   "type": "vs",
+   "kicker": "The meaning of this whole program",
+   "no": {
+    "h": "Piling up names"
+   },
+   "yes": {
+    "h": "Looking at reality",
+    "d": "with wonder and with rigor"
+   }
+  },
+  {
+   "at": "15.6",
+   "type": "checks",
+   "h2": "Ahead of you · write your essay as one who seeks the truth, not one who repeats",
+   "items": [
+    "the semester exam",
+    "the comprehensive exam",
+    "the final essay"
+   ]
+  },
+  {
+   "at": "15.8",
+   "type": "big",
+   "h": "They too are<br>your circumstance",
+   "small": "texts from our own history: read them with gratitude"
+  }
+ ],
+ "fin": "Now, read Bello, Zea, and Dussel: texts from our own history."
+}

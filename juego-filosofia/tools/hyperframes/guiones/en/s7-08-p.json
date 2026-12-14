@@ -1,0 +1,808 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "esc-kant.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "esc-rousseau.jpg",
+   "move": "l"
+  },
+  {
+   "at": "1.5",
+   "img": "e-31.jpg",
+   "move": "up"
+  },
+  {
+   "at": "1.6",
+   "img": "academia/s7-08.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.5",
+   "img": "e-27.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "3.1",
+   "img": "e-30.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "e-25.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.8",
+   "img": "e-32.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "esc-kant.jpg",
+   "move": "up"
+  },
+  {
+   "at": "5.8",
+   "img": "e-35.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.1",
+   "img": "e-38.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.7",
+   "img": "e-37.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "7.1",
+   "img": "e-34.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "e-31.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.5",
+   "img": "obras/creacion-adan.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.1",
+   "img": "e-1.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.9",
+   "img": "obras/escuela-atenas.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "10.1",
+   "img": "academia/sem-7.jpg",
+   "move": "out"
+  },
+  {
+   "at": "10.4",
+   "img": "e-25.jpg",
+   "move": "l"
+  },
+  {
+   "at": "11.1",
+   "img": "e-23.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.1",
+   "img": "esc-schiller.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.4",
+   "img": "esc-hegel.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.7",
+   "img": "obras/libertad.jpg",
+   "move": "up"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-b-suma.jpg",
+   "move": "zoom"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "compare",
+   "kicker": "Where his ethics comes from",
+   "a": {
+    "h": "Hutcheson",
+    "small": "a moral sense, a natural feeling"
+   },
+   "b": {
+    "h": "Rousseau",
+    "small": "the reading that transformed him"
+   },
+   "arrow": "as a young man"
+  },
+  {
+   "at": "1.4",
+   "type": "sage",
+   "id": "rousseau",
+   "h2": "“I learned to honor human beings”",
+   "tag": "notes from around 1764: he used to despise the ignorant common people"
+  },
+  {
+   "at": "1.5",
+   "type": "vs",
+   "kicker": "The central conviction",
+   "no": {
+    "h": "Talent and education",
+    "d": ""
+   },
+   "yes": {
+    "h": "The will",
+    "d": "something everyone has"
+   }
+  },
+  {
+   "at": "1.6",
+   "type": "timeline",
+   "kicker": "Twenty years later",
+   "points": [
+    {
+     "y": "1764",
+     "t": "notes · Rousseau"
+    },
+    {
+     "y": "1785",
+     "t": "Groundwork"
+    },
+    {
+     "y": "1788",
+     "t": "Practical Reason"
+    }
+   ],
+   "small": "a short book, one of the most widely read in the history of ethics"
+  },
+  {
+   "at": "2.1",
+   "type": "steps",
+   "src": "The <i>Groundwork</i> · three sections",
+   "items": [
+    "from common moral knowledge…",
+    "… to a metaphysics of morals",
+    "… to a critique of practical reason"
+   ],
+   "small": "nothing new: he makes explicit what any honest person knows"
+  },
+  {
+   "at": "2.5",
+   "type": "big",
+   "kicker": "Why metaphysics?",
+   "h": "“You shall not lie” holds<br>for every rational being",
+   "small": "the moral law, if it is a law, holds with absolute necessity"
+  },
+  {
+   "at": "2.8",
+   "type": "vs",
+   "kicker": "The principle of morality",
+   "no": {
+    "h": "Human nature",
+    "d": "nor circumstances"
+   },
+   "yes": {
+    "h": "A priori",
+    "d": "in the concepts of pure reason"
+   }
+  },
+  {
+   "at": "3.1",
+   "type": "list",
+   "kicker": "Two kinds of goods",
+   "items": [
+    "<b>gifts of nature</b>: intelligence, courage, perseverance",
+    "<b>gifts of fortune</b>: power, wealth, health, happiness",
+    "with a bad will, they can become extremely bad"
+   ]
+  },
+  {
+   "at": "3.4",
+   "type": "big",
+   "kicker": "An example",
+   "h": "The cool composure<br>of a villain",
+   "small": "makes him more dangerous and more abominable"
+  },
+  {
+   "at": "3.5",
+   "type": "big",
+   "kicker": "The good will",
+   "h": "It would shine by itself<br>like a jewel",
+   "small": "good in itself, not for what it accomplishes, even if it achieved nothing"
+  },
+  {
+   "at": "3.7",
+   "type": "compare",
+   "kicker": "A curious argument",
+   "a": {
+    "h": "Instinct",
+    "small": "leads to happiness better"
+   },
+   "b": {
+    "h": "Reason",
+    "small": "to produce a will good in itself"
+   },
+   "arrow": "another destiny"
+  },
+  {
+   "at": "4.1",
+   "type": "list",
+   "kicker": "In duty · four cases",
+   "items": [
+    "contrary to duty",
+    "in conformity, out of self-interest: the shopkeeper",
+    "in conformity, from inclination: preserving one’s life",
+    "<b>from duty</b>"
+   ]
+  },
+  {
+   "at": "4.8",
+   "type": "compare",
+   "kicker": "The philanthropist",
+   "a": {
+    "h": "With compassion",
+    "small": "kind, praiseworthy, no moral worth"
+   },
+   "b": {
+    "h": "Without inclination",
+    "small": "helps from duty alone"
+   },
+   "arrow": "sorrow extinguishes his compassion"
+  },
+  {
+   "at": "4.12",
+   "type": "big",
+   "h": "For the first time,<br>genuine moral worth",
+   "small": "according to Kant"
+  },
+  {
+   "at": "5.1",
+   "type": "list",
+   "kicker": "Three propositions",
+   "items": [
+    "moral worth: acting from duty",
+    "the worth lies in the maxim, not the purpose",
+    "duty: the necessity of an action from respect for the law"
+   ]
+  },
+  {
+   "at": "5.4",
+   "type": "term",
+   "term": "Maxime",
+   "def": "the subjective principle of willing: “I will not lend money to someone I do not know”"
+  },
+  {
+   "at": "5.6",
+   "type": "term",
+   "term": "Achtung",
+   "def": "respect: not from the senses; reason produces it as it humbles self-love"
+  },
+  {
+   "at": "5.8",
+   "type": "vs",
+   "kicker": "Love your enemy",
+   "no": {
+    "h": "Pathological love",
+    "d": "inclination: cannot be commanded"
+   },
+   "yes": {
+    "h": "Practical love",
+    "d": "doing good from duty, even when we do not feel like it"
+   }
+  },
+  {
+   "at": "6.1",
+   "type": "list",
+   "kicker": "Three imperatives",
+   "items": [
+    "<b>technical</b>: rules of skill",
+    "<b>pragmatic</b>: counsels of prudence",
+    "<b>categorical</b>: commands of morality"
+   ]
+  },
+  {
+   "at": "6.3",
+   "type": "big",
+   "kicker": "If you want to cure, use this medicine",
+   "h": "It serves the physician<br>and the poisoner"
+  },
+  {
+   "at": "6.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Hypothetical",
+    "small": "depend on an end that is wanted"
+   },
+   "b": {
+    "h": "Categorical",
+    "small": "commands without condition"
+   }
+  },
+  {
+   "at": "6.7",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Why not happiness?",
+   "no": {
+    "h": "Ideal of reason",
+    "d": ""
+   },
+   "yes": {
+    "h": "Ideal of imagination",
+    "d": "no one knows for certain what would make him happy"
+   }
+  },
+  {
+   "at": "6.9",
+   "type": "words",
+   "kicker": "What would make you happy?",
+   "items": [
+    "wealth → envy",
+    "knowledge → evils you do not see now",
+    "long life → perhaps a long misery"
+   ]
+  },
+  {
+   "at": "6.16",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Prudence",
+    "small": "holds almost always"
+   },
+   "b": {
+    "h": "Categorical imperative",
+    "small": "without any condition"
+   }
+  },
+  {
+   "at": "7.1",
+   "type": "quote",
+   "src": "Formula of the law of nature",
+   "text": "Act as if the maxim of your action were to become, through your will, a universal law of nature."
+  },
+  {
+   "at": "7.2",
+   "type": "chips",
+   "kicker": "Four examples",
+   "items": [
+    "suicide out of self-love",
+    "the false promise",
+    "rusting talents",
+    "helping no one"
+   ]
+  },
+  {
+   "at": "7.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Not even thinkable",
+   "a": {
+    "h": "False promise",
+    "small": "universalized, promising disappears"
+   },
+   "b": {
+    "h": "Perfect duties",
+    "small": "strict"
+   }
+  },
+  {
+   "at": "7.9",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Thinkable, but not willable",
+   "a": {
+    "h": "Not helping",
+    "small": "I would deprive myself of help I will need"
+   },
+   "b": {
+    "h": "Imperfect duties",
+    "small": "wide: room in the way"
+   }
+  },
+  {
+   "at": "8.1",
+   "type": "big",
+   "kicker": "Second formula",
+   "h": "Anything with absolute worth<br>in itself?"
+  },
+  {
+   "at": "8.2",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Things",
+    "d": "relative worth, as means"
+   },
+   "yes": {
+    "h": "Persons",
+    "d": "ends in themselves"
+   }
+  },
+  {
+   "at": "8.5",
+   "type": "mega",
+   "kicker": "The kingdom of ends",
+   "word": "Würde",
+   "h2": "dignity: above all price",
+   "small": "what has a price can be replaced by an equivalent"
+  },
+  {
+   "at": "8.9",
+   "type": "words",
+   "kicker": "Price and dignity",
+   "items": [
+    "skill · market price",
+    "wit, good humor · affective price",
+    "fidelity, benevolence · dignity"
+   ]
+  },
+  {
+   "at": "9.1",
+   "type": "eq",
+   "kicker": "Third formula",
+   "terms": [
+    {
+     "gr": "αὐτός",
+     "tr": "autós",
+     "me": "oneself"
+    },
+    {
+     "gr": "νόμος",
+     "tr": "nómos",
+     "me": "law"
+    }
+   ],
+   "result": {
+    "gr": "autonomy",
+    "me": "giving oneself the law"
+   }
+  },
+  {
+   "at": "9.4",
+   "type": "big",
+   "h": "Subject to a law<br>he gives himself",
+   "small": "that is why he has dignity"
+  },
+  {
+   "at": "9.6",
+   "type": "pills",
+   "kicker": "Heteronomy: the law comes from elsewhere",
+   "h2": "according to Kant, all previous morality",
+   "pills": [
+    "happiness",
+    "moral feeling",
+    "perfection",
+    "the will of God"
+   ]
+  },
+  {
+   "at": "9.9",
+   "type": "term",
+   "kicker": "An ideal community",
+   "term": "Kingdom of ends",
+   "def": "each rational being is at once legislator and subject"
+  },
+  {
+   "at": "10.1",
+   "type": "compare",
+   "kicker": "<i>Critique of Practical Reason</i>, 1788",
+   "a": {
+    "h": "Groundwork",
+    "small": "deducing the law from freedom"
+   },
+   "b": {
+    "h": "Second Critique",
+    "small": "starting from the consciousness of the law"
+   },
+   "arrow": "changes course"
+  },
+  {
+   "at": "10.3",
+   "type": "term",
+   "term": "Faktum der Vernunft",
+   "def": "fact of reason: not empirical; reason finds it in itself and derives it from nothing"
+  },
+  {
+   "at": "10.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A very vivid example",
+   "a": {
+    "h": "The gallows",
+    "small": "would you resist the pleasure? Yes"
+   },
+   "b": {
+    "h": "The prince",
+    "small": "false witness? Perhaps not… but he could"
+   }
+  },
+  {
+   "at": "10.10",
+   "type": "thesis",
+   "left": "I ought",
+   "op": "→",
+   "right": "I can",
+   "small": "freedom, the ground of being of the law; the law, the ground by which we know it",
+   "tag": "he judges that he can because he knows that he ought"
+  },
+  {
+   "at": "11.1",
+   "type": "eq",
+   "kicker": "The complete object",
+   "terms": [
+    {
+     "gr": "virtue",
+     "me": ""
+    },
+    {
+     "gr": "happiness",
+     "me": "proportionate"
+    }
+   ],
+   "result": {
+    "gr": "highest good",
+    "me": ""
+   }
+  },
+  {
+   "at": "11.2",
+   "type": "vs",
+   "soft": true,
+   "kicker": "An antinomy",
+   "no": {
+    "h": "Virtue",
+    "d": "does not produce happiness in this world"
+   },
+   "yes": {
+    "h": "Happiness",
+    "d": "seeking it does not produce virtue"
+   }
+  },
+  {
+   "at": "11.3",
+   "type": "list",
+   "kicker": "Two postulates",
+   "items": [
+    "unreachable holiness → infinite progress → <b>immortality</b>",
+    "virtue-happiness proportion → <b>God</b>"
+   ]
+  },
+  {
+   "at": "11.6",
+   "type": "term",
+   "term": "Postulate",
+   "def": "not a theorem: not provable theoretically, but bound up with a practical law"
+  },
+  {
+   "at": "11.7",
+   "type": "compare",
+   "a": {
+    "h": "First Critique",
+    "small": "leaves it thinkable"
+   },
+   "b": {
+    "h": "Second Critique",
+    "small": "affirms it in the practical order"
+   },
+   "arrow": "<i>Vernunftglaube</i> · rational faith",
+   "small": "the primacy of practical reason"
+  },
+  {
+   "at": "12.1",
+   "type": "sage",
+   "id": "schiller",
+   "quote": "I gladly serve my friends, but, alas, I do it with inclination.",
+   "tag": "a mocking epigram"
+  },
+  {
+   "at": "12.3",
+   "type": "big",
+   "kicker": "The only solution, he concludes",
+   "h": "Despise them and act<br>with aversion"
+  },
+  {
+   "at": "12.4",
+   "type": "sage",
+   "id": "hegel",
+   "h2": "Empty formalism: the test says nothing about content"
+  },
+  {
+   "at": "12.5",
+   "type": "compare",
+   "kicker": "Benjamin Constant, 1797",
+   "a": {
+    "h": "The murderer asks",
+    "small": "where is your friend?"
+   },
+   "b": {
+    "h": "Kant",
+    "small": "truthfulness is a formal duty toward everyone"
+   },
+   "arrow": "lie?"
+  },
+  {
+   "at": "12.7",
+   "type": "quote",
+   "src": "German Basic Law, 1949",
+   "text": "Human dignity is inviolable.",
+   "tag": "the Kantian idea entered constitutions"
+  },
+  {
+   "at": "13.1",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "Realism recognizes truths of the first order",
+   "tag": "the person has a dignity beyond price"
+  },
+  {
+   "at": "13.4",
+   "type": "quote",
+   "src": "Aquinas · <i>Summa Theologiae</i> I, q. 29, a. 3",
+   "text": "Person signifies what is most perfect in all of nature.",
+   "tag": "and is governed for its own sake (<i>Summa contra Gentiles</i> III, 112)"
+  },
+  {
+   "at": "13.7",
+   "type": "checks",
+   "h2": "Also Thomist",
+   "items": [
+    "universality: the golden rule",
+    "intention: the outward act depends on the will"
+   ]
+  },
+  {
+   "at": "13.11",
+   "type": "duo",
+   "a": "tomas",
+   "b": "agustin",
+   "small": "lying is never permissible, but it is permissible",
+   "big": "to conceal the truth prudently"
+  },
+  {
+   "at": "13.15",
+   "type": "big",
+   "h": "Between lying and handing over<br>the innocent, there are ways out"
+  },
+  {
+   "at": "14.1",
+   "type": "sage",
+   "id": "aristoteles",
+   "quote": "The temperate person is the one who abstains from pleasures and delights in doing so.",
+   "tag": "<i>Nicomachean Ethics</i> II, 3"
+  },
+  {
+   "at": "14.2",
+   "type": "big",
+   "kicker": "<i>Nicomachean Ethics</i> I, 8",
+   "h": "Just, without delighting<br>in justice?",
+   "small": "virtue includes joy"
+  },
+  {
+   "at": "14.3",
+   "type": "chain",
+   "kicker": "I-II, q. 24, a. 3",
+   "nodes": [
+    {
+     "h": "will"
+    },
+    {
+     "h": "sensitive appetite"
+    },
+    {
+     "h": "perfect moral good"
+    }
+   ],
+   "arrows": [
+    "and also",
+    "→"
+   ]
+  },
+  {
+   "at": "14.6",
+   "type": "vs",
+   "kicker": "The joyful philanthropist",
+   "no": {
+    "h": "Morally inferior",
+    "d": ""
+   },
+   "yes": {
+    "h": "More perfect",
+    "d": "his affectivity has been educated by virtue"
+   }
+  },
+  {
+   "at": "14.7",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Kant rightly sees",
+    "small": "without feeling, duty still binds"
+   },
+   "b": {
+    "h": "But",
+    "small": "that is not the exemplary case"
+   },
+   "small": "the ideal is not the divided person, but the integrated person"
+  },
+  {
+   "at": "15.1",
+   "type": "steps",
+   "src": "Happiness and natural law · I-II, q. 1-5 and 94",
+   "items": [
+    "everyone wants happiness",
+    "do good, avoid evil",
+    "goods in the inclinations"
+   ]
+  },
+  {
+   "at": "15.7",
+   "type": "term",
+   "kicker": "I-II, q. 90, a. 4",
+   "term": "Law",
+   "def": "not an empty form, but an ordinance of reason for the common good"
+  },
+  {
+   "at": "15.10",
+   "type": "compare",
+   "kicker": "I-II, q. 91, a. 2",
+   "a": {
+    "h": "Autonomy",
+    "small": "reason creates the law"
+   },
+   "b": {
+    "h": "Participated",
+    "small": "provident for itself and for others"
+   },
+   "sym": true,
+   "small": "reason recognizes the law as a participation in the eternal law"
+  },
+  {
+   "at": "15.15",
+   "type": "compare",
+   "a": {
+    "h": "Kant",
+    "small": "God at the end, as a postulate"
+   },
+   "b": {
+    "h": "Aquinas",
+    "small": "God at the beginning, source of the order"
+   },
+   "sym": true,
+   "small": "Kant saw the grandeur of duty; realism gives it back its root: the good"
+  }
+ ],
+ "fin": "Now read Kant’s Groundwork: the good will, the philanthropist and dignity."
+}

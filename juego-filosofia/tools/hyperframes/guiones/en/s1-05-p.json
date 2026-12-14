@@ -1,0 +1,824 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s1-05.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "obras/terracota.jpg",
+   "move": "out"
+  },
+  {
+   "at": "1.6",
+   "img": "e-12.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-confucio.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.3",
+   "img": "esc-b-analectas.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "e-12.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "e-25.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.6",
+   "img": "esc-confucio.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "e-31.jpg",
+   "move": "up"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-mencio.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "e-38.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.5",
+   "img": "esc-mozi.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-laozi.jpg",
+   "move": "out"
+  },
+  {
+   "at": "8.5",
+   "img": "esc-b-taoteching.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.1",
+   "img": "e-34.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.1",
+   "img": "e-12.jpg",
+   "move": "r"
+  },
+  {
+   "at": "11.1",
+   "img": "esc-zhuangzi.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.1",
+   "img": "e-23.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.5",
+   "img": "esc-leibniz.jpg",
+   "move": "r"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.5",
+   "img": "esc-tomas.jpg",
+   "move": "up"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-mencio.jpg",
+   "move": "l"
+  },
+  {
+   "at": "14.5",
+   "img": "esc-b-suma.jpg",
+   "move": "out"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-laozi.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.5",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "15.8",
+   "img": "academia/sem-1.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "mega",
+   "kicker": "The Zhou overthrow the Shang, around the 11th c. BC",
+   "word": "tianming",
+   "h2": "the Mandate of Heaven",
+   "small": "an idea that would mark all of Chinese history"
+  },
+  {
+   "at": "1.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Heaven, tian, grants rule…",
+   "a": {
+    "h": "To the virtuous",
+    "small": "it grants it"
+   },
+   "b": {
+    "h": "From the tyrant",
+    "small": "it withdraws it"
+   },
+   "small": "but over the centuries, the power of the Zhou weakened"
+  },
+  {
+   "at": "1.5",
+   "type": "timeline",
+   "kicker": "Almost continuous wars",
+   "points": [
+    {
+     "y": "Spring",
+     "t": "and Autumn"
+    },
+    {
+     "y": "Warring",
+     "t": "States"
+    },
+    {
+     "y": "221 BC",
+     "t": "Qin unifies"
+    }
+   ]
+  },
+  {
+   "at": "1.6",
+   "type": "chips",
+   "kicker": "The shi, scholars from court to court · the Hundred Schools",
+   "items": [
+    "Confucians",
+    "Mohists",
+    "Daoists",
+    "Legalists",
+    "school of names",
+    "yin and yang"
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "sage",
+   "id": "confucio",
+   "h2": "Born in Lu around 551 BC",
+   "tag": "minor official · fourteen years seeking a prince · returned home to teach"
+  },
+  {
+   "at": "2.3",
+   "type": "big",
+   "kicker": "The <i>Analects</i>, the Lunyu",
+   "h": "Sayings and short dialogues",
+   "small": "gathered by the disciples of his disciples"
+  },
+  {
+   "at": "2.4",
+   "type": "list",
+   "kicker": "An autobiographical passage",
+   "items": [
+    "15: I set my heart on learning",
+    "30: I stood firm",
+    "40: I no longer had doubts",
+    "50: I knew the mandate of Heaven",
+    "60: my ear became docile",
+    "70: following my heart without transgressing the norm"
+   ]
+  },
+  {
+   "at": "2.5",
+   "type": "big",
+   "kicker": "A whole life as a path of formation",
+   "h": "Freedom comes at the end,<br>the fruit of virtue"
+  },
+  {
+   "at": "3.1",
+   "type": "quote",
+   "src": "Confucius to Yan Hui, his favorite disciple",
+   "text": "To overcome oneself and return to the rites is ren.",
+   "tag": "do not look, listen, speak or act against the rites"
+  },
+  {
+   "at": "3.4",
+   "type": "vs",
+   "kicker": "Confucius rejects formalism",
+   "no": {
+    "h": "The perfect ceremony",
+    "d": "a man without ren, what has he to do with the rites?"
+   },
+   "yes": {
+    "h": "Sincere grief",
+    "d": "at a funeral, it is better"
+   }
+  },
+  {
+   "at": "3.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The rite channels affection",
+   "a": {
+    "h": "Without affection",
+    "small": "the rite is empty"
+   },
+   "b": {
+    "h": "Without form",
+    "small": "affection falls into disorder"
+   }
+  },
+  {
+   "at": "3.8",
+   "type": "big",
+   "kicker": "Filial piety, xiao",
+   "h": "Without respect,<br>what is the difference?",
+   "small": "dogs and horses are fed too"
+  },
+  {
+   "at": "3.11",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "The small man",
+    "d": "understands only profit"
+   },
+   "yes": {
+    "h": "The junzi",
+    "d": "understands rightness, yi"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "mega",
+   "kicker": "The first thing, if he governed",
+   "word": "zhengming",
+   "h2": "the rectification of names"
+  },
+  {
+   "at": "4.4",
+   "type": "chain",
+   "kicker": "If names are not correct…",
+   "nodes": [
+    {
+     "h": "language",
+     "small": "does not correspond to things"
+    },
+    {
+     "h": "affairs",
+     "small": "are not accomplished"
+    },
+    {
+     "h": "the people",
+     "small": "do not know where to put hands and feet"
+    }
+   ]
+  },
+  {
+   "at": "4.5",
+   "type": "list",
+   "kicker": "Before Duke Jing, good order",
+   "items": [
+    "let the ruler be a ruler",
+    "the minister a minister",
+    "the father a father",
+    "and the son a son"
+   ]
+  },
+  {
+   "at": "4.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Government by virtue, de",
+   "a": {
+    "h": "Laws and punishments",
+    "small": "avoid penalties, without shame"
+   },
+   "b": {
+    "h": "Virtue and rites",
+    "small": "a sense of shame, and self-correction"
+   }
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "The golden rule, in context",
+   "h": "A single thread<br>runs through his way",
+   "small": "Confucius to his disciple Zengzi"
+  },
+  {
+   "at": "5.3",
+   "type": "eq",
+   "kicker": "Zengzi explains the master’s way",
+   "terms": [
+    {
+     "gr": "zhong",
+     "me": "loyalty: doing one’s best for others"
+    },
+    {
+     "gr": "shu",
+     "me": "reciprocity: measuring others by oneself"
+    }
+   ]
+  },
+  {
+   "at": "5.5",
+   "type": "list",
+   "kicker": "Three formulations",
+   "items": [
+    "Confucius: do not do to others what you do not want for yourself",
+    "Tobit: what you hate, do to no one",
+    "Gospel: do to others whatever you would have them do to you"
+   ]
+  },
+  {
+   "at": "5.8",
+   "type": "compare",
+   "sym": true,
+   "kicker": "A deep difference?",
+   "a": {
+    "h": "Negative",
+    "small": "a limit no one should cross"
+   },
+   "b": {
+    "h": "Positive",
+    "small": "a task that never ends"
+   }
+  },
+  {
+   "at": "6.1",
+   "type": "sage",
+   "id": "mencio",
+   "h2": "Human nature is good",
+   "tag": "a century later, a bold thesis"
+  },
+  {
+   "at": "6.2",
+   "type": "checks",
+   "no": true,
+   "h2": "Before a child about to fall into a well, compassion is not…",
+   "items": [
+    "to win favor with the parents",
+    "to be praised",
+    "because the crying bothers him"
+   ]
+  },
+  {
+   "at": "6.5",
+   "type": "list",
+   "kicker": "He feels it because he is human · four sprouts, duan",
+   "items": [
+    "compassion → ren",
+    "shame → rightness",
+    "deference → the rites",
+    "right and wrong → wisdom"
+   ]
+  },
+  {
+   "at": "6.8",
+   "type": "big",
+   "kicker": "They are sprouts: they must be cultivated",
+   "h": "Do not pull<br>on the plants",
+   "small": "the impatient farmer killed them · virtue grows slowly, without forcing"
+  },
+  {
+   "at": "7.1",
+   "type": "compare",
+   "kicker": "Xunzi, 3rd century: human nature is bad",
+   "a": {
+    "h": "Warped wood",
+    "small": "love of profit, envy, desires without measure"
+   },
+   "b": {
+    "h": "Straightened",
+    "small": "by the rites and education"
+   },
+   "arrow": "like the carpenter, with steam"
+  },
+  {
+   "at": "7.4",
+   "type": "chain",
+   "kicker": "Distrust, taken to the extreme",
+   "nodes": [
+    {
+     "h": "Xunzi"
+    },
+    {
+     "h": "Han Fei and Li Si",
+     "small": "his students"
+    },
+    {
+     "h": "Legalism",
+     "small": "harsh laws, rewards and punishments"
+    }
+   ]
+  },
+  {
+   "at": "7.5",
+   "type": "sage",
+   "id": "mozi",
+   "h2": "A universal and impartial love",
+   "tag": "against the graded love of the Confucians, which begins with the family"
+  },
+  {
+   "at": "7.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Mencius",
+    "small": "nature is good"
+   },
+   "b": {
+    "h": "Xunzi",
+    "small": "nature is bad"
+   },
+   "small": "like the West, asking about the goodness and the wounding of nature"
+  },
+  {
+   "at": "8.1",
+   "type": "list",
+   "kicker": "Sima Qian, around 100 BC",
+   "h2": "Laozi…",
+   "items": [
+    "was an archivist at the Zhou court",
+    "was visited by Confucius",
+    "left for the west, weary of the decline",
+    "left a book of some five thousand characters"
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "sage",
+   "id": "laozi",
+   "h2": "Sima Qian himself doubts these facts",
+   "tag": "archaeology has changed our view of the text"
+  },
+  {
+   "at": "8.5",
+   "type": "timeline",
+   "kicker": "The finds",
+   "points": [
+    {
+     "y": "1973",
+     "t": "Mawangdui"
+    },
+    {
+     "y": "1993",
+     "t": "Guodian"
+    }
+   ],
+   "small": "silk from the 2nd c. BC · bamboo from around 300 BC · the text grew over time"
+  },
+  {
+   "at": "8.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "81 short chapters in two parts",
+   "a": {
+    "h": "Dao",
+    "small": "the way"
+   },
+   "b": {
+    "h": "De",
+    "small": "virtue or efficacy"
+   }
+  },
+  {
+   "at": "9.1",
+   "type": "quote",
+   "src": "<i>Daodejing</i> 25",
+   "text": "There is something formed in the undifferentiated, born before heaven and earth… it may be the mother of the world.",
+   "tag": "I do not know its name; I call it Dao, and if forced, I call it great"
+  },
+  {
+   "at": "9.4",
+   "type": "steps",
+   "src": "The chain of chapter 25",
+   "items": [
+    "man follows earth",
+    "earth follows heaven",
+    "heaven follows the Dao",
+    "the Dao follows ziran: what is so of itself"
+   ]
+  },
+  {
+   "at": "9.6",
+   "type": "vs",
+   "no": {
+    "h": "A thing, a sovereign",
+    "d": "a thing among things, or one who gives orders"
+   },
+   "yes": {
+    "h": "A way",
+    "d": "in which everything arises and returns"
+   }
+  },
+  {
+   "at": "9.7",
+   "type": "chain",
+   "kicker": "Chapter 40 · return, the movement of the Dao",
+   "nodes": [
+    {
+     "h": "wu",
+     "small": "non-being"
+    },
+    {
+     "h": "you",
+     "small": "being"
+    },
+    {
+     "h": "the ten thousand beings"
+    }
+   ],
+   "arrows": [
+    "→",
+    "→"
+   ],
+   "small": "weakness is its function"
+  },
+  {
+   "at": "10.1",
+   "type": "term",
+   "kicker": "Non-being",
+   "term": "wu",
+   "def": "not absolute nothingness, but the indeterminate: the emptiness that makes things possible"
+  },
+  {
+   "at": "10.2",
+   "type": "list",
+   "kicker": "Chapter 11 · household images",
+   "h2": "emptiness is what makes useful…",
+   "items": [
+    "the hole in the hub, the wheel of thirty spokes",
+    "the emptiness of the clay vessel",
+    "doors and windows, the livable house"
+   ]
+  },
+  {
+   "at": "10.6",
+   "type": "compare",
+   "kicker": "Chapter 48 · the ethics of wu wei",
+   "a": {
+    "h": "Study",
+    "small": "something is added every day"
+   },
+   "b": {
+    "h": "The Dao",
+    "small": "something is taken away every day"
+   },
+   "arrow": "until non-forcing",
+   "small": "and then there is nothing that is not done"
+  },
+  {
+   "at": "10.8",
+   "type": "big",
+   "kicker": "Governing a large state",
+   "h": "Like frying<br>a small fish",
+   "small": "it falls apart if you stir it too much"
+  },
+  {
+   "at": "11.1",
+   "type": "sage",
+   "id": "zhuangzi",
+   "h2": "The great writer of Daoism",
+   "tag": "4th c. BC · the seven inner chapters, those most attributed to him"
+  },
+  {
+   "at": "11.3",
+   "type": "big",
+   "kicker": "Cook Ding, before Prince Wenhui",
+   "h": "Carving up an ox<br>like a dance"
+  },
+  {
+   "at": "11.5",
+   "type": "steps",
+   "src": "How he sees the ox",
+   "items": [
+    "at first, whole",
+    "after three years, no longer whole",
+    "now, with his spirit: he follows its joints"
+   ],
+   "small": "his knife, nineteen years and like new: the prince learns how to nourish life"
+  },
+  {
+   "at": "11.8",
+   "type": "compare",
+   "sym": true,
+   "kicker": "On a bridge",
+   "a": {
+    "h": "Zhuangzi",
+    "small": "the fish are happy"
+   },
+   "b": {
+    "h": "Huizi",
+    "small": "the logician: can one know it?"
+   }
+  },
+  {
+   "at": "12.1",
+   "type": "timeline",
+   "kicker": "An immense reception",
+   "points": [
+    {
+     "y": "2nd c. BC",
+     "t": "Han: official doctrine"
+    },
+    {
+     "y": "1st century",
+     "t": "Buddhism arrives"
+    },
+    {
+     "y": "1905",
+     "t": "exams end"
+    }
+   ],
+   "small": "the imperial examinations, based on the classics, selected officials"
+  },
+  {
+   "at": "12.4",
+   "type": "eq",
+   "kicker": "Zhu Xi, 12th century · Neo-Confucianism",
+   "terms": [
+    {
+     "gr": "li",
+     "me": "principle, the rational pattern of each thing"
+    },
+    {
+     "gr": "qi",
+     "me": "material energy"
+    }
+   ],
+   "result": {
+    "gr": "≈ form and matter",
+    "me": "the comparison with Aristotle"
+   }
+  },
+  {
+   "at": "12.5",
+   "type": "big",
+   "kicker": "Matteo Ricci arrives in China in 1582",
+   "h": "Dressed<br>as a scholar",
+   "small": "Christianity as the fulfillment of what was best in Confucius"
+  },
+  {
+   "at": "12.7",
+   "type": "sage",
+   "id": "leibniz",
+   "h2": "A discourse on the natural theology of the Chinese",
+   "tag": "early 18th century · full of admiration for their moral wisdom"
+  },
+  {
+   "at": "13.1",
+   "type": "duo",
+   "a": "confucio",
+   "b": "aristoteles",
+   "small": "the assessment from realism:",
+   "big": "ethics, forming character through practice"
+  },
+  {
+   "at": "13.4",
+   "type": "quote",
+   "src": "Aristotle · <i>Ethics</i>",
+   "text": "We become just by practicing justice, as we become lyre players by playing the lyre."
+  },
+  {
+   "at": "13.5",
+   "type": "sage",
+   "id": "tomas",
+   "quote": "The proper effect of law is to make good those to whom it is given.",
+   "h2": "the echo of government by virtue"
+  },
+  {
+   "at": "13.6",
+   "type": "thesis",
+   "left": "rectifying names",
+   "op": "≈",
+   "right": "truthfulness",
+   "small": "the virtue that fits words to things"
+  },
+  {
+   "at": "13.7",
+   "type": "chips",
+   "kicker": "Piety and religion, parts of justice",
+   "items": [
+    "parents",
+    "country",
+    "God"
+   ],
+   "small": "we give what we owe, never able to repay it in full · and the golden rule, natural law"
+  },
+  {
+   "at": "14.1",
+   "type": "quote",
+   "src": "Thomas Aquinas · the seeds of the virtues",
+   "text": "The virtues are in us by nature according to a certain aptitude and inchoation.",
+   "tag": "like Mencius’s sprouts: not complete, they must be cultivated"
+  },
+  {
+   "at": "14.4",
+   "type": "term",
+   "kicker": "The child at the well, an admirable example",
+   "term": "synderesis",
+   "def": "the natural habit of the first practical principles: good is to be done and evil avoided"
+  },
+  {
+   "at": "14.5",
+   "type": "vs",
+   "kicker": "And Xunzi?",
+   "no": {
+    "h": "Bad nature",
+    "d": "realism would not accept it"
+   },
+   "yes": {
+    "h": "Wounded nature",
+    "d": "its good is not destroyed, but diminished"
+   }
+  },
+  {
+   "at": "14.8",
+   "type": "list",
+   "kicker": "Each in its place",
+   "items": [
+    "Mencius is right at the root",
+    "Xunzi is right: education and law are necessary",
+    "Legalism, seeking only obedience, ends in tyranny"
+   ]
+  },
+  {
+   "at": "15.1",
+   "type": "big",
+   "kicker": "The <i>Daodejing</i> and the <i>Summa</i>",
+   "h": "No name<br>encompasses him",
+   "small": "of God we know more what he is not than what he is"
+  },
+  {
+   "at": "15.3",
+   "type": "mega",
+   "kicker": "An echo of wu wei in Scripture",
+   "word": "suaviter",
+   "h2": "divine wisdom orders all things sweetly",
+   "small": "God governs without doing violence to natures, moving each thing according to its mode"
+  },
+  {
+   "at": "15.5",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "Art imitates nature",
+   "tag": "the good craftsman, like Ding, follows the real articulations of things"
+  },
+  {
+   "at": "15.6",
+   "type": "vs",
+   "kicker": "Two differences",
+   "no": {
+    "h": "An impersonal Dao",
+    "d": "acts by spontaneity"
+   },
+   "yes": {
+    "h": "A personal God",
+    "d": "intelligence and love: creates freely"
+   }
+  },
+  {
+   "at": "15.8",
+   "type": "compare",
+   "a": {
+    "h": "Relativism",
+    "small": "some pages of Zhuangzi"
+   },
+   "b": {
+    "h": "Non-contradiction",
+    "small": "the firmest principle, for Aristotle"
+   },
+   "arrow": "clashes with",
+   "small": "one can doubt about the fish; not about everything without affirming something"
+  }
+ ],
+ "fin": "Now, read the Daodejing, the Analects and Zhuangzi with your own eyes."
+}

@@ -1,0 +1,778 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s5-09.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.6",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "e-25.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.5",
+   "img": "academia/sem-5.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-agustin.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-avicena.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.5",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "e-29.jpg",
+   "move": "up"
+  },
+  {
+   "at": "5.6",
+   "img": "e-23.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "e-30.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "cos-campo-profundo.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.4",
+   "img": "e-38.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "e-31.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.6",
+   "img": "esc-socrates.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.1",
+   "img": "e-27.jpg",
+   "move": "l"
+  },
+  {
+   "at": "10.3",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "11.1",
+   "img": "e-35.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.1",
+   "img": "obras/piedad.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.1",
+   "img": "e-4.jpg",
+   "move": "l"
+  },
+  {
+   "at": "13.6",
+   "img": "e-7.jpg",
+   "move": "out"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.1",
+   "img": "academia/s5-09.jpg",
+   "move": "up"
+  },
+  {
+   "at": "15.4",
+   "img": "esc-tomas.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "A problem of texts",
+   "h": "He died young<br>and left almost everything unfinished",
+   "small": "at forty-two or forty-three"
+  },
+  {
+   "at": "1.3",
+   "type": "list",
+   "kicker": "His commentary on the <i>Sentences</i>",
+   "items": [
+    "<i>Lectura</i> · Oxford lectures, around 1298",
+    "<i>Ordinatio</i> · the revision, with disciples’ additions",
+    "<i>Reportationes</i> · notes from his Paris classes"
+   ]
+  },
+  {
+   "at": "1.4",
+   "type": "vs",
+   "kicker": "<i>Speculative Grammar</i>",
+   "no": {
+    "h": "Scotus",
+    "d": "the attribution for centuries"
+   },
+   "yes": {
+    "h": "Thomas of Erfurt",
+    "d": "its real author"
+   }
+  },
+  {
+   "at": "1.6",
+   "type": "sage",
+   "id": "heidegger",
+   "h2": "His habilitation thesis, in 1915, on that text",
+   "tag": "believing it to be by Scotus"
+  },
+  {
+   "at": "1.7",
+   "type": "big",
+   "kicker": "Since 1950 · the critical edition in the Vatican",
+   "h": "Be wary of<br>old textbooks",
+   "small": "many quotations came from spurious texts"
+  },
+  {
+   "at": "2.1",
+   "type": "compare",
+   "kicker": "June 1303 · a political crisis",
+   "sym": true,
+   "a": {
+    "h": "Philip the Fair",
+    "small": "king of France"
+   },
+   "b": {
+    "h": "Boniface VIII",
+    "small": "the pope"
+   },
+   "small": "an appeal against the pope to a council: Scotus refuses to sign"
+  },
+  {
+   "at": "2.3",
+   "type": "timeline",
+   "kicker": "A short life",
+   "points": [
+    {
+     "y": "1303",
+     "t": "leaves France"
+    },
+    {
+     "y": "1305",
+     "t": "master"
+    },
+    {
+     "y": "1307",
+     "t": "Cologne"
+    },
+    {
+     "y": "1308",
+     "t": "dies, Nov. 8"
+    }
+   ]
+  },
+  {
+   "at": "2.5",
+   "type": "vs",
+   "kicker": "His constant interlocutor",
+   "soft": true,
+   "no": {
+    "h": "Thomas",
+    "d": ""
+   },
+   "yes": {
+    "h": "Henry of Ghent",
+    "d": "secular master in Paris, 1270s and 1280s"
+   }
+  },
+  {
+   "at": "2.6",
+   "type": "pills",
+   "kicker": "What Henry defended",
+   "pills": [
+    "analogy of being",
+    "divine illumination",
+    "intentional distinction"
+   ],
+   "h2": "Scotus argues with him with relentless precision"
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "<i>Ordinatio</i>, distinction 3, question 4",
+   "h": "Against Henry’s<br>illumination",
+   "small": "heir to Augustine and Bonaventure"
+  },
+  {
+   "at": "3.3",
+   "type": "checks",
+   "h2": "Natural certainty without special light",
+   "items": [
+    "first principles: the terms show the truth",
+    "what is known by experience",
+    "our own acts: I understand, I am awake"
+   ]
+  },
+  {
+   "at": "3.5",
+   "type": "quote",
+   "src": "Scotus · a principle that rests in the soul",
+   "text": "Whatever happens in most cases from a non-free cause is its natural effect.",
+   "tag": "an early theory of induction"
+  },
+  {
+   "at": "3.8",
+   "type": "vs",
+   "kicker": "The Subtle Doctor, defender of natural reason",
+   "soft": true,
+   "no": {
+    "h": "Augustinianism",
+    "d": "of his day"
+   },
+   "yes": {
+    "h": "Aristotelian realism",
+    "d": "here, Scotus is its ally"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "duo",
+   "a": "averroes",
+   "b": "avicena",
+   "small": "is the subject of metaphysics God?",
+   "big": "No: being as being"
+  },
+  {
+   "at": "4.4",
+   "type": "compare",
+   "kicker": "God: not the subject, but the culmination",
+   "sym": true,
+   "a": {
+    "h": "Finite",
+    "small": ""
+   },
+   "b": {
+    "h": "Infinite",
+    "small": ""
+   },
+   "small": "being encompasses both: a richer doctrine of the transcendentals"
+  },
+  {
+   "at": "4.5",
+   "type": "words",
+   "kicker": "Besides the one, the true and the good",
+   "big": "disjunctive transcendentals",
+   "items": [
+    "finite or infinite",
+    "necessary or contingent",
+    "cause or caused"
+   ],
+   "small": "together they exhaust being"
+  },
+  {
+   "at": "4.6",
+   "type": "pills",
+   "kicker": "Pure perfections",
+   "pills": [
+    "wisdom",
+    "will"
+   ],
+   "h2": "no imperfection in their concept · metaphysics, the transcendental science"
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "Number 39 · univocity",
+   "h": "A methodological<br>argument"
+  },
+  {
+   "at": "5.3",
+   "type": "steps",
+   "src": "Every metaphysical inquiry about God",
+   "items": [
+    "take the formal notion: wisdom",
+    "remove the imperfection it has in creatures",
+    "attribute it to God in the highest degree"
+   ]
+  },
+  {
+   "at": "5.4",
+   "type": "thesis",
+   "left": "concept kept",
+   "op": "=",
+   "right": "concept taken",
+   "small": "if it were different, we would not know what we were talking about"
+  },
+  {
+   "at": "5.6",
+   "type": "compare",
+   "a": {
+    "h": "Creatures",
+    "small": "we form every concept from them"
+   },
+   "b": {
+    "h": "God",
+    "small": "in this life we do not see him"
+   },
+   "arrow": "common core",
+   "small": "without it, natural theology would be impossible"
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "h": "If the concept is common,<br>how do they differ?",
+   "small": "Scotus answers with the intrinsic mode · think of whiteness"
+  },
+  {
+   "at": "6.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Degree ten",
+    "small": "whiteness"
+   },
+   "b": {
+    "h": "Degree three",
+    "small": "whiteness"
+   },
+   "small": "the degree adds no other quality: it is a mode of whiteness itself"
+  },
+  {
+   "at": "6.5",
+   "type": "term",
+   "kicker": "God’s infinity",
+   "term": "intrinsic mode",
+   "def": "not an added attribute: so “infinite being” is the most perfect and simplest concept of God"
+  },
+  {
+   "at": "6.7",
+   "type": "pills",
+   "kicker": "Not univocal across the board",
+   "strike": [
+    "flattening of reality"
+   ],
+   "pills": [
+    "technical univocity",
+    "and limited"
+   ],
+   "h2": "not for ultimate differences or their properties"
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "<i>Treatise on the First Principle</i> · <i>Ordinatio</i>",
+   "h": "The most elaborate proof<br>of the Middle Ages"
+  },
+  {
+   "at": "7.2",
+   "type": "vs",
+   "kicker": "A modal starting point",
+   "no": {
+    "h": "Something moves",
+    "d": ""
+   },
+   "yes": {
+    "h": "Something is producible",
+    "d": "possible: it holds even if the world did not exist"
+   }
+  },
+  {
+   "at": "7.4",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Accidental",
+    "small": "grandfather, father, son: the father begets even if the grandfather has died"
+   },
+   "b": {
+    "h": "Essential",
+    "small": "the hand moves the stick and the stick moves the stone"
+   },
+   "small": "two orders of causes"
+  },
+  {
+   "at": "7.5",
+   "type": "list",
+   "kicker": "An infinite essential series is impossible",
+   "h2": "There is something first…",
+   "items": [
+    "in efficiency",
+    "in finality",
+    "in eminence",
+    "and this first is one and infinite"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "big",
+   "kicker": "<i>Ordinatio</i> II, distinction 3 · six answers",
+   "h": "What makes<br>this individual this one?"
+  },
+  {
+   "at": "8.3",
+   "type": "checks",
+   "no": true,
+   "h2": "What he rejects",
+   "items": [
+    "the nature individual of itself: it could not be common",
+    "a double negation (Henry): it makes nothing positive"
+   ]
+  },
+  {
+   "at": "8.5",
+   "type": "pills",
+   "kicker": "Common and repeatable",
+   "strike": [
+    "existence",
+    "quantity",
+    "matter"
+   ],
+   "pills": [
+    "do not individuate"
+   ]
+  },
+  {
+   "at": "8.6",
+   "type": "duo",
+   "a": "socrates",
+   "b": "platon",
+   "small": "what distinguishes them must be",
+   "big": "positive, intrinsic, incommunicable"
+  },
+  {
+   "at": "8.7",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "It does not add",
+    "small": "new content to the nature"
+   },
+   "b": {
+    "h": "It makes it this",
+    "small": "intelligible in itself"
+   },
+   "small": "in this life we do not grasp it with a proper concept"
+  },
+  {
+   "at": "9.1",
+   "type": "compare",
+   "kicker": "An innovation with an enormous future",
+   "sym": true,
+   "a": {
+    "h": "Abstractive",
+    "small": "the nature, regardless of whether it exists"
+   },
+   "b": {
+    "h": "Intuitive",
+    "small": "the thing as existing and present"
+   }
+  },
+  {
+   "at": "9.3",
+   "type": "list",
+   "kicker": "Where he applies it",
+   "items": [
+    "the beatific vision, which must be intuitive",
+    "hesitantly: some imperfect intuition of the present singular"
+   ]
+  },
+  {
+   "at": "9.5",
+   "type": "sage",
+   "id": "ockham",
+   "h2": "He will make this distinction the center of his theory of knowledge",
+   "tag": "next week"
+  },
+  {
+   "at": "9.6",
+   "type": "big",
+   "kicker": "Scotus’s consistency",
+   "h": "If the individual is real,<br>it must be knowable",
+   "small": "one of the roots of the modern attention to the singular and the existent"
+  },
+  {
+   "at": "10.1",
+   "type": "mega",
+   "kicker": "Questions on the <i>Metaphysics</i> IX, 15",
+   "word": "synchronic contingency",
+   "h2": "a bolder idea"
+  },
+  {
+   "at": "10.3",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "What is cannot not be while it is",
+   "tag": "contingency appears only in time"
+  },
+  {
+   "at": "10.4",
+   "type": "vs",
+   "kicker": "At the same instant, the power to will the opposite",
+   "no": {
+    "h": "Being able to change later",
+    "d": ""
+   },
+   "yes": {
+    "h": "Not being determined now",
+    "d": "that is freedom"
+   }
+  },
+  {
+   "at": "10.6",
+   "type": "checks",
+   "h2": "Consequences",
+   "items": [
+    "the world is contingent because God wills freely",
+    "happiness lies in love rather than vision",
+    "the will, the nobler power"
+   ]
+  },
+  {
+   "at": "11.1",
+   "type": "big",
+   "kicker": "<i>Ordinatio</i> III, distinction 37",
+   "h": "Two senses of<br>natural law"
+  },
+  {
+   "at": "11.3",
+   "type": "term",
+   "kicker": "Strict sense · first tablet",
+   "term": "evident from their terms",
+   "def": "and what follows necessarily from them: that God is to be loved"
+  },
+  {
+   "at": "11.5",
+   "type": "compare",
+   "kicker": "Broad sense · second tablet",
+   "a": {
+    "h": "Not killing, not stealing",
+    "small": "highly consonant, not necessary"
+   },
+   "b": {
+    "h": "Dispensable",
+    "small": "the Old Testament cases"
+   },
+   "arrow": "God could"
+  },
+  {
+   "at": "11.7",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "Dangerous voluntarism",
+    "d": "what many have seen"
+   },
+   "yes": {
+    "h": "Ordered will",
+    "d": "God never wills against his wisdom"
+   }
+  },
+  {
+   "at": "12.1",
+   "type": "big",
+   "kicker": "A decisive influence",
+   "h": "The Immaculate<br>Conception",
+   "small": "Thomas and Bonaventure, following Bernard: sanctified after her conception"
+  },
+  {
+   "at": "12.3",
+   "type": "compare",
+   "kicker": "Scotus turns the argument around",
+   "a": {
+    "h": "Freeing",
+    "small": "from sin already contracted"
+   },
+   "b": {
+    "h": "Preserving",
+    "small": "from contracting it"
+   },
+   "arrow": "more perfect redemption",
+   "small": "Mary, preserved from the first instant"
+  },
+  {
+   "at": "12.6",
+   "type": "eq",
+   "kicker": "A later formula, not his",
+   "terms": [
+    {
+     "gr": "could",
+     "me": "God could do it"
+    },
+    {
+     "gr": "fitting",
+     "me": "it was fitting to do it"
+    }
+   ],
+   "result": {
+    "gr": "did it",
+    "me": "defined as dogma in 1854"
+   }
+  },
+  {
+   "at": "12.8",
+   "type": "thesis",
+   "left": "greatest perfection",
+   "op": "+",
+   "right": "divine freedom",
+   "small": "turned into a criterion of reasoning",
+   "tag": "Scotus’s style"
+  },
+  {
+   "at": "13.1",
+   "type": "big",
+   "kicker": "16th and 17th centuries",
+   "h": "Perhaps the<br>largest school",
+   "small": "in the European universities"
+  },
+  {
+   "at": "13.3",
+   "type": "mega",
+   "kicker": "The humanists’ mockery",
+   "word": "dunce",
+   "h2": "“dunce,” from the name Duns"
+  },
+  {
+   "at": "13.4",
+   "type": "quote",
+   "src": "Gerard Manley Hopkins, Jesuit · a sonnet",
+   "text": "Of realty the rarest-veinèd unraveller.",
+   "tag": "Peirce, founder of pragmatism, took haecceity from him"
+  },
+  {
+   "at": "13.6",
+   "type": "vs",
+   "kicker": "The origin of secular modernity?",
+   "no": {
+    "h": "Univocity of reality",
+    "d": "God and creatures on the same plane"
+   },
+   "yes": {
+    "h": "Univocity of the concept",
+    "d": "what the specialists reply"
+   }
+  },
+  {
+   "at": "14.1",
+   "type": "big",
+   "kicker": "The realist evaluation",
+   "h": "The first objection<br>comes from Aristotle"
+  },
+  {
+   "at": "14.3",
+   "type": "quote",
+   "src": "Aristotle · <i>Metaphysics</i> III",
+   "text": "Neither being nor unity can be a genus.",
+   "tag": "the differences also are"
+  },
+  {
+   "at": "14.4",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "Being is said in many ways, but in relation to one",
+   "tag": "<i>Metaphysics</i> IV"
+  },
+  {
+   "at": "14.5",
+   "type": "pills",
+   "kicker": "Thomas · <i>Summa</i> I, q. 13",
+   "strike": [
+    "univocally",
+    "purely equivocally"
+   ],
+   "pills": [
+    "analogy",
+    "proportion"
+   ]
+  },
+  {
+   "at": "14.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Scotus asks for",
+    "small": "a common concept"
+   },
+   "b": {
+    "h": "Analogy gives one",
+    "small": "without flattening being"
+   },
+   "small": "being: the grasp of an act each thing exercises in its own measure"
+  },
+  {
+   "at": "15.1",
+   "type": "checks",
+   "h2": "The insight of the <i>haecceitas</i>",
+   "items": [
+    "the individual is not an indifferent instance of the species",
+    "its dignity is irreducible"
+   ]
+  },
+  {
+   "at": "15.3",
+   "type": "compare",
+   "kicker": "Without a new formality",
+   "sym": true,
+   "a": {
+    "h": "Many",
+    "small": "quantified matter"
+   },
+   "b": {
+    "h": "This one",
+    "small": "its act of being; in persons, rational subsistence"
+   }
+  },
+  {
+   "at": "15.4",
+   "type": "quote",
+   "src": "Thomas · <i>Summa</i> I-II",
+   "text": "The root of freedom is the will as subject, but as cause it is reason.",
+   "tag": "no finite good is the total good"
+  },
+  {
+   "at": "15.6",
+   "type": "chain",
+   "kicker": "What realism preserves",
+   "nodes": [
+    {
+     "h": "freedom"
+    },
+    {
+     "h": "the individual"
+    },
+    {
+     "h": "speaking about God"
+    }
+   ],
+   "small": "without separating will from reason or concept from being"
+  }
+ ],
+ "fin": "Now, read Scotus in the Ordinatio: his argument for univocity, step by step."
+}

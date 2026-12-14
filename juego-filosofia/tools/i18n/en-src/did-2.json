@@ -1,0 +1,1662 @@
+{
+ "s5-1": {
+  "frase": "In the thirteenth century, universities, translations of Aristotle, mendicant friars, and the disputed question create the framework of high scholasticism.",
+  "ideas": [
+   "The university is born as a guild of masters and students; in Paris the arts faculty teaches logic and natural philosophy, and more and more of it is Aristotle.",
+   "Translations from Greek and Arabic return nearly all of Aristotle to the Latin West; after the bans of 1210 and 1215, Paris makes him required reading in 1255.",
+   "The disputed question forces one to set out the opposing objections first, then the authority, the master’s answer, and the reply to each objection."
+  ],
+  "glosario": [
+   [
+    "Universitas",
+    "A Latin word meaning “totality” or “corporation”; here, the guild of masters and students organized to defend their rights, the origin of the university."
+   ],
+   [
+    "Arts faculty",
+    "The entry faculty of the medieval university, where logic and natural philosophy were taught; above it stood theology, law, and medicine."
+   ],
+   [
+    "Peter Lombard’s Sentences",
+    "A theological textbook in four books, composed around 1155, on which every candidate for master of theology had to comment; hence the many “commentaries on the Sentences.”"
+   ],
+   [
+    "Mendicant orders",
+    "Communities founded by Francis of Assisi and Dominic de Guzmán that lived in poverty, on alms, in the cities, devoted to preaching; their friars won university chairs."
+   ],
+   [
+    "Quaestio disputata",
+    "Latin: “disputed question.” A form of teaching born from the disputatio: a yes-or-no question, objections, an argument “to the contrary,” the master’s answer, and the replies to the objections."
+   ],
+   [
+    "Quodlibet",
+    "Latin: “whatever you like.” A public disputation in which anyone could put any question at all to the master."
+   ]
+  ],
+  "esquema": [
+   "Starting point: patristic, Arabic, and Jewish currents converge in Paris and Oxford.",
+   "Institution: the university is born, with the arts faculty as its gateway.",
+   "Sources: translations recover Aristotle; after suspicion and bans, he prevails in 1255.",
+   "Protagonists: the mendicant orders take university chairs despite the conflict with the secular masters.",
+   "Method: the disputed question demands taking the opponent’s best arguments seriously."
+  ],
+  "pensar": "Aquinas says that whoever hears only authorities goes away empty. What is the difference between knowing that something is so and understanding why it is so?"
+ },
+ "s5-2": {
+  "frase": "Albert the Great sought to make the whole of Aristotle’s philosophy intelligible to the Latins, marking off the method of natural science without giving up the faith.",
+  "ideas": [
+   "Albert paraphrased nearly all of Aristotle and supplemented him with Avicenna, Averroes, and digressions of his own; his method was encyclopedic: expound, complete, harmonize.",
+   "As a naturalist, he held that natural science investigates the causes in things and does not simply accept what is reported; in studying nature it sets miracles aside.",
+   "He is no pure Aristotelian: Pseudo-Dionysius and the Book of Causes give him the Neoplatonic picture of being flowing from the first principle."
+  ],
+  "glosario": [
+   [
+    "Paraphrase of Aristotle",
+    "An exposition of Aristotle’s work that Albert writes in his own words, supplemented with other sources and his own digressions, to make it intelligible to the Latins."
+   ],
+   [
+    "Autonomy of natural science",
+    "Albert’s thesis that, in dealing with natural things, one asks what nature can do through its own causes, without denying miracles, which are not its subject matter."
+   ],
+   [
+    "Book of Causes",
+    "An Arabic treatise that circulated under Aristotle’s name; Aquinas noticed that it derives from Proclus’s Elements of Theology. Albert paraphrased it."
+   ],
+   [
+    "Albertine Neoplatonism",
+    "The legacy Albert takes from Dionysius and the Book of Causes: being flowing from the first principle, and the intellect as light; it inspired Dietrich of Freiberg and Eckhart."
+   ],
+   [
+    "Experience and causes",
+    "Albert’s principle: natural science does not consist in accepting what is told, but in investigating causes through one’s own observations, correcting the ancients if need be."
+   ]
+  ],
+  "esquema": [
+   "Project: to make the whole of Aristotle’s science intelligible to the Latins.",
+   "Natural method: investigate causes through experience, marking off the field of theology.",
+   "Limit: Aristotle was a man and could be wrong.",
+   "Neoplatonic background: Dionysius and the Book of Causes.",
+   "Assessment: a complete Aristotle, which Aquinas will turn into a metaphysics centered on being."
+  ],
+  "pensar": "Albert says that if Aristotle was a man, he could be wrong. Which authorities today do you trust in a way you would never put to the test?"
+ },
+ "s5-3": {
+  "frase": "In On Being and Essence, Aquinas shows that in every creature essence is distinct from being, and that only in God are they identical.",
+  "ideas": [
+   "Essence is what the definition signifies, that by which a thing is what it is; in composite substances it includes matter and form, not form alone.",
+   "Nature considered in itself is neither one nor many; it is singular in individuals and universal in the intellect through abstraction: a moderate realism.",
+   "I can understand what a man or a phoenix is without knowing whether it exists; therefore being is distinct from essence, except in that whose essence is its being: God."
+  ],
+  "glosario": [
+   [
+    "Being (ens)",
+    "In one sense, what is divided into the ten categories and exists in reality; in another, the truth of a proposition, as when we say that blindness “is.”"
+   ],
+   [
+    "Essence or quiddity",
+    "What the definition signifies, that by which a thing is what it is; “quiddity” comes from the Latin quid, “what.” It is also called form or nature."
+   ],
+   [
+    "Designated matter",
+    "Matter considered under determinate dimensions, such as these bones and this flesh; for Aquinas it is the principle of individuation."
+   ],
+   [
+    "Nature absolutely considered",
+    "Nature taken in itself, according to Avicenna: it is neither one nor many, neither universal nor singular; it exists as singular in individuals and as universal in the intellect."
+   ],
+   [
+    "Distinction between essence and being",
+    "The thesis that in every creature being does not belong to the essence but is received and caused by another; only in God is the essence his very being."
+   ]
+  ],
+  "esquema": [
+   "Problem: being and essence are the first things the intellect conceives; a small error at the start grows.",
+   "Definitions: two senses of being; essence is what the definition expresses.",
+   "Individuation and universals: designated matter and nature absolutely considered.",
+   "Argument: understanding what something is does not mean knowing whether it exists; being comes from outside.",
+   "Conclusion: only one thing is pure being, God; even the angels are essence and being."
+  ],
+  "pensar": "If you can say what a phoenix and a horse are, what does the horse have that the phoenix lacks, and where does it get it from?"
+ },
+ "s5-4": {
+  "frase": "For Aquinas, being is the act of all acts: creatures share in it as limited by their essence, and we speak of God by analogy.",
+  "ideas": [
+   "Aquinas goes beyond Aristotle: form itself is in potency with respect to being, which is the actuality of all acts and the perfection of all perfections.",
+   "An act that is received is limited by the potency: essence measures being, and that is why there are degrees; God does not receive being, he is subsistent being itself.",
+   "Names are said of God and creatures neither univocally nor equivocally, but by analogy, according to the order of the creature to God as to its cause."
+  ],
+  "glosario": [
+   [
+    "Actus essendi",
+    "Latin: “act of being.” Being understood not as the mere fact of being there, but as the most radical perfection, without which no form would be anything."
+   ],
+   [
+    "Ipsum esse subsistens",
+    "Latin: “subsistent being itself.” God, in whom essence and being are identical, and who has being without any limit, without receiving it from another."
+   ],
+   [
+    "Participation",
+    "Having partially what another has totally; creatures are not their being, but share in the being that God is. A Platonic idea transformed by Aquinas."
+   ],
+   [
+    "Limitation of act by potency",
+    "The principle that an act received in a potency is limited by it; thus essence measures the being it receives and explains the degrees among beings."
+   ],
+   [
+    "Analogy of being",
+    "A mode of predication midway between univocity and equivocity: being and other names are said of God and creatures according to their relation to one principle."
+   ]
+  ],
+  "esquema": [
+   "Question: what is the being that in creatures is distinct from essence?",
+   "Thesis: being is the act of acts; form is in potency with respect to it.",
+   "Principle: received act is limited by potency; God is subsistent being.",
+   "Consequence: creatures share in being; creation is the communication of being.",
+   "Problem and solution: neither univocity nor equivocity, but analogy; how to systematize it is debated."
+  ],
+  "pensar": "If you say “God is good” and “my friend is good,” do you use “good” in the same way, in a completely different way, or in some other way? How would you justify it?"
+ },
+ "s5-5": {
+  "frase": "God’s existence is not self-evident to us, but it can be demonstrated from its effects: the five ways lead from what we see to a first cause.",
+  "ideas": [
+   "“God exists” is self-evident in itself, but not to us; that is why Aquinas refuses to move from concept to existence and demonstrates from effects.",
+   "The ways speak of a series of present dependence, like hand, stick, and stone, not of a chain in time; they are meant to hold even in an eternal world.",
+   "We know more about what God is not than about what he is; with Dionysius one affirms, denies every limit, and affirms eminently, against Maimonides’s agnosticism."
+  ],
+  "glosario": [
+   [
+    "Demonstration quia",
+    "From the Latin quia, “that”: a demonstration that starts from effects to show that their cause exists; this is how Aquinas proves the existence of God, who has no cause."
+   ],
+   [
+    "Five ways",
+    "Arguments in the Summa Theologiae I q.2 a.3 that start from motion, efficient cause, the possible and the necessary, degrees of perfection, and the governance of the world."
+   ],
+   [
+    "Essentially ordered causal series",
+    "A series of causes that depend on one another here and now in order to act, like the hand moving the stick moving the stone; in it there can be no infinite regress."
+   ],
+   [
+    "Negative way",
+    "The path that denies of God every limit and every imperfection of creatures, since we know rather what God is not than what he is."
+   ],
+   [
+    "Way of eminence",
+    "The path that affirms of God the perfections of creatures in the supreme degree, surpassing our imperfect way of signifying them."
+   ],
+   [
+    "Divine names",
+    "Names such as good or wise which, according to Aquinas, are said of God properly and not only negatively, even though our way of signifying them is imperfect."
+   ]
+  ],
+  "esquema": [
+   "Question: is it self-evident that God exists? In itself, yes; to us, no.",
+   "Method: demonstrate from effects, not from the concept.",
+   "Ways: motion, causes, contingency, degrees, and finality lead to a first.",
+   "Clarification: a series of present dependence, valid even if the world were eternal; the third way is disputed.",
+   "Limit: identifying that first with God requires further questions; we speak of him by negation and by eminence."
+  ],
+  "pensar": "When one thing depends right now on another in order to exist or move, can the whole series hold itself up without something that does not depend? Why?"
+ },
+ "s5-6": {
+  "frase": "Aquinas holds that the intellectual soul is both the form of the body and subsistent, so that the human being is one and his soul incorruptible.",
+  "ideas": [
+   "The intellect knows the nature of all bodies without a bodily organ; it acts on its own, so it subsists, and having no matter, it is incorruptible.",
+   "The one who senses is the same one who understands: the intellectual principle is the form of this man, the only substantial form, and the separated soul is not the person.",
+   "We know starting from the senses: each soul’s agent intellect abstracts the intelligible from images; this is against Averroes’s single intellect."
+  ],
+  "glosario": [
+   [
+    "Soul as form of the body",
+    "An Aristotelian thesis that Aquinas adopts: the soul is the first act of the body, which gives it being; the same man who senses is the one who understands."
+   ],
+   [
+    "Subsistence of the soul",
+    "The intellectual soul acts on its own, without a bodily organ, and what acts on its own subsists on its own; having no matter, it cannot decay."
+   ],
+   [
+    "Unity of substantial form",
+    "Aquinas’s thesis: in the human being there is only one substantial form, the intellective soul, which gives at once being, life, sensation, and understanding."
+   ],
+   [
+    "Phantasm or sense image",
+    "From the Greek phántasma, “appearance, image”: a sensory representation from which the intellect starts in order to know, and to which it must turn while it lives in the body."
+   ],
+   [
+    "Agent and possible intellect",
+    "Powers of each soul: the agent makes images actually intelligible, as light makes colors visible; the possible receives the intelligible species and understands."
+   ],
+   [
+    "Monopsychism",
+    "From the Greek mónos, “one alone,” and psyché, “soul”: the thesis attributed to Averroes that the possible intellect is one for all human beings; Aquinas fights it."
+   ]
+  ],
+  "esquema": [
+   "Dilemma: Plato secures immortality; Aristotle, the unity of the human being.",
+   "First thesis: the intellectual soul is incorporeal, subsistent, and incorruptible.",
+   "Second thesis: that same soul is the only form of the body; “my soul is not I.”",
+   "Knowledge: from the senses to the intellect, by abstraction through one’s own agent intellect.",
+   "Controversy: against the single intellect, since then one could not say that this man understands."
+  ],
+  "pensar": "If a single mind did the thinking in all human beings, would it make sense to say “I have understood this”? What would be lost of personal responsibility?"
+ },
+ "s5-7": {
+  "frase": "The human being seeks an ultimate end that only God satisfies; the virtues and natural law direct him toward it, and grace perfects nature.",
+  "ideas": [
+   "No created good is enough: perfect happiness lies in the vision of God, although in this life there can be an imperfect happiness according to virtue.",
+   "Law is an ordinance of reason for the common good, promulgated by the one who has care of the community; natural law is the rational creature’s participation in the eternal law.",
+   "A human law contrary to natural law is a corruption of law; and reason does not contradict faith, because both come from God."
+  ],
+  "glosario": [
+   [
+    "Ultimate end and beatitude",
+    "Every agent acts for an end, and there must be an ultimate one; perfect beatitude consists in the vision of the divine essence, the only good that satisfies the will."
+   ],
+   [
+    "Cardinal and theological virtues",
+    "The cardinal virtues, prudence, justice, fortitude, and temperance, are habits that perfect the powers; the theological ones, faith, hope, and charity, are infused by God."
+   ],
+   [
+    "Eternal law",
+    "The plan of divine wisdom that directs all things toward their end."
+   ],
+   [
+    "Natural law",
+    "The rational creature’s participation in the eternal law, the light of reason by which we discern good and evil; its first precept: do good and avoid evil."
+   ],
+   [
+    "Human law and unjust law",
+    "Human law derives from natural law by conclusion or by determination; a law that contradicts it is not law but a corruption of law, and does not bind in conscience."
+   ],
+   [
+    "Preambles of faith",
+    "Truths about God accessible to reason, such as that he exists and is one, which it was also fitting to reveal, because by reason only a few would reach them, late and with errors."
+   ]
+  ],
+  "esquema": [
+   "End: no created good satisfies; only God is perfect happiness.",
+   "Means: acquired and infused virtues perfect the powers.",
+   "Law: a work of reason, for the common good, by legitimate authority, and promulgated.",
+   "Levels: eternal, natural, and human; an unjust law does not bind in conscience.",
+   "Faith and reason: they do not contradict each other; grace does not destroy nature, it perfects it."
+  ],
+  "pensar": "If someone has wealth, fame, health, and pleasure and still wants more, what does that desire reveal about what they are really seeking?"
+ },
+ "s5-8": {
+  "frase": "Bonaventure conceives philosophy as a road to God that must not stop at itself; in 1277 the Paris condemnations mark a turning point.",
+  "ideas": [
+   "The Journey ascends from the traces of God in the world to his image in the mind and to God as being and good, until the affection passes over entirely into God.",
+   "Pure being is the first thing to enter the intellect, but we do not notice it, just as the eye intent on colors does not see the light by which it sees them.",
+   "In 1277 Tempier condemned 219 propositions, some perhaps Aquinas’s; the condemnation reinforced the emphasis on divine omnipotence and freedom."
+  ],
+  "glosario": [
+   [
+    "Journey of the Mind",
+    "A work of 1259 in which Bonaventure describes six steps of ascent to God, from outside to inside and from inside upward, to a mystical ecstasy."
+   ],
+   [
+    "Trace and image",
+    "Trace: God’s footprint in the sensible world; image: the human mind, whose memory, intelligence, and will reflect the Trinity."
+   ],
+   [
+    "Illumination",
+    "The doctrine that certain knowledge requires God’s eternal reasons to intervene as a rule, not seen directly but perceived along with things."
+   ],
+   [
+    "Exemplarism",
+    "The doctrine that things are copies of the divine ideas, which are their models or exemplars."
+   ],
+   [
+    "Condemnations of 1277",
+    "The condemnation of 219 propositions by the bishop of Paris, Stephen Tempier, on March 7, 1277, followed days later by Kilwardby’s condemnation of thirty theses at Oxford."
+   ],
+   [
+    "Divine omnipotence",
+    "God’s unlimited power; the 1277 condemnations rejected theses that restricted it, such as that God could not make several worlds."
+   ]
+  ],
+  "esquema": [
+   "Framework: Franciscan Augustinian tradition; philosophy as a road subordinate to wisdom.",
+   "Ascent: traces, image, God as being and good, mystical ecstasy.",
+   "Metaphysics: being is the first thing known, though we do not notice it.",
+   "Contrast with Aquinas: illumination versus agent intellect; the eternity of the world.",
+   "Outcome: the 1277 condemnations and a new emphasis on divine omnipotence and freedom."
+  ],
+  "pensar": "If being is the first thing we know and yet we do not notice it, what other obvious things might you be overlooking every day?"
+ },
+ "s5-9": {
+  "frase": "Duns Scotus defends a univocal concept of being, haecceity as the principle of individuation, the formal distinction, and the primacy of the will.",
+  "ideas": [
+   "I can be certain that something is a being and doubt whether it is finite or infinite; therefore there is a concept of being common to God and creatures.",
+   "Univocity belongs to the concept, not to reality: God is infinite being and the creature finite; whether it fed secularization is an open debate.",
+   "The common nature is contracted to the individual by a positive entity, haecceity; the will determines itself, and the world is contingent."
+  ],
+  "glosario": [
+   [
+    "Univocity of the concept of being",
+    "For Scotus, the concept of being is so much one that affirming and denying it of the same thing is enough for a contradiction, and it serves as a middle term in a syllogism, applied to God and to creatures."
+   ],
+   [
+    "Infinite being",
+    "The most perfect concept that, according to Scotus, we can naturally have of God; in reality it distinguishes God from the creature, which is finite being."
+   ],
+   [
+    "Common nature",
+    "A nature, such as humanity, which according to Scotus, following Avicenna, has a unity of its own, less than numerical unity, before being contracted to an individual."
+   ],
+   [
+    "Haecceitas",
+    "From the Latin haec, “this”: “thisness.” A positive entity, the ultimate reality of the being, that contracts the common nature to this individual; in the Ordinatio, “individual entity.”"
+   ],
+   [
+    "Formal distinction",
+    "A distinction midway between real distinction and distinction of reason: formalities of one and the same thing, distinct by nature prior to any act of the intellect, though inseparable."
+   ],
+   [
+    "Affection for justice",
+    "An inclination of the will, taken from Anselm, that loves the good for its own sake; freedom consists in using it to moderate the affection for the advantageous."
+   ]
+  ],
+  "esquema": [
+   "Thesis and argument: the certain concept of being differs from the doubtful ones; therefore it is univocal.",
+   "Clarification: conceptual unity, not real identity; God is infinite being.",
+   "Individual: haecceity contracts the common nature; the formal distinction.",
+   "Will: it determines itself; the world depends on God’s free will.",
+   "Realist assessment: being is not a genus; analogy versus univocity; being as act; will united to reason."
+  ],
+  "pensar": "Can one and the same concept apply to the finite and to the infinite without erasing the distance between them? What would it have to keep and what leave out?"
+ },
+ "s5-10": {
+  "frase": "Ockham applies the razor rigorously: only singulars exist, universals are signs, and the order of the world depends on divine freedom.",
+  "ideas": [
+   "Plurality must not be posited without necessity: Ockham admits only what experience, evident reason, or the authority of Scripture shows.",
+   "Everything that exists outside the mind is singular; the universal is a concept that naturally signifies many things, and then conventional words.",
+   "By his absolute power God can do everything non-contradictory; after 1277 and in Ockham, the natural and moral order appears contingent."
+  ],
+  "glosario": [
+   [
+    "Ockham’s razor",
+    "A principle of economy: plurality must not be posited without necessity, and it is pointless to do with more what can be done with fewer. The formula about “multiplying entities” is later."
+   ],
+   [
+    "Nominalism or conceptualism",
+    "The position that only singulars exist and the universal is a sign; in Ockham they are not mere names, but concepts that signify naturally."
+   ],
+   [
+    "Concept as natural sign",
+    "The mental concept signifies many things by nature, not by convention; spoken and written words express it conventionally."
+   ],
+   [
+    "Intuitive and abstractive cognition",
+    "Intuitive: that by which I can know whether a thing exists or not; abstractive: the kind that sets existence aside."
+   ],
+   [
+    "Potentia absoluta and ordinata",
+    "Latin: “absolute and ordained power.” Not two powers: by the ordained, God acts according to the laws he established; by the absolute, he can do everything non-contradictory."
+   ],
+   [
+    "Via moderna",
+    "Latin: “modern way.” The name given to the current that followed Ockham and his terminist logic, as opposed to the “old way” of the great thirteenth-century masters."
+   ]
+  ],
+  "esquema": [
+   "Principle: admit no entities without necessity, by the criteria of experience, reason, and Scripture.",
+   "Universals: there are only singulars; the universal is a sign, above all a concept.",
+   "Categories and knowledge: substances and qualities; intuition versus abstraction.",
+   "God: absolute and ordained power; contingency of the natural and moral order.",
+   "Realist assessment: the common nature exists in individuals; law is a work of reason, not of will alone."
+  ],
+  "pensar": "If two men are both human, is it enough to say they share a name or a concept, or is there something in them that grounds their deserving it?"
+ },
+ "s6-1": {
+  "frase": "Cusanus teaches that there is no proportion between the finite and the infinite; the Renaissance renews Plato, exalts freedom, and asks how far reason reaches.",
+  "ideas": [
+   "Learned ignorance is not skepticism: our knowledge approaches the truth as a polygon approaches a circle, without ever coinciding with it.",
+   "In the absolute maximum, God, opposites coincide; from this Cusanus concluded that the universe has no fixed center and no precise limits.",
+   "Ficino translates Plato and Plotinus; Pico places human dignity in the freedom to choose one’s own place; Pomponazzi denies that reason proves immortality."
+  ],
+  "glosario": [
+   [
+    "Learned ignorance",
+    "For Cusanus, the highest knowledge: the precise awareness that there is no proportion between the finite and the infinite, so that our understanding approaches the truth without grasping it."
+   ],
+   [
+    "Coincidence of opposites",
+    "In the absolute maximum, God, there is no more or less, and what excludes each other for reason comes together: the maximum coincides with the minimum."
+   ],
+   [
+    "Florentine Platonism",
+    "A renewal of Plato and Plotinus read in Greek, driven by Ficino under Cosimo de’ Medici, which seeks to show the convergence of Platonism and Christianity."
+   ],
+   [
+    "Dignity of man",
+    "For Pico, man receives no fixed place and no face of his own: he shapes himself by his choice and can sink toward the beasts or rise toward the divine."
+   ],
+   [
+    "Paduan Aristotelianism",
+    "The critical Aristotelianism of Padua and Bologna; Pomponazzi holds that, according to Aristotle and reason alone, the immortality of the soul cannot be demonstrated, which he says he accepts by faith."
+   ]
+  ],
+  "esquema": [
+   "Context: after the crisis of high scholasticism, metaphysics seeks new paths.",
+   "Cusanus: the truth exceeds us; knowing this is learned ignorance.",
+   "Consequences: the coincidence of opposites in God and a cosmos with no fixed center.",
+   "Florence: Ficino renews Plato; Pico grounds dignity in freedom.",
+   "Padua: Pomponazzi limits reason; the question of its reach remains open."
+  ],
+  "pensar": "If our knowledge is like a polygon that never becomes a circle, does it really get closer to the truth, or does it only change shape?"
+ },
+ "s6-2": {
+  "frase": "Faced with the conquest of the Americas, Vitoria and the School of Salamanca ask with Thomist rigor about the dominion of indigenous peoples and the law of nations.",
+  "ideas": [
+   "Vitoria holds that the indigenous peoples were true owners in public and private matters: neither sin nor unbelief takes away dominion.",
+   "He rejects titles of conquest such as the universal lordship of the emperor or the pope; but he admits others, such as trading and preaching, and war if these are violated.",
+   "At Valladolid, Sepúlveda invoked Aristotelian natural slavery; Las Casas replied that all the nations of the world are men."
+  ],
+  "glosario": [
+   [
+    "Dominion",
+    "The right of ownership and of government over what is one’s own; Vitoria affirms that the indigenous peoples had it in public and private matters before the Spaniards arrived."
+   ],
+   [
+    "Law of nations (ius gentium)",
+    "Latin: “law of peoples.” For Vitoria, what natural reason has established among all nations, not only among all men, as Gaius said: common norms among peoples."
+   ],
+   [
+    "Just and unjust titles",
+    "Reasons alleged for the conquest: Vitoria rejects universal lordship, the pope’s temporal power, discovery, or the refusal of the faith, and admits others, such as trading or preaching."
+   ],
+   [
+    "Just war",
+    "War that Vitoria considers lawful in certain cases, as when trade or preaching is prevented, or to defend the innocent; he treated the subject in his relectio On the Law of War."
+   ],
+   [
+    "Natural slavery",
+    "A thesis from the first book of Aristotle’s Politics, invoked by Sepúlveda, according to which certain peoples would be slaves by nature."
+   ],
+   [
+    "Valladolid debate",
+    "A meeting of theologians and jurists convened by Charles the Fifth in 1550 and 1551, where Sepúlveda and Las Casas debated; it issued no final verdict."
+   ]
+  ],
+  "esquema": [
+   "Problem: by what right does Castile seize inhabited lands?",
+   "First voice: Montesinos denounces the enslavement of the indigenous peoples in 1511.",
+   "Vitoria’s thesis: the indigenous peoples were owners; many titles of conquest are unjust.",
+   "Nuance: he admits legitimate titles and war; his figure is read either as critic or as justifier.",
+   "Final debate: Las Casas against Sepúlveda, and the dignity that is common to each and every human being."
+  ],
+  "pensar": "If a right to travel and trade can justify a war, who should decide when it has been violated? What changes if the strongest one decides?"
+ },
+ "s6-3": {
+  "frase": "The controversy de Auxiliis pits Molina’s middle knowledge against Báñez’s physical premotion in the effort to reconcile God’s grace with human freedom.",
+  "ideas": [
+   "Trent affirmed that man cooperates with grace, but did not explain how this fits with God’s efficacious action; that task was left to the theologians.",
+   "Molina: by middle knowledge God knows, without causing it, what each free creature would do in each circumstance, and chooses which circumstances and graces to give.",
+   "Báñez: God moves the will by physical premotion, and grace is efficacious of itself, but it moves the will to act freely, according to its own mode."
+  ],
+  "glosario": [
+   [
+    "Free choice",
+    "For Molina, that agent is free which, with all the requirements for acting in place, can act or not act, or do one thing or its contrary."
+   ],
+   [
+    "Middle knowledge",
+    "Knowledge that Molina attributes to God, between natural and free knowledge: he knows what each free creature would do in any possible circumstance, without causing it."
+   ],
+   [
+    "Futuribles or conditional futures",
+    "What a free creature would do if a situation arose that perhaps never does, such as the men of Keilah handing David over if he stayed."
+   ],
+   [
+    "Physical premotion",
+    "For Báñez, a real motion by which God, the first cause, moves the will to act, so that no creature passes from potency to act without being moved by him."
+   ],
+   [
+    "Efficacious grace",
+    "Grace that achieves its effect: for Báñez it is so of itself; for Molina, because God gives it where he knows it will be accepted."
+   ],
+   [
+    "Controversy de Auxiliis",
+    "A dispute between Jesuits and Dominicans over the helps of grace, examined from 1597 by a Roman congregation; in 1607 Paul the Fifth closed it without condemning anyone."
+   ]
+  ],
+  "esquema": [
+   "Problem: if God knows and causes everything, how am I free?",
+   "Context: Luther denies cooperation; Trent affirms it without explaining how.",
+   "Molina: three kinds of knowledge in God; middle knowledge saves freedom and providence.",
+   "Báñez: physical premotion; God moves the will to act freely.",
+   "Crossed objections: disguised necessity versus lack of grounding; Rome leaves the question open."
+  ],
+  "pensar": "What makes it true today what you would have chosen in a situation you will never live through? Can something be true that has no real grounding at all?"
+ },
+ "s6-4": {
+  "frase": "Suárez organizes metaphysics for the first time in a systematic treatise whose object is real being, and denies the real distinction between essence and existence.",
+  "ideas": [
+   "The Metaphysical Disputations arrange the material according to a plan of their own, separate from commentary on Aristotle; they served as a textbook in Catholic and Protestant universities.",
+   "Being as a participle is what actually exists; as a noun, what has a real essence, apt to exist, as distinct from a being of reason.",
+   "For Suárez, essence and existence are distinguished only by the mind; Gilson saw in this a metaphysics of essences, a reading others judge oversimplified."
+  ],
+  "glosario": [
+   [
+    "Being as real being",
+    "For Suárez, the adequate object of metaphysics: what all real things have in common, not God alone or substance alone."
+   ],
+   [
+    "Being as noun and as participle",
+    "As a participle, being means what actually exists; as a noun, what has a real essence, neither fictitious nor contradictory, but apt to exist."
+   ],
+   [
+    "Being of reason",
+    "What has being only insofar as it is thought, like a chimera, half lion and half goat; Suárez devotes his last disputation to it."
+   ],
+   [
+    "Essence and existence",
+    "The problem of how they relate in creatures; for Suárez, existence is nothing other than the actual essence: in reality they are the same."
+   ],
+   [
+    "Distinction of reason with a foundation in the thing",
+    "A distinction the mind makes but which rests on something real; Suárez applies it to essence and existence, because the creature might not exist."
+   ],
+   [
+    "Analogy of intrinsic attribution",
+    "The way in which, according to Suárez, the single objective concept of being is said of God and of creatures, truly belonging to each."
+   ]
+  ],
+  "esquema": [
+   "Formal novelty: a systematic treatise on metaphysics in fifty-four disputations.",
+   "Object: being as real being, with a common analogical concept.",
+   "Clarification: being as participle and as noun; the being of reason is left out.",
+   "Central thesis: essence and existence are distinguished only by a distinction of reason.",
+   "Assessment: Gilson’s critique versus defenders; enormous influence, and philosophy of law."
+  ],
+  "pensar": "A rose that does not exist today, is it something or is it nothing? If it is something, what does it lack that the rose in the garden has?"
+ },
+ "s6-5": {
+  "frase": "Descartes seeks an indubitable foundation: he methodically doubts everything until he finds a truth that holds out, “I am, I exist,” as long as I think.",
+  "ideas": [
+   "The method requires accepting only what is evident, dividing difficulties, proceeding in order from simple to complex, and making complete enumerations.",
+   "Doubt advances by degrees: the deception of the senses, the dream argument, and an evil genius who could deceive me even when I add numbers.",
+   "Even if I am deceived, I exist while I think; and I am a thing that thinks, that is, that doubts, understands, wills, imagines, and senses."
+  ],
+  "glosario": [
+   [
+    "Method",
+    "The set of four rules in the Discourse: accept only what is evident, divide difficulties, conduct one’s thoughts in order, and make complete enumerations."
+   ],
+   [
+    "Evidence",
+    "What presents itself to the mind so clearly and distinctly that there is no occasion to doubt it; the method’s first criterion of truth."
+   ],
+   [
+    "Methodical doubt",
+    "Rejecting as false everything that admits the slightest doubt, not in order to remain in suspension of judgment, but to find something that withstands all doubt."
+   ],
+   [
+    "Evil genius",
+    "The hypothesis of a supremely powerful and cunning being who would use all his skill to deceive me, even about mathematical truths; the last degree of doubt."
+   ],
+   [
+    "Cogito",
+    "Latin: “I think.” The certainty that I exist while I think; Descartes says it is not a syllogism, but something known by a simple intuition of the mind."
+   ],
+   [
+    "Thinking thing",
+    "What I know I am before knowing whether I have a body: a thing that doubts, understands, affirms, denies, wills, refuses, imagines, and senses."
+   ]
+  ],
+  "esquema": [
+   "Method: four rules, with evidence as the criterion.",
+   "Doubt: the senses, dreams, and the evil genius tear down the foundations.",
+   "Certainty: “I am, I exist” is necessarily true whenever I think it.",
+   "Nature of the self: a thinking thing; a precedent in Augustine, put to a different use.",
+   "Realist assessment: what is first known is being, not thought; whoever starts from the idea never reaches the thing."
+  ],
+  "pensar": "In order to doubt that the table exists, haven’t you had to know it in some way first? Can doubt be the first step of knowledge?"
+ },
+ "s6-6": {
+  "frase": "Descartes turns to a truthful God to guarantee clear and distinct ideas and separates soul and body, which opens the problem raised by Elisabeth.",
+  "ideas": [
+   "Whatever I perceive clearly and distinctly is true, but the rule needs a God who does not deceive; Arnauld saw a circle in this.",
+   "The idea of an infinite being cannot be caused by a finite being: it comes from God; and since existing belongs to the essence of the perfect being, God exists.",
+   "Soul and body are distinct substances; Elisabeth asks how a substance that only thinks can move the body, and the answer does not convince her."
+  ],
+  "glosario": [
+   [
+    "Clarity and distinctness",
+    "A clear perception is one present and manifest to an attentive mind; a distinct one is, in addition, so separated from the others that it contains nothing that is not clear."
+   ],
+   [
+    "Idea of God",
+    "The idea of an infinite, eternal, omniscient, and omnipotent substance which, according to Descartes, a finite being cannot cause: God placed it in me as the craftsman’s mark."
+   ],
+   [
+    "Cartesian circle",
+    "An objection, formulated by Arnauld, that Descartes uses clarity and distinctness to prove God and God to guarantee clarity and distinctness."
+   ],
+   [
+    "Thinking thing and extended thing",
+    "The two created substances: the thinking one, whose attribute is thought, and the extended one, whose attribute is extension in length, breadth, and depth."
+   ],
+   [
+    "Real distinction",
+    "A distinction between substances that can exist separately; Descartes affirms it of soul and body, because I can clearly and distinctly conceive one without the other."
+   ],
+   [
+    "Mind-body problem",
+    "The difficulty, formulated by Elisabeth of Bohemia, of explaining how a substance that only thinks, with no extension or contact, can move the body and be moved by it."
+   ]
+  ],
+  "esquema": [
+   "Problem: getting out of one’s own mind and securing the rule of clarity and distinctness.",
+   "Proofs of God: from the cause of his idea and from his perfect essence; God does not deceive.",
+   "Dualism: a thinking thing and an extended thing, really distinct.",
+   "Elisabeth’s objection: interaction remains unexplained; Descartes appeals to a primitive notion.",
+   "Realist assessment: to God through his effects, not through an innate idea; things come first; the soul is the form of the body."
+  ],
+  "pensar": "When you have a toothache, do you feel it as something happening to a machine you pilot, or as something happening to you? What does that teach?"
+ },
+ "s6-7": {
+  "frase": "Spinoza deduces that there is only one substance, God or Nature, from which everything follows by necessity; to be free is to understand that necessity.",
+  "ideas": [
+   "If substance is what is in itself and is conceived through itself, and God has infinite attributes, then outside God no substance can exist.",
+   "God is an immanent cause; mind and body are one and the same thing under two attributes, with no interaction; there are no final causes, and everything happens necessarily.",
+   "People think themselves free because they are aware of their desires and ignorant of their causes; liberation is understanding the affects, up to the intellectual love of God."
+  ],
+  "glosario": [
+   [
+    "Substance, attribute, and mode",
+    "Substance: what is in itself and is conceived through itself; attribute: what the intellect perceives as its essence; mode: an affection of substance, what is in another."
+   ],
+   [
+    "Deus sive Natura",
+    "Latin: “God or Nature.” Spinoza’s formula identifying God with the one substance, the immanent cause of everything rather than an external creator."
+   ],
+   [
+    "Natura naturans and natura naturata",
+    "Naturans: God insofar as he is a free cause; naturata: the modes that follow necessarily from him."
+   ],
+   [
+    "Parallelism of thought and extension",
+    "The order and connection of ideas is the same as that of things; the mind is the idea of the body, the same thing under two attributes, neither causing the other."
+   ],
+   [
+    "Necessity and freedom",
+    "That is free which exists by the sole necessity of its nature and is determined to act by itself alone; strictly speaking, only God. Human freedom is understanding necessity."
+   ],
+   [
+    "Intellectual love of God",
+    "The summit of the Ethics: knowing things as they follow from the eternal nature of God, whereby we suffer least and act most."
+   ]
+  ],
+  "esquema": [
+   "Definitions: substance, attribute, and mode, taken with relentless rigor.",
+   "Conclusion: a single substance, God or Nature, with infinite attributes.",
+   "Consequences: mind and body without interaction; no final causes; everything is necessary.",
+   "Ethics: freedom as understanding necessity; its price, and the debate over its meaning.",
+   "Realist assessment: substance is what exists in itself; participated being distinguishes creatures from God; free creation."
+  ],
+  "pensar": "If everything you do follows necessarily, would it make sense to regret, to thank, or to promise? What does that tell you about freedom?"
+ },
+ "s6-8": {
+  "frase": "Leibniz conceives reality as simple, active monads harmonized by God, and asks why there is something rather than nothing.",
+  "ideas": [
+   "Against Descartes’s extension and Spinoza’s single substance, Leibniz seeks true active unities: monads, simple and windowless.",
+   "Each monad perceives and strives from within; there are small unconscious perceptions, and the preestablished harmony explains their agreement.",
+   "By the principle of sufficient reason, the reason for the contingent series must lie outside it, in a necessary substance: God."
+  ],
+  "glosario": [
+   [
+    "Monad",
+    "From the Greek monás, “unity”: a simple substance, without parts, that begins only by creation and ends only by annihilation; a living mirror of the universe from its own point of view."
+   ],
+   [
+    "Perception and apperception",
+    "Perception: the representation of multiplicity in unity; apperception: conscious, reflective perception, proper to a soul capable of reason."
+   ],
+   [
+    "Small perceptions",
+    "Unconscious perceptions we do not grasp separately, like the noise of each wave that makes up the roar of the sea."
+   ],
+   [
+    "Preestablished harmony",
+    "The agreement God established from the beginning among substances that follow only their own laws, like two perfect clocks that tell the same time."
+   ],
+   [
+    "Principle of sufficient reason",
+    "No fact is true or existent, and no statement true, without a sufficient reason why it is so and not otherwise, even though we are almost always ignorant of it."
+   ],
+   [
+    "Identity of indiscernibles",
+    "A principle, derived from that of sufficient reason, according to which there are not two perfectly identical beings in nature."
+   ]
+  ],
+  "esquema": [
+   "Thesis: monads, simple windowless substances that perceive and strive.",
+   "Correspondence: neither real influence nor occasionalism, but preestablished harmony.",
+   "Principles: contradiction and sufficient reason; identity of indiscernibles.",
+   "Argument: why something rather than nothing? The reason lies in a necessary substance.",
+   "Realist assessment: creatures truly act on one another; knowing is opening oneself to the real; being is not deduced."
+  ],
+  "pensar": "If each thing in the world has an explanation, does it follow that the totality of all things needs one too? Or is that a leap?"
+ },
+ "s6-9": {
+  "frase": "Leibniz holds that God chose the best of all possible worlds and distinguishes truths of reason, which are necessary, from truths of fact, which are contingent.",
+  "ideas": [
+   "God knows infinitely many possible worlds and chooses the best, the one with the greatest variety and the greatest order; this does not deny evil or pain.",
+   "Metaphysical evil is the imperfection of the finite; physical evil, suffering; moral evil, sin, which God permits if the whole turns out better.",
+   "Truths of reason reduce to identities; truths of fact require an infinite analysis, and their contrary implies no contradiction."
+  ],
+  "glosario": [
+   [
+    "Possible worlds",
+    "Complete series of things that could exist together without contradiction and that are in God’s understanding."
+   ],
+   [
+    "Best of all possible worlds",
+    "The world that God, supremely wise and good, chooses for its greater perfection: the greatest possible variety with the greatest possible order."
+   ],
+   [
+    "Theodicy",
+    "From the Greek theós, “God,” and díke, “justice”: a term coined by Leibniz for the justification of God in the face of evil."
+   ],
+   [
+    "Metaphysical, physical, and moral evil",
+    "Metaphysical: the simple imperfection of every finite creature; physical: suffering; moral: sin."
+   ],
+   [
+    "Truths of reason and truths of fact",
+    "Truths of reason are necessary and their opposite is impossible, grounded in contradiction; truths of fact are contingent and their opposite is possible, grounded in sufficient reason."
+   ],
+   [
+    "Inclining without necessitating",
+    "The way in which, according to Leibniz, reasons move God to choose: they determine him to the best without the contrary implying a contradiction."
+   ]
+  ],
+  "esquema": [
+   "Thesis: God chooses the best of all possible worlds.",
+   "Problem of evil: three kinds of evil; God permits moral evil for a greater good.",
+   "Objection: Voltaire, and the question of suffering justified by the whole.",
+   "Logic: truths of reason and of fact; contingency saved by infinite analysis.",
+   "Realist assessment: free creation with no optimal world; finite being is not evil; truth as adequation to the thing."
+  ],
+  "pensar": "Can one compare an entire world with another the way one compares two geometric solutions? What would have to be measured to say that one is better?"
+ },
+ "s6-10": {
+  "frase": "Pascal sets against the God of the philosophers the living God who reaches the heart; Malebranche makes God the only true cause.",
+  "ideas": [
+   "For Pascal, man is a thinking reed between two infinities; alongside the spirit of geometry there is the spirit of finesse, and the heart has its reasons.",
+   "The wager reasons that, if reason cannot decide, it is wise to bet on God; its critics object that one cannot believe at will and that many gods are possible.",
+   "Malebranche: only between the omnipotent will and its effect do we see a necessary connection; creatures are occasional causes, an idea Hume will inherit."
+  ],
+  "glosario": [
+   [
+    "God of the philosophers and the living God",
+    "The contrast in Pascal’s Memorial: the God of Abraham, Isaac, and Jacob is not the God demonstrated by metaphysics, but the living God."
+   ],
+   [
+    "Spirit of geometry and spirit of finesse",
+    "The spirit of geometry reasons from clear principles; the spirit of finesse grasps the subtle all at once."
+   ],
+   [
+    "The wager",
+    "Pascal’s argument: we cannot avoid betting; if you bet that God exists and win, you win everything, and if you lose, you lose nothing comparable."
+   ],
+   [
+    "Occasionalism",
+    "The doctrine that God alone is a true cause and acts according to general laws on the occasion of the states of creatures; Malebranche uses it in the face of Elisabeth’s problem."
+   ],
+   [
+    "True cause and occasional cause",
+    "A true cause is one between which and its effect the mind perceives a necessary connection; an occasional cause, the creature on the occasion of which God acts."
+   ],
+   [
+    "Vision in God",
+    "Malebranche’s thesis that we do not see things directly, but in the ideas that are in God."
+   ]
+  ],
+  "esquema": [
+   "Pascal: the Memorial and the living God versus the God of the philosophers.",
+   "Anthropology: a thinking reed between two infinities; geometry and finesse; reasons of the heart.",
+   "Wager: deciding without rational certainty, and its objections.",
+   "Malebranche: God alone is a true cause; creatures are occasional causes.",
+   "Realist assessment: reason reaches God and faith elevates it; creatures are causes; we know things themselves."
+  ],
+  "pensar": "When fire burns paper, do you perceive only a succession of events, or something in the fire that produces it? How would you know?"
+ },
+ "s7-1": {
+  "frase": "Bacon calls for clearing the mind of idols and founding a new induction; Hobbes reduces everything to bodies in motion and founds the state on a covenant.",
+  "ideas": [
+   "For Bacon, the syllogism orders what is already known but discovers nothing; the Novum Organum proposes a gradual induction with tables of presence, absence, and degrees.",
+   "The idols of the tribe, the cave, the marketplace, and the theater distort the mind; they must be cleared away before building a science in which knowledge and power coincide.",
+   "Hobbes, a materialist, understands sensation as motion and reasoning as calculation; to escape the war of all against all, right is transferred to a sovereign."
+  ],
+  "glosario": [
+   [
+    "Idols of the mind",
+    "False images that, according to Bacon, distort the understanding: of the tribe (common to the species), of the cave (individual), of the marketplace (from language), and of the theater (from philosophical systems)."
+   ],
+   [
+    "Induction by exclusion",
+    "Bacon’s method, which advances by degrees with tables of presence, absence, and degrees, discarding whatever does not always accompany the phenomenon; it is opposed to induction by simple enumeration."
+   ],
+   [
+    "Knowledge is power",
+    "A Baconian motto: human knowledge and human power coincide, because ignorance of the cause frustrates the effect; nature is conquered only by obeying her."
+   ],
+   [
+    "Mechanistic materialism",
+    "Hobbes’s thesis: everything that exists is body and everything that happens is motion; sensation is motion in the organs, and reasoning is calculating, adding and subtracting names."
+   ],
+   [
+    "State of nature",
+    "The condition of human beings without a common power: equal in their capacity to harm one another and driven by competition, distrust, and glory, they live in a war of all against all."
+   ],
+   [
+    "Covenant and sovereign",
+    "The agreement by which each person transfers his right to a sovereign in order to leave the state of nature; thus the state is born, a “mortal god” to which we owe our peace."
+   ]
+  ],
+  "esquema": [
+   "Bacon: the syllogism does not discover; first the mind must be cleared of idols.",
+   "Remedy: gradual induction by tables and exclusion (heat); the image of the bee.",
+   "Hobbes: everything is body in motion, and reasoning is calculating.",
+   "From the state of nature to the covenant: the state as a “mortal god.”",
+   "Realist assessment: knowledge seeks truth, not only power; Hobbes explains neither thinking nor natural law."
+  ],
+  "pensar": "If language produces “idols of the marketplace,” what could we correct it with, if not more language? What word do you use often that perhaps names nothing clear?"
+ },
+ "s7-2": {
+  "frase": "Locke holds that all our ideas come from experience, but leaves two cracks open: substance as a “something I know not what” and the identity of the self.",
+  "ideas": [
+   "Against innatism: if there were principles stamped on the soul, everyone would know them; the mind is a blank sheet that is filled by sensation and reflection.",
+   "Simple ideas are received passively, and from them the mind composes modes, substances, and relations; secondary qualities are powers of bodies, not copies.",
+   "Personal identity depends on consciousness, not on substance; Butler and Reid object that memory presupposes identity and does not constitute it."
+  ],
+  "glosario": [
+   [
+    "Critique of innatism",
+    "Locke’s argument against innate principles: children and uneducated adults are ignorant of them, and a truth stamped on the mind that the mind does not perceive is almost a contradiction. He does not deny natural capacities."
+   ],
+   [
+    "Sensation and reflection",
+    "The two sources of ideas according to Locke: sensation gives ideas of external things (yellow, heat, hard); reflection perceives the operations of one’s own mind (thinking, doubting, willing)."
+   ],
+   [
+    "Simple and complex ideas",
+    "Simple ideas are received passively and cannot be invented; from them the mind actively composes complex ones: modes, substances, and relations."
+   ],
+   [
+    "Primary and secondary qualities",
+    "Primary: solidity, extension, figure, motion, and number, inseparable from bodies and resembling our ideas. Secondary: colors, sounds, tastes, smells, powers to cause sensations."
+   ],
+   [
+    "Substance as “something I know not what”",
+    "Locke’s idea of substance as the supposed support of the qualities we see going together, of which we have no clear idea; Locke does not deny that it exists."
+   ],
+   [
+    "Personal identity",
+    "For Locke, a person is a thinking being that considers itself the same at different times by consciousness, and extends as far back as consciousness reaches. It is a forensic term: it grounds responsibility."
+   ]
+  ],
+  "esquema": [
+   "Critique of innate ideas: there are no ready-made principles in the soul.",
+   "Thesis: the mind is a blank sheet; everything comes from sensation and reflection.",
+   "Construction: simple and complex ideas; primary and secondary qualities.",
+   "Cracks: substance as “something I know not what,” and personal identity, challenged by Butler and Reid.",
+   "Realist assessment: the idea is that by which we know the thing; the person is a substance, not a memory."
+  ],
+  "pensar": "If someone who has never tasted a pineapple cannot have the idea of its flavor, from which concrete experiences does your idea of “cause” or of “justice” come?"
+ },
+ "s7-3": {
+  "frase": "Berkeley holds that the being of sensible things is to be perceived: there is no imperceptible matter, and the stable order of the world comes from God.",
+  "ideas": [
+   "Every idea is particular; matter, understood as extension without qualities that exists without being perceived, would be the emptiest abstraction of all.",
+   "The distinction between primary and secondary qualities does not hold: there is no shape without color, and an idea can resemble nothing but another idea.",
+   "Sensible ideas do not depend on my will; their cause is a spirit, and the laws of nature are like the language in which God speaks to us."
+  ],
+  "glosario": [
+   [
+    "Immaterialism",
+    "The name Berkeley gives his philosophy: it denies an imperceptible material substance, not sensible things, which exist insofar as they are perceived by spirits."
+   ],
+   [
+    "Esse est percipi",
+    "A Latin formula: “to be is to be perceived.” The being of sensible things consists in being perceived; in its complete form, to exist is to be perceived or to perceive, since spirits also exist."
+   ],
+   [
+    "Critique of abstract ideas",
+    "Berkeley denies that we can form general ideas, such as a triangle that is of no particular kind: every idea is particular and becomes general by being used as a sign of others like it."
+   ],
+   [
+    "Critique of primary qualities",
+    "The argument that extension and shape cannot be conceived without color or resistance, and that relativity holds for size and speed as well; therefore they too exist only in the mind."
+   ],
+   [
+    "God as cause of sensible ideas",
+    "Since the ideas of the senses do not depend on my will and are vivid and orderly, their cause is an infinite spirit that sustains them; his fixed rules are the laws of nature."
+   ]
+  ],
+  "esquema": [
+   "Starting point: if we know only ideas, by what right do we affirm an unperceived matter?",
+   "Critique of abstract ideas: matter as an empty abstraction.",
+   "Thesis: esse est percipi, completed with percipere for spirits.",
+   "Things persist because God perceives them; Johnson’s kick does not refute Berkeley.",
+   "Realist assessment: we know things, not perceptions; the being of the stone is to be, and creatures are real causes."
+  ],
+  "pensar": "If Berkeley accepts the stone, its hardness, and the pain in the foot, what does affirming matter on top of that add? By what criterion would you decide between him and Locke?"
+ },
+ "s7-4": {
+  "frase": "Hume reduces ideas to copies of impressions and concludes that necessary connection and the self are not perceived: they come from habit and from a bundle of perceptions.",
+  "ideas": [
+   "The copy principle serves as a criterion of meaning: a philosophical term that derives from no impression has no content.",
+   "In causation we observe only contiguity, priority, and constant conjunction; necessary connection is a determination of the mind produced by custom.",
+   "In looking for the self he finds only particular perceptions; his skepticism is mitigated, because nature and ordinary life cure him of doubt."
+  ],
+  "glosario": [
+   [
+    "Impressions and ideas",
+    "The two kinds of perceptions according to Hume: impressions, sensations and passions as they first appear, with force and vivacity; ideas, their faint copies in thought and memory."
+   ],
+   [
+    "Copy principle",
+    "The thesis that every simple idea derives from a resembling simple impression; it serves as a test of meaning. Hume admits the minor exception of the shade of blue never seen."
+   ],
+   [
+    "Relations of ideas and matters of fact",
+    "Relations of ideas (geometry, arithmetic) are certain by demonstration, and their contrary is contradictory; in matters of fact the contrary is always possible."
+   ],
+   [
+    "Necessary connection and habit",
+    "We see no power uniting cause and effect; after constant conjunction, custom carries the mind from one to the other, and that felt determination is projected onto things."
+   ],
+   [
+    "The self as a bundle of perceptions",
+    "Hume’s thesis: on entering into himself he finds only particular perceptions; the self is nothing but a bundle or collection of perceptions in perpetual flux."
+   ],
+   [
+    "Hume’s fork",
+    "A modern name for the final criterion of the Enquiry: a book containing no abstract reasoning about quantity or number and no experimental reasoning about matters of fact should be committed to the flames."
+   ]
+  ],
+  "esquema": [
+   "Impressions and ideas; the copy principle as a test of meaning.",
+   "Division of the objects of reason: relations of ideas and matters of fact.",
+   "Causation: constant conjunction without necessary connection; habit as the guide of life.",
+   "Consequences: the self as a bundle, the fork, and a mitigated skepticism.",
+   "Realist assessment: the cause communicates its act and is understood; the self is the one who perceives; the fork refutes itself."
+  ],
+  "pensar": "Is the copy principle a relation of ideas or a matter of fact? If it is neither, what should Hume do with it according to his own fork?"
+ },
+ "s7-5": {
+  "frase": "The German Enlightenment sought to make metaphysics rigorous with Wolff; Kant, awakened by Hume, will bring reason before its own tribunal.",
+  "ideas": [
+   "For Kant, Enlightenment is the exit from self-incurred immaturity: having the courage to use one’s own understanding without another’s guidance.",
+   "Wolff built a system with mathematical method and divided metaphysics into ontology and three special metaphysics: rational cosmology, psychology, and theology.",
+   "Faced with the clash between Wolffian rationalism and Hume’s empiricism, Kant proposes a critique that will establish the sources, scope, and limits of reason."
+  ],
+  "glosario": [
+   [
+    "Enlightenment (Aufklärung)",
+    "An eighteenth-century movement that sought to gather knowledge and submit it to examination. “Aufklärung,” in German, means clarification or illumination; for Kant, the exit from self-incurred immaturity."
+   ],
+   [
+    "Sapere aude",
+    "A Latin expression from the poet Horace, “dare to know,” which Kant makes the motto of the Enlightenment: have the courage to use your own understanding."
+   ],
+   [
+    "Mathematical method",
+    "Wolff’s ideal for philosophy: precise definitions and chained demonstrations, in the manner of mathematics."
+   ],
+   [
+    "General and special metaphysics",
+    "Wolff’s division: general metaphysics, or ontology, deals with being as being; the special ones are rational cosmology (the world), rational psychology (the soul), and natural theology (God)."
+   ],
+   [
+    "Principle of sufficient reason",
+    "The Leibnizian principle that nothing is without a reason why it is so and not otherwise; Wolff sets it beside the principle of non-contradiction as the basis of his system."
+   ],
+   [
+    "Dogmatic slumber",
+    "Kant’s expression in the Prolegomena for his precritical confidence in the Wolffian school metaphysics, which Hume’s warning interrupted."
+   ]
+  ],
+  "esquema": [
+   "Kant defines the Enlightenment: the exit from immaturity; sapere aude.",
+   "Wolff: mathematical method and the architecture of metaphysics (ontology; world, soul, and God).",
+   "The precritical Kant, awakened by Hume and moved by Rousseau; the question to Herz.",
+   "The dilemma between rationalism and empiricism; the proposal of a critique of reason.",
+   "Realist assessment: Kant criticizes Wolff’s metaphysics of essence, not Aquinas’s metaphysics of the act of being (Gilson)."
+  ],
+  "pensar": "Kant wants to bring reason before its own tribunal. Can reason be both judge and defendant without falling into a circle? What other judge would be possible?"
+ },
+ "s7-6": {
+  "frase": "Kant proposes that objects conform to our knowledge: space and time are forms of intuition, and that is why we know only phenomena.",
+  "ideas": [
+   "All knowledge begins with experience, but not all of it arises from experience: the subject sets a priori conditions on every object of possible experience.",
+   "The central question is how synthetic a priori judgments are possible, which Kant believes he finds in arithmetic, geometry, and physics.",
+   "Space and time have empirical reality and transcendental ideality; the price is that we know things as they appear to us, not as they are in themselves."
+  ],
+  "glosario": [
+   [
+    "Copernican turn",
+    "The interpreters’ expression for Kant’s experiment: supposing that objects conform to our knowledge, just as Copernicus tried making the spectator revolve instead of the stars."
+   ],
+   [
+    "Analytic and synthetic",
+    "A judgment is analytic if the predicate is already contained in the concept of the subject (“bodies are extended”); it is synthetic if it adds something new (“bodies are heavy”)."
+   ],
+   [
+    "A priori and a posteriori",
+    "Latin expressions: “from what comes before” and “from what comes after.” A priori is what is independent of experience, necessary and strictly universal; a posteriori, what depends on it."
+   ],
+   [
+    "Synthetic a priori judgment",
+    "A judgment that extends knowledge and is at the same time necessary and universal, like “seven plus five is twelve”; if metaphysics is possible as a science, it will have to consist of such judgments."
+   ],
+   [
+    "Transcendental",
+    "For Kant, knowledge that is concerned not with objects but with our way of knowing them insofar as this is possible a priori."
+   ],
+   [
+    "Space and time as forms of intuition",
+    "The thesis of the transcendental aesthetic: they are neither things nor properties of things in themselves, but pure forms of sensibility; space, of outer sense; time, of inner sense."
+   ]
+  ],
+  "esquema": [
+   "Hypothesis: that objects conform to our knowledge.",
+   "Classification of judgments and the question of the synthetic a priori.",
+   "Transcendental aesthetic: space and time, pure forms of intuition.",
+   "Price: we know only phenomena, and traditional metaphysics begins to tremble.",
+   "Realist assessment: the thing is the measure, and truth is adequation; space and time are grounded in real bodies."
+  ],
+  "pensar": "If space and time are supplied by the subject, what does it mean to say that the universe existed before there were subjects? Can Kant answer without contradicting himself?"
+ },
+ "s7-7": {
+  "frase": "The understanding applies categories to sensible intuitions; beyond experience, reason falls into illusions about the soul, the world, and God.",
+  "ideas": [
+   "Thoughts without content are empty, and intuitions without concepts are blind; the twelve categories, derived from the forms of judgment, condition all experience.",
+   "The transcendental deduction rests on the “I think”: causation is not mere habit but a condition of objective experience, though only of phenomena.",
+   "By taking its ideas for known objects, reason commits paralogisms, antinomies, and failed proofs of God; the ideas keep only a regulative use."
+  ],
+  "glosario": [
+   [
+    "Categories",
+    "Pure concepts of the understanding, twelve in four groups (quantity, quality, relation, and modality), which Kant derives from the logical forms of judgment; he takes the name from Aristotle."
+   ],
+   [
+    "Transcendental apperception",
+    "The unity of consciousness expressed in the “I think” that must be able to accompany all my representations; it requires linking the manifold of intuition according to rules, which are the categories."
+   ],
+   [
+    "Phenomenon and noumenon",
+    "Phenomenon: the thing as it appears. Noumenon, from the Greek for “what is thought”: in the negative sense, the thing insofar as it is not an object of our sensible intuition; a limiting concept of knowledge."
+   ],
+   [
+    "Transcendental illusion",
+    "A natural and inevitable illusion of reason, which takes its ideas of the unconditioned (soul, world, God) for known objects; it persists even when exposed, like the moon looking larger on the horizon."
+   ],
+   [
+    "Antinomies",
+    "Contradictions of rational cosmology, which proves thesis and antithesis with equal force (beginning of the world, simple parts, freedom, necessary being); for Kant they confirm transcendental idealism."
+   ],
+   [
+    "Critique of the proofs of God",
+    "Kant reduces the proofs to the ontological, the cosmological, and the physico-theological: being is not a real predicate, the cosmological hides the ontological, and the third would yield an architect, not a creator."
+   ]
+  ],
+  "esquema": [
+   "Sensibility and understanding: knowing is uniting intuitions and concepts.",
+   "Categories and the transcendental deduction from the “I think”: an answer to Hume.",
+   "Limit: phenomena and noumena; the categories hold only for the sensible.",
+   "Dialectic: paralogisms, antinomies, and the critique of the proofs of God.",
+   "Realist assessment: Aquinas’s ways start from experience and from being as act, not from the concept of God."
+  ],
+  "pensar": "If the categories hold only for phenomena, by what right does Kant affirm that there are things in themselves? Can one draw a limit without knowing something about what lies on the other side?"
+ },
+ "s7-8": {
+  "frase": "For Kant, morality is grounded in reason: only the good will that acts from duty, according to a universalizable maxim, has genuine moral worth.",
+  "ideas": [
+   "Hypothetical imperatives bind only those who want an end; the categorical one commands without conditions: act according to maxims that can be willed as universal law.",
+   "The formula of humanity demands treating every person always also as an end and never merely as a means: things have a price; persons, dignity.",
+   "Awareness of the moral law, a “fact of reason,” reveals freedom to us; the highest good leads to postulating the immortality of the soul and the existence of God."
+  ],
+  "glosario": [
+   [
+    "Good will",
+    "The only thing good without qualification according to Kant: it is good by its willing, not by what it achieves, and it shows itself in duty."
+   ],
+   [
+    "From duty and in accordance with duty",
+    "Acting in accordance with duty is doing what duty requires for other motives, like the shopkeeper who is honest out of self-interest; acting from duty is doing it for duty’s own sake, the only thing with moral worth."
+   ],
+   [
+    "Hypothetical and categorical imperative",
+    "The hypothetical commands a means to a desired end (“if you want to pass, study”); the categorical commands without condition: act only according to the maxim you can will as a universal law."
+   ],
+   [
+    "Autonomy and heteronomy",
+    "Autonomy, from the Greek for “one’s own law”: the rational will thinks of itself as universal lawgiver. Heteronomy, “another’s law”: the law comes from outside, from pleasure, fear, or an authority."
+   ],
+   [
+    "Dignity",
+    "The worth of the person as an end in itself, which admits no equivalent; it is opposed to price, which belongs to things, since they can be replaced by others."
+   ],
+   [
+    "Postulates of practical reason",
+    "Rational demands of one who acts morally, not items of knowledge: freedom, the immortality of the soul (infinite progress toward holiness), and God (who harmonizes virtue and happiness)."
+   ]
+  ],
+  "esquema": [
+   "Only the good will is good without qualification; the moral worth of acting from duty.",
+   "Categorical imperative: universality (the false promise), humanity, and autonomy.",
+   "Freedom, known through the moral law as a fact of reason.",
+   "The highest good and the postulates; the objection of rigorism, and the legacy of dignity.",
+   "Realist assessment: the moral law is natural law that orders us to our end; reason discovers the good, it does not legislate it."
+  ],
+  "pensar": "Could someone universalize a mean-spirited maxim without contradiction, such as “I will never help anyone”? Is the universal form of a rule enough to know whether it is good?"
+ },
+ "s7-9": {
+  "frase": "Fichte and Schelling eliminate the thing in itself and seek an absolute principle, the I or the identity of spirit and nature: idealism becomes metaphysics again.",
+  "ideas": [
+   "Jacobi pointed out the difficulty: the thing in itself cannot cause sensations if causation holds only for phenomena; the idealists decided to do away with it.",
+   "For Fichte, the I posits itself and opposes to itself a not-I, an obstacle on which to realize itself as freedom: the world is the material of our duty.",
+   "Schelling sees nature as a living activity that rises to consciousness, and later the absolute as the indifference of subject and object, which Hegel will criticize."
+  ],
+  "glosario": [
+   [
+    "Critique of the thing in itself",
+    "Jacobi’s objection to Kant (1787): if causation holds only for phenomena, the thing in itself cannot cause our sensations; without it one cannot enter the system, and with it one cannot remain."
+   ],
+   [
+    "Doctrine of Science",
+    "The name Fichte gives his system, set out in Jena from 1794 on, because he wanted it to be the science that grounds all the others."
+   ],
+   [
+    "I and not-I",
+    "Fichte’s principles: the I posits itself; it opposes to itself a not-I; and within the I it opposes to a divisible I a divisible not-I. The not-I is the obstacle on which the I realizes itself as freedom."
+   ],
+   [
+    "Original act (Tathandlung)",
+    "“Tathandlung,” Fichte’s German term joining “Tat” (deed, act) and “Handlung” (action): the I is not a thing that then acts, but is what it does in positing itself."
+   ],
+   [
+    "Philosophy of nature",
+    "The part of Schelling’s thought that conceives nature as a productive, living activity that organizes itself from matter and light up to the organism and consciousness: “visible spirit.”"
+   ],
+   [
+    "The absolute as identity",
+    "The thesis of Schelling’s philosophy of identity, around 1801: the ground of everything is the absolute, the indifference of subject and object, of spirit and nature."
+   ]
+  ],
+  "esquema": [
+   "Inherited problem: the thing in itself and Jacobi’s objection.",
+   "Fichte: the I as original act; I and not-I; the world as the material of duty.",
+   "Schelling: living nature as visible spirit; art; absolute identity.",
+   "Assessment: idealism passes from a theory of knowledge to an explanation of the whole.",
+   "Realist assessment: being comes first, not the I; the world is a free creature, not a phase of the absolute."
+  ],
+  "pensar": "If the not-I exists so that the I may have an obstacle, what is left of the reality proper to a stone or to another person? Can the world be merely the material of my duty?"
+ },
+ "s7-10": {
+  "frase": "For Hegel, the true is the whole, understood as a subject that develops dialectically until it knows itself as absolute spirit.",
+  "ideas": [
+   "The Phenomenology tells the journey of consciousness from sense-certainty to absolute knowing; each figure fails through its contradictions and is overcome.",
+   "The Logic begins with pure being, which, without determination, is the same as nothing; its truth is becoming. The determinations of thought are those of being.",
+   "The system runs through logic, nature, and spirit; absolute spirit knows itself in art, religion, and philosophy, which arrives late, like the owl of Minerva."
+  ],
+  "glosario": [
+   [
+    "The true is the whole",
+    "A thesis from the preface to the Phenomenology: no isolated statement is true on its own; truth is the complete system and the process by which it is reached."
+   ],
+   [
+    "Substance and subject",
+    "Hegel asks us to conceive the true not only as motionless substance, in Spinoza’s manner, but also as subject: a movement that develops, divides itself, and returns to itself enriched."
+   ],
+   [
+    "Dialectic and sublation (Aufhebung)",
+    "The advance of thought by discovering the negative in what seemed firm. “Aufhebung,” from the German verb “aufheben,” means at once to cancel, to preserve, and to raise up."
+   ],
+   [
+    "Being, nothing, and becoming",
+    "The beginning of the Science of Logic: pure being, without determination, cannot be distinguished from nothing; each vanishes into its opposite, and their truth is that movement, becoming."
+   ],
+   [
+    "Master and slave",
+    "A figure of the Phenomenology: two consciousnesses fight to the death for recognition; the one who fears death submits, but by working he transforms the world and forms himself, and the master is left dependent."
+   ],
+   [
+    "Absolute spirit",
+    "The culmination of the system, after subjective and objective spirit: spirit that knows itself in three forms, art, religion, and philosophy."
+   ]
+  ],
+  "esquema": [
+   "Phenomenology: the journey of consciousness through figures (sense-certainty, master and slave).",
+   "Dialectic as sublation; the scheme of thesis, antithesis, and synthesis comes from Fichte and was popularized by Chalybäus.",
+   "Logic: being, nothing, and becoming; logic takes the place of the old metaphysics.",
+   "The system and absolute spirit; “the rational is real” divides the disciples.",
+   "Realist assessment: being is not the emptiest thing but full act; intelligence conforms to the real, it does not produce it."
+  ],
+  "pensar": "If truth is only the whole, can someone who has not yet gone through the entire system know anything true now? What do you know with certainty without knowing the whole?"
+ },
+ "s8-1": {
+  "frase": "Schopenhauer, Kierkegaard, and Marx reject Hegel’s absolute reason and shift the center of philosophy from the idea to life.",
+  "ideas": [
+   "Schopenhauer accepts that we know only representations, but sees in one’s own body, lived as willing, the access to the thing in itself: a blind will that is never satisfied.",
+   "Kierkegaard denies that existence fits into a system; he describes the aesthetic, ethical, and religious stages, between which there is no logical transition, but a leap.",
+   "Marx holds that social being determines consciousness, sees class struggle as the engine of history, and calls for changing the world, not merely interpreting it."
+  ],
+  "glosario": [
+   [
+    "Will as thing in itself",
+    "For Schopenhauer, what the world is in itself: a blind drive, with no goal or reason, that shows itself in gravity, in the growth of plants, in instinct, and in human desire."
+   ],
+   [
+    "Representation",
+    "The world as it appears to a knowing subject, organized by space, time, and causality; “the world is my representation” is the sentence that opens Schopenhauer’s work."
+   ],
+   [
+    "Stages of existence",
+    "Three ways of existing according to Kierkegaard: the aesthetic, which lives for moments and ends in boredom; the ethical, which takes on commitments; and the religious, which throws itself into faith before God."
+   ],
+   [
+    "Anxiety",
+    "In Kierkegaard, the dizziness of freedom before the possible, analyzed in The Concept of Anxiety (1844)."
+   ],
+   [
+    "Historical materialism",
+    "Marx’s thesis that what is decisive in history is not ideas but the material conditions of life, the way human beings produce and relate to one another in work."
+   ],
+   [
+    "Praxis",
+    "A Greek term meaning “action.” In Marx, the activity that transforms the world, as opposed to mere interpretation: “the point is to change it.”"
+   ]
+  ],
+  "esquema": [
+   "Schopenhauer: the world as representation and as blind will; paths of relief.",
+   "Kierkegaard: against the system, existence that decides; stages and leap.",
+   "Marx: materialist dialectic, class struggle, and praxis.",
+   "Assessment: the center shifts from the idea to life.",
+   "Realist assessment: being is good and evil is privation; faith perfects reason; the person cannot be reduced to matter."
+  ],
+  "pensar": "If the will is blind and without reason, with what faculty did Schopenhauer discover that it is? Can reason prove that everything, deep down, is irrational?"
+ },
+ "s8-2": {
+  "frase": "Nietzsche diagnoses the death of God and nihilism, attacks the Platonic “true world,” and proposes affirming this world through the will to power.",
+  "ideas": [
+   "“God is dead” is not an argument but a diagnosis: Europe has stopped living from the faith that sustained it, and the highest values devalue themselves.",
+   "For Nietzsche, Western metaphysics has doubled the world since Plato; in abolishing the true world, the apparent one is abolished too, and only this one remains.",
+   "The will to power is the drive of all life to grow and give form; the eternal return is a test of whether we love life as it is: amor fati."
+  ],
+  "glosario": [
+   [
+    "Death of God",
+    "An image from The Gay Science (the madman with the lantern): the diagnosis that European civilization no longer lives from the faith that sustained it, without yet grasping what that means."
+   ],
+   [
+    "Nihilism",
+    "The devaluation of the highest values when their ultimate foundation collapses; Nietzsche sees it as the greatest and most dangerous event of the age."
+   ],
+   [
+    "Critique of Platonism",
+    "The thesis that Plato invented a true world behind the apparent one and despised the earthly, the body, and becoming; Christianity would be “Platonism for the people.”"
+   ],
+   [
+    "Will to power",
+    "Not the craving to dominate others, but the drive of all life to grow, to surpass itself, to give form, and to interpret. The book with that title was put together by his sister from posthumous notes."
+   ],
+   [
+    "Eternal return",
+    "The hypothesis of the demon in The Gay Science: living this life again and countless times, with nothing new; “the heaviest weight,” a test of whether one loves one’s own life."
+   ],
+   [
+    "Amor fati",
+    "A Latin expression: “love of fate.” The affirmation of one’s own life as it is, which Nietzsche proposes against nihilism."
+   ]
+  ],
+  "esquema": [
+   "Diagnosis: God is dead, and nihilism is arriving.",
+   "Root: Platonism as a doubling of the world; Christianity, Platonism for the people.",
+   "History of an error: the true world becomes a fable, and the apparent one falls with it.",
+   "Proposal: will to power, eternal return, and amor fati.",
+   "Realist assessment: classical metaphysics does not double the created world; truth is not will to power."
+  ],
+  "pensar": "If there is no “true world,” is what Nietzsche says about the world true? From where could one truthfully claim that there is no truth?"
+ },
+ "s8-3": {
+  "frase": "Husserl wants to make philosophy a rigorous science by describing what is given to consciousness; Edith Stein applies that method to the experience of others.",
+  "ideas": [
+   "Going back to the things themselves means describing what appears just as it appears, without reducing it to prior theories; all consciousness is consciousness of something.",
+   "The epoché brackets the natural belief in the world, without denying it, in order to see how it is given; in the Crisis, Husserl recovers the lifeworld.",
+   "Stein describes empathy as a distinct form of knowledge: another’s pain is truly given to me, but not as mine; later she unites phenomenology and scholasticism."
+  ],
+  "glosario": [
+   [
+    "Phenomenology",
+    "From the Greek “phainómenon,” what appears. Husserl’s method, which describes the structure of experience as it is given to consciousness, without reducing it to psychological or physical explanations."
+   ],
+   [
+    "Intentionality",
+    "The character of consciousness of always being consciousness of something: there is no empty seeing, only a seeing of something. Husserl takes it from Brentano and deepens it."
+   ],
+   [
+    "Epoché and reduction",
+    "“Epoché,” the skeptics’ Greek word for suspension of judgment. Husserl brackets the natural belief in the world, without denying it; that turn is the phenomenological reduction."
+   ],
+   [
+    "Noesis and noema",
+    "From the Greek “nóesis,” the act of thinking, and “nóema,” what is thought. Husserl calls the act of consciousness noesis and the object as it is meant in that act noema."
+   ],
+   [
+    "Lifeworld",
+    "A concept from the Crisis (1936): the lived world of colors, bodies, other people, and tasks, prior to the formulas of physics; the sciences grow from that soil and forget it."
+   ],
+   [
+    "Empathy",
+    "In Edith Stein, the experience of another consciousness: the other’s experience is truly given to me, though not originally as mine; it is not inference, contagion, memory, or fantasy."
+   ]
+  ],
+  "esquema": [
+   "Intentionality: consciousness points to the world; noesis and noema.",
+   "Method: epoché and reduction; the self as a pole of experiences, not as a substance.",
+   "Crisis: the lifeworld, the ground forgotten by the sciences.",
+   "Edith Stein: empathy, and the bridge to classical metaphysics.",
+   "Realist assessment: intentionality is valuable, but the existence of the world is not suspended."
+  ],
+  "pensar": "If we bracket the existence of the world in order to describe it, can we recover it afterward with the same method, or will we have to start from somewhere else?"
+ },
+ "s8-4": {
+  "frase": "Heidegger wants to raise anew the forgotten question of the meaning of being, and to do so he analyzes the one being that asks it: Dasein.",
+  "ideas": [
+   "That being is universal, indefinable, and self-evident does not clarify it: it points to the enigma, because we already live in an understanding of being that we cannot explain.",
+   "The ontological difference states that being is not a being; according to Heidegger, metaphysics thought it as the supreme being and forgot it, a charge many Thomists dispute.",
+   "Dasein is being-in-the-world: it uses what is ready-to-hand before contemplating; scattered in the “they,” it recovers itself in anxiety by owning its death."
+  ],
+  "glosario": [
+   [
+    "Question of the meaning of being",
+    "A question that, according to Heidegger, moved Plato and Aristotle and has fallen into oblivion; Being and Time sets out to raise it again explicitly."
+   ],
+   [
+    "Ontological difference",
+    "The distinction between being and beings: “the being of beings is not itself a being.” Beings are things, persons, or numbers; being is what lets a being be understood as a being."
+   ],
+   [
+    "Dasein",
+    "A German word meaning existence, literally “being-there.” The being that we are, for whom its own being is at issue; its essence lies in its existence, as a potentiality-for-being that is always mine."
+   ],
+   [
+    "Being-in-the-world",
+    "The structure of Dasein, which is not an enclosed subject that then goes looking for the world: it lives in a web of references and deals with tools ready-to-hand before contemplated objects."
+   ],
+   [
+    "The they and authenticity",
+    "The they is the impersonal way in which we almost always live: one says, one thinks, one does. Authenticity is taking charge of oneself instead of scattering oneself in that inauthenticity."
+   ],
+   [
+    "Being-toward-death",
+    "Dasein’s relation to death, its ownmost and unsurpassable possibility; to take it on resolutely is to live authentically."
+   ]
+  ],
+  "esquema": [
+   "Problem: the question of the meaning of being has fallen into oblivion.",
+   "Three prejudices dismantled, and the ontological difference: being is not a being.",
+   "Starting point: Dasein, the being that asks about being.",
+   "Analysis: being-in-the-world, the they, anxiety, care, and death.",
+   "Realist assessment: being is act before it is understood; contemplation is not derivative; there is a human nature."
+  ],
+  "pensar": "Heidegger says that being is not a being. Does that mean that being is nothing, or that it is something of another order? How would you describe that other order?"
+ },
+ "s8-5": {
+  "frase": "Heidegger thinks of technology as a way of revealing the world; Sartre claims that existence precedes essence, and Beauvoir situates that freedom.",
+  "ideas": [
+   "After the turn, Heidegger starts from being, which gives itself and hides itself in history; modern technology makes everything, even the human being, appear as a standing reserve.",
+   "For Sartre, if there is no God to conceive human nature, the human being first exists and then defines himself by what he does: he is condemned to be free.",
+   "Beauvoir holds that my freedom requires willing the freedom of others, and shows that culture has made woman the other: “one is not born, but rather becomes, a woman.”"
+  ],
+  "glosario": [
+   [
+    "Turn (Kehre)",
+    "“Kehre,” German for turn or reversal: the shift in Heidegger’s thinking after Being and Time, which no longer starts from Dasein but from being itself, which gives itself and hides itself in epochs of history."
+   ],
+   [
+    "Gestell or enframing",
+    "The German term Heidegger uses for the essence of modern technology: a way of revealing that makes everything appear as available stock, as a reserve that can be ordered up and stored."
+   ],
+   [
+    "Being-in-itself and being-for-itself",
+    "In Sartre, being-in-itself is solid and self-identical, like that of a stone; being-for-itself is consciousness, which is lack, distance, and possibility."
+   ],
+   [
+    "Existence precedes essence",
+    "Sartre’s thesis: unlike a paper knife, made according to a prior idea, the human being first exists and afterward defines himself by what he does, since there is no God to conceive his nature."
+   ],
+   [
+    "Bad faith",
+    "For Sartre, pretending that we do not choose, hiding behind character or circumstances to deny our own freedom."
+   ],
+   [
+    "The other",
+    "In Beauvoir, the position in which culture has placed woman: always defined in relation to man, who thinks of himself as the essential."
+   ]
+  ],
+  "esquema": [
+   "Warning: Heidegger’s involvement with Nazism and the Black Notebooks.",
+   "Technology as Gestell; the danger, the saving power, and releasement.",
+   "Sartre: in-itself and for-itself; existence precedes essence; bad faith.",
+   "Beauvoir: situated freedom, and woman as the other.",
+   "Realist assessment: there is a received nature that freedom brings to fulfillment; freedom chooses the good, it is not a sentence."
+  ],
+  "pensar": "If there were no human nature at all, by what criterion could Sartre call bad faith bad, or Beauvoir call unjust the situation she denounces?"
+ },
+ "s8-6": {
+  "frase": "Analytic philosophy is born from logic and language, with the suspicion that metaphysics arises from linguistic misunderstandings; Vienna declares it meaningless.",
+  "ideas": [
+   "Frege creates modern logic and distinguishes sense and reference; Russell shows that the logical form of a sentence can differ from its grammatical form.",
+   "The Tractatus holds that only propositions that picture facts have sense; ethics, aesthetics, and metaphysics try to say what can only be shown.",
+   "The Vienna Circle demands verification, and Carnap treats metaphysics as pseudo-propositions, but the verification principle is neither a logical truth nor verifiable."
+  ],
+  "glosario": [
+   [
+    "Sense and reference",
+    "Frege’s distinction: the reference is the object designated; the sense, the way it is presented. “Morning star” and “evening star” refer to Venus with different senses."
+   ],
+   [
+    "Logical form",
+    "The structure of what we really say, which analysis reveals beneath the grammar: Russell reads “the present king of France is bald” as claiming that there is one and only one, and that he is bald."
+   ],
+   [
+    "Picture theory",
+    "The thesis of the Tractatus: a proposition is a logical picture of a possible fact, and only what can picture facts has sense."
+   ],
+   [
+    "Saying and showing",
+    "Wittgenstein’s distinction: there is what can be said with propositions and what can only be shown, like the mystical; whereof one cannot speak, thereof one must be silent."
+   ],
+   [
+    "Verification principle",
+    "The criterion of logical positivism: a proposition has meaning only if it is a logical truth or can be verified by experience."
+   ],
+   [
+    "Pseudo-proposition",
+    "For Carnap, a string of words that looks like a proposition but violates logical syntax, such as “the nothing itself nothings”; it says nothing and at most expresses an attitude toward life."
+   ]
+  ],
+  "esquema": [
+   "Frege and Russell: modern logic, sense and reference, logical form.",
+   "Wittgenstein: picture theory, saying and showing, the ladder that is thrown away.",
+   "Vienna and Carnap: verification and pseudo-propositions against metaphysics.",
+   "Downfall: the principle refutes itself; Popper, Quine, and a criterion that was never successfully formulated.",
+   "Realist assessment: intelligence grasps being, essence, and cause in facts; being is said by analogy."
+  ],
+  "pensar": "If “the nothing itself nothings” is meaningless, is the question “why is there something rather than nothing?” meaningful? What does it take for a question to have meaning?"
+ },
+ "s8-7": {
+  "frase": "Using modern logic, Quine, Strawson, Kripke, and Lewis brought back to analytic philosophy the questions of what there is, what is necessary, and essence.",
+  "ideas": [
+   "Quine measures a theory’s ontological commitments by the values of its quantified variables and criticizes the sharp boundary between the analytic and the synthetic.",
+   "Strawson defends a descriptive metaphysics of our conceptual scheme, whose basic particulars are material bodies and persons.",
+   "Kripke holds that names are rigid designators and that there are necessary truths a posteriori; Lewis asserts the real existence of possible worlds."
+  ],
+  "glosario": [
+   [
+    "Ontological commitment",
+    "Quine’s criterion: a theory is committed to the entities that its quantified variables must be able to range over for it to be true; hence the motto “to be is to be the value of a variable.”"
+   ],
+   [
+    "Descriptive metaphysics",
+    "For Strawson, the kind that describes our conceptual scheme, like Aristotle’s or Kant’s, as opposed to revisionary metaphysics, which seeks to correct it, like Leibniz’s."
+   ],
+   [
+    "Rigid designator",
+    "For Kripke, an expression that designates the same individual in every possible world, as proper names do: Aristotle might not have been Alexander’s teacher, but he could not have failed to be Aristotle."
+   ],
+   [
+    "A posteriori necessity",
+    "Kripke’s thesis: there are truths discovered by experience that, if true, are necessary, such as that water is H₂O."
+   ],
+   [
+    "Essentialism",
+    "The idea that things have essential properties, defended by Aristotle and the scholastics, which returns to analytic philosophy with Kripke."
+   ],
+   [
+    "Modal realism",
+    "David Lewis’s thesis: possible worlds really exist, as concrete as ours, though spatially and causally isolated from it; “actual” is an indexical term, like “here.”"
+   ]
+  ],
+  "esquema": [
+   "Historical irony: the logic that served against metaphysics brings it back to life.",
+   "Quine: ontological commitment and the critique of the analytic-synthetic distinction.",
+   "Kripke: rigid designators, a posteriori necessity, and the return of essentialism.",
+   "Lewis: modal realism; Aristotle’s questions in another vocabulary.",
+   "Realist assessment: Kripke’s essentialism is modal; Aristotelian essence is substantial form, a principle of being."
+  ],
+  "pensar": "If possible worlds were as real as ours, would it still make sense to say that something could have been otherwise, or only that it happens somewhere else?"
+ },
+ "s8-8": {
+  "frase": "Twentieth-century neo-scholasticism kept metaphysics alive and, with Gilson and Fabro, rediscovered the act of being as the core of Thomas Aquinas.",
+  "ideas": [
+   "Aeterni Patris (1879) drove the restoration of Saint Thomas, without proposing what is overly subtle or what contradicts the proven findings of later ages.",
+   "Gilson held that much metaphysics thought of being from essence and forgot the act of being; Fabro showed in Aquinas the integration of Platonic participation and Aristotelian act.",
+   "Against Heidegger, Gilson and Fabro hold that Aquinas distinguished being, essence, and the act of being; transcendental Thomism, from Maréchal to Rahner, engaged with Kant."
+  ],
+  "glosario": [
+   [
+    "Aeterni Patris",
+    "An encyclical of Leo XIII (1879), named for its opening Latin words, “of the eternal Father”; it called for restoring and spreading the wisdom of Saint Thomas without proposing what is overly subtle."
+   ],
+   [
+    "Neo-scholasticism",
+    "A nineteenth- and twentieth-century movement that drove the return to Thomas Aquinas and scholasticism, with centers such as Mercier’s institute at Louvain, open to science."
+   ],
+   [
+    "Actus essendi or act of being",
+    "A Latin expression: “act of being.” For Aquinas, according to Gilson and Fabro, the act by which things exist, distinct from essence: the actuality of all acts and the perfection of all perfections."
+   ],
+   [
+    "Participation",
+    "A doctrine Fabro studies in Aquinas, which integrates Platonic participation with Aristotle’s act and potency: God is subsistent being, and creatures participate in being."
+   ],
+   [
+    "Transcendental Thomism",
+    "A current begun by the Jesuit Joseph Maréchal and continued by Karl Rahner, which sought to engage with Kant; Bernard Lonergan is often associated with it, though it is a disputed label that he himself qualified."
+   ],
+   [
+    "Transcendental precepts",
+    "For Lonergan, the very structure of consciousness in action, not external rules: be attentive, be intelligent, be reasonable, be responsible (experiencing, understanding, judging, deciding)."
+   ]
+  ],
+  "esquema": [
+   "Context: a tradition that never abandoned metaphysics; Aeterni Patris (1879).",
+   "Maritain: the degrees of knowledge and the intellectual intuition of being.",
+   "Gilson and Fabro: the act of being and participation as the core of Aquinas.",
+   "Reply to Heidegger: Aquinas distinguished being, essence, and the act of being; an open debate.",
+   "Transcendental Thomism and Lonergan: a diverse tradition, not a monolith."
+  ],
+  "pensar": "How does knowing what something is differ from knowing that it exists? Find an example in which you know an essence well without knowing whether anything real has it."
+ },
+ "s8-9": {
+  "frase": "Ortega makes life, I with my circumstance, the radical reality; Zubiri holds that we understand by sensing and that reality is prior to being.",
+  "ideas": [
+   "For Ortega, the self is neither an isolated consciousness nor a thing in the world: the radical reality is my life, reason is a function of it, and the human being has no nature, but history.",
+   "María Zambrano proposes a poetic reason capable of welcoming what conceptual reason leaves out: the sacred, dreams, compassion.",
+   "Zubiri unites sensing and understanding in sentient intelligence: the human being apprehends what is sensed as “of its own,” as real, and being comes after reality."
+  ],
+  "glosario": [
+   [
+    "I and my circumstance",
+    "Ortega’s formula in Meditations on Quixote (1914): the self is inseparable from its circumstance, and if I do not save it, I do not save myself."
+   ],
+   [
+    "Ratio-vitalism",
+    "Ortega’s position that reason is not opposed to life but is a function of it; the radical reality is my life, me doing something with things."
+   ],
+   [
+    "Poetic reason",
+    "María Zambrano’s proposal: a reason capable of welcoming what conceptual reason leaves out, such as the sacred, dreams, and compassion."
+   ],
+   [
+    "Sentient intelligence",
+    "Zubiri’s thesis: sensing and understanding are not two acts but one; we sense by understanding and understand by sensing, as opposed to the “conceiving intelligence” of the tradition."
+   ],
+   [
+    "Of its own (de suyo)",
+    "Zubiri’s expression for the way the human being apprehends what is sensed: as something that is its own, in its own right, prior to my apprehension, like heat that heats of its own."
+   ],
+   [
+    "Formality of reality",
+    "For Zubiri, what distinguishes the human being from the animal: the animal senses what is given as a stimulus that provokes a response; the human apprehends it as real, of its own. It comes first, prior to being."
+   ]
+  ],
+  "esquema": [
+   "Ortega: I and my circumstance; life as radical reality; ratio-vitalism.",
+   "Historical reason: the human being has no nature, but history.",
+   "Zubiri: critique of conceiving intelligence and of the entification of reality.",
+   "Sentient intelligence, formality of reality, and religation.",
+   "Realist assessment: history presupposes a nature; for Aquinas, being is the innermost act of the real."
+  ],
+  "pensar": "If the human being “has no nature, but history,” what do all those who make history have in common that lets us call them human?"
+ },
+ "s8-10": {
+  "frase": "The question of a Latin American philosophy leads from Bello to Zea and Dussel; the program closes by returning to the question of being.",
+  "ideas": [
+   "Bello thought rigorously from the Americas, in dialogue with Locke, Berkeley, and Reid; his phrase “all truths touch one another” expresses the unity of knowledge.",
+   "Salazar Bondy saw dependence as the cause of an imitative thought; Zea replied that thinking from one’s own circumstance is simply doing philosophy.",
+   "Dussel, inspired by Levinas, puts at the center the exteriority of the excluded other and holds that the “I conquer” came before the “I think.”"
+  ],
+  "glosario": [
+   [
+    "Latin American philosophy",
+    "Philosophical thought done from Latin America, and the question of whether it exists as such, which runs from Bello and Vasconcelos to Zea, Salazar Bondy, and Dussel."
+   ],
+   [
+    "Philosophy, period",
+    "Zea’s thesis (1969): what matters is not whether our philosophy is American but whether it is philosophy; it will be if it authentically raises human problems from our own circumstance."
+   ],
+   [
+    "Dependence and authenticity",
+    "The axes of the 1968 and 1969 debate: Salazar Bondy held that a dependent culture produces imitative thought; Zea, that thinking authentically from here is already philosophizing."
+   ],
+   [
+    "Philosophy of liberation",
+    "A current born in Argentina in the early 1970s; in Dussel, it thinks from the standpoint of the other, the poor, and the excluded, who challenges from outside the system."
+   ],
+   [
+    "Exteriority",
+    "For Dussel, inspired by Levinas, the place of the excluded other who challenges from outside the system; European modernity is said to have asserted itself as the center by denying it."
+   ],
+   [
+    "All truths touch one another",
+    "A phrase of Andrés Bello at the inauguration of the University of Chile (1843): truths, from those that govern the stars to those that make the arts fruitful, are connected with one another."
+   ]
+  ],
+  "esquema": [
+   "Bello and the Ateneo de la Juventud; Vasconcelos, read today with critical distance.",
+   "The Salazar Bondy and Zea debate: dependence, or philosophy, period.",
+   "Dussel: philosophy of liberation, exteriority, and the critique of modernity.",
+   "Closing: the question of being runs through all eight semesters.",
+   "Realist assessment: truth has no homeland; the other challenges us because we share a nature and a natural law."
+  ],
+  "pensar": "If “all truths touch one another,” can something be true in the Americas and not in Europe? What changes depending on where one philosophizes from: the truth, or access to it?"
+ }
+}

@@ -1,0 +1,381 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "esc-ockham.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "academia/s5-10.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "academia/sem-5.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "e-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "4.1",
+   "img": "e-29.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "e-23.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "e-26.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.5",
+   "img": "esc-tomas.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.1",
+   "img": "academia/s5-10.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.3",
+   "img": "e-5.jpg",
+   "move": "up"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "sage",
+   "id": "ockham",
+   "h2": "Ockham, county of Surrey, England",
+   "tag": "born around 1287"
+  },
+  {
+   "at": "1.2",
+   "type": "mega",
+   "kicker": "Franciscan · lectures on the Sentences at Oxford, c. 1317–1319",
+   "word": "Inceptor",
+   "h2": "“the Venerable Inceptor”",
+   "small": "he never came to serve as a master"
+  },
+  {
+   "at": "1.3",
+   "type": "timeline",
+   "kicker": "Avignon, flight and exile",
+   "points": [
+    {
+     "y": "1324",
+     "t": "Avignon: his theses examined, no formal condemnation"
+    },
+    {
+     "y": "1328",
+     "t": "flees with the general of his order"
+    },
+    {
+     "y": "Munich",
+     "t": "with Louis of Bavaria · dies, probably in 1347"
+    }
+   ],
+   "small": "against Pope John XXII, over Franciscan poverty"
+  },
+  {
+   "at": "2.1",
+   "type": "quote",
+   "src": "Ockham’s razor",
+   "text": "Plurality should not be posited without necessity; it is pointless to do with more what can be done with fewer."
+  },
+  {
+   "at": "2.2",
+   "type": "pills",
+   "strike": [
+    "“entities should not be multiplied beyond necessity”"
+   ],
+   "h2": "that formula does not appear in his works: it is later",
+   "pills": [
+    "the principle was old"
+   ]
+  },
+  {
+   "at": "2.4",
+   "type": "checks",
+   "h2": "What is new is the rigor: he admits only…",
+   "items": [
+    "experience",
+    "evident reason",
+    "the authority of Scripture"
+   ]
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "The razor’s first casualty: real universals",
+   "h": "Outside the mind, everything is singular"
+  },
+  {
+   "at": "3.3",
+   "type": "chain",
+   "kicker": "A universal is a sign that signifies many things",
+   "nodes": [
+    {
+     "h": "concept",
+     "small": "natural sign"
+    },
+    {
+     "h": "words",
+     "small": "spoken and written, by convention"
+    }
+   ],
+   "arrows": [
+    "expressed in →"
+   ]
+  },
+  {
+   "at": "3.4",
+   "type": "quote",
+   "src": "Ockham · <i>Summa of Logic</i>",
+   "text": "Every universal is a singular thing, and it is universal only by its signification.",
+   "tag": "in creatures: no common nature, no haecceity, no formal distinction"
+  },
+  {
+   "at": "4.1",
+   "type": "vs",
+   "kicker": "“Nominalist”: a useful label, with a qualification",
+   "no": {
+    "h": "Mere names"
+   },
+   "yes": {
+    "h": "Concepts",
+    "d": "that signify naturally · conceptualism, terminism"
+   }
+  },
+  {
+   "at": "4.3",
+   "type": "chips",
+   "kicker": "He reduces the categories",
+   "items": [
+    "substances",
+    "qualities",
+    "quantity",
+    "relation",
+    "motion"
+   ],
+   "hl": [
+    0,
+    1
+   ],
+   "small": "only substances and qualities are distinct things"
+  },
+  {
+   "at": "4.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "In the following centuries",
+   "a": {
+    "h": "via antiqua",
+    "small": "the great 13th-century masters"
+   },
+   "b": {
+    "h": "via moderna",
+    "small": "Ockham’s followers: the logic of terms"
+   }
+  },
+  {
+   "at": "5.1",
+   "type": "list",
+   "kicker": "Two cognitions · Scotus had already distinguished them",
+   "items": [
+    "<b>intuitive</b>: I can know whether the thing exists",
+    "<b>abstractive</b>: it sets existence aside"
+   ]
+  },
+  {
+   "at": "5.3",
+   "type": "big",
+   "kicker": "By his power, God could cause in us",
+   "h": "the intuition of something that does not exist",
+   "small": "skepticism? Ockham: we would judge truly that it does not exist"
+  },
+  {
+   "at": "6.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Not two powers of God",
+   "a": {
+    "h": "ordained power",
+    "small": "acts according to the laws he freely established"
+   },
+   "b": {
+    "h": "absolute power",
+    "small": "anything that does not involve a contradiction"
+   }
+  },
+  {
+   "at": "6.3",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "before",
+     "small": "Thomas already uses it"
+    },
+    {
+     "h": "1277"
+    },
+    {
+     "h": "Ockham",
+     "small": "it becomes central"
+    }
+   ],
+   "small": "the order of the world, and even the moral order, appear contingent:<br>dependent on divine freedom"
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "A brief mention",
+   "h": "Meister Eckhart",
+   "small": "German Dominican · born around 1260 · twice master in Paris"
+  },
+  {
+   "at": "7.2",
+   "type": "thesis",
+   "left": "understanding",
+   "op": ">",
+   "right": "being",
+   "small": "in God, per his Parisian questions · in other works: being is God",
+   "tag": "he preached in German: the birth of God in the soul, detachment"
+  },
+  {
+   "at": "7.4",
+   "type": "timeline",
+   "kicker": "Eckhart’s end",
+   "points": [
+    {
+     "y": "Cologne",
+     "t": "put on trial"
+    },
+    {
+     "y": "c. 1328",
+     "t": "dies"
+    },
+    {
+     "y": "1329",
+     "t": "the pope condemns twenty-eight propositions"
+    }
+   ],
+   "small": "you will meet him among the mystics of the game"
+  },
+  {
+   "at": "8.1",
+   "type": "checks",
+   "h2": "From realism, we must grant him",
+   "items": [
+    "extraordinary logical rigor",
+    "attention to the singular",
+    "suspicion of invented entities"
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "big",
+   "kicker": "But the razor, used this way, cuts away something necessary",
+   "h": "Why does “man” fit Peter and John…",
+   "small": "…and not a stone?"
+  },
+  {
+   "at": "8.5",
+   "type": "compare",
+   "kicker": "Moderate realism answers",
+   "a": {
+    "h": "in individuals",
+    "small": "the nature truly exists, though not as universal"
+   },
+   "b": {
+    "h": "in the intellect",
+    "small": "which abstracts it"
+   },
+   "arrow": "abstraction",
+   "small": "science deals with things, not merely with our signs"
+  },
+  {
+   "at": "8.6",
+   "type": "vs",
+   "kicker": "Against the voluntarist emphasis",
+   "no": {
+    "h": "Good because commanded"
+   },
+   "yes": {
+    "h": "Commanded because good",
+    "d": "in God, will and wisdom are not separated"
+   }
+  },
+  {
+   "at": "8.8",
+   "type": "mega",
+   "kicker": "Gilson · <i>The Unity of Philosophical Experience</i>",
+   "word": "natural reason",
+   "h2": "a confidence weakened by this turn"
+  },
+  {
+   "at": "9.1",
+   "type": "timeline",
+   "kicker": "So ends the fifth semester",
+   "points": [
+    {
+     "y": "Start",
+     "t": "universities and translations"
+    },
+    {
+     "y": "Albert",
+     "t": "a complete Aristotle"
+    },
+    {
+     "y": "Thomas",
+     "t": "the metaphysics of being"
+    },
+    {
+     "y": "Bonaventure",
+     "t": "illumination"
+    },
+    {
+     "y": "1277",
+     "t": "the condemnations"
+    },
+    {
+     "y": "Scotus · Ockham",
+     "t": "univocity and razor"
+    }
+   ]
+  },
+  {
+   "at": "9.3",
+   "type": "chips",
+   "kicker": "In semester 6",
+   "items": [
+    "Salamanca",
+    "Suárez",
+    "Descartes",
+    "Spinoza",
+    "Leibniz"
+   ],
+   "small": "late Scholasticism and modern metaphysics · now, the exam: good luck!"
+  }
+ ]
+}

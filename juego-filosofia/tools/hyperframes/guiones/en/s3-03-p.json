@@ -1,0 +1,824 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-2.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "e-22.jpg",
+   "move": "r"
+  },
+  {
+   "at": "1.8",
+   "img": "academia/s3-03.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "academia/sem-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.6",
+   "img": "esc-galeno.jpg",
+   "move": "out"
+  },
+  {
+   "at": "3.1",
+   "img": "e-39.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-platon.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.5",
+   "img": "e-27.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-34.jpg",
+   "move": "up"
+  },
+  {
+   "at": "5.5",
+   "img": "e-28.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.1",
+   "img": "e-30.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.5",
+   "img": "e-26.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "e-38.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.5",
+   "img": "esc-hipocrates.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.2",
+   "img": "e-37.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.9",
+   "img": "esc-seneca.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.1",
+   "img": "e-23.jpg",
+   "move": "in"
+  },
+  {
+   "at": "10.1",
+   "img": "e-29.jpg",
+   "move": "l"
+  },
+  {
+   "at": "11.1",
+   "img": "e-18.jpg",
+   "move": "out"
+  },
+  {
+   "at": "12.3",
+   "img": "e-7.jpg",
+   "move": "r"
+  },
+  {
+   "at": "13.1",
+   "img": "obras/pensador.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "14.4",
+   "img": "esc-agustin.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.5",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.8",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.1",
+   "img": "e-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.12",
+   "img": "esc-agustin.jpg",
+   "move": "up"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "chain",
+   "kicker": "Zeno came to Athens by accident",
+   "nodes": [
+    {
+     "h": "Citium, Cyprus",
+     "small": "Phoenician merchant"
+    },
+    {
+     "h": "purple dye",
+     "small": "his cargo"
+    },
+    {
+     "h": "shipwreck",
+     "small": "near the Piraeus"
+    }
+   ]
+  },
+  {
+   "at": "1.3",
+   "type": "list",
+   "kicker": "In an Athenian bookshop",
+   "items": [
+    "reads book II of Xenophon’s <i>Memorabilia</i>",
+    "asks where men like that can be found",
+    "Crates the Cynic passes by: “follow that man”"
+   ]
+  },
+  {
+   "at": "1.6",
+   "type": "quote",
+   "src": "Zeno, according to Diogenes Laertius",
+   "text": "I made a good voyage when I was shipwrecked.",
+   "tag": "he also studied with Stilpo, of Megara, and with Polemo, head of the Academy"
+  },
+  {
+   "at": "1.8",
+   "type": "big",
+   "kicker": "Around 300 · teaching while walking in the Stoa Poikile",
+   "h": "A golden crown<br>and a decree",
+   "small": "praising his life as consistent with what he taught"
+  },
+  {
+   "at": "2.1",
+   "type": "big",
+   "kicker": "Cleanthes, a former boxer",
+   "h": "Slow, but tenacious",
+   "small": "at night he drew water from wells to pay for his studies · he wrote the <i>Hymn to Zeus</i>"
+  },
+  {
+   "at": "2.3",
+   "type": "mega",
+   "kicker": "Chrysippus of Soli · c. 280 – 206 BC",
+   "word": "705",
+   "h2": "books, according to Diogenes Laertius",
+   "small": "if the gods used dialectic, they would use that of Chrysippus"
+  },
+  {
+   "at": "2.5",
+   "type": "chips",
+   "kicker": "Almost all is lost: we know it through",
+   "items": [
+    "Cicero",
+    "Seneca",
+    "Plutarch",
+    "Sextus Empiricus",
+    "Diogenes Laertius",
+    "Galen"
+   ],
+   "small": "many of them critics of the school"
+  },
+  {
+   "at": "2.7",
+   "type": "term",
+   "kicker": "Reconstructing a building from its ruins",
+   "term": "SVF",
+   "def": "the fragments gathered by Hans von Arnim in four volumes, early 20th century"
+  },
+  {
+   "at": "3.1",
+   "type": "eq",
+   "kicker": "Philosophy, a living being",
+   "terms": [
+    {
+     "gr": "logic",
+     "me": "bones and sinews"
+    },
+    {
+     "gr": "ethics",
+     "me": "the flesh"
+    },
+    {
+     "gr": "physics",
+     "me": "the soul"
+    }
+   ]
+  },
+  {
+   "at": "3.3",
+   "type": "words",
+   "kicker": "The same lógos orders",
+   "items": [
+    "the cosmos",
+    "speech",
+    "life"
+   ],
+   "small": "the three parts form a tightly bound whole"
+  },
+  {
+   "at": "3.4",
+   "type": "list",
+   "kicker": "What each part covered",
+   "items": [
+    "<b>logic</b>: rhetoric and dialectic, language and knowledge",
+    "<b>physics</b>: theology too, for nature is god",
+    "<b>ethics</b>: its fruit"
+   ]
+  },
+  {
+   "at": "3.7",
+   "type": "chain",
+   "kicker": "Without feeling he was changing the subject",
+   "nodes": [
+    {
+     "h": "a syllogism"
+    },
+    {
+     "h": "providence"
+    },
+    {
+     "h": "bearing a loss"
+    }
+   ]
+  },
+  {
+   "at": "4.1",
+   "type": "sage",
+   "id": "platon",
+   "h2": "The <i>Sophist</i>: being as the power to act or be acted upon",
+   "tag": "dýnamis"
+  },
+  {
+   "at": "4.3",
+   "type": "compare",
+   "kicker": "The same definition, the opposite conclusion",
+   "a": {
+    "h": "Acting and being acted upon",
+    "small": "only bodies can"
+   },
+   "b": {
+    "h": "Only bodies",
+    "small": "exist in the full sense"
+   },
+   "arrow": "therefore",
+   "small": "the soul is a body too, and so are the virtues, the soul disposed in a certain way"
+  },
+  {
+   "at": "4.5",
+   "type": "vs",
+   "soft": true,
+   "kicker": "What is not a body and yet not nothing",
+   "no": {
+    "h": "Existing",
+    "d": "proper to bodies"
+   },
+   "yes": {
+    "h": "Subsisting",
+    "d": "hyphistánai: meaning, void, place, time"
+   }
+  },
+  {
+   "at": "4.7",
+   "type": "mega",
+   "kicker": "The highest genus is not being",
+   "word": "τί",
+   "h2": "ti · “something”",
+   "small": "ingenious, but materialism forces it into a balancing act"
+  },
+  {
+   "at": "5.1",
+   "type": "thesis",
+   "left": "god",
+   "op": "=",
+   "right": "the reason in matter",
+   "small": "the active principle; matter without qualities is the passive one"
+  },
+  {
+   "at": "5.3",
+   "type": "chips",
+   "kicker": "The names of the active principle",
+   "items": [
+    "lógos",
+    "Zeus",
+    "nature",
+    "fate",
+    "providence",
+    "craftsmanlike fire"
+   ],
+   "hl": [
+    5
+   ],
+   "small": "pyr technikón: proceeding methodically toward generation"
+  },
+  {
+   "at": "5.4",
+   "type": "term",
+   "kicker": "The seeds of all things",
+   "term": "lógoi spermatikoí",
+   "def": "the seminal reasons god contains: what will unfold"
+  },
+  {
+   "at": "5.5",
+   "type": "big",
+   "kicker": "Total blending",
+   "h": "A drop of wine<br>with the whole sea",
+   "small": "two bodies that interpenetrate completely without losing their properties"
+  },
+  {
+   "at": "5.7",
+   "type": "vs",
+   "kicker": "Tertullian: like honey through the honeycomb",
+   "no": {
+    "h": "Outside the world",
+    "d": ""
+   },
+   "yes": {
+    "h": "Its rational soul",
+    "d": "god runs through matter"
+   }
+  },
+  {
+   "at": "6.1",
+   "type": "term",
+   "kicker": "Pneuma, a warm breath: its mark is tension",
+   "term": "τόνος · tónos",
+   "def": "inward and outward at once, like the taut string of a lyre"
+  },
+  {
+   "at": "6.3",
+   "type": "words",
+   "kicker": "According to its degree of tension",
+   "items": [
+    "héxis · cohesion",
+    "phýsis · nature",
+    "psyché · soul",
+    "rational soul"
+   ],
+   "small": "stones and bones · plants · animals · human being · the ruling part, the hegemonikón, in the heart"
+  },
+  {
+   "at": "6.5",
+   "type": "chain",
+   "kicker": "The cosmos, a rational living being, lives in cycles",
+   "nodes": [
+    {
+     "h": "conflagration",
+     "small": "resolved into fire"
+    },
+    {
+     "h": "reborn identical"
+    },
+    {
+     "h": "Socrates and Xanthippe",
+     "small": "will exist again"
+    }
+   ],
+   "small": "already within the school, Panaetius cast doubt on the conflagration"
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "Heimarméne · fate",
+   "h": "The order and series<br>of causes",
+   "small": "so Cicero renders it: a linked series of causes"
+  },
+  {
+   "at": "7.3",
+   "type": "compare",
+   "kicker": "Prónoia: the same order, wise and good",
+   "a": {
+    "h": "All linked",
+    "small": ""
+   },
+   "b": {
+    "h": "Divination",
+    "small": "signs announce what is to come"
+   },
+   "arrow": "hence"
+  },
+  {
+   "at": "7.5",
+   "type": "list",
+   "kicker": "Argós lógos · the lazy argument",
+   "items": [
+    "if it is written that you will recover, you will recover",
+    "if not, you will not recover even if you call the doctor",
+    "therefore it is useless to call him"
+   ]
+  },
+  {
+   "at": "7.7",
+   "type": "thesis",
+   "left": "recovering",
+   "op": "+",
+   "right": "calling the doctor",
+   "small": "co-fated things: fate fixes the outcome together with its conditions",
+   "tag": "Chrysippus, in Cicero, <i>On Fate</i>"
+  },
+  {
+   "at": "8.1",
+   "type": "big",
+   "kicker": "The underlying question",
+   "h": "If everything is fated,<br>how are we responsible?"
+  },
+  {
+   "at": "8.2",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Chrysippus: two kinds of causes",
+   "a": {
+    "h": "Auxiliary and proximate",
+    "small": "the impression that presents itself"
+   },
+   "b": {
+    "h": "Perfect and principal",
+    "small": "our own nature"
+   },
+   "small": "of assent"
+  },
+  {
+   "at": "8.5",
+   "type": "big",
+   "kicker": "Like the cylinder after the push",
+   "h": "We assent or not<br>according to what we are"
+  },
+  {
+   "at": "8.6",
+   "type": "vs",
+   "soft": true,
+   "kicker": "A dog tied to a cart · Hippolytus",
+   "no": {
+    "h": "If it does not want to",
+    "d": "it will be forced anyway"
+   },
+   "yes": {
+    "h": "If it wants to",
+    "d": "it follows: freely doing what is necessary"
+   }
+  },
+  {
+   "at": "8.9",
+   "type": "sage",
+   "id": "seneca",
+   "quote": "Fate leads the willing and drags the unwilling.",
+   "tag": "a line of Cleanthes"
+  },
+  {
+   "at": "9.1",
+   "type": "big",
+   "kicker": "If a good reason governs everything",
+   "h": "Where does evil come from?",
+   "small": "Chrysippus, in Aulus Gellius · first: opposites need each other, like justice and injustice"
+  },
+  {
+   "at": "9.4",
+   "type": "chain",
+   "kicker": "Second: concomitant consequences",
+   "nodes": [
+    {
+     "h": "thin bones"
+    },
+    {
+     "h": "a useful head"
+    },
+    {
+     "h": "fragile",
+     "small": "as a consequence"
+    }
+   ]
+  },
+  {
+   "at": "9.5",
+   "type": "quote",
+   "src": "Cleanthes · <i>Hymn to Zeus</i>",
+   "text": "Nothing happens without Zeus, except what the wicked do in their folly.",
+   "tag": "and even that he fits in: making the odd even and the disordered ordered"
+  },
+  {
+   "at": "9.6",
+   "type": "vs",
+   "kicker": "Christian theology will take it up",
+   "no": {
+    "h": "Comes from god",
+    "d": "moral evil"
+   },
+   "yes": {
+    "h": "Does not escape his governance",
+    "d": ""
+   }
+  },
+  {
+   "at": "10.1",
+   "type": "term",
+   "kicker": "Dialectic: the true, the false and what is neither",
+   "term": "axíoma",
+   "def": "the proposition, basic unit: a complete lékton, true or false (not the term, as in Aristotle)"
+  },
+  {
+   "at": "10.4",
+   "type": "pills",
+   "kicker": "The connectives",
+   "pills": [
+    "conditional · if… then",
+    "conjunction · and",
+    "disjunction · or"
+   ]
+  },
+  {
+   "at": "10.6",
+   "type": "big",
+   "kicker": "Callimachus",
+   "h": "Even the crows are cawing<br>about conditionals"
+  },
+  {
+   "at": "10.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "When is a conditional true?",
+   "a": {
+    "h": "Philo of Megara",
+    "small": "false only if it goes from something true to something false"
+   },
+   "b": {
+    "h": "Chrysippus",
+    "small": "a real connection between the two"
+   }
+  },
+  {
+   "at": "11.1",
+   "type": "chain",
+   "kicker": "Five indemonstrables · ordinal variables",
+   "nodes": [
+    {
+     "h": "if the first,",
+     "small": "the second"
+    },
+    {
+     "h": "the first"
+    },
+    {
+     "h": "therefore the second"
+    }
+   ],
+   "small": "the first: <i>modus ponens</i>"
+  },
+  {
+   "at": "11.4",
+   "type": "list",
+   "kicker": "Second and third",
+   "items": [
+    "if 1, 2; not 2; therefore not 1 · <i>modus tollens</i>",
+    "not both 1 and 2; 1; therefore not 2"
+   ]
+  },
+  {
+   "at": "11.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Fourth and fifth: exclusive disjunction",
+   "a": {
+    "h": "either 1 or 2; 1",
+    "small": "therefore not 2"
+   },
+   "b": {
+    "h": "either 1 or 2; not 1",
+    "small": "therefore 2"
+   },
+   "small": "all other arguments reduce to these"
+  },
+  {
+   "at": "11.8",
+   "type": "chain",
+   "kicker": "Sextus Empiricus mocks: Chrysippus’s dog",
+   "nodes": [
+    {
+     "h": "sniffs two roads"
+    },
+    {
+     "h": "no prey"
+    },
+    {
+     "h": "the third",
+     "small": "without sniffing it"
+    }
+   ],
+   "small": "even as a joke: logic is in things"
+  },
+  {
+   "at": "12.1",
+   "type": "vs",
+   "kicker": "Lékta: sound, meaning, object",
+   "no": {
+    "h": "Private image or physical thing",
+    "d": "meaning is neither"
+   },
+   "yes": {
+    "h": "Something shared",
+    "d": "by those who speak the same language; true or false"
+   }
+  },
+  {
+   "at": "12.3",
+   "type": "big",
+   "kicker": "Many twentieth-century logicians",
+   "h": "Frege: sense<br>and reference"
+  },
+  {
+   "at": "12.4",
+   "type": "list",
+   "kicker": "Chrysippus studied the paradoxes",
+   "items": [
+    "the <b>liar</b>: the sentence that says it is false",
+    "the <b>sorites</b>: one grain does not make a heap…",
+    "…nor does adding one: there will never be a heap"
+   ]
+  },
+  {
+   "at": "12.6",
+   "type": "compare",
+   "a": {
+    "h": "Fall silent",
+    "small": "and withhold the answer"
+   },
+   "b": {
+    "h": "The Skeptics",
+    "small": "will seize on the admission"
+   },
+   "arrow": "and"
+  },
+  {
+   "at": "13.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Phantasía, the impression",
+   "a": {
+    "h": "Zeno",
+    "small": "an imprint, like a seal in wax"
+   },
+   "b": {
+    "h": "Chrysippus",
+    "small": "an alteration: wax could not hold many"
+   }
+  },
+  {
+   "at": "13.3",
+   "type": "term",
+   "kicker": "It depends on us",
+   "term": "synkatáthesis",
+   "def": "the assent the soul gives or withholds before each impression"
+  },
+  {
+   "at": "13.4",
+   "type": "checks",
+   "h2": "The cataleptic impression…",
+   "items": [
+    "comes from what is",
+    "is imprinted in accordance with what is",
+    "could not come from what is not"
+   ]
+  },
+  {
+   "at": "13.5",
+   "type": "chain",
+   "nodes": [
+    {
+     "h": "assent"
+    },
+    {
+     "h": "katálepsis",
+     "small": "comprehension"
+    },
+    {
+     "h": "science",
+     "small": "a firm system, belonging to the sage"
+    }
+   ]
+  },
+  {
+   "at": "13.6",
+   "type": "big",
+   "kicker": "The sage never opines",
+   "h": "Reality leaves in us<br>a faithful imprint",
+   "small": "a demanding theory and, at bottom, a realist one"
+  },
+  {
+   "at": "14.1",
+   "type": "pills",
+   "kicker": "Realist assessment: much that is true",
+   "h2": "human reason participates in a higher reason",
+   "pills": [
+    "intelligible cosmos",
+    "ordered",
+    "good"
+   ]
+  },
+  {
+   "at": "14.4",
+   "type": "sage",
+   "id": "agustin",
+   "h2": "Seminal reasons: capacities that unfold over time",
+   "tag": "how God created things"
+  },
+  {
+   "at": "14.5",
+   "type": "quote",
+   "src": "Thomas Aquinas · I-II, q. 93, a. 1",
+   "text": "The eternal law is the plan of divine wisdom insofar as it directs all acts and movements."
+  },
+  {
+   "at": "14.8",
+   "type": "thesis",
+   "id": "aristoteles",
+   "left": "being",
+   "op": "≠",
+   "right": "body",
+   "small": "being is said in many ways, and not only of body",
+   "tag": "<i>Metaphysics</i> IV · Stoic logic was a lasting achievement"
+  },
+  {
+   "at": "14.11",
+   "type": "big",
+   "kicker": "The Stoic failure itself confirms it",
+   "h": "For meaning,<br>a zone of the immaterial",
+   "small": "things that subsist without existing"
+  },
+  {
+   "at": "15.1",
+   "type": "vs",
+   "kicker": "The Stoic god is not yet God",
+   "no": {
+    "h": "Soul of the world",
+    "d": "form or matter of something"
+   },
+   "yes": {
+    "h": "Pure act",
+    "d": "first cause: enters into no composition · I, q. 3, a. 8"
+   }
+  },
+  {
+   "at": "15.5",
+   "type": "steps",
+   "src": "And he is in all things",
+   "items": [
+    "by essence",
+    "by presence",
+    "by power"
+   ],
+   "small": "because he gives them being · I, q. 8, a. 3"
+  },
+  {
+   "at": "15.9",
+   "type": "compare",
+   "kicker": "Thomas grants fate",
+   "a": {
+    "h": "Fate",
+    "small": ""
+   },
+   "b": {
+    "h": "Secondary causes",
+    "small": "disposed by providence"
+   },
+   "arrow": "if understood as",
+   "small": "but that order includes free causes · I, q. 116, a. 1"
+  },
+  {
+   "at": "15.12",
+   "type": "sage",
+   "id": "agustin",
+   "quote": "Whoever calls the will of God fate should keep his opinion but correct his language."
+  },
+  {
+   "at": "15.13",
+   "type": "big",
+   "kicker": "Providence does not drag",
+   "h": "It creates creatures<br>capable of choosing"
+  }
+ ],
+ "fin": "Now, to read Diogenes Laertius, Sextus Empiricus and Cicero with your own eyes."
+}

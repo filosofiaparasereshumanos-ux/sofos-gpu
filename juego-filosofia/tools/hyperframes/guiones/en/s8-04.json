@@ -1,0 +1,333 @@
+{
+ "bg": [
+  {
+   "at": "1.2",
+   "img": "esc-heidegger.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-platon.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "academia/s8-04.jpg",
+   "move": "up"
+  },
+  {
+   "at": "4.3",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.1",
+   "img": "e-7.jpg",
+   "move": "out"
+  },
+  {
+   "at": "7.1",
+   "img": "e-37.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.7",
+   "img": "e-23.jpg",
+   "move": "up"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-heidegger.jpg",
+   "move": "r"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.2",
+   "type": "timeline",
+   "kicker": "He began by studying theology",
+   "points": [
+    {
+     "y": "1889",
+     "t": "born in Messkirch"
+    },
+    {
+     "y": "1915",
+     "t": "with Rickert"
+    },
+    {
+     "y": "1919",
+     "t": "Husserl’s assistant"
+    }
+   ],
+   "small": "he read Brentano on the senses of being in Aristotle"
+  },
+  {
+   "at": "1.3",
+   "type": "sage",
+   "id": "heidegger",
+   "h2": "<i>Being and Time</i> · 1927, dedicated to Husserl",
+   "tag": "among the most influential and difficult books of the 20th century"
+  },
+  {
+   "at": "1.4",
+   "type": "pills",
+   "kicker": "A language strange on purpose",
+   "strike": [
+    "subject",
+    "consciousness",
+    "soul"
+   ],
+   "h2": "words that drag along <em>prejudices</em>",
+   "pills": [
+    "keep us from seeing"
+   ]
+  },
+  {
+   "at": "2.1",
+   "type": "big",
+   "kicker": "Plato · <i>Sophist</i>",
+   "h": "They thought they understood “being”… now they are perplexed",
+   "small": "we do not even feel that perplexity"
+  },
+  {
+   "at": "2.3",
+   "type": "chain",
+   "kicker": "The question of the meaning of being",
+   "nodes": [
+    {
+     "h": "Plato · Aristotle",
+     "small": "it moved them"
+    },
+    {
+     "h": "oblivion"
+    },
+    {
+     "h": "Heidegger",
+     "small": "raising it again"
+    }
+   ]
+  },
+  {
+   "at": "3.1",
+   "type": "list",
+   "kicker": "Three prejudices",
+   "h2": "it is said that being is…",
+   "items": [
+    "the most universal concept",
+    "indefinable",
+    "self-evident"
+   ]
+  },
+  {
+   "at": "3.3",
+   "type": "words",
+   "kicker": "Heidegger replies",
+   "items": [
+    "universal, hence <em>obscure</em>",
+    "indefinable: <em>not a being</em>",
+    "self-evident: <em>the enigma</em>"
+   ],
+   "small": "we already live within an understanding of being that we cannot explain"
+  },
+  {
+   "at": "4.1",
+   "type": "thesis",
+   "left": "being",
+   "op": "≠",
+   "right": "a being",
+   "small": "the ontological difference",
+   "tag": "beings: things, persons, numbers · being: what makes a being understood as a being"
+  },
+  {
+   "at": "4.3",
+   "type": "compare",
+   "kicker": "Metaphysics thought of being as…",
+   "a": {
+    "h": "a supreme being",
+    "small": "or a very general property"
+   },
+   "b": {
+    "h": "forgetting being"
+   },
+   "small": "many Thomists will dispute this charge (week eight)"
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "Where to begin?",
+   "h": "With the only being that asks about being: ourselves"
+  },
+  {
+   "at": "5.3",
+   "type": "mega",
+   "word": "Dasein",
+   "h2": "existence · “being-there”",
+   "small": "the being for whom, in its being, that very being is at issue"
+  },
+  {
+   "at": "5.5",
+   "type": "vs",
+   "kicker": "Its essence lies in its existence",
+   "no": {
+    "h": "A thing",
+    "d": "with fixed properties"
+   },
+   "yes": {
+    "h": "A potentiality-for-being",
+    "d": "always mine, that has to take charge of itself"
+   }
+  },
+  {
+   "at": "6.1",
+   "type": "pills",
+   "strike": [
+    "an enclosed subject that afterward looks for the world"
+   ],
+   "h2": "<em>being-in-the-world</em>",
+   "pills": [
+    "from the start"
+   ]
+  },
+  {
+   "at": "6.3",
+   "type": "compare",
+   "kicker": "The hammer",
+   "a": {
+    "h": "READY-TO-HAND",
+    "small": "we use it without looking at it"
+   },
+   "b": {
+    "h": "PRESENT-AT-HAND",
+    "small": "broken, we see it as a thing"
+   },
+   "arrow": "it breaks"
+  },
+  {
+   "at": "6.6",
+   "type": "big",
+   "kicker": "The theoretical attitude is derivative",
+   "h": "The world: a web of references",
+   "small": "not the sum of things"
+  },
+  {
+   "at": "7.1",
+   "type": "words",
+   "kicker": "The they · the impersonal",
+   "items": [
+    "one says",
+    "one thinks",
+    "one does"
+   ]
+  },
+  {
+   "at": "7.2",
+   "type": "big",
+   "kicker": "In anxiety",
+   "h": "The familiar world gives way",
+   "small": "Dasein discovers itself as thrown and responsible for itself"
+  },
+  {
+   "at": "7.3",
+   "type": "compare",
+   "kicker": "Its being is care · its horizon, death",
+   "a": {
+    "h": "INAUTHENTICITY",
+    "small": "scattering oneself in the they"
+   },
+   "b": {
+    "h": "AUTHENTICITY",
+    "small": "taking on death resolutely"
+   }
+  },
+  {
+   "at": "8.1",
+   "type": "checks",
+   "h2": "And a realist? He would grant him…",
+   "items": [
+    "bringing the question of being back to the center",
+    "the human being already lives in the world, with others"
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "duo",
+   "a": "aristoteles",
+   "b": "descartes",
+   "small": "in this, closer to",
+   "big": "Aristotle than to Descartes"
+  },
+  {
+   "at": "8.5",
+   "type": "thesis",
+   "left": "being",
+   "right": "act",
+   "small": "and it is act before anyone understands it",
+   "tag": "not exhausted by human understanding or by time"
+  },
+  {
+   "at": "8.6",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "contemplating the truth: the highest activity",
+   "tag": "the theoretical attitude is neither derivative nor impoverished"
+  },
+  {
+   "at": "8.7",
+   "type": "list",
+   "kicker": "Moreover",
+   "items": [
+    "freedom is rooted in a given nature, with its own end",
+    "death is not most one’s own: the spiritual soul transcends it"
+   ]
+  },
+  {
+   "at": "8.9",
+   "type": "chips",
+   "kicker": "Did all of metaphysics forget being?",
+   "items": [
+    "Gilson",
+    "Fabro"
+   ],
+   "small": "we will examine it in week eight"
+  },
+  {
+   "at": "9.1",
+   "type": "chain",
+   "kicker": "Temporality",
+   "nodes": [
+    {
+     "h": "future"
+    },
+    {
+     "h": "what has been"
+    },
+    {
+     "h": "present"
+    }
+   ],
+   "arrows": [
+    "comes back upon",
+    "opens up"
+   ],
+   "small": "that is why being and time belong together"
+  },
+  {
+   "at": "9.3",
+   "type": "big",
+   "kicker": "An unfinished book",
+   "h": "Thinking being in terms of time: the part that never appeared",
+   "small": "next week: the turn and French existentialism"
+  }
+ ]
+}

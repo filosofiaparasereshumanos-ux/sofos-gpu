@@ -1,0 +1,327 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s7-07.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "esc-kant.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.2",
+   "img": "e-39.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-kant.jpg",
+   "move": "in"
+  },
+  {
+   "at": "3.5",
+   "img": "esc-hume.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "e-27.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "e-34.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.2",
+   "img": "e-34.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "7.1",
+   "img": "e-23.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-anselmo.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.3",
+   "img": "e-3.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.6",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.1",
+   "img": "e-23.jpg",
+   "move": "up"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.3",
+   "type": "quote",
+   "src": "Kant · <i>Critique of Pure Reason</i>",
+   "text": "Thoughts without content are empty, intuitions without concepts are blind.",
+   "tag": "to know is always to join intuitions and concepts"
+  },
+  {
+   "at": "1.5",
+   "type": "compare",
+   "kicker": "The second great part of the <i>Critique</i>",
+   "a": {
+    "h": "Aesthetic",
+    "small": "sensibility"
+   },
+   "b": {
+    "h": "Analytic",
+    "small": "pure concepts of the understanding"
+   },
+   "arrow": "and now",
+   "sym": true
+  },
+  {
+   "at": "2.1",
+   "type": "duo",
+   "a": "aristoteles",
+   "b": "kant",
+   "small": "Aristotle’s name, but “gathered without a principle”",
+   "big": "categories"
+  },
+  {
+   "at": "2.2",
+   "type": "list",
+   "kicker": "Twelve, from the logical forms of judgment",
+   "items": [
+    "<b>quantity</b> · unity, plurality, totality",
+    "<b>quality</b> · reality, negation, limitation",
+    "<b>relation</b> · substance, cause, community",
+    "<b>modality</b> · possibility, existence, necessity"
+   ]
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "The transcendental deduction",
+   "h": "By what right do they apply to objects?",
+   "small": "the most difficult part of the work"
+  },
+  {
+   "at": "3.3",
+   "type": "mega",
+   "kicker": "Apperception",
+   "word": "I think",
+   "h2": "must be able to accompany all my representations",
+   "small": "the manifold is connected according to rules: the categories"
+  },
+  {
+   "at": "3.5",
+   "type": "vs",
+   "kicker": "The answer to Hume: causality",
+   "no": {
+    "h": "A mere habit",
+    "d": ""
+   },
+   "yes": {
+    "h": "Condition of experience",
+    "d": "objective… though only<br>of appearances"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "The price shows up again",
+   "h": "Without sensible intuition, the categories are empty forms"
+  },
+  {
+   "at": "4.4",
+   "type": "compare",
+   "a": {
+    "h": "Phenomenon",
+    "small": "the thing as it appears"
+   },
+   "b": {
+    "h": "Noumenon",
+    "small": "object thought by the pure understanding"
+   },
+   "sym": true
+  },
+  {
+   "at": "4.5",
+   "type": "term",
+   "kicker": "Noumenon · “what is thought”",
+   "term": "a limiting concept",
+   "def": "negative: the thing insofar as it is not an object of our sensible intuition; positive: the object of an intellectual intuition we do not have"
+  },
+  {
+   "at": "5.1",
+   "type": "mega",
+   "kicker": "Reason does not resign itself",
+   "word": "the unconditioned",
+   "h2": "the condition of all conditions"
+  },
+  {
+   "at": "5.3",
+   "type": "words",
+   "kicker": "Three ideas of reason",
+   "items": [
+    "the soul",
+    "the world",
+    "God"
+   ],
+   "small": "the objects of Wolff’s three special metaphysics"
+  },
+  {
+   "at": "5.5",
+   "type": "big",
+   "kicker": "Transcendental illusion",
+   "h": "Like the moon, larger on the horizon",
+   "small": "natural and unavoidable: it persists even though we know better"
+  },
+  {
+   "at": "6.1",
+   "type": "chain",
+   "kicker": "Paralogisms of rational psychology",
+   "nodes": [
+    {
+     "h": "“I think”",
+     "small": "always a logical subject"
+    },
+    {
+     "h": "Soul",
+     "small": "a simple and permanent substance"
+    }
+   ],
+   "arrows": [
+    "wrongly concludes"
+   ]
+  },
+  {
+   "at": "6.2",
+   "type": "list",
+   "kicker": "Antinomies: thesis and antithesis with equal force",
+   "items": [
+    "the world has a beginning · and it does not",
+    "everything is made of simple parts · and nothing is simple",
+    "there is causality through freedom · all is natural law",
+    "a necessary being exists · and it does not"
+   ]
+  },
+  {
+   "at": "6.4",
+   "type": "thesis",
+   "left": "antinomies",
+   "op": "⇒",
+   "right": "transcendental idealism",
+   "small": "for Kant, these contradictions confirm it"
+  },
+  {
+   "at": "7.1",
+   "type": "chips",
+   "kicker": "Natural theology: three proofs",
+   "items": [
+    "ontological",
+    "cosmological",
+    "physico-theological"
+   ],
+   "small": "from the concept of a most perfect being · from something contingent ·<br>from the order and purposiveness of the world"
+  },
+  {
+   "at": "7.3",
+   "type": "compare",
+   "kicker": "Being is not a real predicate",
+   "a": {
+    "h": "100 real thalers"
+   },
+   "b": {
+    "h": "100 possible thalers"
+   },
+   "arrow": "contain nothing more than"
+  },
+  {
+   "at": "7.4",
+   "type": "pills",
+   "pills": [
+    "the cosmological <b>conceals</b> the ontological",
+    "the physico-theological: an <b>architect</b>, not a creator"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "sage",
+   "id": "anselmo",
+   "h2": "Kant is right: Thomas had already rejected his argument",
+   "tag": "one cannot pass from the concept of God to his existence"
+  },
+  {
+   "at": "8.3",
+   "type": "vs",
+   "kicker": "Thomas’s five ways",
+   "no": {
+    "h": "A concept",
+    "d": "they conceal no<br>ontological proof"
+   },
+   "yes": {
+    "h": "Facts of experience",
+    "d": "motion, contingency"
+   }
+  },
+  {
+   "at": "8.4",
+   "type": "compare",
+   "a": {
+    "h": "Kant",
+    "small": "being as the mere positing of a thing"
+   },
+   "b": {
+    "h": "Thomas",
+    "small": "being as act"
+   },
+   "small": "what has received being from another points to the one who is being itself",
+   "sym": true
+  },
+  {
+   "at": "8.6",
+   "type": "checks",
+   "h2": "Something similar happens…",
+   "items": [
+    "the soul is known from its acts: a spiritual life",
+    "what things are is abstracted from the sensible"
+   ]
+  },
+  {
+   "at": "8.8",
+   "type": "quote",
+   "src": "Gilson",
+   "text": "Kant had criticized a metaphysics that had already forgotten being."
+  },
+  {
+   "at": "9.1",
+   "type": "big",
+   "kicker": "Kant does not conclude that God does not exist",
+   "h": "Neither his existence nor his nonexistence can be demonstrated",
+   "small": "theoretically · the ideas keep a regulative use: guides for unifying knowledge"
+  },
+  {
+   "at": "9.3",
+   "type": "quote",
+   "src": "Kant · preface to the second edition",
+   "text": "I had to deny knowledge in order to make room for faith.",
+   "tag": "a rational faith, born of moral life"
+  }
+ ]
+}

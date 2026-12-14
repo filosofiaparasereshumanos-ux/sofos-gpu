@@ -1,0 +1,286 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s5-04.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.3",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-tomas.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "e-34.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.5",
+   "img": "e-35.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "e-1.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-23.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.2",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "academia/sem-5.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "esc-heidegger.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.3",
+   "img": "academia/s5-04.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "In creatures, essence is distinct from being",
+   "h": "What is that being?"
+  },
+  {
+   "at": "1.3",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "form is act par excellence",
+   "tag": "what makes something be what it is"
+  },
+  {
+   "at": "1.5",
+   "type": "chain",
+   "kicker": "Thomas takes a further step",
+   "nodes": [
+    {
+     "h": "form",
+     "small": "in potency"
+    },
+    {
+     "h": "being",
+     "small": "its act"
+    }
+   ],
+   "arrows": [
+    "with respect to →"
+   ]
+  },
+  {
+   "at": "1.6",
+   "type": "mega",
+   "kicker": "Thomas’s great originality",
+   "word": "esse",
+   "h2": "the act of being",
+   "small": "the act of all acts"
+  },
+  {
+   "at": "2.1",
+   "type": "quote",
+   "src": "Thomas · disputed questions on power",
+   "text": "Being is the actuality of all acts and therefore the perfection of all perfections."
+  },
+  {
+   "at": "2.2",
+   "type": "big",
+   "kicker": "<i>Summa Theologiae</i>",
+   "h": "What is most intimate in each thing",
+   "small": "what lies most deeply within it"
+  },
+  {
+   "at": "2.3",
+   "type": "vs",
+   "no": {
+    "h": "A bare fact",
+    "d": "being there"
+   },
+   "yes": {
+    "h": "The most radical perfection",
+    "d": "without it no form would be anything"
+   }
+  },
+  {
+   "at": "3.1",
+   "type": "thesis",
+   "left": "essence",
+   "op": "measures",
+   "right": "being",
+   "small": "an act received in a potency is limited by it",
+   "tag": "essence receives being"
+  },
+  {
+   "at": "3.3",
+   "type": "list",
+   "kicker": "So being is had in different degrees",
+   "items": [
+    "the stone",
+    "the plant",
+    "the animal",
+    "the human being",
+    "the angel"
+   ]
+  },
+  {
+   "at": "3.4",
+   "type": "term",
+   "kicker": "God does not receive being",
+   "term": "<i>Ipsum esse subsistens</i>",
+   "def": "subsistent being itself, without any limit"
+  },
+  {
+   "at": "3.5",
+   "type": "sage",
+   "id": "moises",
+   "quote": "He Who Is",
+   "h2": "in God, essence and being are identical",
+   "tag": "Exodus · for Thomas, the most proper name of God"
+  },
+  {
+   "at": "4.1",
+   "type": "compare",
+   "kicker": "The doctrine of participation",
+   "a": {
+    "h": "PLATO",
+    "small": "a Platonic idea"
+   },
+   "b": {
+    "h": "THOMAS",
+    "small": "transforms it"
+   },
+   "small": "to participate: to have partially what another has totally"
+  },
+  {
+   "at": "4.3",
+   "type": "big",
+   "h": "God <em>is</em> his being",
+   "small": "other things are not their being: they participate in being"
+  },
+  {
+   "at": "4.4",
+   "type": "vs",
+   "kicker": "Creation",
+   "no": {
+    "h": "A change",
+    "d": "starting from something already there"
+   },
+   "yes": {
+    "h": "Communicating being",
+    "d": "from nothing · total and continuous dependence"
+   }
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "A serious problem",
+   "h": "“God is” · “the stone is”",
+   "small": "are we using the word in the same sense?"
+  },
+  {
+   "at": "5.3",
+   "type": "checks",
+   "no": true,
+   "h2": "Two ways out that fail",
+   "items": [
+    "<b>univocally</b>: God would be one more being",
+    "<b>equivocally</b>: we could say nothing true of God"
+   ]
+  },
+  {
+   "at": "5.5",
+   "type": "mega",
+   "kicker": "A middle path",
+   "word": "analogy",
+   "h2": "neither univocal nor purely equivocal",
+   "small": "by the order of the creature to God, its principle and cause · <i>Summa Theologiae</i>"
+  },
+  {
+   "at": "6.2",
+   "type": "words",
+   "kicker": "The classic example",
+   "big": "healthy",
+   "items": [
+    "the animal",
+    "the food",
+    "the color of a face"
+   ],
+   "small": "each by its relation to the health of the animal"
+  },
+  {
+   "at": "6.3",
+   "type": "sage",
+   "id": "aristoteles",
+   "quote": "Being is said in many ways, but always in relation to one.",
+   "tag": "Aristotle had already said it"
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "The debates · 1498, Cardinal Cajetan",
+   "h": "Analogy of proper proportionality",
+   "small": "for him, the true analogy of being"
+  },
+  {
+   "at": "7.3",
+   "type": "list",
+   "kicker": "Many 20th-century scholars",
+   "h2": "Bernard Montagnes · Ralph McInerny",
+   "items": [
+    "Thomas’s texts do not fit a single scheme",
+    "his vocabulary varies from work to work"
+   ]
+  },
+  {
+   "at": "7.4",
+   "type": "compare",
+   "kicker": "The scope of the act of being is also debated",
+   "a": {
+    "h": "ACT OF BEING",
+    "small": "at the center: Gilson · Fabro"
+   },
+   "b": {
+    "h": "ESSENCE",
+    "small": "more essentialist readings"
+   },
+   "sym": true
+  },
+  {
+   "at": "8.1",
+   "type": "sage",
+   "id": "heidegger",
+   "h2": "Western metaphysics has supposedly forgotten being",
+   "tag": "semester 8 · Thomist reply: being as act, not as a thing"
+  },
+  {
+   "at": "8.3",
+   "type": "list",
+   "kicker": "Hold on to three ideas",
+   "items": [
+    "being is <b>act</b>",
+    "creatures <b>participate</b> in it, limited by their essence",
+    "we speak of God by <b>analogy</b>"
+   ]
+  }
+ ]
+}

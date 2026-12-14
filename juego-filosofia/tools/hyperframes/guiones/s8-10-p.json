@@ -1,0 +1,812 @@
+{
+  "bg": [
+    {
+      "at": "1.1",
+      "img": "e-8.jpg",
+      "move": "in"
+    },
+    {
+      "at": "1.4",
+      "img": "e-3.jpg",
+      "move": "l"
+    },
+    {
+      "at": "2.1",
+      "img": "e-31.jpg",
+      "move": "r"
+    },
+    {
+      "at": "2.4",
+      "img": "esc-lascasas.jpg",
+      "move": "in"
+    },
+    {
+      "at": "3.1",
+      "img": "e-25.jpg",
+      "move": "up"
+    },
+    {
+      "at": "3.5",
+      "img": "e-9.jpg",
+      "move": "out"
+    },
+    {
+      "at": "4.2",
+      "img": "academia/s8-10.jpg",
+      "move": "l"
+    },
+    {
+      "at": "4.4",
+      "img": "esc-lascasas.jpg",
+      "move": "r"
+    },
+    {
+      "at": "5.1",
+      "img": "esc-locke.jpg",
+      "move": "l"
+    },
+    {
+      "at": "5.6",
+      "img": "e-18.jpg",
+      "move": "up"
+    },
+    {
+      "at": "6.2",
+      "img": "e-30.jpg",
+      "move": "r"
+    },
+    {
+      "at": "6.5",
+      "img": "e-10.jpg",
+      "move": "in"
+    },
+    {
+      "at": "7.2",
+      "img": "e-8.jpg",
+      "move": "out"
+    },
+    {
+      "at": "8.1",
+      "img": "e-37.jpg",
+      "move": "l"
+    },
+    {
+      "at": "9.1",
+      "img": "academia/sem-8.jpg",
+      "move": "up"
+    },
+    {
+      "at": "9.2",
+      "img": "e-32.jpg",
+      "move": "in"
+    },
+    {
+      "at": "10.1",
+      "img": "e-7.jpg",
+      "move": "r"
+    },
+    {
+      "at": "10.7",
+      "img": "esc-descartes.jpg",
+      "move": "l"
+    },
+    {
+      "at": "11.2",
+      "img": "e-28.jpg",
+      "move": "up"
+    },
+    {
+      "at": "11.5",
+      "img": "e-38.jpg",
+      "move": "in"
+    },
+    {
+      "at": "12.2",
+      "img": "esc-tomas.jpg",
+      "move": "in"
+    },
+    {
+      "at": "12.8",
+      "img": "e-35.jpg",
+      "move": "r"
+    },
+    {
+      "at": "13.1",
+      "img": "esc-lascasas.jpg",
+      "move": "l"
+    },
+    {
+      "at": "13.8",
+      "img": "e-23.jpg",
+      "move": "out"
+    },
+    {
+      "at": "14.1",
+      "img": "e-39.jpg",
+      "move": "in"
+    },
+    {
+      "at": "15.2",
+      "img": "obras/escuela-atenas.jpg",
+      "move": "zoom"
+    }
+  ],
+  "beats": [
+    {
+      "at": "1.1",
+      "type": "timeline",
+      "kicker": "Una prehistoria mucho más antigua",
+      "points": [
+        {
+          "y": "1538",
+          "t": "Santo Domingo"
+        },
+        {
+          "y": "1551",
+          "t": "Lima y México"
+        }
+      ],
+      "small": "universidades en América, apenas décadas después de la llegada de los españoles"
+    },
+    {
+      "at": "1.3",
+      "type": "list",
+      "kicker": "Alonso de la Vera Cruz, agustino",
+      "h2": "En México, entre 1554 y 1557, los primeros libros de filosofía impresos en el continente",
+      "items": [
+        "una lógica",
+        "una dialéctica",
+        "una física"
+      ]
+    },
+    {
+      "at": "1.5",
+      "type": "big",
+      "kicker": "Antonio Rubio, jesuita",
+      "h": "La <i>Lógica mexicana</i>,<br>manual en Alcalá",
+      "small": "a comienzos del siglo diecisiete"
+    },
+    {
+      "at": "1.6",
+      "type": "compare",
+      "a": {
+        "h": "Recibió filosofía"
+      },
+      "b": {
+        "h": "La produjo y la exportó"
+      },
+      "arrow": "casi tres siglos",
+      "small": "dentro de la gran tradición tomista y escolástica"
+    },
+    {
+      "at": "2.1",
+      "type": "quote",
+      "src": "Antonio de Montesinos · Adviento de 1511, La Española",
+      "text": "¿Estos no son hombres? ¿No tienen ánimas racionales?",
+      "tag": "ante los encomenderos: la filosofía nació enfrentada a la conquista"
+    },
+    {
+      "at": "2.4",
+      "type": "sage",
+      "id": "lascasas",
+      "h2": "Un joven encomendero entre los oyentes",
+      "tag": "Eclesiástico: un sacrificio con bienes robados a los pobres es como matar al hijo delante de su padre"
+    },
+    {
+      "at": "2.6",
+      "type": "chips",
+      "kicker": "Dominico: cincuenta años defendiendo a los indios",
+      "items": [
+        "<i>Brevísima relación de la destrucción de las Indias</i> · 1552",
+        "<i>Apologética historia sumaria</i>"
+      ],
+      "small": "culturas indígenas plenamente racionales · murió en 1566, con más de ochenta años"
+    },
+    {
+      "at": "3.1",
+      "type": "big",
+      "kicker": "Salamanca · 1539",
+      "h": "Francisco de Vitoria,<br><i>Sobre los indios</i>",
+      "small": "¿con qué derecho dominaban los españoles las tierras americanas?"
+    },
+    {
+      "at": "3.4",
+      "type": "checks",
+      "no": true,
+      "h2": "Títulos ilegítimos",
+      "items": [
+        "el emperador no es señor del mundo",
+        "el papa no tiene poder temporal sobre los infieles",
+        "descubrir no da derecho sobre tierras con dueño",
+        "la infidelidad o los pecados no quitan el dominio"
+      ]
+    },
+    {
+      "at": "3.5",
+      "type": "pills",
+      "kicker": "Verdaderos señores, como los cristianos",
+      "h2": "todo esto requiere uso de razón",
+      "pills": [
+        "ciudades",
+        "leyes",
+        "magistrados",
+        "matrimonios",
+        "oficios",
+        "comercio"
+      ]
+    },
+    {
+      "at": "3.7",
+      "type": "big",
+      "kicker": "Pablo III · <i>Sublimis Deus</i> · 1537",
+      "h": "Los indios son<br>verdaderos hombres",
+      "small": "no pueden ser privados de su libertad ni de sus bienes · no todos pensaban así"
+    },
+    {
+      "at": "4.2",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Valladolid · 1550 y 1551",
+      "a": {
+        "h": "Las Casas"
+      },
+      "b": {
+        "h": "Sepúlveda",
+        "small": "humanista"
+      },
+      "small": "Carlos V convoca una junta de teólogos y juristas"
+    },
+    {
+      "at": "4.3",
+      "type": "term",
+      "kicker": "Sepúlveda, traductor de Aristóteles · <i>Política</i> I",
+      "term": "Esclavitud natural",
+      "def": "por su menor capacidad racional, algunos serían siervos por naturaleza, y someterlos, un bien para ellos"
+    },
+    {
+      "at": "4.4",
+      "type": "sage",
+      "id": "lascasas",
+      "h2": "Respondió durante días, con Aristóteles y Tomás",
+      "tag": "los bárbaros en sentido estricto, sin razón, son rarísimos, y los indios no lo son"
+    },
+    {
+      "at": "4.5",
+      "type": "thesis",
+      "left": "crítica de la conquista",
+      "op": "←",
+      "right": "ley natural",
+      "small": "sin veredicto formal: uno de los primeros grandes debates sobre derechos humanos",
+      "tag": "nació dentro de la tradición escolástica"
+    },
+    {
+      "at": "5.1",
+      "type": "chips",
+      "kicker": "Con la independencia, en el siglo diecinueve",
+      "items": [
+        "la Ilustración",
+        "la ideología francesa",
+        "el positivismo de Auguste Comte"
+      ],
+      "hl": [
+        2
+      ]
+    },
+    {
+      "at": "5.2",
+      "type": "sage",
+      "id": "locke",
+      "h2": "Andrés Bello · <i>Filosofía del entendimiento</i> (1881): una vía equilibrada",
+      "tag": "discute con Locke, Berkeley, Reid y los ideólogos con independencia de juicio"
+    },
+    {
+      "at": "5.4",
+      "type": "big",
+      "kicker": "<i>Modo de estudiar la historia</i> · 1848",
+      "h": "Juzgar por sí mismos<br>y beber en las fuentes",
+      "small": "Bello, a los jóvenes chilenos"
+    },
+    {
+      "at": "5.6",
+      "type": "compare",
+      "sym": true,
+      "kicker": "Pero dominó el positivismo",
+      "a": {
+        "h": "México",
+        "small": "Barreda, <i>Oración cívica</i> (1867): libertad, orden y progreso"
+      },
+      "b": {
+        "h": "Brasil",
+        "small": "«Orden y progreso», en la bandera de 1889"
+      }
+    },
+    {
+      "at": "5.7",
+      "type": "vs",
+      "soft": true,
+      "no": {
+        "h": "La promesa",
+        "d": "ciencia y modernización"
+      },
+      "yes": {
+        "h": "El riesgo",
+        "d": "la filosofía, sociología; la moral, utilidad"
+      }
+    },
+    {
+      "at": "6.2",
+      "type": "vs",
+      "kicker": "José Enrique Rodó · <i>Ariel</i> · 1900",
+      "no": {
+        "h": "Calibán",
+        "d": "el utilitarismo"
+      },
+      "yes": {
+        "h": "Ariel",
+        "d": "el espíritu desinteresado"
+      }
+    },
+    {
+      "at": "6.3",
+      "type": "chips",
+      "kicker": "México · el Ateneo de la Juventud",
+      "items": [
+        "Antonio Caso",
+        "José Vasconcelos",
+        "Pedro Henríquez Ureña",
+        "Alfonso Reyes"
+      ],
+      "hl": [
+        0
+      ],
+      "small": "Bergson y Boutroux contra el positivismo · Caso: la existencia como economía, desinterés y caridad"
+    },
+    {
+      "at": "6.5",
+      "type": "big",
+      "kicker": "José Carlos Mariátegui · <i>Siete ensayos</i> · 1928",
+      "h": "La realidad indígena,<br>desde un marxismo original"
+    },
+    {
+      "at": "6.6",
+      "type": "term",
+      "kicker": "Francisco Romero",
+      "term": "Normalidad filosófica",
+      "def": "la filosofía deja de ser afición de unos pocos: actividad regular, con cátedras, revistas y diálogo"
+    },
+    {
+      "at": "6.7",
+      "type": "big",
+      "kicker": "1938 · los transterrados españoles",
+      "h": "José Gaos<br>llega a México",
+      "small": "discípulo de Ortega: formó a toda una generación"
+    },
+    {
+      "at": "7.2",
+      "type": "timeline",
+      "kicker": "Leopoldo Zea",
+      "points": [
+        {
+          "y": "1912",
+          "t": "nace"
+        },
+        {
+          "y": "1943",
+          "t": "positivismo"
+        },
+        {
+          "y": "1953",
+          "t": "conciencia"
+        },
+        {
+          "y": "2004",
+          "t": "muere"
+        }
+      ],
+      "small": "estudiaba de noche mientras trabajaba en una oficina de telégrafos"
+    },
+    {
+      "at": "7.3",
+      "type": "vs",
+      "kicker": "<i>El positivismo en México</i> · 1943",
+      "no": {
+        "h": "Ideas en el aire",
+        "d": "una copia de Comte"
+      },
+      "yes": {
+        "h": "Ideas en su circunstancia",
+        "d": "el instrumento de una burguesía que buscaba orden"
+      }
+    },
+    {
+      "at": "7.5",
+      "type": "big",
+      "kicker": "<i>América como conciencia</i> · 1953",
+      "h": "Una conciencia que<br>se busca a sí misma",
+      "small": "adoptando y adaptando lo ajeno"
+    },
+    {
+      "at": "7.6",
+      "type": "compare",
+      "kicker": "Su respuesta a Salazar Bondy",
+      "a": {
+        "h": "¿Existe una filosofía americana?"
+      },
+      "b": {
+        "h": "Filosofar",
+        "small": "pensar con autenticidad la circunstancia es pensar lo humano"
+      },
+      "arrow": "el problema no es…"
+    },
+    {
+      "at": "8.1",
+      "type": "pills",
+      "kicker": "Salazar Bondy · 1968",
+      "h2": "<i>¿Existe una filosofía de nuestra América?</i> Un diagnóstico duro",
+      "pills": [
+        "imitativa",
+        "receptiva",
+        "sin tradición propia",
+        "divorciada de la comunidad",
+        "más al día que pensando"
+      ]
+    },
+    {
+      "at": "8.4",
+      "type": "chain",
+      "kicker": "¿Por qué?",
+      "nodes": [
+        {
+          "h": "dependencia"
+        },
+        {
+          "h": "cultura de la dominación"
+        },
+        {
+          "h": "pensamiento inauténtico",
+          "small": "con ojos prestados"
+        }
+      ]
+    },
+    {
+      "at": "8.6",
+      "type": "vs",
+      "kicker": "La salida",
+      "no": {
+        "h": "Temas exóticos"
+      },
+      "yes": {
+        "h": "Conciencia crítica",
+        "d": "de la dominación"
+      }
+    },
+    {
+      "at": "8.7",
+      "type": "compare",
+      "sym": true,
+      "a": {
+        "h": "Salazar Bondy",
+        "small": "1968"
+      },
+      "b": {
+        "h": "Zea",
+        "small": "1969: <i>La filosofía americana como filosofía sin más</i>"
+      },
+      "small": "uno de los debates más importantes en nuestra lengua; de él nacerá un movimiento nuevo"
+    },
+    {
+      "at": "9.1",
+      "type": "chips",
+      "kicker": "Córdoba · 1971 · filosofía de la liberación",
+      "items": [
+        "Enrique Dussel",
+        "Juan Carlos Scannone",
+        "Arturo Andrés Roig",
+        "Horacio Cerutti",
+        "Rodolfo Kusch"
+      ],
+      "hl": [
+        0
+      ],
+      "small": "jóvenes filósofos, en diálogo con Kusch"
+    },
+    {
+      "at": "9.2",
+      "type": "big",
+      "kicker": "Dussel · Mendoza, 1934 · Madrid y París",
+      "h": "Dos años en Nazaret,<br>carpintero entre los pobres",
+      "small": "junto al sacerdote Paul Gauthier: esa experiencia marcó su obra"
+    },
+    {
+      "at": "9.4",
+      "type": "timeline",
+      "points": [
+        {
+          "y": "1973",
+          "t": "una bomba"
+        },
+        {
+          "y": "1975",
+          "t": "exilio en México"
+        },
+        {
+          "y": "2023",
+          "t": "muere"
+        }
+      ]
+    },
+    {
+      "at": "9.5",
+      "type": "words",
+      "kicker": "<i>Filosofía de la liberación</i> · 1977",
+      "items": [
+        "proximidad",
+        "totalidad",
+        "mediaciones",
+        "exterioridad",
+        "alienación",
+        "liberación"
+      ],
+      "small": "luego, <i>Ética de la liberación</i> (1998), en diálogo con Apel, Habermas y Ricoeur"
+    },
+    {
+      "at": "10.1",
+      "type": "big",
+      "kicker": "Levinas · <i>Totalidad e infinito</i> · 1961",
+      "h": "El rostro del otro<br>me interpela",
+      "small": "una exigencia ética anterior a todo sistema · Dussel la traslada a la historia"
+    },
+    {
+      "at": "10.3",
+      "type": "list",
+      "kicker": "Lo que la «totalidad» trata como inexistente",
+      "h2": "esa exterioridad no es una parte más: cuestiona el sistema",
+      "items": [
+        "el pobre",
+        "la mujer oprimida",
+        "el indígena",
+        "el pueblo periférico"
+      ]
+    },
+    {
+      "at": "10.5",
+      "type": "eq",
+      "kicker": "El término recuerda la analogía escolástica",
+      "terms": [
+        {
+          "gr": "ana",
+          "me": "más allá"
+        },
+        {
+          "gr": "logos",
+          "me": "palabra"
+        }
+      ],
+      "result": {
+        "gr": "analéctico",
+        "me": "escuchar la palabra del otro, que viene de más allá del sistema"
+      }
+    },
+    {
+      "at": "10.7",
+      "type": "compare",
+      "kicker": "Conferencias de Fráncfort · 1992",
+      "a": {
+        "h": "ego conquiro",
+        "small": "1492"
+      },
+      "b": {
+        "h": "ego cogito"
+      },
+      "arrow": "precedió al",
+      "small": "la modernidad europea se constituyó al encubrir al otro americano"
+    },
+    {
+      "at": "11.2",
+      "type": "list",
+      "kicker": "Otras voces",
+      "items": [
+        "Scannone: la sabiduría popular, lugar hermenéutico",
+        "Kusch: el «ser» europeo y el «estar» andino",
+        "Roig: el a priori antropológico, tenernos por valiosos"
+      ]
+    },
+    {
+      "at": "11.5",
+      "type": "checks",
+      "no": true,
+      "h2": "Críticas serias",
+      "items": [
+        "un lenguaje a veces más retórico que riguroso",
+        "reducir la filosofía a toma de posición política",
+        "simplificar la historia europea"
+      ]
+    },
+    {
+      "at": "11.6",
+      "type": "big",
+      "kicker": "1984 · la Santa Sede",
+      "h": "Contra el uso acrítico<br>del marxismo",
+      "small": "una instrucción sobre la teología de la liberación, distinta de esta filosofía"
+    },
+    {
+      "at": "11.7",
+      "type": "big",
+      "kicker": "Hoy",
+      "h": "Tradición analítica,<br>sin adjetivos regionales",
+      "small": "lo que hacen muchos filósofos latinoamericanos"
+    },
+    {
+      "at": "12.2",
+      "type": "sage",
+      "id": "tomas",
+      "h2": "La valoración · Bello tiene razón: todas las verdades se tocan",
+      "tag": "muchas verdades en los entendimientos creados, medidas por una sola verdad primera (<i>Suma</i> I, q. 16, a. 6)"
+    },
+    {
+      "at": "12.7",
+      "type": "compare",
+      "kicker": "Zea tiene razón",
+      "a": {
+        "h": "Lo más cercano",
+        "small": "a nosotros"
+      },
+      "b": {
+        "h": "Lo más cognoscible",
+        "small": "por naturaleza"
+      },
+      "arrow": "Aristóteles",
+      "small": "la universalidad no se alcanza huyendo de la circunstancia, sino pensándola a fondo"
+    },
+    {
+      "at": "12.8",
+      "type": "big",
+      "kicker": "Dussel recuerda una verdad bíblica",
+      "h": "El pobre tiene un rostro<br>que nos interpela",
+      "small": "y la justicia se mide por los excluidos"
+    },
+    {
+      "at": "12.9",
+      "type": "quote",
+      "src": "Tomás · <i>Suma</i> II-II, q. 66, a. 7",
+      "text": "En caso de necesidad extrema, todas las cosas son comunes.",
+      "tag": "nada de esto es ajeno al realismo"
+    },
+    {
+      "at": "13.1",
+      "type": "vs",
+      "kicker": "Primera corrección",
+      "no": {
+        "h": "Solo exterioridad",
+        "d": "el otro, fuera del sistema"
+      },
+      "yes": {
+        "h": "Naturaleza común",
+        "d": "comparte conmigo una misma naturaleza racional"
+      }
+    },
+    {
+      "at": "13.3",
+      "type": "sage",
+      "id": "lascasas",
+      "quote": "Todas las naciones del mundo son hombres, y de todos los hombres es una sola la definición, que son racionales."
+    },
+    {
+      "at": "13.4",
+      "type": "quote",
+      "src": "Tomás · <i>Suma</i> I-II, q. 94, a. 4",
+      "text": "La ley natural es la misma en todos, en cuanto a la rectitud y en cuanto al conocimiento.",
+      "tag": "en sus primeros principios"
+    },
+    {
+      "at": "13.7",
+      "type": "big",
+      "kicker": "Sin naturaleza común",
+      "h": "La liberación se vuelve<br>una lucha de poderes",
+      "small": "y la exterioridad, una pura alteridad sin medida"
+    },
+    {
+      "at": "13.8",
+      "type": "vs",
+      "kicker": "Segunda corrección: 1492 es más complejo",
+      "no": {
+        "h": "Solo ego conquiro"
+      },
+      "yes": {
+        "h": "Salamanca y los dominicos",
+        "d": "la defensa más poderosa de los indios nació en Europa"
+      }
+    },
+    {
+      "at": "13.10",
+      "type": "compare",
+      "kicker": "Con argumentos de Tomás",
+      "a": {
+        "h": "Derecho divino",
+        "small": "viene de la gracia"
+      },
+      "b": {
+        "h": "Derecho humano",
+        "small": "viene de la razón natural"
+      },
+      "arrow": "no suprime",
+      "small": "<i>Suma</i> II-II, q. 10, a. 10"
+    },
+    {
+      "at": "14.1",
+      "type": "chips",
+      "kicker": "El cierre de ocho semestres",
+      "items": [
+        "el asombro",
+        "las Ideas · el acto",
+        "el Uno",
+        "la fe que busca entender",
+        "el esse",
+        "la duda · la crítica",
+        "el espíritu",
+        "crisis y regreso de la metafísica"
+      ],
+      "hl": [
+        4
+      ]
+    },
+    {
+      "at": "14.3",
+      "type": "sage",
+      "id": "aristoteles",
+      "quote": "El ente se dice de muchas maneras.",
+      "h2": "El hilo, en una frase de cuatro palabras",
+      "tag": "unos lo dijeron de una sola manera y lo empobrecieron; otros desesperaron y callaron"
+    },
+    {
+      "at": "14.5",
+      "type": "big",
+      "kicker": "El realismo",
+      "h": "El ser se dice<br>por analogía",
+      "small": "la inteligencia, abierta a todo lo que es, puede conocerlo, aunque nunca lo agote"
+    },
+    {
+      "at": "15.2",
+      "type": "quote",
+      "src": "Aristóteles · <i>Metafísica</i> I 2",
+      "text": "Los hombres comenzaron a filosofar movidos por el asombro.",
+      "tag": "quien se asombra reconoce su ignorancia y busca saber por saber, no por utilidad"
+    },
+    {
+      "at": "15.3",
+      "type": "quote",
+      "src": "Tomás · <i>Suma contra los gentiles</i>, al comienzo",
+      "text": "El más perfecto, el más sublime, el más útil y el más alegre.",
+      "tag": "el afán de la sabiduría: quien se da a ella ya participa de la verdadera felicidad"
+    },
+    {
+      "at": "15.5",
+      "type": "vs",
+      "kicker": "El sentido de todo este programa",
+      "no": {
+        "h": "Acumular nombres"
+      },
+      "yes": {
+        "h": "Mirar lo real",
+        "d": "con asombro y con rigor"
+      }
+    },
+    {
+      "at": "15.6",
+      "type": "checks",
+      "h2": "Te esperan · escribe tu ensayo como quien busca la verdad, no como quien repite",
+      "items": [
+        "el examen del semestre",
+        "el examen integral",
+        "el ensayo final"
+      ]
+    },
+    {
+      "at": "15.8",
+      "type": "big",
+      "h": "También ellos son<br>tu circunstancia",
+      "small": "textos de nuestra propia historia: léelos con gratitud"
+    }
+  ],
+  "fin": "Ahora, a leer a Bello, a Zea y a Dussel: textos de nuestra propia historia."
+}

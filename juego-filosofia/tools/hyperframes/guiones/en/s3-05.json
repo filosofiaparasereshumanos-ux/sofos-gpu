@@ -1,0 +1,358 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s3-05.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-pirron.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.2",
+   "img": "e-13.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.4",
+   "img": "esc-pirron.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-platon.jpg",
+   "move": "up"
+  },
+  {
+   "at": "5.1",
+   "img": "e-2.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "academia/sem-3.jpg",
+   "move": "r"
+  },
+  {
+   "at": "7.1",
+   "img": "e-37.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.1",
+   "img": "e-30.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.5",
+   "img": "esc-montaigne.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.7",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.9",
+   "img": "e-5.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "chips",
+   "kicker": "Up to now, schools with answers",
+   "items": [
+    "pleasure",
+    "virtue",
+    "atoms",
+    "the logos"
+   ],
+   "small": "the Skeptics take a different step"
+  },
+  {
+   "at": "1.3",
+   "type": "mega",
+   "word": "σκεπτικός",
+   "h2": "skeptikós · one who examines, one who keeps searching"
+  },
+  {
+   "at": "1.4",
+   "type": "vs",
+   "kicker": "An attitude · in return, tranquility of soul",
+   "no": {
+    "h": "“Nothing can be known”",
+    "d": "just another dogmatic claim"
+   },
+   "yes": {
+    "h": "Suspending judgment",
+    "d": "against every argument, another of equal force"
+   }
+  },
+  {
+   "at": "2.1",
+   "type": "sage",
+   "id": "pirron",
+   "h2": "the legendary founder",
+   "tag": "he wrote nothing"
+  },
+  {
+   "at": "2.2",
+   "type": "chips",
+   "kicker": "With Alexander the Great as far as India",
+   "items": [
+    "gymnosophists · naked sages",
+    "Persian magi"
+   ],
+   "small": "according to Diogenes Laertius"
+  },
+  {
+   "at": "2.4",
+   "type": "words",
+   "kicker": "Timon of Phlius: things are equally…",
+   "items": [
+    "indistinguishable",
+    "unmeasurable",
+    "undecidable"
+   ],
+   "small": "trust neither senses nor opinions → affirm nothing → imperturbability"
+  },
+  {
+   "at": "3.1",
+   "type": "compare",
+   "kicker": "A debated question",
+   "a": {
+    "h": "REALITY",
+    "small": "is it indeterminate?"
+   },
+   "b": {
+    "h": "WE",
+    "small": "can we not determine it?"
+   },
+   "sym": true
+  },
+  {
+   "at": "3.2",
+   "type": "big",
+   "kicker": "Anecdotes of cliffs and carts",
+   "h": "A model of serenity",
+   "small": "Aenesidemus denied he lived that way · centuries later, <b>Pyrrhonism</b>"
+  },
+  {
+   "at": "4.1",
+   "type": "chain",
+   "kicker": "Skepticism enters the Academy",
+   "nodes": [
+    {
+     "h": "Socrates",
+     "small": "examines without affirming"
+    },
+    {
+     "h": "Arcesilaus",
+     "small": "around 268 BC"
+    },
+    {
+     "h": "the Stoics"
+    }
+   ],
+   "arrows": [
+    "→",
+    "against"
+   ]
+  },
+  {
+   "at": "4.3",
+   "type": "pills",
+   "kicker": "An impression that cannot be false?",
+   "pills": [
+    "two eggs",
+    "twins",
+    "a dream that seems like waking life"
+   ]
+  },
+  {
+   "at": "4.5",
+   "type": "mega",
+   "word": "ἐποχή",
+   "h2": "epoché · suspending judgment",
+   "small": "with no cataleptic impression, the sage should assent to nothing"
+  },
+  {
+   "at": "5.1",
+   "type": "compare",
+   "kicker": "Carneades of Cyrene · Rome, 155 BC",
+   "a": {
+    "h": "FOR",
+    "small": "one day"
+   },
+   "b": {
+    "h": "AGAINST",
+    "small": "the next day"
+   },
+   "arrow": "justice",
+   "sym": true,
+   "small": "Cato the Elder asked that those ambassadors be sent home quickly"
+  },
+  {
+   "at": "5.4",
+   "type": "term",
+   "kicker": "So as not to be paralyzed",
+   "term": "τὸ πιθανόν",
+   "def": "the persuasive: not what is true, but what seems most convincing after examination"
+  },
+  {
+   "at": "6.1",
+   "type": "big",
+   "kicker": "The most complete account",
+   "h": "Sextus Empiricus",
+   "small": "a Greek physician, probably of the late 2nd c. AD"
+  },
+  {
+   "at": "6.2",
+   "type": "chain",
+   "kicker": "<i>Outlines of Pyrrhonism</i>",
+   "nodes": [
+    {
+     "h": "opposing",
+     "small": "appearances and thoughts"
+    },
+    {
+     "h": "suspension",
+     "small": "of judgment"
+    },
+    {
+     "h": "ataraxia"
+    }
+   ],
+   "small": "through the equal force of the opposing arguments"
+  },
+  {
+   "at": "6.3",
+   "type": "list",
+   "kicker": "Ten modes of Aenesidemus: depending on…",
+   "items": [
+    "the animal that perceives",
+    "the person",
+    "the sense organ",
+    "health or mood",
+    "position and distance",
+    "the customs of each people"
+   ]
+  },
+  {
+   "at": "7.2",
+   "type": "checks",
+   "no": true,
+   "h2": "The five of Agrippa, even more formidable",
+   "items": [
+    "disagreement",
+    "infinite regress",
+    "relativity",
+    "arbitrary hypothesis",
+    "the vicious circle"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "pills",
+   "kicker": "How does a skeptic live?",
+   "h2": "by appearances, without opinions about their truth",
+   "pills": [
+    "nature",
+    "the impulses of the body",
+    "laws and customs",
+    "the arts"
+   ]
+  },
+  {
+   "at": "8.3",
+   "type": "chain",
+   "kicker": "The painter Apelles",
+   "nodes": [
+    {
+     "h": "the foam",
+     "small": "he fails to paint it"
+    },
+    {
+     "h": "the sponge",
+     "small": "he throws it at the picture"
+    },
+    {
+     "h": "the splash",
+     "small": "produces the foam"
+    }
+   ],
+   "small": "tranquility comes when you stop trying to force it"
+  },
+  {
+   "at": "8.5",
+   "type": "duo",
+   "a": "montaigne",
+   "b": "descartes",
+   "small": "rediscovered in the Renaissance,<br>skepticism will leave its mark on",
+   "big": "two moderns"
+  },
+  {
+   "at": "9.1",
+   "type": "checks",
+   "h2": "Realism thanks him for a lesson",
+   "items": [
+    "not claiming more than we know",
+    "the senses can be deceived in particular circumstances"
+   ]
+  },
+  {
+   "at": "9.3",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "total skepticism destroys itself",
+   "tag": "<i>Metaphysics</i> IV: whoever denies non-contradiction already uses it; if he says nothing, he is like a plant"
+  },
+  {
+   "at": "9.5",
+   "type": "big",
+   "h": "Suspending judgment about everything<br>is already a judgment"
+  },
+  {
+   "at": "9.6",
+   "type": "compare",
+   "kicker": "Error is discovered from some truth",
+   "a": {
+    "h": "BROKEN OAR",
+    "small": "submerged in the water"
+   },
+   "b": {
+    "h": "WHOLE OAR",
+    "small": "pulled out"
+   }
+  },
+  {
+   "at": "9.7",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "the intellect knows the first principles with certainty",
+   "tag": "the senses are not deceived about their proper object · bread nourishes, a cliff kills"
+  },
+  {
+   "at": "9.9",
+   "type": "vs",
+   "kicker": "Gilson, against Descartes",
+   "no": {
+    "h": "From doubt to things"
+   },
+   "yes": {
+    "h": "From things known",
+    "d": "the realist’s starting point"
+   }
+  }
+ ]
+}

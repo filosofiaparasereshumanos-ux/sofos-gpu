@@ -1,0 +1,858 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "e-2.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.6",
+   "img": "academia/s3-06.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "esc-ciceron.jpg",
+   "move": "l"
+  },
+  {
+   "at": "3.1",
+   "img": "academia/sem-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.5",
+   "img": "e-1.jpg",
+   "move": "r"
+  },
+  {
+   "at": "4.1",
+   "img": "e-3.jpg",
+   "move": "out"
+  },
+  {
+   "at": "5.1",
+   "img": "e-25.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.7",
+   "img": "e-38.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.11",
+   "img": "esc-ciceron.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.1",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "8.1",
+   "img": "e-34.jpg",
+   "move": "out"
+  },
+  {
+   "at": "9.1",
+   "img": "e-1.jpg",
+   "move": "r"
+  },
+  {
+   "at": "10.1",
+   "img": "e-2.jpg",
+   "move": "up"
+  },
+  {
+   "at": "10.6",
+   "img": "e-32.jpg",
+   "move": "in"
+  },
+  {
+   "at": "11.1",
+   "img": "esc-ciceron.jpg",
+   "move": "out"
+  },
+  {
+   "at": "11.5",
+   "img": "academia/sem-3.jpg",
+   "move": "r"
+  },
+  {
+   "at": "12.1",
+   "img": "academia/s3-06.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.8",
+   "img": "esc-platon.jpg",
+   "move": "l"
+  },
+  {
+   "at": "13.1",
+   "img": "esc-agustin.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.4",
+   "img": "e-5.jpg",
+   "move": "up"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.5",
+   "img": "e-25.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.12",
+   "img": "e-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "16.4",
+   "img": "esc-ciceron.jpg",
+   "move": "l"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "chips",
+   "kicker": "Rome, 155 BC · a strange embassy",
+   "items": [
+    "Carneades · Academic",
+    "Diogenes of Babylon · Stoic",
+    "Critolaus · Peripatetic"
+   ],
+   "small": "Athens, fined for sacking Oropus, asks for a reduction"
+  },
+  {
+   "at": "1.3",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Carneades causes a sensation",
+   "no": {
+    "h": "One day",
+    "d": "a brilliant speech in defense of justice"
+   },
+   "yes": {
+    "h": "The next day",
+    "d": "another just as brilliant against it"
+   }
+  },
+  {
+   "at": "1.6",
+   "type": "big",
+   "kicker": "Cato the Elder grows alarmed",
+   "h": "Let the young go back<br>to listening to the laws",
+   "small": "the scene is reported by Plutarch and Lactantius"
+  },
+  {
+   "at": "1.8",
+   "type": "compare",
+   "sym": true,
+   "kicker": "This week’s problem",
+   "a": {
+    "h": "Firm foundation",
+    "small": "rooted in nature"
+   },
+   "b": {
+    "h": "Useful convention",
+    "small": "invented for utility"
+   },
+   "small": "if justice can be defended and attacked with the same eloquence…"
+  },
+  {
+   "at": "2.1",
+   "type": "sage",
+   "id": "ciceron",
+   "h2": "A “new man”: no ancestors in the Senate",
+   "tag": "Arpinum, 106 · a well-to-do family"
+  },
+  {
+   "at": "2.2",
+   "type": "timeline",
+   "kicker": "A life in politics",
+   "points": [
+    {
+     "y": "79–77",
+     "t": "Athens and Rhodes"
+    },
+    {
+     "y": "63",
+     "t": "consul: Catiline"
+    },
+    {
+     "y": "58",
+     "t": "exile"
+    }
+   ],
+   "small": "he heard Antiochus of Ascalon and Posidonius · executed five conspirators without trial"
+  },
+  {
+   "at": "2.5",
+   "type": "big",
+   "kicker": "45: his daughter Tullia dies",
+   "h": "He takes refuge in philosophy",
+   "small": "almost all his work in under two years · after the <i>Philippics</i>, Antony has him killed in 43"
+  },
+  {
+   "at": "3.1",
+   "type": "big",
+   "kicker": "A deliberate project",
+   "h": "To give Rome philosophy<br>in its own language",
+   "small": "to do so he had to invent words"
+  },
+  {
+   "at": "3.3",
+   "type": "eq",
+   "kicker": "<i>On Fate</i> · how the word was born",
+   "terms": [
+    {
+     "gr": "ἦθος",
+     "tr": "éthos",
+     "me": "customs"
+    }
+   ],
+   "result": {
+    "gr": "moralis",
+    "me": "moral, to enrich Latin"
+   }
+  },
+  {
+   "at": "3.5",
+   "type": "eq",
+   "kicker": "Academic method: <i>in utramque partem</i>",
+   "terms": [
+    {
+     "gr": "πιθανόν",
+     "tr": "pithanón",
+     "me": "the persuasive · Carneades"
+    }
+   ],
+   "result": {
+    "gr": "probabile",
+    "me": "the probable, which is adopted"
+   }
+  },
+  {
+   "at": "3.7",
+   "type": "vs",
+   "no": {
+    "h": "Skeptic",
+    "d": "who affirms nothing"
+   },
+   "yes": {
+    "h": "Moderate Academic",
+    "d": "changes his mind for a better reason; in ethics, nearly Stoic"
+   }
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "His great political work · 54–51",
+   "h": "<i>On the Republic</i>",
+   "small": "a dialogue set in 129, at the country house of Scipio Aemilianus"
+  },
+  {
+   "at": "4.3",
+   "type": "chips",
+   "kicker": "For centuries, only fragments",
+   "items": [
+    "Augustine",
+    "Lactantius",
+    "Macrobius"
+   ],
+   "hl": [
+    2
+   ],
+   "small": "and the ending, the <i>Dream of Scipio</i>, thanks to Macrobius’s commentary"
+  },
+  {
+   "at": "4.4",
+   "type": "chain",
+   "kicker": "1819 · Angelo Mai, Vatican Library",
+   "nodes": [
+    {
+     "h": "Cicero",
+     "small": "text scraped off"
+    },
+    {
+     "h": "Augustine",
+     "small": "commentary on the Psalms"
+    },
+    {
+     "h": "a third",
+     "small": "of the work comes to light"
+    }
+   ],
+   "arrows": [
+    "written over it",
+    "beneath the ink"
+   ],
+   "small": "a palimpsest"
+  },
+  {
+   "at": "4.6",
+   "type": "pills",
+   "kicker": "The third book, the one on justice",
+   "h2": "is still badly mutilated",
+   "pills": [
+    "true law",
+    "copied by Lactantius",
+    "<i>Divine Institutes</i>"
+   ]
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "Book III · Cicero stages Carneades",
+   "h": "Furius Philus pleads<br>the case for injustice",
+   "small": "reluctantly · there are two arguments"
+  },
+  {
+   "at": "5.4",
+   "type": "chain",
+   "kicker": "First argument",
+   "nodes": [
+    {
+     "h": "if it were natural",
+     "small": "the same everywhere, like fire"
+    },
+    {
+     "h": "laws change",
+     "small": "by people and by age"
+    },
+    {
+     "h": "convention",
+     "small": "invented for utility"
+    }
+   ]
+  },
+  {
+   "at": "5.7",
+   "type": "big",
+   "kicker": "The second, more unsettling",
+   "h": "Justice is folly",
+   "small": "a shipwreck: a plank that can hold only one"
+  },
+  {
+   "at": "5.9",
+   "type": "list",
+   "kicker": "The dilemma",
+   "items": [
+    "the wise man takes the plank: <b>unjust</b>",
+    "he does not: <b>a fool</b>",
+    "Rome gives back its conquests: back to the huts"
+   ]
+  },
+  {
+   "at": "5.11",
+   "type": "eq",
+   "kicker": "Laelius’s answer · read slowly",
+   "terms": [
+    {
+     "gr": "ὀρθὸς λόγος",
+     "tr": "orthòs lógos",
+     "me": "of the Stoics"
+    }
+   ],
+   "result": {
+    "gr": "recta ratio",
+    "me": "reason that does not swerve"
+   }
+  },
+  {
+   "at": "6.3",
+   "type": "words",
+   "kicker": "True law is…",
+   "items": [
+    "naturae congruens",
+    "diffusa in omnes",
+    "constans",
+    "sempiterna"
+   ],
+   "small": "present in everyone: not the privilege of sages or of Romans"
+  },
+  {
+   "at": "6.7",
+   "type": "checks",
+   "no": true,
+   "h2": "Three legal negations",
+   "items": [
+    "it cannot be repealed, wholly or in part",
+    "neither Senate nor people can exempt from it",
+    "it needs no jurist like Sextus Aelius"
+   ]
+  },
+  {
+   "at": "6.8",
+   "type": "pills",
+   "kicker": "Its author is god",
+   "h2": "The penalty is within: whoever disobeys it flees from himself",
+   "pills": [
+    "inventor",
+    "judge",
+    "lawgiver"
+   ]
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "<i>On the Laws</i> · an unfinished dialogue",
+   "h": "Beside the river Fibrenus,<br>at Arpinum",
+   "small": "with his brother Quintus and his friend Atticus"
+  },
+  {
+   "at": "7.3",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "The jurists",
+    "d": "formulas for lawsuits"
+   },
+   "yes": {
+    "h": "The source",
+    "d": "law explained from its origin"
+   }
+  },
+  {
+   "at": "7.4",
+   "type": "quote",
+   "src": "Cicero · <i>On the Laws</i> I",
+   "text": "Law is the highest reason, implanted in nature, which commands what ought to be done and forbids the opposite.",
+   "tag": "that same reason, firmly established in the human mind, is law"
+  },
+  {
+   "at": "7.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two etymologies",
+   "a": {
+    "h": "nómos",
+    "small": "from némein, to distribute: to each his own"
+   },
+   "b": {
+    "h": "lex",
+    "small": "from legere, to choose: selects what is right"
+   },
+   "small": "a reason that discerns, not a will that imposes itself"
+  },
+  {
+   "at": "8.1",
+   "type": "chain",
+   "kicker": "The chain of the first book",
+   "nodes": [
+    {
+     "h": "reason",
+     "small": "only man, among the animals"
+    },
+    {
+     "h": "man and god",
+     "small": "share it"
+    },
+    {
+     "h": "partnership",
+     "small": "the first, of reason"
+    }
+   ]
+  },
+  {
+   "at": "8.4",
+   "type": "steps",
+   "src": "Those who share reason…",
+   "items": [
+    "share right reason",
+    "share law",
+    "share justice",
+    "are one and the same city"
+   ]
+  },
+  {
+   "at": "8.5",
+   "type": "thesis",
+   "left": "universe",
+   "op": "=",
+   "right": "one city",
+   "small": "common to gods and men",
+   "tag": "the Stoic cosmopolis, in the language of Roman law"
+  },
+  {
+   "at": "8.7",
+   "type": "big",
+   "kicker": "Something decisive",
+   "h": "Nothing is so alike<br>as human beings to one another",
+   "small": "no people, with nature as its guide, cannot attain virtue"
+  },
+  {
+   "at": "9.1",
+   "type": "big",
+   "kicker": "Against legal positivism",
+   "h": "Is everything the laws<br>say just?",
+   "small": "“it is folly,” says Cicero"
+  },
+  {
+   "at": "9.3",
+   "type": "compare",
+   "kicker": "Even the laws of tyrants?",
+   "a": {
+    "h": "The Thirty",
+    "small": "impose their laws"
+   },
+   "b": {
+    "h": "Athens applauds",
+    "small": "would they be just for that?"
+   }
+  },
+  {
+   "at": "9.5",
+   "type": "checks",
+   "no": true,
+   "h2": "If votes made right…",
+   "items": [
+    "robbery would be right",
+    "and adultery",
+    "provided the crowd approved"
+   ]
+  },
+  {
+   "at": "9.6",
+   "type": "vs",
+   "no": {
+    "h": "The vote of fools",
+    "d": "does not change the nature of things"
+   },
+   "yes": {
+    "h": "The standard of nature",
+    "d": "tells a good law from a bad one"
+   }
+  },
+  {
+   "at": "10.1",
+   "type": "big",
+   "kicker": "Book II · first example",
+   "h": "Lucretia",
+   "small": "raped by Sextus Tarquinius, son of the last king"
+  },
+  {
+   "at": "10.3",
+   "type": "vs",
+   "no": {
+    "h": "No written law",
+    "d": "in the time of Tarquin"
+   },
+   "yes": {
+    "h": "The eternal law",
+    "d": "law since the divine mind came into being"
+   }
+  },
+  {
+   "at": "10.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Second example: medical",
+   "a": {
+    "h": "Deadly prescription",
+    "small": "is not a medical prescription"
+   },
+   "b": {
+    "h": "Harmful decree",
+    "small": "does not deserve the name of law"
+   },
+   "small": "like what a band of robbers agreed upon in their meeting"
+  },
+  {
+   "at": "10.9",
+   "type": "big",
+   "kicker": "Notice the thesis",
+   "h": "It usurps the name of law",
+   "small": "an unjust law is not a defective law"
+  },
+  {
+   "at": "11.1",
+   "type": "sage",
+   "id": "ciceron",
+   "h2": "<i>On Duties</i>: a letter to his son Marcus",
+   "tag": "his last work · Marcus studied in Athens with Cratippus"
+  },
+  {
+   "at": "11.2",
+   "type": "eq",
+   "kicker": "The technical term",
+   "terms": [
+    {
+     "gr": "καθῆκον",
+     "tr": "kathêkon",
+     "me": "the appropriate action"
+    }
+   ],
+   "result": {
+    "gr": "officium",
+    "me": "what befits our nature"
+   }
+  },
+  {
+   "at": "11.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "honestum",
+    "small": "the Greek kalón: the morally beautiful"
+   },
+   "b": {
+    "h": "utile",
+    "small": "the useful"
+   },
+   "small": "the third book: their <b>apparent</b> conflict"
+  },
+  {
+   "at": "11.5",
+   "type": "chain",
+   "kicker": "The rule, illustrated with the body",
+   "nodes": [
+    {
+     "h": "taking from another",
+     "small": "is contrary to nature"
+    },
+    {
+     "h": "each limb steals",
+     "small": "its neighbor’s health"
+    },
+    {
+     "h": "the body dies",
+     "small": "so with human society"
+    }
+   ]
+  },
+  {
+   "at": "11.8",
+   "type": "vs",
+   "no": {
+    "h": "Only fellow citizens",
+    "d": "and not foreigners"
+   },
+   "yes": {
+    "h": "The human race",
+    "d": "one common society"
+   }
+  },
+  {
+   "at": "12.1",
+   "type": "big",
+   "kicker": "A hard case · grain in a famine",
+   "h": "Must he say so, or may he<br>keep quiet and sell dear?",
+   "small": "from Alexandria to Rhodes; many grain ships are coming behind"
+  },
+  {
+   "at": "12.5",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Diogenes",
+    "small": "of Babylon: he may keep quiet; concealing is not not telling"
+   },
+   "b": {
+    "h": "Antipater",
+    "small": "of Tarsus: he must speak; we are united in society"
+   }
+  },
+  {
+   "at": "12.7",
+   "type": "vs",
+   "kicker": "Cicero sides with Antipater",
+   "no": {
+    "h": "Crafty and sly",
+    "d": "keeps quiet to profit from another’s ignorance"
+   },
+   "yes": {
+    "h": "Frank, simple and just",
+    "d": "speaks"
+   }
+  },
+  {
+   "at": "12.8",
+   "type": "sage",
+   "id": "platon",
+   "h2": "The ring of Gyges",
+   "tag": "the good man would not do wrong even if no one saw"
+  },
+  {
+   "at": "13.1",
+   "type": "chips",
+   "kicker": "An enormous influence",
+   "items": [
+    "Ambrose of Milan",
+    "Augustine",
+    "Hugo Grotius",
+    "20th-century courts"
+   ],
+   "small": "Ambrose: <i>On the Duties of Ministers</i>"
+  },
+  {
+   "at": "13.3",
+   "type": "sage",
+   "id": "agustin",
+   "h2": "Without justice, what are kingdoms but great bands of robbers?",
+   "tag": "<i>City of God</i>"
+  },
+  {
+   "at": "13.4",
+   "type": "quote",
+   "src": "Hugo Grotius · 17th century",
+   "text": "It would hold to some degree even if we granted, which cannot be done without great wickedness, that God does not exist.",
+   "tag": "natural law, foundation of international law"
+  },
+  {
+   "at": "13.5",
+   "type": "big",
+   "kicker": "20th century · after the legal crimes",
+   "h": "Is it enough to be law in force<br>for something to bind?"
+  },
+  {
+   "at": "14.1",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "Cicero is right on the fundamental point: Aristotle had prepared the way",
+   "tag": "the assessment from realism"
+  },
+  {
+   "at": "14.3",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>Nicomachean Ethics</i> V",
+   "a": {
+    "h": "Naturally just",
+    "small": "the same force everywhere"
+   },
+   "b": {
+    "h": "Legally just",
+    "small": "could have been one way or another"
+   },
+   "small": "<i>Rhetoric</i>: Antigone invokes a law common by nature"
+  },
+  {
+   "at": "14.5",
+   "type": "vs",
+   "kicker": "An answer to Carneades",
+   "no": {
+    "h": "Diverse laws",
+    "d": "do not prove there is no natural justice"
+   },
+   "yes": {
+    "h": "As in medicine",
+    "d": "diverse opinions, and yet there is health"
+   }
+  },
+  {
+   "at": "14.6",
+   "type": "checks",
+   "h2": "Also true…",
+   "items": [
+    "the equality of all human beings",
+    "the inner punishment of evil",
+    "the unity of the honorable and the useful"
+   ]
+  },
+  {
+   "at": "15.1",
+   "type": "list",
+   "kicker": "Thomas Aquinas corrects and completes",
+   "items": [
+    "the foundation",
+    "certainty",
+    "unjust law"
+   ],
+   "h2": "Three points"
+  },
+  {
+   "at": "15.3",
+   "type": "compare",
+   "kicker": "First, the foundation",
+   "a": {
+    "h": "Stoic god",
+    "small": "reason immanent in the cosmos"
+   },
+   "b": {
+    "h": "Thomas’s God",
+    "small": "personal and transcendent"
+   }
+  },
+  {
+   "at": "15.4",
+   "type": "quote",
+   "src": "Thomas Aquinas · <i>Summa Theologiae</i> I-II, q. 91, a. 2",
+   "text": "Natural law is nothing other than the participation of the eternal law in the rational creature.",
+   "tag": "the eternal law: the plan of divine wisdom"
+  },
+  {
+   "at": "15.7",
+   "type": "thesis",
+   "id": "tomas",
+   "left": "good",
+   "op": "→",
+   "right": "done and pursued",
+   "small": "“good is to be done and pursued, and evil avoided”: self-evident",
+   "tag": "second, certainty · the merely probable is not enough"
+  },
+  {
+   "at": "15.12",
+   "type": "quote",
+   "src": "Thomas Aquinas · q. 95, a. 2 · with Augustine",
+   "text": "It will no longer be a law, but a corruption of law.",
+   "tag": "third: the law that departs from natural law"
+  },
+  {
+   "at": "16.1",
+   "type": "vs",
+   "soft": true,
+   "kicker": "A prudence Cicero does not develop",
+   "no": {
+    "h": "It does not bind in conscience",
+    "d": "never obeyed if it commands something against God"
+   },
+   "yes": {
+    "h": "Sometimes fitting to obey",
+    "d": "to avoid scandal or a greater disorder"
+   }
+  },
+  {
+   "at": "16.4",
+   "type": "chain",
+   "kicker": "Not original, but a brilliant mediator",
+   "nodes": [
+    {
+     "h": "the Greeks",
+     "small": "a common reason"
+    },
+    {
+     "h": "the Latin of the Forum",
+     "small": "translates it"
+    },
+    {
+     "h": "the West",
+     "small": "receives it"
+    }
+   ]
+  },
+  {
+   "at": "16.5",
+   "type": "big",
+   "kicker": "What the realist asks of him",
+   "h": "The truth of the human being<br>and the God who created him",
+   "small": "and not mere probability"
+  }
+ ],
+ "fin": "Now hear Cicero in his own words: true law, in his texts."
+}

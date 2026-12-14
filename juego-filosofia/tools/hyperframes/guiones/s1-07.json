@@ -1,0 +1,36 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s1-07.jpg", "move": "in" },
+    { "at": "2.1", "img": "esc-tales.jpg", "move": "r" },
+    { "at": "2.6", "img": "e-34.jpg", "move": "up" },
+    { "at": "3.1", "img": "e-0.jpg", "move": "in" },
+    { "at": "4.1", "img": "e-34.jpg", "move": "out" },
+    { "at": "5.1", "img": "e-0.jpg", "move": "l" },
+    { "at": "5.5", "img": "e-34.jpg", "move": "r" },
+    { "at": "6.1", "img": "academia/s1-07.jpg", "move": "out" },
+    { "at": "7.1", "img": "esc-tales.jpg", "move": "in" }
+  ],
+  "beats": [
+    { "at": "1.1", "type": "big", "kicker": "Llegamos a Grecia", "h": "Jonia", "small": "en la costa de la actual Turquía" },
+    { "at": "1.2", "type": "pills", "kicker": "Mileto · siglo VI a.C.", "h2": "nace lo que la tradición llama <em>filosofía</em>", "pills": [ "rica", "comercial", "abierta a Egipto y a Mesopotamia" ] },
+    { "at": "1.3", "type": "chips", "kicker": "Sus tres protagonistas", "items": [ "Tales", "Anaximandro", "Anaxímenes" ] },
+    { "at": "2.1", "type": "vs", "no": { "h": "Ningún libro de Tales", "d": "no se conserva" }, "yes": { "h": "Testimonios posteriores", "d": "sobre todo, de Aristóteles" } },
+    { "at": "2.3", "type": "thesis", "id": "tales", "left": "el principio", "right": "el agua", "small": "quizás porque el alimento y las semillas son húmedos", "tag": "y la Tierra flota sobre el agua" },
+    { "at": "2.5", "type": "quote", "src": "Atribuido a Tales", "text": "Todo está lleno de dioses.", "tag": "el imán tiene alma, porque mueve el hierro" },
+    { "at": "2.6", "type": "big", "kicker": "Según Heródoto", "h": "Predijo un eclipse de sol", "small": "los astrónomos modernos lo identifican con el del año 585 a.C." },
+    { "at": "3.1", "type": "term", "kicker": "Lo importante: la forma de la pregunta", "term": "ἀρχή · arjé", "def": "un principio que es a la vez origen y fundamento de todo lo que existe" },
+    { "at": "3.3", "type": "mega", "kicker": "Lo busca en la naturaleza", "word": "φύσις", "h2": "physis", "small": "aquello de donde brotan las cosas y que las hace crecer y ser lo que son" },
+    { "at": "3.4", "type": "compare", "a": { "h": "LO MÚLTIPLE", "small": "las cosas" }, "b": { "h": "LO UNO", "small": "el principio" }, "arrow": "busca detrás", "small": "el gesto inaugural de la metafísica" },
+    { "at": "4.1", "type": "chain", "kicker": "El paso genial de Anaximandro", "nodes": [ { "h": "¿el agua?", "small": "si fuera el principio…" }, { "h": "¿y el fuego?", "small": "su contrario" }, { "h": "destruido", "small": "por el agua" } ], "small": "un razonamiento que reconstruimos a partir de la <i>Física</i> de Aristóteles" },
+    { "at": "4.4", "type": "mega", "kicker": "Ninguno de los elementos", "word": "ἄπειρον", "h2": "ápeiron · lo ilimitado", "small": "indeterminado, eterno y sin vejez: de él nacen todos los mundos" },
+    { "at": "5.1", "type": "big", "kicker": "Transmitido por Simplicio", "h": "El fragmento más antiguo", "small": "de la filosofía occidental" },
+    { "at": "5.2", "type": "quote", "src": "Anaximandro · según Simplicio", "text": "De donde las cosas tienen su origen, hacia allí tiene lugar también su destrucción, según la necesidad; pues se pagan mutuamente pena y retribución por su injusticia…", "tag": "según el orden del tiempo" },
+    { "at": "5.3", "type": "words", "kicker": "Fíjate en el lenguaje", "items": [ "justicia", "pena", "orden" ], "small": "el cosmos, un orden legal en el que los contrarios se compensan" },
+    { "at": "5.5", "type": "thesis", "left": "la Tierra", "op": "→", "right": "en el centro", "small": "no se apoya en nada: está a igual distancia de todo", "tag": "Anaximandro" },
+    { "at": "6.1", "type": "big", "kicker": "Anaxímenes, el tercero", "h": "El aire", "small": "que puede hacerse más denso o más raro" },
+    { "at": "6.2", "type": "chain", "nodes": [ { "h": "fuego", "small": "al rarificarse" }, { "h": "AIRE" }, { "h": "lo denso", "small": "al condensarse: viento, nube, agua, tierra, piedra" } ], "arrows": [ "←", "→" ] },
+    { "at": "6.3", "type": "eq", "kicker": "Un proceso cuantitativo", "terms": [ { "gr": "un principio", "me": "el mismo" }, { "gr": "grados", "me": "de densidad" } ], "result": { "gr": "diversidad", "me": "de las cosas" } },
+    { "at": "7.1", "type": "chain", "kicker": "Tres respuestas, crítica y discusión", "nodes": [ { "h": "Tales", "small": "el agua" }, { "h": "Anaximandro", "small": "el ápeiron" }, { "h": "Anaxímenes", "small": "el aire" } ], "small": "lo nuevo: el discípulo corrige al maestro con argumentos" },
+    { "at": "7.3", "type": "sage", "id": "tales", "h2": "conversa y debate con él", "tag": "en el juego · el mundo de los Presocráticos" }
+  ]
+}

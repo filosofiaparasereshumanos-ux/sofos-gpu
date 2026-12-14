@@ -1,0 +1,36 @@
+{
+  "bg": [
+    { "at": "1.1", "img": "academia/s1-07.jpg", "move": "in" },
+    { "at": "2.1", "img": "esc-tales.jpg", "move": "r" },
+    { "at": "2.6", "img": "e-34.jpg", "move": "up" },
+    { "at": "3.1", "img": "e-0.jpg", "move": "in" },
+    { "at": "4.1", "img": "e-34.jpg", "move": "out" },
+    { "at": "5.1", "img": "e-0.jpg", "move": "l" },
+    { "at": "5.5", "img": "e-34.jpg", "move": "r" },
+    { "at": "6.1", "img": "academia/s1-07.jpg", "move": "out" },
+    { "at": "7.1", "img": "esc-tales.jpg", "move": "in" }
+  ],
+    "beats": [
+    { "at": "1.1", "type": "big", "kicker": "We arrive in Greece", "h": "Ionia", "small": "on the coast of present-day Turkey" },
+    { "at": "1.2", "type": "pills", "kicker": "Miletus · 6th c. BC", "h2": "the birth of what tradition calls <em>philosophy</em>", "pills": [ "wealthy", "commercial", "open to Egypt and Mesopotamia" ] },
+    { "at": "1.3", "type": "chips", "kicker": "Its three protagonists", "items": [ "Thales", "Anaximander", "Anaximenes" ] },
+    { "at": "2.1", "type": "vs", "no": { "h": "No book by Thales", "d": "none survives" }, "yes": { "h": "Later testimonies", "d": "above all, Aristotle’s" } },
+    { "at": "2.3", "type": "thesis", "id": "tales", "left": "the principle", "right": "water", "small": "perhaps because nourishment and seeds are moist", "tag": "and the Earth floats on water" },
+    { "at": "2.5", "type": "quote", "src": "Attributed to Thales", "text": "All things are full of gods.", "tag": "the magnet has a soul, because it moves iron" },
+    { "at": "2.6", "type": "big", "kicker": "According to Herodotus", "h": "He predicted an eclipse of the sun", "small": "modern astronomers identify it with the one of 585 BC" },
+    { "at": "3.1", "type": "term", "kicker": "What matters: the form of the question", "term": "ἀρχή · arché", "def": "a principle that is both the origin and the ground of everything that exists" },
+    { "at": "3.3", "type": "mega", "kicker": "He looks for it in nature", "word": "φύσις", "h2": "physis", "small": "that from which things spring forth and which makes them grow and be what they are" },
+    { "at": "3.4", "type": "compare", "a": { "h": "THE MANY", "small": "things" }, "b": { "h": "THE ONE", "small": "the principle" }, "arrow": "looks behind", "small": "the founding gesture of metaphysics" },
+    { "at": "4.1", "type": "chain", "kicker": "Anaximander’s brilliant step", "nodes": [ { "h": "water?", "small": "if it were the principle…" }, { "h": "and fire?", "small": "its contrary" }, { "h": "destroyed", "small": "by water" } ], "small": "reasoning we reconstruct from Aristotle’s <i>Physics</i>" },
+    { "at": "4.4", "type": "mega", "kicker": "None of the elements", "word": "ἄπειρον", "h2": "ápeiron · the unlimited", "small": "indeterminate, eternal and ageless: from it all the worlds are born" },
+    { "at": "5.1", "type": "big", "kicker": "Handed down by Simplicius", "h": "The oldest fragment", "small": "of Western philosophy" },
+    { "at": "5.2", "type": "quote", "src": "Anaximander · according to Simplicius", "text": "Whence things have their origin, thither also their destruction takes place, according to necessity; for they pay one another penalty and retribution for their injustice…", "tag": "according to the order of time" },
+    { "at": "5.3", "type": "words", "kicker": "Notice the language", "items": [ "justice", "penalty", "order" ], "small": "the cosmos, a legal order in which the contraries balance one another" },
+    { "at": "5.5", "type": "thesis", "left": "the Earth", "op": "→", "right": "at the center", "small": "it rests on nothing: it is equally distant from everything", "tag": "Anaximander" },
+    { "at": "6.1", "type": "big", "kicker": "Anaximenes, the third", "h": "Air", "small": "which can become denser or rarer" },
+    { "at": "6.2", "type": "chain", "nodes": [ { "h": "fire", "small": "when rarefied" }, { "h": "AIR" }, { "h": "the dense", "small": "when condensed: wind, cloud, water, earth, stone" } ], "arrows": [ "←", "→" ] },
+    { "at": "6.3", "type": "eq", "kicker": "A quantitative process", "terms": [ { "gr": "one principle", "me": "the same" }, { "gr": "degrees", "me": "of density" } ], "result": { "gr": "diversity", "me": "of things" } },
+    { "at": "7.1", "type": "chain", "kicker": "Three answers, criticism and debate", "nodes": [ { "h": "Thales", "small": "water" }, { "h": "Anaximander", "small": "the ápeiron" }, { "h": "Anaximenes", "small": "air" } ], "small": "what is new: the disciple corrects the master with arguments" },
+    { "at": "7.3", "type": "sage", "id": "tales", "h2": "talk and debate with him", "tag": "in the game · the world of the Presocratics" }
+  ]
+}

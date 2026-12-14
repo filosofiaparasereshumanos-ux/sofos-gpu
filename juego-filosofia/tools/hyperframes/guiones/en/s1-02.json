@@ -1,0 +1,263 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s1-02.jpg",
+   "move": "in"
+  },
+  {
+   "at": "2.1",
+   "img": "e-15.jpg",
+   "move": "up"
+  },
+  {
+   "at": "2.5",
+   "img": "esc-tales.jpg",
+   "move": "r"
+  },
+  {
+   "at": "3.1",
+   "img": "esc-hammurabi.jpg",
+   "move": "l"
+  },
+  {
+   "at": "4.1",
+   "img": "esc-gilgamesh.jpg",
+   "move": "in"
+  },
+  {
+   "at": "5.1",
+   "img": "e-15.jpg",
+   "move": "out"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-enheduanna.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.2",
+   "img": "esc-shuruppak.jpg",
+   "move": "l"
+  },
+  {
+   "at": "7.1",
+   "img": "academia/sem-1.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "mega",
+   "kicker": "Between the Tigris and the Euphrates",
+   "word": "Sumer",
+   "h2": "cuneiform writing",
+   "small": "more than five thousand years ago"
+  },
+  {
+   "at": "1.2",
+   "type": "chips",
+   "kicker": "Much more than accounts of barley",
+   "items": [
+    "hymns",
+    "laws",
+    "proverbs",
+    "the first great epic"
+   ],
+   "hl": [
+    3
+   ]
+  },
+  {
+   "at": "1.3",
+   "type": "big",
+   "kicker": "For the first time in writing",
+   "h": "Questions philosophy<br>has never stopped asking"
+  },
+  {
+   "at": "2.1",
+   "type": "eq",
+   "kicker": "1 · The order of the cosmos — <i>Enuma Elish</i>, “when on high”",
+   "terms": [
+    {
+     "gr": "Apsu",
+     "me": "the fresh water"
+    },
+    {
+     "gr": "Tiamat",
+     "me": "the salt water"
+    }
+   ],
+   "result": {
+    "gr": "water",
+    "me": "primordial"
+   }
+  },
+  {
+   "at": "2.3",
+   "type": "chain",
+   "kicker": "Marduk defeats Tiamat",
+   "nodes": [
+    {
+     "h": "her body",
+     "small": "Tiamat’s"
+    },
+    {
+     "h": "heaven and earth"
+    },
+    {
+     "h": "the stars",
+     "small": "and the days"
+    }
+   ],
+   "arrows": [
+    "forms",
+    "fixes"
+   ]
+  },
+  {
+   "at": "2.4",
+   "type": "compare",
+   "a": {
+    "h": "CHAOS",
+    "small": "the primordial waters"
+   },
+   "b": {
+    "h": "COSMOS",
+    "small": "an order won"
+   },
+   "arrow": "Marduk"
+  },
+  {
+   "at": "2.5",
+   "type": "sage",
+   "id": "tales",
+   "h2": "water as the origin too…",
+   "tag": "…but without gods at war"
+  },
+  {
+   "at": "3.1",
+   "type": "sage",
+   "id": "hammurabi",
+   "h2": "2 · Justice",
+   "tag": "around 1750 BC · laws carved on a basalt stele"
+  },
+  {
+   "at": "3.3",
+   "type": "list",
+   "kicker": "Prologue to the Code",
+   "h2": "The gods called him…",
+   "items": [
+    "to make justice shine in the land",
+    "to destroy the wicked",
+    "so the strong should not oppress the weak"
+   ]
+  },
+  {
+   "at": "3.4",
+   "type": "checks",
+   "h2": "<em>Written law</em>: an enormous idea",
+   "items": [
+    "public",
+    "equal for equal cases",
+    "power, submitted to a rule"
+   ]
+  },
+  {
+   "at": "4.1",
+   "type": "sage",
+   "id": "gilgamesh",
+   "h2": "3 · Death",
+   "tag": "king of Uruk · when Enkidu dies, he discovers that he too will die"
+  },
+  {
+   "at": "4.3",
+   "type": "chain",
+   "kicker": "In search of immortality",
+   "nodes": [
+    {
+     "h": "Utnapishtim",
+     "small": "survivor of the flood"
+    },
+    {
+     "h": "the plant",
+     "small": "that restores youth"
+    },
+    {
+     "h": "the serpent",
+     "small": "steals it"
+    }
+   ]
+  },
+  {
+   "at": "4.5",
+   "type": "big",
+   "h": "Empty-handed",
+   "small": "Gilgamesh gazes at the walls of Uruk"
+  },
+  {
+   "at": "5.1",
+   "type": "quote",
+   "src": "Siduri’s advice · <i>Epic of Gilgamesh</i>",
+   "text": "Fill your belly, make merry day and night, wear clean clothes, look upon the child who holds your hand… this is the task of human beings.",
+   "tag": "an early practical wisdom"
+  },
+  {
+   "at": "5.2",
+   "type": "vs",
+   "kicker": "Wisdom about finitude",
+   "no": {
+    "h": "Defeating death",
+    "d": "we cannot"
+   },
+   "yes": {
+    "h": "Learning to live",
+    "d": "that is in our hands"
+   }
+  },
+  {
+   "at": "6.1",
+   "type": "sage",
+   "id": "enheduanna",
+   "h2": "the first author known by name",
+   "tag": "priestess of Ur · daughter of Sargon of Akkad · hymns to Inanna (attribution disputed)"
+  },
+  {
+   "at": "6.2",
+   "type": "sage",
+   "id": "shuruppak",
+   "h2": "a father’s advice to his son",
+   "tag": "prudence"
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "Assessment",
+   "h": "Not yet philosophy in the strict sense",
+   "small": "the answers come from the gods and from tradition"
+  },
+  {
+   "at": "7.2",
+   "type": "list",
+   "kicker": "But the questions are already there",
+   "items": [
+    "Where does order come from?",
+    "What is just?",
+    "What to do with a life that ends?"
+   ]
+  },
+  {
+   "at": "7.5",
+   "type": "chips",
+   "kicker": "In the game: Sumer",
+   "items": [
+    "Enheduanna",
+    "Shuruppak",
+    "Hammurabi",
+    "Gilgamesh"
+   ],
+   "small": "visit them and talk with them"
+  }
+ ]
+}

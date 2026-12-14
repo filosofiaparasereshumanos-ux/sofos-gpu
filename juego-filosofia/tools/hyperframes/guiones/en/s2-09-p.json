@@ -1,0 +1,723 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s2-09.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.5",
+   "img": "esc-averroes.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-34.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "e-30.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "cos-via-lactea.jpg",
+   "move": "l"
+  },
+  {
+   "at": "5.1",
+   "img": "e-26.jpg",
+   "move": "in"
+  },
+  {
+   "at": "6.1",
+   "img": "e-18.jpg",
+   "move": "r"
+  },
+  {
+   "at": "6.3",
+   "img": "e-23.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "e-27.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.1",
+   "img": "e-2.jpg",
+   "move": "l"
+  },
+  {
+   "at": "8.6",
+   "img": "e-17.jpg",
+   "move": "r"
+  },
+  {
+   "at": "9.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "in"
+  },
+  {
+   "at": "9.10",
+   "img": "esc-democrito.jpg",
+   "move": "l"
+  },
+  {
+   "at": "10.2",
+   "img": "e-29.jpg",
+   "move": "r"
+  },
+  {
+   "at": "11.1",
+   "img": "e-28.jpg",
+   "move": "up"
+  },
+  {
+   "at": "12.1",
+   "img": "obras/impresion.jpg",
+   "move": "in"
+  },
+  {
+   "at": "13.1",
+   "img": "e-37.jpg",
+   "move": "out"
+  },
+  {
+   "at": "14.1",
+   "img": "e-16.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.4",
+   "img": "esc-averroes.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.5",
+   "img": "e-3.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.1",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "15.5",
+   "img": "esc-b-suma.jpg",
+   "move": "up"
+  },
+  {
+   "at": "16.1",
+   "img": "esc-platon.jpg",
+   "move": "r"
+  },
+  {
+   "at": "16.7",
+   "img": "e-35.jpg",
+   "move": "out"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "list",
+   "kicker": "Lambda: probably an independent course",
+   "h2": "in two parts",
+   "items": [
+    "chs. 1–5: sensible substance",
+    "chs. 6–10: unmoved substance"
+   ]
+  },
+  {
+   "at": "1.5",
+   "type": "duo",
+   "a": "averroes",
+   "b": "tomas",
+   "small": "For both, Aristotle’s summit:",
+   "big": "the science of being becomes the science of the divine"
+  },
+  {
+   "at": "1.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two works that shed light on each other",
+   "a": {
+    "h": "Lambda",
+    "small": "the first mover, pure intelligence"
+   },
+   "b": {
+    "h": "<i>On the Soul</i>",
+    "small": "the human soul shares in that life"
+   }
+  },
+  {
+   "at": "2.1",
+   "type": "chain",
+   "kicker": "Lambda 6 · a firm logic",
+   "nodes": [
+    {
+     "h": "substances",
+     "small": "first among beings"
+    },
+    {
+     "h": "all perishable?",
+     "small": "then everything would be"
+    },
+    {
+     "h": "eternal motion",
+     "small": "like time, without beginning or end"
+    }
+   ]
+  },
+  {
+   "at": "2.5",
+   "type": "checks",
+   "no": true,
+   "h2": "It is not enough…",
+   "items": [
+    "eternal substances with no principle of motion, like the Ideas",
+    "a principle that could fail to act"
+   ]
+  },
+  {
+   "at": "2.7",
+   "type": "big",
+   "kicker": "Conclusion",
+   "h": "A principle whose very<br>substance is act",
+   "small": "without potency, and so without matter: matter is potency"
+  },
+  {
+   "at": "3.1",
+   "type": "words",
+   "kicker": "Lambda 7 · they move without being moved",
+   "items": [
+    "the desirable",
+    "the intelligible"
+   ],
+   "small": "what I desire moves me toward it without changing in the least"
+  },
+  {
+   "at": "3.4",
+   "type": "vs",
+   "kicker": "The starting point is thought",
+   "no": {
+    "h": "Good because I desire it",
+    "d": "the good as a projection"
+   },
+   "yes": {
+    "h": "I desire it because it is good",
+    "d": "the good is real, and desire follows it"
+   }
+  },
+  {
+   "at": "3.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two senses of end",
+   "a": {
+    "h": "For whose benefit",
+    "small": "the patient, end of medicine"
+   },
+   "b": {
+    "h": "Toward which",
+    "small": "health"
+   },
+   "small": "the first mover is an end in the second: it does not push, it attracts"
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "The overall picture",
+   "h": "Circular rotation:<br>continuous and eternal",
+   "small": "the first heaven tends toward the mover’s perfection"
+  },
+  {
+   "at": "4.4",
+   "type": "pills",
+   "kicker": "The mover exists necessarily",
+   "strike": [
+    "by compulsion",
+    "as the condition of something else"
+   ],
+   "pills": [
+    "it cannot be otherwise",
+    "and insofar as necessary, good"
+   ]
+  },
+  {
+   "at": "4.6",
+   "type": "term",
+   "kicker": "On it depend the heavens and nature",
+   "term": "értetai",
+   "def": "hangs, depends"
+  },
+  {
+   "at": "4.8",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "No creation",
+    "small": "the world is eternal"
+   },
+   "b": {
+    "h": "Total dependence",
+    "small": "without the mover, nothing would move"
+   },
+   "small": "and in nature, moving and living are almost the same"
+  },
+  {
+   "at": "5.1",
+   "type": "big",
+   "kicker": "A passage with something of a hymn",
+   "h": "It always lives the life<br>we live only a short time",
+   "small": "its activity is pleasure: waking, sensation, thought"
+  },
+  {
+   "at": "5.4",
+   "type": "thesis",
+   "left": "thought",
+   "op": "=",
+   "right": "the intelligible",
+   "small": "in touching and thinking it, it becomes intelligible itself"
+  },
+  {
+   "at": "5.5",
+   "type": "quote",
+   "src": "Aristotle · <i>Metaphysics</i> XII, 7",
+   "text": "If God is always in that good state, as we are sometimes, it is wonderful; and if in a better one, more wonderful still. And so God is.",
+   "tag": "an eternal and perfect living being"
+  },
+  {
+   "at": "6.1",
+   "type": "chips",
+   "kicker": "Lambda 8 · the astronomers",
+   "items": [
+    "Eudoxus",
+    "Callippus",
+    "concentric spheres",
+    "55 movers",
+    "or 47?"
+   ],
+   "hl": [
+    3,
+    4
+   ],
+   "small": "for the irregular motions of the planets"
+  },
+  {
+   "at": "6.3",
+   "type": "vs",
+   "soft": true,
+   "kicker": "A surprising passage",
+   "no": {
+    "h": "What was added",
+    "d": "human or animal form, to persuade the masses"
+   },
+   "yes": {
+    "h": "The core",
+    "d": "the first substances are gods: divinely spoken"
+   }
+  },
+  {
+   "at": "6.6",
+   "type": "big",
+   "kicker": "Relics of a wisdom",
+   "h": "He does not despise his people’s<br>religion: he purifies it",
+   "small": "the arts and philosophy, perhaps discovered and lost many times"
+  },
+  {
+   "at": "7.1",
+   "type": "list",
+   "kicker": "Lambda 9 · an aporia",
+   "h2": "The divine intelligence…",
+   "items": [
+    "thinks nothing? Like someone asleep",
+    "thinks something else? It would depend on it"
+   ]
+  },
+  {
+   "at": "7.5",
+   "type": "term",
+   "kicker": "It thinks what is most divine: itself",
+   "term": "thinking of thinking",
+   "def": "its object is itself"
+  },
+  {
+   "at": "7.6",
+   "type": "vs",
+   "soft": true,
+   "kicker": "The anticipated objection",
+   "no": {
+    "h": "Knowledge, sensation, opinion",
+    "d": "always something else as object"
+   },
+   "yes": {
+    "h": "What has no matter",
+    "d": "thought and what is thought are not different"
+   }
+  },
+  {
+   "at": "7.8",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Interpreters argue",
+   "a": {
+    "h": "A god closed in on itself",
+    "small": "ignorant of the world"
+   },
+   "b": {
+    "h": "A pure act",
+    "small": "depending on nothing outside itself"
+   }
+  },
+  {
+   "at": "8.1",
+   "type": "big",
+   "kicker": "Lambda 10 · like an army",
+   "h": "Its good lies in the order,<br>and more in the general",
+   "small": "the order depends on him, not he on the order"
+  },
+  {
+   "at": "8.4",
+   "type": "pills",
+   "kicker": "All ordered together, though not in the same way",
+   "h2": "all things, to a single end",
+   "pills": [
+    "fish",
+    "birds",
+    "plants"
+   ]
+  },
+  {
+   "at": "8.6",
+   "type": "quote",
+   "src": "<i>Iliad</i> · spoken by Odysseus",
+   "text": "The rule of many is not good; let there be one ruler.",
+   "tag": "the closest a pagan came to a philosophical monotheism"
+  },
+  {
+   "at": "9.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "<i>On the Soul</i>",
+   "a": {
+    "h": "It contributes to all truth",
+    "small": "the soul, principle of animals"
+   },
+   "b": {
+    "h": "Among the hardest things",
+    "small": "to reach anything firm about it"
+   }
+  },
+  {
+   "at": "9.4",
+   "type": "term",
+   "kicker": "A methodological observation",
+   "term": "lógoi énhyloi",
+   "def": "accounts in matter: anger, fear, pity, love occur with the body"
+  },
+  {
+   "at": "9.6",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Anger",
+   "a": {
+    "h": "The dialectician",
+    "small": "desire to pay back an injury"
+   },
+   "b": {
+    "h": "The physicist",
+    "small": "boiling of the blood around the heart"
+   },
+   "small": "one gives the form, the other the matter: both are needed"
+  },
+  {
+   "at": "9.10",
+   "type": "duo",
+   "a": "platon",
+   "b": "democrito",
+   "small": "Neither an imprisoned soul nor mere body:",
+   "big": "the soul, understood as first actuality"
+  },
+  {
+   "at": "10.2",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Two degrees of act",
+   "no": {
+    "h": "Knowledge exercised",
+    "d": "the waking geometer"
+   },
+   "yes": {
+    "h": "Knowledge possessed",
+    "d": "the sleeping geometer: so is the soul, first actuality"
+   }
+  },
+  {
+   "at": "10.5",
+   "type": "list",
+   "kicker": "Two memorable examples",
+   "items": [
+    "were an axe a natural body, its being an axe would be its soul",
+    "without sight, an eye in name only, like a statue’s"
+   ]
+  },
+  {
+   "at": "10.8",
+   "type": "quote",
+   "src": "Aristotle · <i>On the Soul</i>",
+   "text": "For living things, to live is their being.",
+   "tag": "the soul: that by which the body is a living being"
+  },
+  {
+   "at": "11.1",
+   "type": "big",
+   "kicker": "No complete certainty",
+   "h": "Some parts<br>of the soul separable?",
+   "small": "is it the body’s actuality as the pilot is of the ship?"
+  },
+  {
+   "at": "11.3",
+   "type": "chain",
+   "kicker": "Biology joined with theology",
+   "nodes": [
+    {
+     "h": "to beget",
+     "small": "another like itself"
+    },
+    {
+     "h": "to remain",
+     "small": "one in species, not in number"
+    },
+    {
+     "h": "the eternal and divine",
+     "small": "to share in it"
+    }
+   ]
+  },
+  {
+   "at": "11.6",
+   "type": "thesis",
+   "left": "reproduction",
+   "op": "≈",
+   "right": "imitating eternity",
+   "small": "no perishable being remains the same: it remains in another like itself",
+   "tag": "a humble way of imitating the first mover"
+  },
+  {
+   "at": "12.1",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Sensation receives the sensible form",
+   "no": {
+    "h": "This or that",
+    "d": "not insofar as the object is this individual"
+   },
+   "yes": {
+    "h": "Such",
+    "d": "of such a color, of such a sound"
+   }
+  },
+  {
+   "at": "12.4",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Pure realism",
+   "a": {
+    "h": "The ringing of the bell"
+   },
+   "b": {
+    "h": "My hearing"
+   },
+   "small": "a single activity: not a wall between subject and object, but a union"
+  },
+  {
+   "at": "12.7",
+   "type": "vs",
+   "soft": true,
+   "no": {
+    "h": "The senses",
+    "d": "excess destroys the organ, as a blow puts the lyre out of tune"
+   },
+   "yes": {
+    "h": "The intellect",
+    "d": "the highly intelligible makes it more able"
+   }
+  },
+  {
+   "at": "13.1",
+   "type": "checks",
+   "h2": "Book III, 4 · the intellect",
+   "items": [
+    "unmixed, as Anaxagoras said",
+    "before thinking, it is actually nothing",
+    "it has no organ"
+   ]
+  },
+  {
+   "at": "13.4",
+   "type": "term",
+   "kicker": "The place of forms, only in potency",
+   "term": "tabula rasa",
+   "def": "a writing tablet on which nothing is actually written"
+  },
+  {
+   "at": "13.7",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Book III, 8",
+   "a": {
+    "h": "The hand",
+    "small": "the tool of tools"
+   },
+   "b": {
+    "h": "The soul",
+    "small": "in a way, all things"
+   }
+  },
+  {
+   "at": "13.8",
+   "type": "big",
+   "kicker": "A limit",
+   "h": "Nothing is understood<br>without sensation",
+   "small": "one always contemplates with an image, <i>phántasma</i>"
+  },
+  {
+   "at": "14.1",
+   "type": "big",
+   "kicker": "Alexander of Aphrodisias, around 200",
+   "h": "The agent intellect<br>is God",
+   "small": "the first mover illuminates our minds from outside"
+  },
+  {
+   "at": "14.3",
+   "type": "sage",
+   "id": "avicena",
+   "h2": "A separate intelligence, the tenth: the “giver of forms”",
+   "tag": "it gives forms to the mind and to matter"
+  },
+  {
+   "at": "14.4",
+   "type": "sage",
+   "id": "averroes",
+   "h2": "The possible intellect too: one and the same for the whole human species",
+   "tag": "he went further"
+  },
+  {
+   "at": "14.5",
+   "type": "timeline",
+   "kicker": "The controversy",
+   "points": [
+    {
+     "y": "1260",
+     "t": "spreads in Paris"
+    },
+    {
+     "y": "1270",
+     "t": "Thomas replies"
+    }
+   ],
+   "small": "<i>On the Unity of the Intellect against the Averroists</i>"
+  },
+  {
+   "at": "14.6",
+   "type": "big",
+   "kicker": "Not a technical problem",
+   "h": "If the intellect is one,<br>who is thinking?",
+   "small": "and what survives of me after death?"
+  },
+  {
+   "at": "15.1",
+   "type": "quote",
+   "src": "Thomas Aquinas · <i>Summa</i> I, q. 2, a. 3 · first way",
+   "text": "It is necessary to arrive at a first mover moved by nothing, and this everyone understands to be God.",
+   "tag": "admiration and correction at once"
+  },
+  {
+   "at": "15.3",
+   "type": "vs",
+   "kicker": "Two corrections to the god of Lambda",
+   "no": {
+    "h": "Only final cause",
+    "d": "of motion"
+   },
+   "yes": {
+    "h": "Creator",
+    "d": "cause of the very being of all things"
+   }
+  },
+  {
+   "at": "15.5",
+   "type": "chain",
+   "kicker": "God knows the world · <i>Summa</i> I, q. 14, a. 5",
+   "nodes": [
+    {
+     "h": "knows himself"
+    },
+    {
+     "h": "knows his power"
+    },
+    {
+     "h": "knows everything",
+     "small": "to which his power extends"
+    }
+   ]
+  },
+  {
+   "at": "15.7",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "A thought that thinks itself is not empty: it is the source of everything intelligible",
+   "tag": "commentary on <i>Metaphysics</i> XII, lecture 11"
+  },
+  {
+   "at": "16.1",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Against Plato: the soul, form of the body",
+   "no": {
+    "h": "A soul using a body"
+   },
+   "yes": {
+    "h": "A unity",
+    "d": "the human being"
+   }
+  },
+  {
+   "at": "16.3",
+   "type": "big",
+   "kicker": "Against Averroes · <i>Summa</i> I, q. 76, a. 1",
+   "h": "“This man understands”",
+   "small": "if I understand, the principle by which I understand is mine"
+  },
+  {
+   "at": "16.5",
+   "type": "checks",
+   "h2": "The human soul",
+   "items": [
+    "its agent intellect is its own (q. 79)",
+    "it understands without a bodily organ",
+    "it subsists: it is incorruptible (q. 75)"
+   ]
+  },
+  {
+   "at": "16.7",
+   "type": "compare",
+   "a": {
+    "h": "Immortality",
+    "small": "the separated soul is not the complete person"
+   },
+   "b": {
+    "h": "Resurrection",
+    "small": "Christian hope"
+   },
+   "arrow": "not only",
+   "small": "commenting on Saint Paul: “my soul is not I”"
+  }
+ ],
+ "fin": "Now, read book Lambda of the Metaphysics and the treatise On the Soul."
+}

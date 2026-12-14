@@ -1,0 +1,780 @@
+{
+ "bg": [
+  {
+   "at": "1.1",
+   "img": "academia/s3-09.jpg",
+   "move": "in"
+  },
+  {
+   "at": "1.6",
+   "img": "e-27.jpg",
+   "move": "r"
+  },
+  {
+   "at": "2.1",
+   "img": "e-34.jpg",
+   "move": "l"
+  },
+  {
+   "at": "2.5",
+   "img": "e-26.jpg",
+   "move": "up"
+  },
+  {
+   "at": "3.1",
+   "img": "academia/sem-3.jpg",
+   "move": "out"
+  },
+  {
+   "at": "3.7",
+   "img": "e-37.jpg",
+   "move": "in"
+  },
+  {
+   "at": "4.1",
+   "img": "e-28.jpg",
+   "move": "r"
+  },
+  {
+   "at": "5.1",
+   "img": "e-0.jpg",
+   "move": "l"
+  },
+  {
+   "at": "6.1",
+   "img": "esc-platon.jpg",
+   "move": "up"
+  },
+  {
+   "at": "7.1",
+   "img": "e-34.jpg",
+   "move": "in"
+  },
+  {
+   "at": "7.7",
+   "img": "e-17.jpg",
+   "move": "r"
+  },
+  {
+   "at": "8.1",
+   "img": "obras/gioconda.jpg",
+   "move": "in"
+  },
+  {
+   "at": "8.8",
+   "img": "e-25.jpg",
+   "move": "l"
+  },
+  {
+   "at": "9.1",
+   "img": "e-30.jpg",
+   "move": "up"
+  },
+  {
+   "at": "10.1",
+   "img": "e-26.jpg",
+   "move": "r"
+  },
+  {
+   "at": "11.1",
+   "img": "obras/discobolo.jpg",
+   "move": "in"
+  },
+  {
+   "at": "12.1",
+   "img": "esc-agustin.jpg",
+   "move": "l"
+  },
+  {
+   "at": "12.4",
+   "img": "obras/david.jpg",
+   "move": "zoom"
+  },
+  {
+   "at": "13.1",
+   "img": "e-30.jpg",
+   "move": "out"
+  },
+  {
+   "at": "13.8",
+   "img": "esc-tomas.jpg",
+   "move": "in"
+  },
+  {
+   "at": "14.1",
+   "img": "esc-aristoteles.jpg",
+   "move": "r"
+  },
+  {
+   "at": "14.5",
+   "img": "esc-tomas.jpg",
+   "move": "l"
+  },
+  {
+   "at": "15.1",
+   "img": "e-3.jpg",
+   "move": "up"
+  },
+  {
+   "at": "15.6",
+   "img": "academia/sem-3.jpg",
+   "move": "in"
+  }
+ ],
+ "beats": [
+  {
+   "at": "1.1",
+   "type": "big",
+   "kicker": "Let us begin with the Intellect, the Nous",
+   "h": "Are the Ideas outside<br>the Intellect that thinks them?",
+   "small": "so Porphyry held when he arrived in Rome"
+  },
+  {
+   "at": "1.3",
+   "type": "chain",
+   "kicker": "A dispute in the school",
+   "nodes": [
+    {
+     "h": "Amelius",
+     "small": "refutes"
+    },
+    {
+     "h": "Porphyry",
+     "small": "replies"
+    },
+    {
+     "h": "recantation",
+     "small": "before the school"
+    }
+   ],
+   "arrows": [
+    "answer",
+    "changes his mind"
+   ]
+  },
+  {
+   "at": "1.4",
+   "type": "quote",
+   "src": "Title of a treatise by Plotinus",
+   "text": "That the Intelligibles Are Not Outside the Intellect.",
+   "tag": "a title that is a thesis"
+  },
+  {
+   "at": "1.6",
+   "type": "vs",
+   "no": {
+    "h": "Ideas outside",
+    "d": "only images: it could be mistaken, never sure"
+   },
+   "yes": {
+    "h": "Ideas inside",
+    "d": "the Intellect is the place of truth"
+   }
+  },
+  {
+   "at": "1.8",
+   "type": "thesis",
+   "left": "truth",
+   "op": "=",
+   "right": "identity",
+   "small": "the knower and the known are the same",
+   "tag": "in its highest degree, not a copy"
+  },
+  {
+   "at": "2.1",
+   "type": "pills",
+   "kicker": "The life of the Intellect, in images of light",
+   "h2": "everything is everywhere, and each thing is all",
+   "pills": [
+    "transparent",
+    "nothing dark or opaque",
+    "each Idea contains the others"
+   ]
+  },
+  {
+   "at": "2.3",
+   "type": "big",
+   "h": "Not a collection of concepts,<br>but a life",
+   "small": "in which each part expresses the whole"
+  },
+  {
+   "at": "2.4",
+   "type": "words",
+   "kicker": "The five highest kinds of the <i>Sophist</i>",
+   "items": [
+    "being",
+    "motion",
+    "rest",
+    "sameness",
+    "difference"
+   ]
+  },
+  {
+   "at": "2.5",
+   "type": "term",
+   "kicker": "<i>On Eternity and Time</i>",
+   "term": "eternity",
+   "def": "the life of the Intellect: whole all at once, with no past or future, infinite and unswerving"
+  },
+  {
+   "at": "2.6",
+   "type": "chain",
+   "kicker": "A classic definition",
+   "nodes": [
+    {
+     "h": "Plotinus"
+    },
+    {
+     "h": "Boethius",
+     "small": "the whole, simultaneous and perfect possession of unending life"
+    },
+    {
+     "h": "Thomas",
+     "small": "accepts it"
+    }
+   ]
+  },
+  {
+   "at": "3.1",
+   "type": "quote",
+   "src": "Plotinus · <i>On the Descent of the Soul into Bodies</i>",
+   "text": "Often I have woken up out of the body into myself.",
+   "tag": "a confession unique in ancient philosophy"
+  },
+  {
+   "at": "3.3",
+   "type": "steps",
+   "src": "What Plotinus tells us",
+   "items": [
+    "he sees a wondrous beauty",
+    "he feels united with the divine",
+    "back to reasoning: how could he descend?"
+   ]
+  },
+  {
+   "at": "3.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Two explanations that seem opposed",
+   "a": {
+    "h": "Necessity",
+    "small": "law of the universe: to ensoul and order the lower"
+   },
+   "b": {
+    "h": "Will",
+    "small": "an inclination to belong to itself"
+   }
+  },
+  {
+   "at": "3.7",
+   "type": "mega",
+   "kicker": "The soul is",
+   "word": "amphibious",
+   "h2": "it lives at once in the intelligible and the sensible world",
+   "small": "a part never came down entirely: not all in the soul reaches consciousness"
+  },
+  {
+   "at": "4.1",
+   "type": "big",
+   "kicker": "<i>On Nature, Contemplation and the One</i>",
+   "h": "What if all things<br>aspire to contemplation?",
+   "small": "animals, plants, the earth · a joke, but Plotinus is serious"
+  },
+  {
+   "at": "4.3",
+   "type": "vs",
+   "kicker": "How nature produces",
+   "no": {
+    "h": "Like a craftsman",
+    "d": "who pushes and cuts"
+   },
+   "yes": {
+    "h": "Like a gaze",
+    "d": "it contemplates the lógoi and the shapes of bodies fall"
+   }
+  },
+  {
+   "at": "4.5",
+   "type": "chain",
+   "kicker": "Action, a shadow of contemplation",
+   "nodes": [
+    {
+     "h": "contemplating",
+     "small": "grows weak"
+    },
+    {
+     "h": "acting"
+    },
+    {
+     "h": "seeing, possessing",
+     "small": "and contemplating something"
+    }
+   ],
+   "small": "even the most practical work has a contemplative end"
+  },
+  {
+   "at": "5.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "The lowest rung: two matters",
+   "a": {
+    "h": "Intelligible",
+    "small": "the indeterminate the Intellect receives from the One"
+   },
+   "b": {
+    "h": "Sensible",
+    "small": "the matter of bodies"
+   }
+  },
+  {
+   "at": "5.5",
+   "type": "checks",
+   "no": true,
+   "h2": "Sensible matter…",
+   "items": [
+    "has no quality whatever: ápoios",
+    "has no magnitude of its own",
+    "is not body, though bodies come to be in it"
+   ]
+  },
+  {
+   "at": "5.6",
+   "type": "big",
+   "kicker": "A phantom of bulk",
+   "h": "An image that flees<br>when one tries to grasp it"
+  },
+  {
+   "at": "5.7",
+   "type": "thesis",
+   "left": "matter",
+   "op": "≈",
+   "right": "mirror",
+   "small": "forms are reflected without changing it: matter is impassible",
+   "tag": "its true name: “non-being,” what is other than being"
+  },
+  {
+   "at": "6.1",
+   "type": "quote",
+   "src": "Plato, <i>Theaetetus</i> · quoted in <i>What Evils Are</i>",
+   "text": "Evils cannot pass away, because there must always be something opposed to the good.",
+   "tag": "matter, the primary evil"
+  },
+  {
+   "at": "6.4",
+   "type": "steps",
+   "src": "The necessity of evil",
+   "items": [
+    "the Good",
+    "everything that proceeds from it",
+    "a last term",
+    "matter: nothing of the Good"
+   ]
+  },
+  {
+   "at": "6.7",
+   "type": "big",
+   "kicker": "A secondary evil",
+   "h": "Vice: the weakened soul<br>inclines toward matter"
+  },
+  {
+   "at": "6.8",
+   "type": "compare",
+   "kicker": "A scholarly debate",
+   "a": {
+    "h": "From the One?",
+    "small": "if matter proceeds from it"
+   },
+   "b": {
+    "h": "Evil",
+    "small": "an overflowing of the Good that runs out"
+   },
+   "arrow": "if so"
+  },
+  {
+   "at": "7.1",
+   "type": "big",
+   "kicker": "Beware",
+   "h": "A despiser<br>of the world?",
+   "small": "contradicted by <i>Against the Gnostics</i>, the ninth of the second Ennead"
+  },
+  {
+   "at": "7.3",
+   "type": "chain",
+   "kicker": "The Gnostics, some in his school",
+   "nodes": [
+    {
+     "h": "a demiurge",
+     "small": "ignorant or wicked"
+    },
+    {
+     "h": "the world",
+     "small": "a prison"
+    },
+    {
+     "h": "escape",
+     "small": "the spiritual soul"
+    }
+   ],
+   "small": "Plotinus answers indignantly"
+  },
+  {
+   "at": "7.5",
+   "type": "thesis",
+   "left": "cosmos",
+   "op": "=",
+   "right": "image of the intelligible",
+   "small": "whoever loves a father also loves his children",
+   "tag": "the most beautiful there could be"
+  },
+  {
+   "at": "7.7",
+   "type": "pills",
+   "kicker": "Against the Gnostics",
+   "h2": "His flight is not hatred of the world, but a search for its source",
+   "pills": [
+    "melody recalls intelligible harmony",
+    "the stars, our brothers",
+    "they betray Plato"
+   ]
+  },
+  {
+   "at": "8.1",
+   "type": "big",
+   "kicker": "<i>On Beauty</i> · first chapter",
+   "h": "One and the same face: sometimes<br>beautiful, sometimes not",
+   "small": "with the same proportions"
+  },
+  {
+   "at": "8.5",
+   "type": "compare",
+   "sym": true,
+   "kicker": "What changes? Life, expression",
+   "a": {
+    "h": "Living face",
+    "small": "something shines in it"
+   },
+   "b": {
+    "h": "Perfect statue",
+    "small": "less beautiful"
+   },
+   "small": "beauty needs a light that cannot be measured"
+  },
+  {
+   "at": "8.8",
+   "type": "pills",
+   "kicker": "Second detail: also beautiful…",
+   "h2": "What proportion is there between ideas?",
+   "pills": [
+    "laws",
+    "customs",
+    "sciences"
+   ]
+  },
+  {
+   "at": "8.10",
+   "type": "quote",
+   "src": "Plotinus · ideas that agree",
+   "text": "“Justice is noble naivety” and “morality is stupidity” agree perfectly, and they are not beautiful for that reason.",
+   "tag": "formal harmony is not enough: truth is needed"
+  },
+  {
+   "at": "9.1",
+   "type": "compare",
+   "sym": true,
+   "kicker": "Second chapter: what is beauty?",
+   "a": {
+    "h": "Before the beautiful",
+    "small": "it greets it and attunes itself to it"
+   },
+   "b": {
+    "h": "Before the ugly",
+    "small": "it shrinks, rejects it and turns away"
+   }
+  },
+  {
+   "at": "9.4",
+   "type": "big",
+   "kicker": "Why?",
+   "h": "The soul belongs to the family<br>of the intelligible",
+   "small": "it sees a trace of its kinship, rejoices, thrills and remembers what it is"
+  },
+  {
+   "at": "9.6",
+   "type": "words",
+   "kicker": "Form and beauty",
+   "items": [
+    "beautiful · a lógos gathering what is scattered",
+    "absolutely ugly · the formless",
+    "relatively ugly · not mastered by form"
+   ]
+  },
+  {
+   "at": "9.8",
+   "type": "checks",
+   "h2": "Fire, the most beautiful of bodies",
+   "items": [
+    "the closest to the incorporeal",
+    "shines by itself",
+    "gives color to everything",
+    "in color, light overcomes matter"
+   ]
+  },
+  {
+   "at": "10.1",
+   "type": "steps",
+   "src": "Then Plotinus climbs: beauties the senses do not see",
+   "items": [
+    "ways of life",
+    "actions",
+    "sciences",
+    "above all, the virtues"
+   ]
+  },
+  {
+   "at": "10.3",
+   "type": "quote",
+   "src": "A line Aristotle also quoted",
+   "text": "Neither the evening star nor the morning star is as beautiful as justice.",
+   "tag": "like the blind from birth with colors: whoever has not seen it cannot speak of it"
+  },
+  {
+   "at": "10.5",
+   "type": "chain",
+   "kicker": "The ugly soul",
+   "nodes": [
+    {
+     "h": "vices",
+     "small": "dissolute, unjust, cowardly"
+    },
+    {
+     "h": "mud",
+     "small": "does not belong to it"
+    },
+    {
+     "h": "washing",
+     "small": "to become beautiful again"
+    }
+   ]
+  },
+  {
+   "at": "10.8",
+   "type": "mega",
+   "kicker": "The thesis of the sixth chapter",
+   "word": "kathárseis",
+   "h2": "temperance, courage, every virtue and wisdom: purifications",
+   "small": "the purified soul becomes form and reason, beautiful with its own beauty"
+  },
+  {
+   "at": "11.1",
+   "type": "big",
+   "kicker": "A text that changed the history of art",
+   "h": "Two blocks of marble",
+   "small": "<i>On Intelligible Beauty</i>: one rough; the other, the statue of a god"
+  },
+  {
+   "at": "11.3",
+   "type": "thesis",
+   "left": "beauty",
+   "op": "←",
+   "right": "form",
+   "small": "not because it is stone: the form was first in the artist"
+  },
+  {
+   "at": "11.4",
+   "type": "vs",
+   "kicker": "Against Plato, <i>Republic</i> X",
+   "no": {
+    "h": "Copy of a copy",
+    "d": "imitating what one sees"
+   },
+   "yes": {
+    "h": "Going back to the principles",
+    "d": "and supplying what nature lacks"
+   }
+  },
+  {
+   "at": "11.6",
+   "type": "big",
+   "kicker": "The Zeus at Olympia",
+   "h": "Phidias did not copy:<br>he understood",
+   "small": "what Zeus would look like if he wished to become visible · the artist contemplates and reveals"
+  },
+  {
+   "at": "12.1",
+   "type": "sage",
+   "id": "agustin",
+   "quote": "Late have I loved you, beauty so ancient and so new.",
+   "h2": "<i>Confessions</i>",
+   "tag": "a reader of Plotinus · and Pseudo-Dionysius will make the Beautiful a divine name"
+  },
+  {
+   "at": "12.4",
+   "type": "big",
+   "kicker": "Ficino in 15th-century Florence · Michelangelo",
+   "h": "The sculptor does not add:<br>he takes away",
+   "small": "the figure he conceives is already inside the stone"
+  },
+  {
+   "at": "12.5",
+   "type": "vs",
+   "soft": true,
+   "kicker": "Romanticism and German idealism",
+   "no": {
+    "h": "The danger",
+    "d": "forgetting that the body too is good"
+   },
+   "yes": {
+    "h": "The fruitfulness",
+    "d": "art, revelation of the invisible"
+   }
+  },
+  {
+   "at": "13.1",
+   "type": "checks",
+   "h2": "Assessment from realism: Plotinus sees profound truths",
+   "items": [
+    "beauty has a brilliance, a radiance of form",
+    "it is ordered to the good and leads toward it",
+    "the soul’s beauty surpasses the body’s"
+   ]
+  },
+  {
+   "at": "13.6",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Art",
+    "small": "knowledge of form, not mere copying"
+   },
+   "b": {
+    "h": "The cosmos",
+    "small": "beautiful and worthy of love, against the Gnostics"
+   }
+  },
+  {
+   "at": "13.8",
+   "type": "list",
+   "kicker": "Thomas · <i>Summa Theologiae</i> I, q. 39, a. 8",
+   "h2": "Three conditions of beauty",
+   "items": [
+    "integrity or perfection",
+    "due proportion or harmony",
+    "clarity"
+   ]
+  },
+  {
+   "at": "13.12",
+   "type": "words",
+   "kicker": "Thomas takes up the inheritance and balances it",
+   "items": [
+    "clarity · Plotinus’s radiance",
+    "proportion · the Stoics’ partial truth"
+   ]
+  },
+  {
+   "at": "13.13",
+   "type": "quote",
+   "src": "Thomas Aquinas · I, q. 5, a. 4, ad 1",
+   "text": "Those things are called beautiful which please when seen.",
+   "tag": "the beautiful, defined by its effect"
+  },
+  {
+   "at": "14.1",
+   "type": "sage",
+   "id": "aristoteles",
+   "h2": "Three principles of change: matter, form and privation",
+   "tag": "<i>Physics</i> I · where realism corrects Plotinus"
+  },
+  {
+   "at": "14.3",
+   "type": "compare",
+   "sym": true,
+   "a": {
+    "h": "Privation",
+    "small": "non-being in itself"
+   },
+   "b": {
+    "h": "Matter",
+    "small": "non-being only accidentally: close to substance"
+   },
+   "small": "it desires form as the imperfect its perfection · Plotinus confuses them"
+  },
+  {
+   "at": "14.5",
+   "type": "sage",
+   "id": "tomas",
+   "h2": "Evil: the privation of a due good; its subject is always something good",
+   "tag": "I, q. 48, a. 3 · there is no supreme evil: I, q. 49, a. 3"
+  },
+  {
+   "at": "14.10",
+   "type": "vs",
+   "kicker": "I, q. 76, a. 1 · I, q. 84, a. 7",
+   "no": {
+    "h": "Waking out of the body",
+    "d": "to be itself"
+   },
+   "yes": {
+    "h": "Form of the body",
+    "d": "it knows by turning to images from the senses"
+   }
+  },
+  {
+   "at": "15.1",
+   "type": "compare",
+   "kicker": "One last, subtler correction",
+   "a": {
+    "h": "Plotinus",
+    "small": "the Ideas, in an Intellect subordinate to the One"
+   },
+   "b": {
+    "h": "Christian realism",
+    "small": "in the one and simple God"
+   }
+  },
+  {
+   "at": "15.4",
+   "type": "big",
+   "kicker": "With Augustine",
+   "h": "Everything that exists is good,<br>matter included",
+   "small": "because it comes immediately from the goodness of God"
+  },
+  {
+   "at": "15.5",
+   "type": "vs",
+   "no": {
+    "h": "Mud to be washed off",
+    "d": "to be left behind"
+   },
+   "yes": {
+    "h": "Part of the person",
+    "d": "the body too can be beautiful and rise in glory"
+   }
+  },
+  {
+   "at": "15.6",
+   "type": "chain",
+   "kicker": "What remains of Plotinus: the essential",
+   "nodes": [
+    {
+     "h": "the beautiful"
+    },
+    {
+     "h": "the soul contemplates"
+    },
+    {
+     "h": "the Good"
+    }
+   ],
+   "small": "the soul becomes beautiful when it contemplates the beautiful"
+  },
+  {
+   "at": "15.7",
+   "type": "big",
+   "kicker": "Next week: his successors",
+   "h": "To the threshold<br>of the Middle Ages",
+   "small": "and now, the treatise <i>On Beauty</i>"
+  }
+ ],
+ "fin": "Now read the treatise On Beauty: it is one of the loveliest texts in philosophy."
+}
