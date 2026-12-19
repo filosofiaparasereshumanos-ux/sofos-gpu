@@ -4,7 +4,7 @@
 // Usa la misma sesión que el panel de usuario y contraseña (localStorage «odisea-cuenta»).
 (function () {
   'use strict';
-  var API = 'https://odisea-api-production.up.railway.app';
+  var API = 'https://odiseadelarazon.up.railway.app';
   var KEY = 'odisea-cuenta';
   var EN = (document.documentElement.lang || '').slice(0, 2) === 'en';
   var T = function (es, en) { return EN ? en : es; };
