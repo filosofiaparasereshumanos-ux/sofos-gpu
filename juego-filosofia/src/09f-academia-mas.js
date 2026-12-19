@@ -14,7 +14,7 @@ const REGALO_CFG = {
   precios: { 3: 'pri_01m9334r65wy0ed0k8dser85wm', 12: 'pri_01m9333qttznb6tg40hp46mxmd' },
   montos: { 3: 'US$15', 12: 'US$45' },
 };
-const ACAD_URL = 'https://filosofiaparasereshumanos-ux.github.io/';
+const ACAD_URL = 'https://odiseadelarazon.up.railway.app/';
 ACADEMIA.did = ACADEMIA.did || {};
 
 Object.assign(Academia, {

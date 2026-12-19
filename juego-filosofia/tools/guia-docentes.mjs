@@ -33,7 +33,7 @@ const eraCell = (id) => { const e = era(id); return e ? `${esc(e.num)} · ${esc(
 const dlgRows = CHRONO.flatMap((ei) => ERAS[ei].sages.filter((s) => DIALOGOS[s.id]).map((s) => `<tr><td><b>${esc(s.short)}</b><br><small>${esc(ERAS[ei].num)} · ${esc(ERAS[ei].name)}</small></td><td>«${esc(DIALOGOS[s.id].tesis)}»</td></tr>`)).join('\n');
 const eraRows = CHRONO.map((ei) => { const e = ERAS[ei]; return `<tr><td><b>${esc(e.num)}</b></td><td>${esc(e.name)}<br><small>${esc(e.years)}</small></td><td>${e.sages.map((s) => esc(s.short)).join(' · ')}</td></tr>`; }).join('\n');
 const xpRows = XPS.map(([n, e, who, what, q]) => `<tr><td><b>${esc(n)}</b><br><small>${eraCell(e)} · junto a ${esc(who)}</small></td><td>${esc(what)}</td><td>${esc(q)}</td></tr>`).join('\n');
-const URL = 'filosofiaparasereshumanos-ux.github.io/sofos-gpu';
+const URL = 'odiseadelarazon.up.railway.app';
 const html = `<!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guía para docentes · Odisea de la Razón</title>

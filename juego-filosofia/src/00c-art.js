@@ -1,5 +1,5 @@
 // Dirección pública del juego: se usa en todos los textos para compartir.
-const GAME_URL = 'https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/';
+const GAME_URL = 'https://odiseadelarazon.up.railway.app/';
 
 // ============================================================================
 //  ARTE: retratos al óleo de los pensadores e ilustraciones de cada época

@@ -5,7 +5,7 @@
 // ============================================================================
 const CompartirJuego = {
   EN: document.documentElement.lang === 'en',
-  url() { return this.EN ? GAME_URL + 'juego-filosofia/index-en.html' : GAME_URL; },
+  url() { return this.EN ? GAME_URL + 'index-en.html' : GAME_URL; },
   T: document.documentElement.lang === 'en' ? {
     btn: 'Share the game', btnS: 'Invite your friends · it\'s free', title: 'Share Odyssey of Reason',
     msg: (w, n) => `🏛️ I invite you to play Odyssey of Reason: talk and debate with Socrates, Hypatia, Sor Juana and ${n}+ thinkers across ${w} worlds, from Sumer to the cosmos. Free, in your browser:`,
