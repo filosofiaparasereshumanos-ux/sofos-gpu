@@ -12,7 +12,7 @@
     hoy: ['t-dd', 't-mis', 'sem-card', 'fr-dia', 'lib-card', 'bv-card'],
     juega: ['b-oracle', 'b-reto', 'b-mis', 't-oeste', 'tp-tcard', 'b-versus', 't-rc', 'b-sala', 'b-aula'],
     explora: ['b-tiempo', 'b-frases', 'b-falacias', 'b-cosmos', 'mu-tcard', 'bj-tcard', 'dc-tcard', 'b-qd', 'b-travel'],
-    pie: ['inst-card', 'b-install', 'b-howto', 'b-settings', 'b-fs', 'b-lang', 'b-new'],
+    pie: ['b-install', 'b-howto', 'b-settings', 'b-fs', 'b-lang', 'b-new'],
     perfil: ['b-avatar', 'b-vic', 'b-logros', 'b-escuelas', 'b-codex', 'b-cuaderno', 'b-fame', 'b-online'],
   };
   var SALTA = { 'b-login': 1, 'b-more': 1, 't-extra-b': 1 };
@@ -47,6 +47,10 @@
     + '#pn-perfil .pn-grid{grid-template-columns:repeat(2,1fr)}@media (min-width:720px){#pn-perfil .pn-grid{grid-template-columns:repeat(3,1fr)}}'
     + '#pn-perfil .pn-grid>*{min-height:88px}'
     + '#pn-perfil .on-sw i{display:none!important}'
+    + '.pn-grid>.mini-b{font-family:var(--display,Georgia)!important;font-size:.86rem!important;letter-spacing:.03em!important;text-transform:none!important;color:var(--gold-bright,#ffd98a)!important}'
+    + '#b-logros::before{content:"🏆"}#b-codex::before{content:"📚"}#b-cuaderno::before{content:"🗺️"}#b-fame::before{content:"⭐"}'
+    + '.pn-grid>#b-logros::before,.pn-grid>#b-codex::before,.pn-grid>#b-cuaderno::before,.pn-grid>#b-fame::before{display:block;font-size:1.5rem;line-height:1;margin-bottom:4px}'
+    + '#t-more #b-logros::before,#t-more #b-codex::before,#t-more #b-cuaderno::before,#t-more #b-fame::before{content:none}'
     + '.pn-vacio{display:none!important}';
   function sec(id, titulo, cls, donde) {
     var s = $(id); if (s) return s.querySelector('.' + cls);
