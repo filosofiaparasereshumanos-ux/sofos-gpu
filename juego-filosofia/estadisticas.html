@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<script>/*! Odisea se mudó a odiseadelarazon.up.railway.app: quien llegue por la dirección vieja de GitHub Pages pasa a la nueva. */(function(){if(/\.github\.io$/i.test(location.hostname)){var p=location.pathname.replace(/^\/sofos-gpu/,'').replace(/^\/juego-filosofia/,'');location.replace('https://odiseadelarazon.up.railway.app'+(p||'/')+location.search+location.hash);}})();</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Estadísticas · Odisea de la Razón</title>
@@ -117,7 +118,7 @@ function errs(data) {
 const esc = (t) => String(t ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const money = (n, m) => m ? Number(n || 0).toLocaleString('es-ES', { style: 'currency', currency: m }) : '—';
 const dfmt = (t) => t ? new Date(t).toLocaleString('es-ES', { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : '—';
-const JUEGO = 'https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/';
+const JUEGO = 'https://odiseadelarazon.up.railway.app/';
 const PLAN = { academia: 'Curso (mensual)', docente: 'Docente', regalo3: 'Regalo 3 meses', regalo12: 'Regalo 12 meses', cert: 'Certificado', '?': 'Sin identificar' };
 const EST = { active: ['activa', 'ok'], trialing: ['prueba', 'ok'], past_due: ['pago pendiente', 'bad'], canceled: ['cancelada', ''], paused: ['pausada', ''], completed: ['pagado', 'ok'] };
 const rpc = (fn, body) => fetch(URL_ + '/rest/v1/rpc/' + fn, { method: 'POST', headers: { apikey: KEY, Authorization: 'Bearer ' + KEY, 'Content-Type': 'application/json' }, body: JSON.stringify(body) });

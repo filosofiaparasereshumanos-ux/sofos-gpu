@@ -4,8 +4,8 @@
 (() => {
   const A = Academia;
   const EN = document.documentElement.lang === 'en';
-  const URL_ES = 'https://filosofiaparasereshumanos-ux.github.io/';
-  const URL_EN = 'https://filosofiaparasereshumanos-ux.github.io/sofos-gpu/juego-filosofia/index-en.html?academia';
+  const URL_ES = 'https://odiseadelarazon.up.railway.app/';
+  const URL_EN = 'https://odiseadelarazon.up.railway.app/index-en.html?academia';
   // String.raw: el traductor automático no toca estos textos (la tarjeta en español debe seguir en español en la versión inglesa)
   const K = String.raw, NL = '\n';
   const TX = {
@@ -100,7 +100,7 @@
     g.font = '700 40px ' + serif; const ctaT = (S ? P.cta + ' · ' + S.cta : P.cta) + '  ›'; const bw = Math.min(W - 160, Math.max(470, g.measureText(ctaT).width + 100)), bh = 84; const bgd = g.createLinearGradient(0, by, 0, by + bh); bgd.addColorStop(0, '#f2d084'); bgd.addColorStop(1, '#b8862f');
     g.shadowColor = 'rgba(233,187,92,.55)'; g.shadowBlur = 30; g.fillStyle = bgd; rr(g, W / 2 - bw / 2, by, bw, bh, 42); g.fill(); g.shadowBlur = 0;
     g.fillStyle = '#2a1a06'; g.font = '700 40px ' + serif; g.fillText(ctaT, W / 2, by + 56);
-    g.fillStyle = 'rgba(233,210,160,.85)'; g.font = '26px Georgia, serif'; g.fillText('filosofiaparasereshumanos-ux.github.io', W / 2, H - 66);
+    g.fillStyle = 'rgba(233,210,160,.85)'; g.font = '26px Georgia, serif'; g.fillText('odiseadelarazon.up.railway.app', W / 2, H - 66);
   }
   function rr(g, x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
 
