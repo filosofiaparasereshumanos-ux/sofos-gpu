@@ -67,7 +67,7 @@
     b.hidden = !cuentaOn();
     var txt = l ? l.textContent : '';
     var m = /·\s*(.+)$/.exec(txt);
-    b.innerHTML = '<i>👤</i>'; var s = document.createElement('span'); s.textContent = m ? m[1].trim() : T('Entrar', 'Sign in'); b.appendChild(s);
+    var nom = m ? m[1].trim() : T('Entrar', 'Sign in'); if (b.getAttribute('data-n') !== nom) { b.setAttribute('data-n', nom); b.innerHTML = '<i>👤</i>'; var s = document.createElement('span'); s.textContent = nom; b.appendChild(s); }
     b.setAttribute('aria-label', m ? T('Mi cuenta', 'My account') : T('Crear cuenta o entrar', 'Create account or sign in'));
   }
   function ordenar() {
