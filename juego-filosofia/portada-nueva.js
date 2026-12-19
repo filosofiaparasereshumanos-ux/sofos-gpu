@@ -82,7 +82,8 @@
     var hero = $('pn-hero'); if (!hero) { hero = document.createElement('div'); hero.id = 'pn-hero'; play.parentNode.insertBefore(hero, play); }
     var cont = $('b-continue'); if (cont && cont.parentNode !== hero) hero.appendChild(cont);
     if (play.parentNode !== hero) hero.appendChild(play);
-    var ac = $('ac-hero'); if (ac && ac.parentNode !== panel) panel.appendChild(ac); if (ac) ac.style.order = '6';
+    // tras Jugar, siempre en este orden: el curso, Compartir e Instalar (el mismo que usan sus propios módulos, así nada salta)
+    var prev = play; ['ac-hero', 'b-share', 'inst-card'].forEach(function (id) { var el = $(id); if (!el) return; el.style.order = ''; if (prev.nextElementSibling !== el) prev.after(el); prev = el; });
     // secciones
     var hoy = sec('pn-hoy', T('Hoy', 'Today'), 'pn-row', panel); mover(GRUPOS.hoy, hoy);
     var dest = $('t-dest'); if (dest && dest.parentNode !== panel) panel.appendChild(dest); if (dest) dest.style.order = '21';
