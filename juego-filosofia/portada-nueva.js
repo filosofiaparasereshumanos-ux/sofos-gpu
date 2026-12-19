@@ -12,9 +12,10 @@
     hoy: ['t-dd', 't-mis', 'sem-card', 'fr-dia', 'lib-card', 'bv-card'],
     juega: ['b-oracle', 'b-reto', 'b-mis', 't-oeste', 'tp-tcard', 'b-versus', 't-rc', 'b-sala', 'b-aula'],
     explora: ['b-tiempo', 'b-frases', 'b-falacias', 'b-cosmos', 'mu-tcard', 'bj-tcard', 'dc-tcard', 'b-qd', 'b-travel'],
-    pie: ['b-share', 'inst-card', 'b-install', 'b-howto', 'b-settings', 'b-fs', 'b-lang', 'b-new'],
+    pie: ['inst-card', 'b-install', 'b-howto', 'b-settings', 'b-fs', 'b-lang', 'b-new'],
     perfil: ['b-avatar', 'b-vic', 'b-logros', 'b-escuelas', 'b-codex', 'b-cuaderno', 'b-fame', 'b-online'],
   };
+  var SALTA = { 'b-login': 1, 'b-more': 1, 't-extra-b': 1 };
   var CSS = ''
     + '#title .title-panel{padding-top:54px}'
     + '#pn-top{position:absolute;top:8px;right:8px;left:8px;display:flex;justify-content:flex-end;gap:8px;z-index:5}'
@@ -96,7 +97,7 @@
     mover(GRUPOS.perfil, pf);
     var pie = sec('pn-pie', '', 'pn-chips', panel); mover(GRUPOS.pie, pie); $('pn-pie').style.order = '26';
     // lo nuevo que no esté en ningún grupo, a «Explora»
-    ['t-extra', 't-more'].forEach(function (id) { var c = $(id); if (!c) return; Array.prototype.slice.call(c.children).forEach(function (e) { if (e.matches && e.matches('.quick, .on-bar')) { Array.prototype.slice.call(e.children).forEach(function (x) { ex.appendChild(x); }); } else ex.appendChild(e); }); });
+    ['t-extra', 't-more'].forEach(function (id) { var c = $(id); if (!c) return; Array.prototype.slice.call(c.children).forEach(function (e) { if (SALTA[e.id]) return; if (e.matches && e.matches('.quick, .on-bar')) { Array.prototype.slice.call(e.children).forEach(function (x) { ex.appendChild(x); }); } else ex.appendChild(e); }); });
     Array.prototype.slice.call(panel.querySelectorAll('.quick, .on-bar')).forEach(function (w) { if (!w.closest('.pn-sec')) Array.prototype.slice.call(w.children).forEach(function (x) { ex.appendChild(x); }); });
     // contenedores viejos vacíos fuera de la vista (siguen existiendo para el resto del juego)
     ['t-extra-b', 't-extra', 'b-more', 't-more'].forEach(function (id) { var e = $(id); if (e) e.classList.add('pn-vacio'); });
