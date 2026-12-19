@@ -5,7 +5,7 @@
 //  La base de datos se prepara con tools/cuentas.sql.
 // ============================================================================
 const CUENTA_CFG = {
-  url: 'https://xmslbqzmztcaoddchzsz.supabase.co',
+  url: 'https://odiseadelarazon.up.railway.app',
   key: 'sb_publishable_5yoU56-AIWpkIelBPgeqPw_ydkMGEdk', // clave pública: las funciones de la base protegen los datos
 };
 const CUENTA_KEY = 'odisea-cuenta'; // sesión de este aparato (no se sincroniza)
