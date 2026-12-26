@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<script>/*! Odisea se mudó a odiseadelarazon.up.railway.app: quien llegue por la dirección vieja de GitHub Pages pasa a la nueva. */(function(){if(/\.github\.io$/i.test(location.hostname)){var p=location.pathname.replace(/^\/sofos-gpu/,'').replace(/^\/juego-filosofia/,'');location.replace('https://odiseadelarazon.up.railway.app'+(p||'/')+location.search+location.hash);}})();</script>
+<script>/*! App de Android: sin páginas ni enlaces de venta (la web no cambia). */(function(){var a=/[?&]app=android\b/.test(location.search);try{if(a)sessionStorage.setItem('odisea-app','android');else a=sessionStorage.getItem('odisea-app')==='android'}catch(e){}if(a||/^android-app:\/\/com\.filosofiaparasereshumanos\.odisea/.test(document.referrer))document.documentElement.className='app'})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reglas · Odisea de la Razón</title>
+<style>
+:root { color-scheme: dark; }
+body { margin: 0; background: #120d07; color: #f4ead6; font: 18px/1.6 Georgia, serif; }
+main { max-width: 720px; margin: 0 auto; padding: 40px 16px 60px; }
+h1 { color: #e9c77a; font-weight: normal; font-size: 2rem; margin: 0 0 4px; }
+h2 { color: #e9c77a; font-weight: normal; font-size: 1.25rem; margin: 32px 0 6px; }
+a { color: #e9c77a; }
+small { color: #b8a888; }
+.app .web { display: none; }
+
+[lang=en].t, .en [lang=es].t { display: none; } .en [lang=en].t { display: block; }
+.idi { float: right; font-size: .9rem; } li { margin: 8px 0; }
+form { background: rgba(0,0,0,.28); border: 1px solid rgba(233,199,122,.35); border-radius: 14px; padding: 18px; margin: 18px 0; }
+label { display: block; margin: 10px 0 4px; } input { width: 100%; box-sizing: border-box; padding: 12px; border-radius: 10px; border: 1px solid rgba(233,199,122,.45); background: #1c140a; color: #fff3d6; font: inherit; font-size: 17px; }
+button { font: inherit; cursor: pointer; border-radius: 10px; padding: 12px 18px; margin-top: 14px; } .rojo { background: #7c1f1a; color: #fff; border: 1px solid #c9574e; width: 100%; }
+.leng { background: none; border: 1px solid rgba(233,199,122,.5); color: #e9c77a; padding: 4px 12px; margin: 0; } #msg { min-height: 1.5em; color: #ffd08a; }
+</style>
+</head>
+<body>
+<main>
+<button class="leng idi" id="leng">English</button>
+<div class="t" lang="es">
+<h1>Reglas para jugar con otras personas</h1>
+<small>Odisea de la Razón · Filosofía para Seres Humanos</small>
+<p>En línea ves a otros viajeros y ellos ven tu apodo y tu avatar. No hay chat. Al jugar en línea o aparecer en el ranking aceptas estas reglas:</p>
+<ul>
+<li><b>Apodo respetuoso.</b> Sin insultos, odio, amenazas, palabras sexuales ni apología de la violencia.</li>
+<li><b>Sin datos personales.</b> No pongas en tu apodo tu nombre completo, teléfono, dirección ni redes. Tampoco los de otra persona.</li>
+<li><b>Sin acoso.</b> No insistas con retos a quien no quiere jugar.</li>
+<li><b>Juego limpio.</b> Sin trampas, sin programas automáticos y sin hacerte pasar por otra persona.</li>
+<li><b>Sin contenido que dañe a menores.</b> No se tolera en ningún caso.</li>
+</ul>
+<h2>Si alguien no cumple</h2>
+<p>Al encontrarte con un viajero puedes tocar <b>Silenciar</b>, para dejar de verlo, o <b>Reportar</b>, para avisarnos además del motivo. En el ranking, toca la bandera junto al apodo.</p>
+<h2>Qué pasa con un reporte</h2>
+<p>Quien reporta deja de ver a esa persona de inmediato. Cuando tres personas distintas reportan al mismo jugador en siete días, el juego lo suspende siete días: no puede jugar en línea ni aparecer en el ranking. Los reportes falsos o repetidos no suman.</p>
+<h2>Tu cuenta y tus datos</h2>
+<p>Lee la <a href="privacidad.html">política de privacidad</a>. Puedes <a href="borrar-cuenta.html">borrar tu cuenta</a> cuando quieras.</p>
+</div>
+<div class="t" lang="en">
+<h1>Rules for playing with other people</h1>
+<small>Odyssey of Reason · Philosophy for Human Beings</small>
+<p>Online you see other travelers and they see your nickname and avatar. There is no chat. By playing online or appearing in the ranking you accept these rules:</p>
+<ul>
+<li><b>Respectful nickname.</b> No insults, hate, threats, sexual words or praise of violence.</li>
+<li><b>No personal data.</b> Do not put your full name, phone, address or social accounts in your nickname, nor anyone else’s.</li>
+<li><b>No harassment.</b> Do not pester people who do not want to play with challenges.</li>
+<li><b>Fair play.</b> No cheating, no bots and no impersonating others.</li>
+<li><b>Nothing that harms minors.</b> It is never tolerated.</li>
+</ul>
+<h2>If someone breaks the rules</h2>
+<p>When you meet a traveler you can tap <b>Mute</b> to stop seeing them, or <b>Report</b> to also tell us why. In the ranking, tap the flag next to the nickname.</p>
+<h2>What happens with a report</h2>
+<p>Whoever reports stops seeing that person right away. When three different people report the same player within seven days, the game suspends that player for seven days: they cannot play online or appear in the ranking. False or repeated reports do not add up.</p>
+<h2>Your account and your data</h2>
+<p>Read the <a href="privacidad.html">privacy policy</a> (in Spanish). You can <a href="borrar-cuenta.html#en">delete your account</a> at any time.</p>
+</div>
+</main>
+<script>
+var EN=/en/.test(location.hash);function pinta(){document.body.className=EN?'en':'';document.documentElement.lang=EN?'en':'es';document.getElementById('leng').textContent=EN?'Español':'English';}
+document.getElementById('leng').onclick=function(){EN=!EN;history.replaceState(null,'',location.pathname+location.search+(EN?'#en':''));pinta();};pinta();
+</script>
+</body>
+</html>

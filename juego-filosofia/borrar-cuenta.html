@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<script>/*! Odisea se mudó a odiseadelarazon.up.railway.app: quien llegue por la dirección vieja de GitHub Pages pasa a la nueva. */(function(){if(/\.github\.io$/i.test(location.hostname)){var p=location.pathname.replace(/^\/sofos-gpu/,'').replace(/^\/juego-filosofia/,'');location.replace('https://odiseadelarazon.up.railway.app'+(p||'/')+location.search+location.hash);}})();</script>
+<script>/*! App de Android: sin páginas ni enlaces de venta (la web no cambia). */(function(){var a=/[?&]app=android\b/.test(location.search);try{if(a)sessionStorage.setItem('odisea-app','android');else a=sessionStorage.getItem('odisea-app')==='android'}catch(e){}if(a||/^android-app:\/\/com\.filosofiaparasereshumanos\.odisea/.test(document.referrer))document.documentElement.className='app'})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borrar cuenta · Odisea de la Razón</title>
+<style>
+:root { color-scheme: dark; }
+body { margin: 0; background: #120d07; color: #f4ead6; font: 18px/1.6 Georgia, serif; }
+main { max-width: 720px; margin: 0 auto; padding: 40px 16px 60px; }
+h1 { color: #e9c77a; font-weight: normal; font-size: 2rem; margin: 0 0 4px; }
+h2 { color: #e9c77a; font-weight: normal; font-size: 1.25rem; margin: 32px 0 6px; }
+a { color: #e9c77a; }
+small { color: #b8a888; }
+.app .web { display: none; }
+
+[lang=en].t, .en [lang=es].t { display: none; } .en [lang=en].t { display: block; }
+.idi { float: right; font-size: .9rem; } li { margin: 8px 0; }
+form { background: rgba(0,0,0,.28); border: 1px solid rgba(233,199,122,.35); border-radius: 14px; padding: 18px; margin: 18px 0; }
+label { display: block; margin: 10px 0 4px; } input { width: 100%; box-sizing: border-box; padding: 12px; border-radius: 10px; border: 1px solid rgba(233,199,122,.45); background: #1c140a; color: #fff3d6; font: inherit; font-size: 17px; }
+button { font: inherit; cursor: pointer; border-radius: 10px; padding: 12px 18px; margin-top: 14px; } .rojo { background: #7c1f1a; color: #fff; border: 1px solid #c9574e; width: 100%; }
+.leng { background: none; border: 1px solid rgba(233,199,122,.5); color: #e9c77a; padding: 4px 12px; margin: 0; } #msg { min-height: 1.5em; color: #ffd08a; }
+</style>
+</head>
+<body>
+<main>
+<button class="leng idi" id="leng">English</button>
+<div class="t" lang="es">
+<h1>Borrar tu cuenta</h1>
+<small>Odisea de la Razón · Filosofía para Seres Humanos</small>
+<p>Aquí borras tu cuenta sin abrir el juego. También puedes hacerlo dentro del juego, en <b>Mi cuenta → Borrar mi cuenta</b>.</p>
+<p><b>Se borra al instante y para siempre:</b> tu usuario y contraseña, tu correo, tu avance del juego y del curso, tu cuaderno, tus puntajes y, si las creaste, tus aulas o tu institución.</p>
+<p><b>Se conserva:</b> los avisos de pago del procesador, solo si compraste algo, porque los exige la contabilidad. Los reportes de jugadores se borran solos a los 90 días.</p>
+<p>Si tienes una suscripción, cancélala antes desde el correo de confirmación de tu compra: borrar la cuenta no la cancela.</p>
+</div>
+<div class="t" lang="en">
+<h1>Delete your account</h1>
+<small>Odyssey of Reason · Philosophy for Human Beings</small>
+<p>Here you can delete your account without opening the game. You can also do it in the game, in <b>My account → Delete my account</b>.</p>
+<p><b>Deleted right away and forever:</b> your username and password, your email, your game and course progress, your notebook, your scores and, if you created them, your classes or institution.</p>
+<p><b>Kept:</b> payment notices from the processor, only if you bought something, because accounting requires them. Player reports are deleted automatically after 90 days.</p>
+<p>If you have a subscription, cancel it first from your purchase confirmation email: deleting the account does not cancel it.</p>
+</div>
+<form id="f">
+<div id="g" hidden><p class="t" lang="es">Si entras con Google:</p><p class="t" lang="en">If you sign in with Google:</p><div id="gb"></div><p class="t" lang="es">Si usas usuario y contraseña:</p><p class="t" lang="en">If you use a username and password:</p></div>
+<label for="u"><span class="t" lang="es">Usuario</span><span class="t" lang="en">Username</span></label><input id="u" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="24" required>
+<label for="p"><span class="t" lang="es">Contraseña</span><span class="t" lang="en">Password</span></label><input id="p" type="password" autocomplete="current-password" maxlength="72" required>
+<button class="rojo" id="b"><span class="t" lang="es">Borrar mi cuenta para siempre</span><span class="t" lang="en">Delete my account forever</span></button>
+<p id="msg" role="status" aria-live="polite"></p>
+</form>
+</main>
+<script>
+var EN=/en/.test(location.hash);function pinta(){document.body.className=EN?'en':'';document.documentElement.lang=EN?'en':'es';document.getElementById('leng').textContent=EN?'Español':'English';}
+document.getElementById('leng').onclick=function(){EN=!EN;history.replaceState(null,'',location.pathname+location.search+(EN?'#en':''));pinta();};pinta();
+</script>
+<script>
+(function(){
+  var API=/^(localhost|127\.)/.test(location.hostname)?location.origin:'https://odiseadelarazon.up.railway.app',$=function(i){return document.getElementById(i)},plan=false;
+  var T=function(es,en){return EN?en:es};function msg(t){$('msg').textContent=t}
+  function rpc(f,a){return fetch(API+'/rest/v1/rpc/'+f,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(a)}).then(function(r){return r.text().then(function(t){var j=null;try{j=t?JSON.parse(t):null}catch(e){}if(!r.ok)throw new Error((j&&j.message)||r.status);return j})})}
+  function err(e){var m=String(e&&e.message||e);
+    if(/datos_incorrectos/.test(m))return T('Usuario o contraseña incorrectos.','Wrong username or password.');
+    if(/plan_activo/.test(m)){plan=true;return T('Tienes un plan que se renueva solo y borrar la cuenta no lo cancela. Cancélalo primero desde el correo de tu compra. Si ya lo hiciste, repite el borrado.','You have a plan that renews by itself and deleting the account does not cancel it. Cancel it first from your purchase email. If you already did, repeat the deletion.')}
+    if(/google_/.test(m))return T('Google no confirmó tu cuenta. Inténtalo otra vez.','Google did not confirm your account. Try again.');
+    return T('No se pudo borrar ahora. Inténtalo otra vez en un momento.','It could not be deleted now. Try again in a moment.')}
+  function limpia(u){try{var s=JSON.parse(localStorage.getItem('odisea-cuenta')||'null');if(s&&s.usuario===u){Object.keys(localStorage).forEach(function(k){if(k.indexOf('odisea')===0)localStorage.removeItem(k)})}}catch(e){}}
+  function borra(r){return rpc('odisea_borrar_cuenta',{p_usuario:r.usuario,p_token:r.token,p_confirma:r.usuario,p_con_plan:plan}).then(function(){limpia(r.usuario)})}
+  function fin(p){$('b').disabled=true;msg(T('Borrando tu cuenta…','Deleting your account…'));return p.then(function(t){$('u').value=$('p').value='';msg(t||T('Listo: tu cuenta fue borrada.','Done: your account was deleted.'))}).catch(function(e){msg(err(e))}).then(function(){$('b').disabled=false})}
+  $('f').onsubmit=function(e){e.preventDefault();var u=$('u').value.trim().toLowerCase();if(!plan&&!confirm(T('¿Borrar para siempre la cuenta «'+u+'»?','Delete the account “'+u+'” forever?')))return;fin(rpc('odisea_entrar',{p_usuario:u,p_clave:$('p').value}).then(borra))};
+  // con Google: si ese correo no tenía cuenta, el servidor la crea al entrar y aquí mismo se borra
+  function conGoogle(c){if(!plan&&!confirm(T('¿Borrar para siempre la cuenta que usas con Google?','Delete forever the account you use with Google?')))return;fin(rpc('odisea_google',{p_credential:c.credential}).then(function(r){return borra(r).then(function(){if(r.nueva)return T('No había una cuenta con ese Google. No quedó nada guardado.','There was no account with that Google. Nothing was kept.')})}))}
+  fetch(API+'/config').then(function(r){return r.json()}).then(function(c){if(!c||!c.google_client_id)return;var s=document.createElement('script');s.src='https://accounts.google.com/gsi/client';s.async=true;s.onload=function(){google.accounts.id.initialize({client_id:c.google_client_id,callback:conGoogle,auto_select:false});google.accounts.id.renderButton($('gb'),{theme:'outline',size:'large',shape:'pill',text:'continue_with',locale:EN?'en':'es'});$('g').hidden=false};document.head.appendChild(s)}).catch(function(){});
+})();
+</script>
+</body>
+</html>

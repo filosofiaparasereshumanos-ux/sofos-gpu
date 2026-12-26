@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>/*! Odisea se mudó a odiseadelarazon.up.railway.app: quien llegue por la dirección vieja de GitHub Pages pasa a la nueva. */(function(){if(/\.github\.io$/i.test(location.hostname)){var p=location.pathname.replace(/^\/sofos-gpu/,'').replace(/^\/juego-filosofia/,'');location.replace('https://odiseadelarazon.up.railway.app'+(p||'/')+location.search+location.hash);}})();</script>
+<script>/*! App de Android: sin páginas ni enlaces de venta (la web no cambia). */(function(){var a=/[?&]app=android\b/.test(location.search);try{if(a)sessionStorage.setItem('odisea-app','android');else a=sessionStorage.getItem('odisea-app')==='android'}catch(e){}if(a||/^android-app:\/\/com\.filosofiaparasereshumanos\.odisea/.test(document.referrer))document.documentElement.className='app'})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacidad · Odisea de la Razón</title>
 <style>
@@ -13,6 +14,7 @@ h1 { color: #e9c77a; font-weight: normal; font-size: 2rem; margin: 0 0 4px; }
 h2 { color: #e9c77a; font-weight: normal; font-size: 1.25rem; margin: 32px 0 6px; }
 a { color: #e9c77a; }
 small { color: #b8a888; }
+.app .web { display: none; }
 </style>
 </head>
 <body>
@@ -27,7 +29,8 @@ small { color: #b8a888; }
 <p>Tu progreso (épocas, pensadores vencidos, logros, ajustes, resultados del oráculo y de los retos) se guarda en el almacenamiento local de tu navegador o de la app. Puedes borrarlo en cualquier momento borrando los datos del sitio o de la aplicación.</p>
 
 <h2>Cuenta opcional</h2>
-<p>Si decides crear una cuenta, guardamos tu nombre de usuario, tu contraseña cifrada (nunca en texto legible) y una copia de tu progreso para que puedas recuperarlo en otro dispositivo. Si creas tu cuenta al canjear un regalo, también te pedimos tu nombre y, si quieres, tu correo: el nombre lo usamos para saludarte y el correo, que es opcional, solo para avisarte novedades del curso. Nunca los compartimos ni los vendemos, y puedes pedir que los borremos cuando quieras. No pedimos teléfono ni otros datos personales. Estos datos se almacenan en un servidor de Supabase.</p>
+<p>Si decides crear una cuenta, guardamos tu nombre de usuario, tu contraseña cifrada (nunca en texto legible) y una copia de tu progreso para que puedas recuperarlo en otro dispositivo. Si creas tu cuenta al canjear un regalo, también te pedimos tu nombre y, si quieres, tu correo: el nombre lo usamos para saludarte y el correo, que es opcional, solo para avisarte novedades del curso. Nunca los compartimos ni los vendemos, y puedes borrarlos cuando quieras. No pedimos teléfono ni otros datos personales. Estos datos se almacenan en nuestro servidor, alojado en Railway.</p>
+<p>Si prefieres entrar con Google, recibimos tu correo y un identificador de tu cuenta de Google, y los guardamos solo para reconocerte. No recibimos tu contraseña de Google ni accedemos a tus correos, contactos o archivos.</p>
 <p>Si participas en el ranking mundial, se muestran tu nombre de usuario o tu apodo y tus puntuaciones. Si te unes a una clase del modo aula en línea, tu docente ve tu resumen de progreso en esa clase.</p>
 
 <h2>Retos entre amigos</h2>
@@ -35,8 +38,8 @@ small { color: #b8a888; }
 
 <h2>Juego en vivo, grupos y mundo abierto</h2>
 <p>Las funciones multijugador son opcionales: la trivia «En vivo» que proyecta un docente, los grupos privados con código y el mundo abierto, donde ves a otros viajeros que están en la misma época. El mundo abierto solo se activa si aceptas entrar la primera vez, y puedes desactivarlo en Ajustes.</p>
-<p>Mientras participas se envía a los demás jugadores de la misma sala, grupo o época tu apodo, el aspecto de tu avatar, tu posición dentro del juego, los gestos que eliges y tus respuestas en los duelos y debates. Estos mensajes pasan en tiempo real por el servicio Supabase Realtime y <strong>no se guardan</strong>: desaparecen al cerrar el juego. No hay chat libre: solo gestos predefinidos, y los apodos pasan por un filtro de palabras ofensivas.</p>
-<p>Puedes silenciar a cualquier viajero: dejarás de verlo y de recibir sus gestos y retos. La lista de silenciados se guarda solo en tu dispositivo.</p>
+<p>Mientras participas se envía a los demás jugadores de la misma sala, grupo o época tu apodo, el aspecto de tu avatar, tu posición dentro del juego, los gestos que eliges y tus respuestas en los duelos y debates. Estos mensajes pasan en tiempo real por nuestro servidor y <strong>no se guardan</strong>: desaparecen al cerrar el juego. No hay chat libre: solo gestos predefinidos, y los apodos pasan por un filtro de palabras ofensivas.</p>
+<p>Antes de jugar en línea aceptas las <a href="reglas.html">reglas de convivencia</a>. Puedes silenciar a un viajero: dejas de verlo y de recibir sus gestos y retos, y esa lista se guarda solo en tu dispositivo. También puedes reportarlo, a él o a un apodo del ranking. Al reportar guardamos por un máximo de 90 días el identificador aleatorio o el usuario reportado, su apodo, el motivo, tu identificador aleatorio y un código derivado de tu conexión que no permite conocerla y sirve para evitar reportes falsos. Si varias personas reportan al mismo jugador, el juego lo suspende por unos días de forma automática.</p>
 <p>Si votas en «la pregunta del día» de una época, se guardan durante un máximo de tres días tu voto, tu apodo, el aspecto de tu avatar y tu identificador aleatorio de jugador, para mostrar cuántos viajeros eligieron cada postura y la silueta de quienes pasaron ese día.</p>
 <p>En tu dispositivo se guarda un identificador aleatorio de jugador (no está ligado a tu identidad) para que los demás te reconozcan durante la partida.</p>
 
@@ -44,16 +47,17 @@ small { color: #b8a888; }
 <p>Para saber qué épocas resultan más difíciles y mejorarlas, el juego envía contadores anónimos agrupados por día: por ejemplo, «hoy se entró 120 veces en la Atenas clásica y se perdieron 30 debates allí». No incluyen ningún identificador del jugador, apodo, cuenta ni respuesta concreta, de modo que no es posible saber quién hizo qué. Puedes desactivarlas en <em>Ajustes → Estadísticas anónimas</em>, y no se envían si tu navegador tiene activado «No rastrear». Se borran a los 400 días.</p>
 
 <h2>Pagos y suscripciones</h2>
-<p>Si te suscribes al Curso de Filosofía, el pago lo procesa <b>Paddle.com</b>, nuestro revendedor y comerciante registrado. Los datos de pago (tarjeta, correo, país y dirección de facturación) los recibe y protege Paddle según su <a href="https://www.paddle.com/legal/privacy" target="_blank" rel="noopener">política de privacidad</a>; nosotros nunca vemos el número de tu tarjeta. De Paddle recibimos solo lo necesario para activar tu plan: el identificador de la suscripción y del cliente, el plan, su estado, la fecha de renovación y los enlaces para cancelarla o cambiar la tarjeta, asociados a tu nombre de usuario del juego.</p>
+<p>La aplicación de Android no vende nada ni procesa pagos.</p>
+<p class="web">Si te suscribes al Curso de Filosofía en la versión web, el pago lo procesa <b>Paddle.com</b>, nuestro revendedor y comerciante registrado. Los datos de pago (tarjeta, correo, país y dirección de facturación) los recibe y protege Paddle según su <a href="https://www.paddle.com/legal/privacy" target="_blank" rel="noopener">política de privacidad</a>; nosotros nunca vemos el número de tu tarjeta. De Paddle recibimos solo lo necesario para activar tu plan: el identificador de la suscripción y del cliente, el plan, su estado, la fecha de renovación y los enlaces para cancelarla o cambiar la tarjeta, asociados a tu nombre de usuario del juego.</p>
 
 <h2>Menores de edad</h2>
 <p>El juego está pensado para estudiantes. La cuenta es opcional y no solicita datos que identifiquen a una persona; recomendamos usar un apodo en lugar del nombre real. Las funciones multijugador no permiten enviar textos libres ni compartir datos de contacto. Para el uso en clase, recomendamos los grupos privados con código, en los que solo se ven entre sí quienes tengan ese código.</p>
 
-<h2>Borrar tu cuenta</h2>
-<p>Para pedir que se borre tu cuenta y su progreso, escríbenos desde <a href="https://filosofiaparasereshumanos.com" target="_blank" rel="noopener">filosofiaparasereshumanos.com</a> indicando tu nombre de usuario.</p>
+<h2 id="borrar">Borrar tu cuenta</h2>
+<p>Puedes borrar tu cuenta de Odisea de la Razón dentro del juego, en <em>Mi cuenta → Borrar mi cuenta</em>, o pedirlo sin abrir la app desde <a href="borrar-cuenta.html">esta página</a>. Se borran al instante tu usuario, tu correo, tu progreso, tus puntajes, tus textos del curso y, si las creaste, tus aulas o tu institución. Si compraste algo, conservamos los avisos de pago que nos envió el procesador, que incluyen tu nombre de usuario y los datos de la compra, porque los exige la contabilidad. Borrar la cuenta no cancela una suscripción: cancélala antes desde el correo de confirmación de tu compra.</p>
 
 <h2>Contacto</h2>
-<p>Filosofía para Seres Humanos · <a href="https://filosofiaparasereshumanos.com" target="_blank" rel="noopener">filosofiaparasereshumanos.com</a> · <a href="curso.html">Curso de Filosofía</a> · <a href="terminos.html">Términos</a> · <a href="reembolsos.html">Reembolsos</a></p>
+<p>Filosofía para Seres Humanos · filosofiaparasereshumanos.com · <a href="reglas.html">Reglas</a><span class="web"> · <a href="curso.html">Curso de Filosofía</a> · <a href="terminos.html">Términos</a> · <a href="reembolsos.html">Reembolsos</a></span></p>
 </main>
 </body>
 </html>

@@ -157,7 +157,7 @@ const Fame = {
       const who = document.createElement('span'); who.className = 'who'; who.textContent = String(r.nombre).slice(0, 22);
       const sub = document.createElement('small'); sub.textContent = tipo === 'odisea' ? (Number(r.detalle) > 0 ? `mejor odisea: ${Number(r.detalle).toLocaleString('es-ES')}` : '') : r.detalle || ''; who.appendChild(sub);
       const sc = document.createElement('span'); sc.className = 'sc'; sc.textContent = Number(r.puntos || 0).toLocaleString('es-ES');
-      li.append(n, who, sc); list.appendChild(li);
+      li.append(n, who, sc); if (typeof Cuidado !== 'undefined' && !(Cuenta.ses && r.usuario === Cuenta.ses.usuario)) li.appendChild(Cuidado.bandera(r)); list.appendChild(li);
     });
   },
   async render() {

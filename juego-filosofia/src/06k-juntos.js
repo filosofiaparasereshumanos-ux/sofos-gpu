@@ -76,7 +76,7 @@ const Juntos = {
     this.wantT += dt; if (this.wantT < (want ? 1 : 6)) return; this.wantT = 0;
     if (!want) { this.stop(); return; }
     this.mode = 'publico'; this.connect(want);
-    if (!this.welcomed) { this.welcomed = true; setTimeout(() => toast('🌍 Estás en línea: verás a otros viajeros de esta época. Toca el letrero de arriba para cambiar tu avatar.'), 1500); }
+    if (!this.welcomed) { this.welcomed = true; setTimeout(() => (typeof Cuidado === 'undefined' || Cuidado.ok()) && toast('🌍 Estás en línea: verás a otros viajeros de esta época. Toca el letrero de arriba para cambiar tu avatar.'), 1500); }
   },
   paintBadge() {
     const b = $('#mp-badge'); if (!this.on) { b.hidden = true; return; }
@@ -178,7 +178,8 @@ const Juntos = {
   rReto(d) {
     if (d.to !== this.id) return;
     const from = String(d.from || ''); const now = performance.now(); const log = (this.retoLog = this.retoLog || new Map()); const t = (log.get(from) || []).filter((x) => now - x < 120000); t.push(now); log.set(from, t);
-    if (this.muted().has(from) || t.length > 3) { MRT.send('rechaza', { from: this.id, to: d.from, name: this.name }); return; } // silenciado o demasiado insistente if (this.duel || this.inv || G.state !== 'play' || d.e !== G.eraIdx) { MRT.send('rechaza', { from: this.id, to: d.from, name: this.name }); return; }
+    if (this.muted().has(from) || t.length > 3) { MRT.send('rechaza', { from: this.id, to: d.from, name: this.name }); return; } // silenciado o demasiado insistente
+    if (this.duel || this.inv || G.state !== 'play' || d.e !== G.eraIdx) { MRT.send('rechaza', { from: this.id, to: d.from, name: this.name }); return; }
     this.inv = d; const who = Sala.clean(d.name) || 'Alguien';
     $('#mp-inv-t').textContent = d.kind === 'd' ? `${who} te invita a un debate filosófico: los dos tomarán postura sobre una tesis y darán su mejor razón.` : `${who} te desafía a un duelo de tres preguntas sobre esta época.`;
     $('#mp-inv').hidden = false; Audio.gong && Audio.gong(); buzz([20, 40, 20]);
