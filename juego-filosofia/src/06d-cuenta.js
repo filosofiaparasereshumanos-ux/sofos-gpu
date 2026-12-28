@@ -24,6 +24,8 @@ const Cuenta = {
     for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith('odisea-razon.') && k !== 'odisea-razon.settings') d[k] = localStorage.getItem(k); }
     return d;
   },
+  // entre el 19 y el 28 de diciembre de 2026 el servidor devolvía el camino como texto: aquí vuelve a ser un objeto
+  objeto(d) { for (let k = 0; k < 8 && typeof d === 'string'; k++) try { d = JSON.parse(d); } catch (e) { d = {}; } return d && typeof d === 'object' && !Array.isArray(d) ? d : {}; },
   weight(d) { // cuánto camino hay en una copia, para no pisar la buena con una vacía
     const j = (k, def) => { try { return JSON.parse(d[k]) ?? def; } catch (e) { return def; } };
     const sv = j('odisea-razon.save', {}) || {}; const cx = j('odisea-razon.codex', []) || [];
@@ -34,7 +36,12 @@ const Cuenta = {
     $('#b-login').hidden = false;
     try { this.ses = JSON.parse(localStorage.getItem(CUENTA_KEY) || 'null'); } catch (e) { this.ses = null; }
     this.paint();
-    if (this.ses) this.rpc('odisea_cargar', { p_usuario: this.ses.usuario, p_token: this.ses.token }).then((d) => { if (d === null) this.forget('Tu sesión terminó. Vuelve a entrar.'); }).catch(() => {});
+    if (this.ses) this.espera = true; // hasta comparar con la cuenta no se sube nada
+    if (this.ses) this.rpc('odisea_cargar', { p_usuario: this.ses.usuario, p_token: this.ses.token }).then((d) => {
+      if (d === null) { this.espera = false; return this.forget('Tu sesión terminó. Vuelve a entrar.'); }
+      d = this.objeto(d); if (this.weight(d) > this.weight(this.snapshot())) return this.merge(d); // la cuenta tiene más camino que este aparato: se recupera, no se pisa
+      this.espera = false;
+    }).catch(() => { this.espera = false; });
   },
   paint() {
     const u = this.ses && this.ses.usuario;
@@ -66,21 +73,23 @@ const Cuenta = {
       const r = await this.rpc(this.mode === 'nueva' ? 'odisea_registrar' : 'odisea_entrar', { p_usuario: u, p_clave: p });
       this.ses = { usuario: r.usuario, token: r.token }; localStorage.setItem(CUENTA_KEY, JSON.stringify(this.ses));
       $('#ct-pass').value = ''; $('#ct-pass2').value = ''; this.paint();
-      await this.merge(r.datos || {});
+      this.espera = false; await this.merge(r.datos);
     } catch (e) { this.msg(this.errText(e)); }
     $('#ct-go').disabled = false;
   },
   // al entrar: si la cuenta tiene más camino que este aparato, se recupera; si no, se sube
   async merge(remote) {
-    const local = this.snapshot();
+    const local = this.snapshot(); remote = this.objeto(remote);
     if (this.weight(remote) > this.weight(local)) {
+      // el avance del curso que ya había en este aparato no se borra: se junta con el de la cuenta
+      const AC = 'odisea-razon.academia'; if (local[AC] && window.OdiseaMezcla) remote[AC] = window.OdiseaMezcla(remote[AC], local[AC]);
       for (const k of Object.keys(local)) localStorage.removeItem(k);
       for (const [k, v] of Object.entries(remote)) if (k.startsWith('odisea-razon.')) localStorage.setItem(k, v);
       this.msg('Recuperamos tu odisea. Cargando…'); setTimeout(() => location.reload(), 900);
     } else { await this.push(); this.msg('¡Listo! Tu camino se guarda en tu cuenta.'); }
   },
   async push() {
-    if (!this.ses || this.busy) return; this.busy = true;
+    if (!this.ses || this.busy || this.espera) return; this.busy = true; // espera: la cuenta tiene más camino y se recupera al volver a abrir
     const d = this.snapshot(); let sv = {}; try { sv = JSON.parse(d['odisea-razon.save'] || '{}') || {}; } catch (e) { /* nada */ }
     try {
       let ok;

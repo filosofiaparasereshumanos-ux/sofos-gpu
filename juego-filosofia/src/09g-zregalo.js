@@ -155,7 +155,7 @@
             msg.textContent = nueva ? T.creating : T.entering;
             const r = await Cuenta.rpc(nueva ? 'odisea_registrar' : 'odisea_entrar', { p_usuario: u, p_clave: p });
             Cuenta.ses = { usuario: r.usuario, token: r.token }; localStorage.setItem('odisea-cuenta', JSON.stringify(Cuenta.ses)); try { Cuenta.paint(); } catch (e) { /* nada */ }
-            if (nueva) { try { Cuenta.push(); } catch (e) { /* nada */ } } else { try { if (Cuenta.weight(r.datos || {}) <= Cuenta.weight(Cuenta.snapshot())) Cuenta.push(); } catch (e) { /* nada */ } }
+            if (nueva) { try { Cuenta.push(); } catch (e) { /* nada */ } } else { try { if (Cuenta.weight(Cuenta.objeto(r.datos)) <= Cuenta.weight(Cuenta.snapshot())) Cuenta.push(); else Cuenta.espera = true; } catch (e) { /* nada */ } }
             try { await A.pull(); } catch (e) { /* nada */ }
           }
         } catch (e) { msg.textContent = Cuenta.errText(e); bt.disabled = false; return; }

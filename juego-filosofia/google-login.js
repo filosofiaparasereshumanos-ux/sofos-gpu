@@ -39,8 +39,11 @@
     msg(T('Entrando con Google…', 'Signing in with Google…'));
     rpc('odisea_google', args).then(function (r) {
       localStorage.setItem(KEY, JSON.stringify({ usuario: r.usuario, token: r.token }));
-      var remote = r.datos || {}, local = snapshot();
+      var remote = r.datos || {}, local = snapshot(), AC = 'odisea-razon.academia';
+      for (var n = 0; n < 8 && typeof remote === 'string'; n++) { try { remote = JSON.parse(remote); } catch (e) { remote = {}; } } // copias guardadas como texto (19 al 28 dic 2026)
+      if (!remote || typeof remote !== 'object') remote = {};
       if (weight(remote) > weight(local)) {
+        if (local[AC] && window.OdiseaMezcla) remote[AC] = window.OdiseaMezcla(remote[AC], local[AC]); // el avance del curso de este aparato no se borra
         Object.keys(local).forEach(function (k) { localStorage.removeItem(k); });
         Object.keys(remote).forEach(function (k) { if (k.indexOf('odisea-razon.') === 0) localStorage.setItem(k, remote[k]); });
         msg(T('Recuperamos tu odisea. Cargando…', 'We recovered your odyssey. Loading…'));

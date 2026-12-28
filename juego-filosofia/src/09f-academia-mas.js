@@ -49,7 +49,7 @@ Object.assign(Academia, {
       try {
         const r = await Cuenta.rpc(m === 'nueva' ? 'odisea_registrar' : 'odisea_entrar', { p_usuario: u, p_clave: p });
         Cuenta.ses = { usuario: r.usuario, token: r.token }; localStorage.setItem('odisea-cuenta', JSON.stringify(Cuenta.ses)); try { Cuenta.paint(); } catch (e) { /* nada */ }
-        if (m === 'nueva') { try { Cuenta.push(); } catch (e) { /* nada */ } } else { try { if (Cuenta.weight(r.datos || {}) <= Cuenta.weight(Cuenta.snapshot())) Cuenta.push(); } catch (e) { /* nada */ } }
+        if (m === 'nueva') { try { Cuenta.push(); } catch (e) { /* nada */ } } else { try { if (Cuenta.weight(Cuenta.objeto(r.datos)) <= Cuenta.weight(Cuenta.snapshot())) Cuenta.push(); else Cuenta.espera = true; } catch (e) { /* nada */ } }
         await this.pull(); msg.textContent = '✓ Sesión iniciada como ' + r.usuario + '.'; return true;
       } catch (e) { msg.textContent = Cuenta.errText(e); return false; }
     };
