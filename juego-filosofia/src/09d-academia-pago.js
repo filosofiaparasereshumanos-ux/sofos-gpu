@@ -9,7 +9,7 @@
 const PADDLE_CFG = {
   env: 'production',          // 'sandbox' para probar con tarjetas de prueba
   token: 'live_06d4f9921e2f563cbf21b57e373',                  // token del lado del cliente (live_… o test_…): es público por diseño
-  precios: { academia_mes: 'pri_01m91xesr31hqr5qgwf3600ecw', academia_anio: '', docente: 'pri_01m91xdfyv3rx47je71wt0t4bn' },
+  precios: { academia_mes: 'pri_01m91xesr31hqr5qgwf3600ecw', academia_anio: '', academia_unico: '' /* curso completo, pago único: ver 09g-zz-unico.js */, docente: 'pri_01m91xdfyv3rx47je71wt0t4bn' },
   // false: se puede comprar, pero nada se bloquea todavía (mientras se prueba el primer pago real). true: semanas 3-10 solo con plan.
   bloquear: true,
 };
