@@ -393,7 +393,7 @@ async function carga(req: Request, url: URL): Promise<Response> {
 // ---- Guardado y venta del curso (28 dic 2026)
 const CURSO_SQL = `
 create table if not exists public.odisea_respaldo_guardado (
-  tabla text not null, usuario text not null, datos jsonb not null, creado timestamptz not null default now(), primary key (tabla, usuario)
+  lote timestamptz not null, tabla text not null, usuario text not null references public.odisea_viajeros (usuario) on delete cascade, datos jsonb not null, primary key (lote, tabla, usuario)
 );
 revoke all on public.odisea_respaldo_guardado from public;
 -- los dos regalos que ya se venden en el juego (3 y 12 meses): sin esto el pago entra y el código no sale
@@ -415,19 +415,31 @@ begin
 end $f$;
 `;
 try { await sql.unsafe(CURSO_SQL); console.log("curso: plan y precios listos"); } catch (e: any) { console.error("curso sql", e?.message); }
-// arregla una vez lo que quedó guardado como texto; antes copia el original en odisea_respaldo_guardado
+// arregla una vez lo que quedó guardado como texto. Antes copia TODO el avance en odisea_respaldo_guardado y comprueba la copia; si no calza, no toca nada
+const comoObjeto = (d: any): any => { for (let k = 0; k < 8 && typeof d === "string"; k++) { try { d = JSON.parse(d); } catch { return null; } } return d && typeof d === "object" && !Array.isArray(d) ? d : null; };
 async function repararGuardado() {
+  const curso = await sql`select usuario from odisea_academia where jsonb_typeof(progreso) <> 'object' or progreso ? '0'`;
+  const juego = (await sql`select usuario, datos from odisea_viajeros where jsonb_typeof(datos) <> 'object'`).filter((f: any) => comoObjeto(f.datos)); // lo que no se entiende no se toca
+  console.log(`guardado por reparar: ${curso.length} del curso, ${juego.length} del juego`); if (!curso.length && !juego.length) return;
+  const lote = new Date().toISOString();
+  await sql.begin("isolation level repeatable read", async (tx: any) => {
+    await tx`insert into odisea_respaldo_guardado (lote, tabla, usuario, datos) select ${lote}::timestamptz, 'academia', usuario, progreso from odisea_academia`;
+    await tx`insert into odisea_respaldo_guardado (lote, tabla, usuario, datos) select ${lote}::timestamptz, 'viajeros', usuario, datos from odisea_viajeros`;
+    const [c] = await tx`with o as (select 'academia' tabla, usuario, progreso datos from odisea_academia union all select 'viajeros', usuario, datos from odisea_viajeros), r as (select * from odisea_respaldo_guardado where lote = ${lote}::timestamptz)
+      select count(o.usuario)::int as originales, count(r.usuario)::int as copias, (count(*) filter (where o.datos::text is distinct from r.datos::text))::int as distintas from o full join r using (tabla, usuario)`;
+    if (!c.originales || c.originales !== c.copias || c.distintas) throw new Error("la copia no calza: no se repara nada");
+    console.log(`copia comprobada: ${c.copias} de ${c.originales} avances, ${c.distintas} distintos`);
+  });
   const n = { curso: 0, juego: 0 };
-  for (const { usuario } of await sql`select usuario from odisea_academia where jsonb_typeof(progreso) <> 'object' or progreso ? '0'`) await sql.begin(async (tx: any) => {
+  // con la fila tomada, la copia queda siempre igual a lo último que había
+  for (const { usuario } of curso) await sql.begin(async (tx: any) => {
     const [f] = await tx`select progreso from odisea_academia where usuario = ${usuario} for update`; if (!f) return;
-    await tx`insert into odisea_respaldo_guardado (tabla, usuario, datos) select 'academia', usuario, progreso from odisea_academia where usuario = ${usuario} on conflict do nothing`;
+    await tx`insert into odisea_respaldo_guardado (lote, tabla, usuario, datos) select ${lote}::timestamptz, 'academia', usuario, progreso from odisea_academia where usuario = ${usuario} on conflict (lote, tabla, usuario) do update set datos = excluded.datos`;
     await tx`update odisea_academia set progreso = ${JSON.stringify(Guardado.limpio(f.progreso))}::text::jsonb where usuario = ${usuario}`; n.curso++;
   });
-  for (const { usuario } of await sql`select usuario from odisea_viajeros where jsonb_typeof(datos) <> 'object'`) await sql.begin(async (tx: any) => {
-    const [f] = await tx`select datos from odisea_viajeros where usuario = ${usuario} for update`; if (!f) return;
-    let d: any = f.datos; for (let k = 0; k < 8 && typeof d === "string"; k++) { try { d = JSON.parse(d); } catch { return; } } // si no se entiende, no se toca
-    if (!d || typeof d !== "object" || Array.isArray(d)) return;
-    await tx`insert into odisea_respaldo_guardado (tabla, usuario, datos) select 'viajeros', usuario, datos from odisea_viajeros where usuario = ${usuario} on conflict do nothing`;
+  for (const { usuario } of juego) await sql.begin(async (tx: any) => {
+    const [f] = await tx`select datos from odisea_viajeros where usuario = ${usuario} for update`; const d = f && comoObjeto(f.datos); if (!d) return;
+    await tx`insert into odisea_respaldo_guardado (lote, tabla, usuario, datos) select ${lote}::timestamptz, 'viajeros', usuario, datos from odisea_viajeros where usuario = ${usuario} on conflict (lote, tabla, usuario) do update set datos = excluded.datos`;
     await tx`update odisea_viajeros set datos = ${JSON.stringify(d)}::text::jsonb where usuario = ${usuario}`; n.juego++;
   });
   console.log(`guardado reparado: ${n.curso} del curso, ${n.juego} del juego`);
