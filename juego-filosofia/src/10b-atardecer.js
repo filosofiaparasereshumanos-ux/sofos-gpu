@@ -480,4 +480,4 @@ function g12Enter(W) {
     } catch (e) { if (!G12.err) { G12.err = true; console.warn('g12', e); } }
   } }, 0);
 }
-if (location.hash === '#debug' && window.__dbg) Object.assign(window.__dbg, { G12, Clima, applyQuality: () => applyQuality() });
+if (location.hash === '#debug' && window.__dbg) Object.assign(window.__dbg, { G12, Clima, zoneEnter, applyQuality: () => applyQuality() });
