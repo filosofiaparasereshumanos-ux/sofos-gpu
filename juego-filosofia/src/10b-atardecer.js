@@ -43,7 +43,7 @@ function g12NoiseTex() {
   return (G12.noise = t);
 }
 function g12N(x, z) { // el mismo ruido, leído desde JavaScript (0..1)
-  const S = 256, A = G12.noiseA; let u = (x - Math.floor(x)) * S, v = (z - Math.floor(z)) * S; const x0 = u | 0, y0 = v | 0, fx = u - x0, fy = v - y0, x1 = (x0 + 1) % S, y1 = (y0 + 1) % S;
+  const S = 256, A = G12.noiseA; let u = (x - Math.floor(x)) * S, v = (z - Math.floor(z)) * S; if (u >= S) u = 0; if (v >= S) v = 0; const x0 = u | 0, y0 = v | 0, fx = u - x0, fy = v - y0, x1 = (x0 + 1) % S, y1 = (y0 + 1) % S;
   return lerp(lerp(A[y0 * S + x0], A[y0 * S + x1], fx), lerp(A[y1 * S + x0], A[y1 * S + x1], fx), fy);
 }
 function g12Uniforms() {
@@ -79,7 +79,7 @@ makeSky = function (th) {
         float dens = smoothstep(0.72 - 0.25 * uCi.x, 0.97 - 0.25 * uCi.x, n) * smoothstep(0.01, 0.10, h) * min(uCi.x * 4.0, 1.0);
         float luz = clamp(0.5 + (n - n2) * 5.0, 0.0, 1.0);
         vec3 somb = mix(top * 1.35, hor * vec3(0.62, 0.42, 0.52), 0.55), claro = mix(hor * 1.1, sunCol * vec3(1.5, 0.95, 0.62), 0.35 + 0.65 * pow(lado, 1.5));
-        somb = mix(somb, mix(hor, top, 0.42) * 0.86 + 0.05, uCi.w); claro = mix(claro, mix(hor, vec3(1.0), 0.75) * 1.12, uCi.w);
+        somb = mix(somb, mix(hor, top, 0.42) * 0.86 + 0.05 * hor.g, uCi.w); claro = mix(claro, mix(hor, vec3(clamp(dot(hor, vec3(0.6)), 0.1, 1.0)), 0.75) * 1.12, uCi.w);
         somb = mix(somb, top * 0.8 + hor * 0.16, uNo); claro = mix(claro, hor * 0.9 + top * 0.4 + sunCol * 0.10, uNo);
         vec3 nb = mix(somb, claro, luz) + sunCol * pow(s, 40.0) * (1.0 - dens) * 0.9;
         c = mix(c, nb, dens * mix(0.88, 0.6, uNo));
@@ -221,7 +221,7 @@ function g12Patch(m, kind) {
         capas = mix( capas, vec3( 0.80, 0.86, 0.95 ) * ( 0.85 + 0.2 * g12b.g ), nv ); diffuseColor.rgb = capas;
         float lam = 0.10 + 0.05 * sin( uT * 0.55 + vG12.z * 0.06 + g12a.r * 4.0 ); g12w = 1.0 - smoothstep( lam, lam + 0.3, yy ); g12w = max( g12w, uWet * 0.7 * ( 1.0 - nv ) ) * step( 0.01, uK.y + uWet ); g12c = g12w * 0.5; diffuseColor.rgb *= mix( 1.0, 0.4, g12w );` : ''}
       ${K === 7 ? `diffuseColor.rgb *= mix( 0.30, 0.55, g12b.g );` : ''}
-      ${K === 1 ? `{ vec2 au = ( vG12.xz - vec2( -26.0, -66.0 ) ) / 104.0; g12ao = au.x > 0.0 && au.x < 0.5 && au.y > 0.0 && au.y < 1.0 ? mix( 1.0, texture2D( uAO, vec2( au.x * 2.0, au.y ) ).r, uK.z ) : 1.0; }` : ''}
+      ${K === 1 ? `{ vec2 au = ( vG12.xz - vec2( -26.0, -66.0 ) ) / 104.0; g12ao = au.x > 0.0 && au.x < 0.5 && au.y > 0.0 && au.y < 1.0 ? mix( 1.0, texture2D( uAO, vec2( au.x * 2.0, 1.0 - au.y ) ).r, uK.z ) : 1.0; }` : ''}
       ${K === 2 || K === 4 ? `g12ao = mix( 1.0, mix( 0.42, 1.0, smoothstep( -0.05, 0.85, vG12.y + max( 0.0, vG12n.y - 0.5 ) * 20.0 ) ) * mix( 0.62, 1.0, smoothstep( -0.9, 0.1, vG12n.y ) ), uK.z );` : ''}`)
       .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
       roughnessFactor = mix( roughnessFactor, 0.34, g12w * 0.75 ); roughnessFactor = mix( roughnessFactor, 0.07, g12c );${K === 7 ? ' roughnessFactor = 0.06;' : ''}`)
@@ -260,12 +260,13 @@ function g12Dress(W) {
     g12Patch(m, plano ? 'suelo' : 'piedra');
   });
 }
+const _g12Figura = buildFigure; buildFigure = function () { const f = _g12Figura.apply(this, arguments); if (f && f.group) f.group.userData.g12fig = true; return f; }; // las personas caminan: no dejan mancha fija
 // 4 · sombra de rincón: se dibuja una sola vez desde arriba qué objetos tocan el suelo y se difumina
 function g12BakeAO(W) {
   const w = 512, h = 1024, mk = () => new THREE.WebGLRenderTarget(w, h, { depthBuffer: true, generateMipmaps: false });
-  const a = mk(), b = mk(), cam = new THREE.OrthographicCamera(-26, 26, 52, -52, 0, 1.5); cam.position.set(0, 1.45, -14); cam.up.set(0, 0, -1); cam.lookAt(0, 0, -14); cam.updateMatrixWorld();
+  const a = mk(), b = mk(), cam = new THREE.OrthographicCamera(-26, 26, 52, -52, 0, 1.31); cam.position.set(0, 1.45, -14); cam.up.set(0, 0, -1); cam.lookAt(0, 0, -14); cam.updateMatrixWorld();
   const black = new THREE.MeshBasicMaterial({ color: 0x000000, side: THREE.DoubleSide, fog: false }), hid = [];
-  const keep = new Set(); (sages || []).concat(citizens || []).forEach((s) => s.group && s.group.traverse((o) => keep.add(o)));
+  const keep = new Set(); W.group.traverse((o) => { if (o.userData.g12fig) o.traverse((q) => keep.add(q)); }); (sages || []).concat(citizens || []).forEach((s) => s.group && s.group.traverse((o) => keep.add(o)));
   for (const c of scene.children) if (c !== W.group && !c.isLight && c.visible) { hid.push([c, true]); c.visible = false; } // el caminante y lo que se mueve no dejan mancha
   W.group.updateMatrixWorld(true); const box = new THREE.Box3();
   W.group.traverse((o) => { if (!o.isMesh && !o.isSprite && !o.isPoints && !o.isLine) return; let ok = o.isMesh && o.visible && o.castShadow && !keep.has(o) && !o.material.transparent; if (ok && !o.isInstancedMesh) { box.setFromObject(o); ok = box.max.y - Math.max(box.min.y, 0) > 0.12 && box.min.y < 1.2; } if (!ok) { hid.push([o, o.visible]); o.visible = false; } });
@@ -487,6 +488,7 @@ function g12Enter(W) {
   } else g12Mundo(W, h);
   g12BakeAO(W); g12Dress(W);
   if (g12Has(9)) g12Dust(W);
+  if (!g12Hi()) W.group.traverse((o) => { if (o.isInstancedMesh && o.count > 50 && o.geometry.type === 'IcosahedronGeometry') o.castShadow = false; }); // en celular, las florcitas ya tienen su sombra de rincón
   if (g12Has(5) && W.clouds) W.clouds.visible = false;
   const c = g12Cfg(W.idx); W._g12rayos = c.rayos; G12Rays.enabled = g12Has(10) && c.rayos > 0; grade.uniforms.uCine.value = h(12) * c.cine;
 }
