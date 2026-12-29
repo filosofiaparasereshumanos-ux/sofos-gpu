@@ -11,7 +11,7 @@
 //  Para llevarlo a más mundos: agregarlos a G12.eras. Para apagarlo: G.settings.graf12 = false.
 // ============================================================================
 const G12 = {
-  eras: new Set(['presocraticos']), W: null, building: null, patched: [], junk: [], frame: 0,
+  eras: new Set(ERAS.map((e) => e.id)), W: null, building: null, patched: [], junk: [], frame: 0,
   pasos: null, // solo para pruebas (#debug): lista de pasos activos; null = todos
   sea: -0.6, u: null,
 };
@@ -49,7 +49,8 @@ function g12N(x, z) { // el mismo ruido, leído desde JavaScript (0..1)
 function g12Uniforms() {
   if (G12.u) return G12.u;
   return (G12.u = {
-    uN: { value: g12NoiseTex() }, uAO: { value: null }, uT: { value: 0 }, uWet: { value: 0 }, uSea: { value: G12.sea }, uDia: { value: 1 },
+    uN: { value: g12NoiseTex() }, uAO: { value: null }, uT: { value: 0 }, uWet: { value: 0 }, uSea: { value: G12.sea }, uDia: { value: 1 }, uAr: { value: new THREE.Vector3(0.52, 0.36, 0.21) },
+    uF: { value: [0, 1, 2, 3].map(() => new THREE.Vector3(0.4, 0.4, 0.4)) }, uNv: { value: new THREE.Vector4(999, 0, 0.5, 0) }, // terreno de afuera: orilla, pasto, pasto 2, roca; altura de la nieve, altura de la roca, neblina, fuerza de la nieve
     uK: { value: new THREE.Vector4(1, 1, 1, 1) }, // relieve, mojado, sombra de rincón, arena en capas
     uRays: { value: null },
   });
@@ -60,31 +61,36 @@ const _g12MakeSky = makeSky;
 makeSky = function (th) {
   const m = _g12MakeSky(th); const idx = THEMES.indexOf(th);
   if (!g12Ok(idx) || !g12Has(5)) return m;
-  const u = m.material.uniforms, sh = g12Uniforms(); u.uN = sh.uN; u.uT = sh.uT;
-  m.material.fragmentShader = `uniform vec3 top,hor,bot,sunCol,sunDir; uniform sampler2D uN; uniform float uT; varying vec3 vDir;
+  const u = m.material.uniforms, sh = g12Uniforms(); u.uN = sh.uN; u.uT = sh.uT; const ci = g12Cielo(th, idx); u.uCi = { value: ci.v }; u.uNo = { value: ci.noche };
+  m.material.fragmentShader = `uniform vec3 top,hor,bot,sunCol,sunDir; uniform sampler2D uN; uniform float uT, uNo; uniform vec4 uCi; varying vec3 vDir; // uCi: nubes, banda cálida, disco, pleno día
     float nub(vec2 p){ return texture2D(uN, p).r * 0.62 + texture2D(uN, p * 2.7 + 0.37).g * 0.26 + texture2D(uN, p * 7.3).r * 0.12; }
     void main(){ vec3 d = normalize(vDir); float h = d.y, s = max(dot(d, sunDir), 0.0);
       vec2 az = normalize(d.xz + 1e-5), sz = normalize(sunDir.xz); float lado = 0.5 + 0.5 * dot(az, sz);
       vec3 base = mix(hor, top, pow(clamp(h, 0.0, 1.0), 0.42));
       // banda cálida pegada al horizonte, más encendida del lado del sol, y un violeta frío al frente
       vec3 oro = sunCol * vec3(1.15, 0.72, 0.38);
-      base = mix(base, oro * 0.95, exp(-max(h, 0.0) * 8.5) * pow(lado, 3.0) * 0.72);
-      base = mix(base, top * vec3(1.5, 0.95, 1.25), exp(-max(h, 0.0) * 5.0) * (1.0 - lado) * 0.55);
+      base = mix(base, oro * 0.95, exp(-max(h, 0.0) * 8.5) * pow(lado, 3.0) * uCi.y);
+      base = mix(base, top * vec3(1.5, 0.95, 1.25), exp(-max(h, 0.0) * 5.0) * (1.0 - lado) * 0.55 * (1.0 - uCi.w) * (1.0 - uNo));
       vec3 c = h > 0.0 ? base : mix(base, bot, pow(clamp(-h, 0.0, 1.0), 0.35));
       if (h > 0.005) {
         // nubes altas: densidad con ruido en capas y luz del sol que las atraviesa por el borde
         vec2 p = d.xz / (h + 0.16) * 0.085 + vec2(uT * 0.0006, uT * 0.0002);
         float n = nub(p), n2 = nub(p + sz * 0.018);
-        float dens = smoothstep(0.47, 0.72, n) * smoothstep(0.01, 0.10, h);
+        float dens = smoothstep(0.72 - 0.25 * uCi.x, 0.97 - 0.25 * uCi.x, n) * smoothstep(0.01, 0.10, h) * min(uCi.x * 4.0, 1.0);
         float luz = clamp(0.5 + (n - n2) * 5.0, 0.0, 1.0);
         vec3 somb = mix(top * 1.35, hor * vec3(0.62, 0.42, 0.52), 0.55), claro = mix(hor * 1.1, sunCol * vec3(1.5, 0.95, 0.62), 0.35 + 0.65 * pow(lado, 1.5));
+        somb = mix(somb, mix(hor, top, 0.42) * 0.86 + 0.05, uCi.w); claro = mix(claro, mix(hor, vec3(1.0), 0.75) * 1.12, uCi.w);
+        somb = mix(somb, top * 0.8 + hor * 0.16, uNo); claro = mix(claro, hor * 0.9 + top * 0.4 + sunCol * 0.10, uNo);
         vec3 nb = mix(somb, claro, luz) + sunCol * pow(s, 40.0) * (1.0 - dens) * 0.9;
-        c = mix(c, nb, dens * 0.88);
+        c = mix(c, nb, dens * mix(0.88, 0.6, uNo));
         // cirros finos
         float ci = smoothstep(0.52, 0.86, texture2D(uN, vec2(p.x * 0.55 + p.y * 1.4, p.y * 0.35 - p.x * 0.18) * 1.7).r) * smoothstep(0.08, 0.35, h) * (1.0 - dens);
-        c += claro * ci * 0.24;
+        c += claro * ci * mix(mix(0.24, 0.16, uCi.w), 0.05, uNo);
       }
-      c += sunCol * (smoothstep(0.99925, 0.9996, s) * 12.0 + pow(s, 520.0) * 1.3 + pow(s, 60.0) * 0.30 + pow(s, 7.0) * 0.07);
+      c += sunCol * (smoothstep(0.99925, 0.9996, s) * 12.0 + pow(s, 520.0) * 1.3 + pow(s, 60.0) * 0.30 + pow(s, 7.0) * 0.07) * uCi.z;
+      if (uNo > 0.01) { // luna con manchas y un halo suave
+        vec3 lx = normalize(cross(sunDir, vec3(0.0, 1.0, 0.0))), ly = cross(lx, sunDir); vec2 lu = vec2(dot(d, lx), dot(d, ly)) * 2.6;
+        c += sunCol * uNo * (smoothstep(0.99915, 0.99930, s) * (0.75 + 0.55 * texture2D(uN, lu + 0.4).r - 0.5 * smoothstep(0.5, 0.7, texture2D(uN, lu * 0.6 + 0.1).g)) * 1.5 + pow(s, 260.0) * 0.16 + pow(s, 22.0) * 0.07); }
       gl_FragColor = vec4(c, 1.0);
       #include <tonemapping_fragment>
       #include <colorspace_fragment>
@@ -168,12 +174,12 @@ const G12_SHADOW = `
     for ( int i = 0; i < G12_NP; i ++ ) { q = M * q; vec2 o = q * sqrt( ( float( i ) + 0.5 ) / float( G12_NP ) ) * w; s += step( sc.z + dot( o, gr ), unpackRGBAToDepth( texture2D( shadowMap, sc.xy + o ) ) ); }
     return s / float( G12_NP );
   }`;
-const G12_KIND = { suelo: 1, piedra: 2, tierra: 3, roca: 4, lejos: 5 };
+const G12_KIND = { suelo: 1, piedra: 2, tierra: 3, roca: 4, lejos: 5, monte: 6, agua: 7 };
 function g12Patch(m, kind) {
   if (m.userData.g12p) return; const U = g12Uniforms(), K = G12_KIND[kind], hi = g12Hi(), pcss = g12Has(6);
   m.userData.g12p = kind; G12.patched.push(m);
   m.onBeforeCompile = (s) => {
-    for (const k of ['uN', 'uAO', 'uT', 'uWet', 'uSea', 'uK', 'uDia']) s.uniforms[k] = U[k];
+    for (const k of ['uN', 'uAO', 'uT', 'uWet', 'uSea', 'uK', 'uDia', 'uAr', 'uF', 'uNv']) s.uniforms[k] = U[k];
     s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vG12; varying vec3 vG12n;')
       .replace('#include <worldpos_vertex>', `#include <worldpos_vertex>
       { vec4 p12 = vec4( transformed, 1.0 ); vec3 n12 = objectNormal;
@@ -182,7 +188,7 @@ function g12Patch(m, kind) {
       #endif
       vG12 = ( modelMatrix * p12 ).xyz; vG12n = normalize( mat3( modelMatrix ) * n12 ); }`);
     let f = s.fragmentShader.replace('#include <common>', `#include <common>
-      varying vec3 vG12; varying vec3 vG12n; uniform sampler2D uN, uAO; uniform float uT, uWet, uSea, uDia; uniform vec4 uK; float g12w = 0.0, g12c = 0.0, g12ao = 1.0;
+      varying vec3 vG12; varying vec3 vG12n; uniform sampler2D uN, uAO; uniform float uT, uWet, uSea, uDia; uniform vec4 uK, uNv; uniform vec3 uAr, uF[4]; float g12w = 0.0, g12c = 0.0, g12ao = 1.0;
       vec4 g12tex( float e ) { vec3 a = abs( vG12n ); return a.y > max( a.x, a.z ) ? texture2D( uN, vG12.xz * e ) : a.x > a.z ? texture2D( uN, vG12.zy * e ) : texture2D( uN, vG12.xy * e ); }`)
       .replace('#include <map_fragment>', `#include <map_fragment>
       vec4 g12b = g12tex( 0.13 ), g12d = g12tex( 0.62 );
@@ -191,9 +197,9 @@ function g12Patch(m, kind) {
         // 1: manchas de distinta escala y arena que tapa las juntas; 3: charcos y piedra húmeda
         diffuseColor.rgb *= mix( 1.0, mix( 0.74, 1.46, g12cap ), uK.w );
         float ar = smoothstep( 0.55, 0.68, g12b.r * 0.55 + g12a.g * 0.45 + ( g12d.g - 0.5 ) * 0.22 ) * uK.w;
-        diffuseColor.rgb = mix( diffuseColor.rgb, vec3( 0.52, 0.36, 0.21 ) * ( 0.7 + 0.6 * g12d.r ), ar * 0.8 );
+        diffuseColor.rgb = mix( diffuseColor.rgb, uAr * ( 0.7 + 0.6 * g12d.r ) * ( uNv.y > 0.0 ? clamp( dot( diffuseColor.rgb, vec3( 0.3, 0.6, 0.1 ) ) / dot( uAr, vec3( 0.3, 0.6, 0.1 ) ), 0.75, 1.9 ) : 1.0 ), ar * 0.8 ); float mj = max( uK.y, uWet );
         float hoyo = g12a.r * 0.62 + g12b.r * 0.30 + g12d.g * 0.08 - ar * 0.12;
-        g12c = smoothstep( 0.355 + uWet * 0.07, 0.325 + uWet * 0.07, hoyo ) * uK.y; g12w = max( smoothstep( 0.43 + uWet * 0.35, 0.34 + uWet * 0.2, hoyo ), uWet * 0.8 ) * uK.y;
+        g12c = smoothstep( 0.355 + uWet * 0.07, 0.325 + uWet * 0.07, hoyo ) * mj; g12w = max( smoothstep( 0.43 + uWet * 0.35, 0.34 + uWet * 0.2, hoyo ), uWet * 0.8 ) * mj;
         diffuseColor.rgb *= mix( 1.0, 0.42, max( g12w * 0.8, g12c ) );` : ''}
       ${K === 3 ? `
         float yy = vG12.y - uSea + ( g12b.r - 0.5 ) * 0.22, emp = 1.0 - smoothstep( 0.72, 0.9, vG12n.y );
@@ -203,23 +209,38 @@ function g12Patch(m, kind) {
         // la ola que va y viene deja la arena mojada
         float lam = 0.10 + 0.05 * sin( uT * 0.55 + vG12.z * 0.06 + g12a.r * 4.0 ); g12w = ( 1.0 - smoothstep( lam, lam + 0.24, yy ) ) * uK.y; g12w = max( g12w, uWet * 0.7 * uK.y ); g12c = g12w * 0.55; diffuseColor.rgb *= mix( 1.0, 0.36, g12w );` : ''}
       ${K === 4 ? `diffuseColor.rgb *= mix( 0.45, 1.35, g12cap ); g12w = ( 1.0 - smoothstep( 0.15, 0.75, vG12.y - uSea + ( g12b.r - 0.5 ) * 0.4 ) ) * uK.y; diffuseColor.rgb *= mix( 1.0, 0.38, g12w ); g12c = g12w * 0.4;` : ''}
-      ${K === 2 ? `diffuseColor.rgb *= mix( 1.0, mix( 0.74, 1.2, g12b.g * 0.6 + g12d.r * 0.4 ), uK.x ); diffuseColor.rgb = mix( diffuseColor.rgb, diffuseColor.rgb * vec3( 0.62, 0.52, 0.42 ), ( 1.0 - smoothstep( 0.0, 0.9, vG12.y + ( g12b.r - 0.5 ) * 0.9 ) ) * 0.6 * uK.x );` : ''}
+      ${K === 2 ? `diffuseColor.rgb *= mix( 1.0, mix( 0.74, 1.2, g12b.g * 0.6 + g12d.r * 0.4 ), uK.x ); diffuseColor.rgb = mix( diffuseColor.rgb, diffuseColor.rgb * vec3( 0.62, 0.52, 0.42 ), ( 1.0 - smoothstep( 0.0, 0.9, vG12.y + ( g12b.r - 0.5 ) * 0.9 ) ) * 0.6 * uK.x * ( 1.0 - smoothstep( 0.5, 0.9, vG12n.y ) ) );` : ''}
       ${K === 5 ? `diffuseColor.rgb *= mix( 0.55, 1.3, g12a.g );` : ''}
+      ${K === 6 ? `
+        // terreno de cada época: orilla, pasto, roca en lo empinado y nieve en lo alto
+        vec4 g12e = g12tex( 0.0052 ); { float le = smoothstep( 35.0, 130.0, length( vViewPosition ) ); mat2 rq = mat2( 0.6, 0.8, -0.8, 0.6 ); g12b = mix( g12b, texture2D( uN, rq * vG12.xz * 0.0173 + vG12.y * 0.013 ), le ); g12d = mix( g12d, texture2D( uN, vG12.xz * rq * 0.043 - vG12.y * 0.021 ), le ); } float yy = vG12.y - uSea + ( g12b.r - 0.5 ) * 0.5, emp = 1.0 - smoothstep( 0.60, 0.88, vG12n.y + ( g12b.g - 0.5 ) * 0.22 + ( g12a.r - 0.5 ) * 0.25 );
+        vec3 pasto = mix( uF[ 1 ], uF[ 2 ], smoothstep( 0.35, 0.65, g12b.g * 0.5 + g12a.r * 0.5 ) ) * ( 0.66 + 0.4 * g12d.r + 0.3 * g12e.g );
+        vec3 capas = mix( uF[ 0 ] * ( 0.72 + 0.55 * g12cap ), pasto, smoothstep( 0.35, 1.3, yy + ( g12a.g - 0.5 ) * 0.9 ) );
+        capas = mix( capas, uF[ 3 ] * ( 0.5 + 0.7 * g12b.r + 0.35 * g12a.g ), clamp( emp + smoothstep( uNv.y, uNv.y * 1.7 + 6.0, vG12.y + ( g12a.r - 0.5 ) * 14.0 ) * 0.8, 0.0, 1.0 ) );
+        float nv = smoothstep( uNv.x, uNv.x + 5.0, vG12.y + ( g12a.r - 0.5 ) * 26.0 + ( g12b.g - 0.5 ) * 8.0 ) * smoothstep( 0.42, 0.62, vG12n.y + ( g12b.r - 0.5 ) * 0.35 ) * uNv.w;
+        capas = mix( capas, vec3( 0.80, 0.86, 0.95 ) * ( 0.85 + 0.2 * g12b.g ), nv ); diffuseColor.rgb = capas;
+        float lam = 0.10 + 0.05 * sin( uT * 0.55 + vG12.z * 0.06 + g12a.r * 4.0 ); g12w = 1.0 - smoothstep( lam, lam + 0.3, yy ); g12w = max( g12w, uWet * 0.7 * ( 1.0 - nv ) ) * step( 0.01, uK.y + uWet ); g12c = g12w * 0.5; diffuseColor.rgb *= mix( 1.0, 0.4, g12w );` : ''}
+      ${K === 7 ? `diffuseColor.rgb *= mix( 0.30, 0.55, g12b.g );` : ''}
       ${K === 1 ? `{ vec2 au = ( vG12.xz - vec2( -26.0, -66.0 ) ) / 104.0; g12ao = au.x > 0.0 && au.x < 0.5 && au.y > 0.0 && au.y < 1.0 ? mix( 1.0, texture2D( uAO, vec2( au.x * 2.0, au.y ) ).r, uK.z ) : 1.0; }` : ''}
-      ${K === 2 || K === 4 ? `g12ao = mix( 1.0, mix( 0.42, 1.0, smoothstep( -0.05, 0.85, vG12.y ) ) * mix( 0.62, 1.0, smoothstep( -0.9, 0.1, vG12n.y ) ), uK.z );` : ''}`)
+      ${K === 2 || K === 4 ? `g12ao = mix( 1.0, mix( 0.42, 1.0, smoothstep( -0.05, 0.85, vG12.y + max( 0.0, vG12n.y - 0.5 ) * 20.0 ) ) * mix( 0.62, 1.0, smoothstep( -0.9, 0.1, vG12n.y ) ), uK.z );` : ''}`)
       .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
-      roughnessFactor = mix( roughnessFactor, 0.34, g12w * 0.75 ); roughnessFactor = mix( roughnessFactor, 0.07, g12c );`)
+      roughnessFactor = mix( roughnessFactor, 0.34, g12w * 0.75 ); roughnessFactor = mix( roughnessFactor, 0.07, g12c );${K === 7 ? ' roughnessFactor = 0.06;' : ''}`)
+      .replace('#include <metalnessmap_fragment>', K === 7 ? 'float metalnessFactor = 0.0;' : '#include <metalnessmap_fragment>')
       .replace('#include <normal_fragment_maps>', `vec3 g12n0 = normal;\n#include <normal_fragment_maps>
       { vec2 sl = ( ( g12b.ba - 0.5 ) * ${K === 5 ? '0.9' : '0.55'} + ( g12d.ba - 0.5 ) * ${K === 3 ? '0.55' : K === 4 ? '1.0' : '0.42'} ) * uK.x * ${K === 1 ? '0.7' : K === 4 ? '1.5' : '1.0'}; vec3 a = abs( vG12n ), t = a.y > max( a.x, a.z ) ? vec3( sl.x, 0.0, sl.y ) : a.x > a.z ? vec3( 0.0, sl.y, sl.x ) : vec3( sl.x, sl.y, 0.0 );
       normal = normalize( normal + ( viewMatrix * vec4( t, 0.0 ) ).xyz );
-      ${K === 1 ? 'vec2 on = ( texture2D( uN, vG12.xz * 0.35 + uT * 0.012 ).ba - 0.5 ) * 0.035; normal = normalize( mix( normal, normalize( g12n0 + ( viewMatrix * vec4( on.x, 0.0, on.y, 0.0 ) ).xyz ), g12c ) );' : 'normal = normalize( mix( normal, g12n0, g12c * 0.8 ) );'} }`)
+      ${K === 6 ? 'mat2 ro = mat2( 0.8, 0.6, -0.6, 0.8 ); vec2 gr = ( texture2D( uN, ro * vG12.xz * 0.023 + vG12.y * 0.011 ).ba - 0.5 ) * 0.8 + ( texture2D( uN, vG12.xz * ro * 0.0071 - vG12.y * 0.004 ).ba - 0.5 ) * 1.1; float lj = smoothstep( 25.0, 110.0, length( vViewPosition ) ); normal = normalize( normal + ( viewMatrix * vec4( gr.x, 0.0, gr.y, 0.0 ) ).xyz * lj * uK.x );' : ''}
+      ${K === 7 ? 'vec2 on = ( texture2D( uN, vG12.xz * 0.21 + uT * vec2( 0.013, 0.007 ) ).ba - 0.5 ) * 0.16 + ( texture2D( uN, vG12.zx * 0.53 - uT * vec2( 0.011, 0.017 ) ).ba - 0.5 ) * 0.10; normal = normalize( g12n0 + ( viewMatrix * vec4( on.x, 0.0, on.y, 0.0 ) ).xyz );' : K === 1 ? 'vec2 on = ( texture2D( uN, vG12.xz * 0.35 + uT * 0.012 ).ba - 0.5 ) * 0.035; normal = normalize( mix( normal, normalize( g12n0 + ( viewMatrix * vec4( on.x, 0.0, on.y, 0.0 ) ).xyz ), g12c ) );' : 'normal = normalize( mix( normal, g12n0, g12c * 0.8 ) );'} }`)
       .replace('#include <lights_fragment_maps>', `#include <lights_fragment_maps>
       #if defined( USE_ENVMAP ) && defined( RE_IndirectSpecular )
         iblIrradiance *= uDia; radiance *= uDia; // de noche el cielo ilumina menos
-        ${K === 1 ? 'iblIrradiance *= 0.12; radiance *= mix( 0.05, 1.7, max( g12c, g12w * 0.18 ) );' : ''}
+        ${K === 7 ? 'radiance *= 1.9;' : ''}${K === 6 ? 'radiance *= 0.35 + g12c;' : ''}${K === 1 ? 'iblIrradiance *= 0.12; radiance *= mix( 0.05, 1.7, max( g12c, g12w * 0.18 ) );' : ''}
       #endif`)
       .replace('#include <lights_fragment_end>', `#include <lights_fragment_end>
       reflectedLight.indirectDiffuse *= g12ao; reflectedLight.indirectSpecular *= mix( g12ao, 1.0, g12c ); reflectedLight.directDiffuse *= mix( 0.5, 1.0, g12ao ); reflectedLight.directSpecular = min( reflectedLight.directSpecular, vec3( 2.2 ) );`);
+    if (K === 6) f = f.replace('#include <fog_fragment>', `{ // aire entre la cámara y las montañas: los valles se pierden primero
+      float dz = length( vViewPosition ), ng = smoothstep( 30.0, 270.0, dz ); vec3 aire = fogColor * mix( vec3( 1.0 ), vec3( 0.80, 0.86, 1.04 ), smoothstep( 0.0, 45.0, vG12.y ) );
+      gl_FragColor.rgb = mix( gl_FragColor.rgb, aire, ng * mix( uNv.z * 0.38, min( uNv.z * 1.1, 0.92 ), exp( - max( vG12.y, 0.0 ) * 0.05 ) ) ); }`);
     if (K === 5) f = f.replace('#include <fog_fragment>', 'gl_FragColor.rgb = mix( gl_FragColor.rgb * 0.8, fogColor * vec3( 0.60, 0.50, 0.68 ), 0.45 + 0.35 * exp( -max( vG12.y, 0.0 ) * 0.035 ) );');
     if (pcss) f = f.replace('#include <shadowmap_pars_fragment>', `#define G12_NB ${hi ? 10 : 6}\n#define G12_NP ${hi ? 18 : 9}\n` + THREE.ShaderChunk.shadowmap_pars_fragment.replace('float getShadow(', 'float g12viejo(').replace('vec2 cubeToUV', G12_SHADOW + '\n\tvec2 cubeToUV'));
     s.fragmentShader = f;
@@ -230,10 +251,12 @@ function g12Dress(W) {
   const skip = new Set(); (sages || []).forEach((s) => s.group && s.group.traverse((o) => skip.add(o))); (citizens || []).forEach((s) => s.group && s.group.traverse((o) => skip.add(o)));
   W.group.traverse((o) => {
     if (!o.isMesh || skip.has(o) || Array.isArray(o.material)) return; const m = o.material;
-    if (!m || !m.isMeshStandardMaterial || m.userData.g12p || m.userData.g12 || m.transparent || m.metalness > 0.5 || (m.emissive && m.emissive.getHex() && m.emissiveIntensity > 0.4) || m.userData.robe) return;
+    if (!m || !m.isMeshStandardMaterial || m.userData.g12p || m.userData.g12 || (m.transparent && !m.userData.g12agua) || (m.metalness > 0.5 && !m.userData.g12agua) || m.userData.g12far || (!m.userData.g12agua && m.emissive && m.emissive.getHex() && m.emissiveIntensity > 0.4) || m.userData.robe) return;
     const g = o.geometry; if (!g.boundingBox) g.computeBoundingBox(); const b = g.boundingBox; if (b.min.x > 60) return; // el río de Heráclito queda como estaba
     const wp = o.getWorldPosition(_v1); if (wp.x > 60) return;
     const plano = o === W.groundMesh || (g.type === 'PlaneGeometry' && b.max.y - b.min.y < 0.02 && (b.max.x - b.min.x) > 5 && Math.abs(wp.y) < 0.05 && wp.x > -30);
+    if (m.userData.g12agua) { m.transparent = false; m.emissiveIntensity = 0; g12Patch(m, 'agua'); return; }
+    if (o.isInstancedMesh && !G12.costa) return;
     g12Patch(m, plano ? 'suelo' : 'piedra');
   });
 }
@@ -243,6 +266,7 @@ function g12BakeAO(W) {
   const a = mk(), b = mk(), cam = new THREE.OrthographicCamera(-26, 26, 52, -52, 0, 1.5); cam.position.set(0, 1.45, -14); cam.up.set(0, 0, -1); cam.lookAt(0, 0, -14); cam.updateMatrixWorld();
   const black = new THREE.MeshBasicMaterial({ color: 0x000000, side: THREE.DoubleSide, fog: false }), hid = [];
   const keep = new Set(); (sages || []).concat(citizens || []).forEach((s) => s.group && s.group.traverse((o) => keep.add(o)));
+  for (const c of scene.children) if (c !== W.group && !c.isLight && c.visible) { hid.push([c, true]); c.visible = false; } // el caminante y lo que se mueve no dejan mancha
   W.group.updateMatrixWorld(true); const box = new THREE.Box3();
   W.group.traverse((o) => { if (!o.isMesh && !o.isSprite && !o.isPoints && !o.isLine) return; let ok = o.isMesh && o.visible && o.castShadow && !keep.has(o) && !o.material.transparent; if (ok && !o.isInstancedMesh) { box.setFromObject(o); ok = box.max.y - Math.max(box.min.y, 0) > 0.12 && box.min.y < 1.2; } if (!ok) { hid.push([o, o.visible]); o.visible = false; } });
   const prev = { rt: renderer.getRenderTarget(), bg: scene.background, om: scene.overrideMaterial, fog: scene.fog, sh: renderer.shadowMap.autoUpdate, env: scene.environment, p: particles.points.visible, l: lamp.visible };
@@ -258,17 +282,17 @@ class G12Quad { constructor(mat) { this.m = new THREE.Mesh(new THREE.PlaneGeomet
 function g12Quad(fs, u) { return new G12Quad(new THREE.ShaderMaterial({ uniforms: u, depthTest: false, depthWrite: false, toneMapped: false, vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }', fragmentShader: fs })); }
 
 // ---------------------------------------------------------------- 7 · el mar: reflejo, Fresnel, olas y espuma
-function g12Water(W) {
+function g12Water(W, reg) { // reg: lago, río o mar de otros mundos { y, x0, x1, z0, z1, H, planos, clara, honda }
   const U = g12Uniforms(), hi = g12Hi(), rw = hi ? 768 : 256, rh = hi ? 432 : 320;
   const rt = new THREE.WebGLRenderTarget(rw, rh, { type: THREE.HalfFloatType }); G12.junk.push(rt);
   // profundidad de la costa para la espuma y el color
-  const dw = 64, dh = 256, D = new Uint8Array(dw * dh * 4); for (let j = 0; j < dh; j++) for (let i = 0; i < dw; i++) { const x = -80 + (55 * i) / (dw - 1), z = -150 + (246 * j) / (dh - 1); const v = clamp((G12.sea - (g12Has(1) ? g12Height(x, z) : -3)) / 3, 0, 1) * 255; const k = (j * dw + i) * 4; D[k] = D[k + 1] = D[k + 2] = v; D[k + 3] = 255; }
+  const RX = reg ? [reg.x0, reg.x1, reg.z0, reg.z1] : [-80, -25, -150, 96], SY = reg ? reg.y : G12.sea, HH = reg ? reg.H : g12Height; const dw = reg ? 128 : 64, dh = 256, D = new Uint8Array(dw * dh * 4); for (let j = 0; j < dh; j++) for (let i = 0; i < dw; i++) { const x = lerp(RX[0], RX[1], i / (dw - 1)), z = lerp(RX[2], RX[3], j / (dh - 1)); const v = clamp((SY - (g12Has(1) ? HH(x, z) : -3)) / 3, 0, 1) * 255; const k = (j * dw + i) * 4; D[k] = D[k + 1] = D[k + 2] = v; D[k + 3] = 255; }
   const dt = new THREE.DataTexture(D, dw, dh); dt.magFilter = dt.minFilter = THREE.LinearFilter; dt.needsUpdate = true; G12.junk.push(dt);
   const su = W.sky.material.uniforms;
   const mat = new THREE.ShaderMaterial({ fog: false,
-    uniforms: { uN: U.uN, uT: U.uT, uR: { value: rt.texture }, uM: { value: new THREE.Matrix4() }, uD: { value: dt }, sunDir: su.sunDir, sunCol: su.sunCol, hor: su.hor, top: su.top, uC: { value: camera.position }, uB: { value: 0 } },
+    uniforms: { uN: U.uN, uT: U.uT, uR: { value: rt.texture }, uM: { value: new THREE.Matrix4() }, uD: { value: dt }, sunDir: su.sunDir, sunCol: su.sunCol, hor: su.hor, top: su.top, uC: { value: camera.position }, uB: { value: 0 }, uRx: { value: new THREE.Vector4(RX[0], RX[2], RX[1] - RX[0], RX[3] - RX[2]) }, uBo: { value: reg ? 1 : 0 }, uA1: { value: new THREE.Vector3(...((reg && reg.clara) || [0.16, 0.27, 0.23])) }, uA2: { value: new THREE.Vector3(...((reg && reg.honda) || [0.035, 0.085, 0.115])) } },
     vertexShader: 'uniform mat4 uM; varying vec4 vR; varying vec3 vP; void main(){ vec4 w = modelMatrix * vec4(position, 1.0); vP = w.xyz; vR = uM * w; gl_Position = projectionMatrix * viewMatrix * w; }',
-    fragmentShader: `uniform sampler2D uN, uR, uD; uniform float uT, uB; uniform vec3 sunDir, sunCol, hor, top, uC; varying vec4 vR; varying vec3 vP;
+    fragmentShader: `uniform sampler2D uN, uR, uD; uniform float uT, uB; uniform vec3 sunDir, sunCol, hor, top, uC, uA1, uA2; uniform vec4 uRx; uniform float uBo; varying vec4 vR; varying vec3 vP;
       vec2 ola(vec2 p, float s, vec2 v){ return texture2D(uN, p * s + v * uT).ba - 0.5; }
       void main(){ vec3 V = uC - vP; float dist = length(V); V /= dist; vec2 p = vP.xz;
         float lejos = 1.0 / (1.0 + dist * 0.012);
@@ -278,9 +302,9 @@ function g12Water(W) {
         float am = 0.62 * (0.55 + 0.45 * smoothstep(8.0, 40.0, dist)); vec3 N = normalize(vec3(n.x * am, 1.0, n.y * am));
         float nv = max(dot(N, V), 0.02), F = 0.02 + 0.98 * pow(1.0 - nv, 5.0);
         vec2 ruv = vR.xy / vR.w + N.xz * vec2(0.10, 0.22) * (0.35 + 0.65 * lejos); vec3 R = uB > 0.5 ? mix(hor, top, 0.25 + 0.4 * N.x) : texture2D(uR, clamp(ruv, 0.002, 0.998)).rgb; R = min(R, vec3(3.5));
-        vec2 du = (p - vec2(-80.0, -150.0)) / vec2(55.0, 246.0); float prof = du.x > 0.0 && du.y > 0.0 && du.y < 1.0 ? texture2D(uD, min(du, vec2(1.0))).r * 3.0 : 3.0; prof = mix(3.0, prof, smoothstep(0.0, 0.12, du.x));
+        vec2 du = (p - uRx.xy) / uRx.zw; float prof = du.x > 0.0 && du.y > 0.0 && du.y < 1.0 ? texture2D(uD, min(du, vec2(1.0))).r * 3.0 : 3.0; if (uBo < 0.5) prof = mix(3.0, prof, smoothstep(0.0, 0.12, du.x)); else if (du.x > 1.0) prof = 3.0;
         // agua clara en la orilla, honda y fría mar adentro; las crestas dejan pasar luz
-        vec3 agua = mix(vec3(0.16, 0.27, 0.23), vec3(0.035, 0.085, 0.115), 1.0 - exp(-prof * 1.3)); agua *= 0.35 + 0.65 * dot(sunCol, vec3(0.33));
+        vec3 agua = mix(uA1, uA2, 1.0 - exp(-prof * 1.3)); agua *= 0.35 + 0.65 * dot(sunCol, vec3(0.33));
         agua += vec3(0.05, 0.13, 0.10) * smoothstep(0.02, 0.35, sw * 0.18 + n.x) * max(dot(-V.xz, sunDir.xz), 0.0) * sunCol;
         agua += hor * 0.10; vec3 c = mix(agua, R, clamp(0.06 + F, 0.0, 1.0));
         // camino de sol: destellos quebrados por las olas
@@ -295,18 +319,20 @@ function g12Water(W) {
         #include <tonemapping_fragment>
         #include <colorspace_fragment>
       }` });
-  const g1 = new THREE.PlaneGeometry(414, 640), g2 = new THREE.PlaneGeometry(90, 262.4); g1.translate(-233, 20, 0); g2.translate(19, -168.8, 0); const g = mergeGeometries([g1, g2]); g.rotateX(-Math.PI / 2); g.translate(0, G12.sea, 0);
-  const m = new THREE.Mesh(g, mat); m.name = 'g12mar'; m.renderOrder = -5; W.group.add(m); W._g12sea = { m, rt, cam: new THREE.PerspectiveCamera(), n: 0 };
+  let g; if (reg) { g = mergeGeometries(reg.planos.map(([a, b, c, d]) => { const q = new THREE.PlaneGeometry(b - a, d - c); q.rotateX(-Math.PI / 2); q.translate((a + b) / 2, SY, (c + d) / 2); return q; })); } else { const g1 = new THREE.PlaneGeometry(414, 640), g2 = new THREE.PlaneGeometry(90, 262.4); g1.translate(-233, 20, 0); g2.translate(19, -168.8, 0); g = mergeGeometries([g1, g2]); g.rotateX(-Math.PI / 2); g.translate(0, G12.sea, 0); }
+  const m = new THREE.Mesh(g, mat); m.name = 'g12mar'; m.renderOrder = -5; W.group.add(m); W._g12sea = { m, rt, cam: new THREE.PerspectiveCamera(), n: 0, y: SY, reg, box: null }; g.computeBoundingBox(); W._g12sea.box = g.boundingBox;
   W.group.traverse((o) => { if (o.isMesh && o !== m && o.material.color && o.material.color.getHex() === 0x1f5a88) o.visible = false; if (o.isLight) o.layers.enable(3); });
   W.sky.layers.enable(3); scene.traverse((o) => { if (o.isLight) o.layers.enable(3); });
 }
+const _g12M = new THREE.Matrix4(), _g12I = new THREE.Matrix4(), _g12F = new THREE.Frustum();
 const _g12p = new THREE.Vector3(), _g12f = new THREE.Vector3(), _g12B = new THREE.Matrix4().set(0.5, 0, 0, 0.5, 0, 0.5, 0, 0.5, 0, 0, 0.5, 0.5, 0, 0, 0, 1);
 function g12Reflect(W) {
   const S = W._g12sea; if (!S || !W.sky.visible) return; if (!S.m.visible) return;
   // solo cuando se mira hacia el mar; en celular, un cuadro de cada tres
-  camera.updateMatrixWorld(); camera.getWorldDirection(_g12f); const ang = Math.atan(Math.tan((camera.fov * Math.PI) / 360) * camera.aspect); if (_g12f.x > Math.sin(ang) + 0.05 || camera.position.x > 40) return;
+  camera.updateMatrixWorld(); camera.getWorldDirection(_g12f); if (S.reg) { _g12M.multiplyMatrices(camera.projectionMatrix, _g12I.copy(camera.matrixWorld).invert()); _g12F.setFromProjectionMatrix(_g12M); if (camera.position.y < S.y || Math.abs(camera.position.x) > 60 || !S.reg.cajas.some((b) => _g12F.intersectsBox(b))) return; }
+  const ang = Math.atan(Math.tan((camera.fov * Math.PI) / 360) * camera.aspect); if (!S.reg && (_g12f.x > Math.sin(ang) + 0.05 || camera.position.x > 40)) return;
   if (!g12Hi() && S.n++ % 3) return;
-  const c = S.cam, y = G12.sea; c.fov = camera.fov; c.aspect = camera.aspect; c.near = 0.5; c.far = 600; c.updateProjectionMatrix(); c.layers.set(3);
+  const c = S.cam, y = S.y; c.fov = camera.fov; c.aspect = camera.aspect; c.near = 0.5; c.far = 600; c.updateProjectionMatrix(); c.layers.set(3);
   c.position.copy(camera.position); c.position.y = 2 * y - c.position.y; _g12p.copy(camera.position).add(_g12f); _g12p.y = 2 * y - _g12p.y; c.up.set(0, -1, 0); c.lookAt(_g12p); c.updateMatrixWorld();
   // reflejo: cámara espejada bajo el agua, con «arriba» invertido y la imagen volteada en X
   S.m.material.uniforms.uM.value.copy(_g12B).multiply(c.projectionMatrix).multiply(c.matrixWorldInverse);
@@ -338,12 +364,12 @@ function g12Translucent(m, o) { // o: fuerza a contraluz, luz mínima en sombra,
         #else
         reflectedLight.directDiffuse *= ${o.pasto ? '0.9' : '0.55'};
         #endif
-        reflectedLight.directDiffuse += directionalLights[ 0 ].color * pow( diffuseColor.rgb, vec3( 0.86 ) ) * ${o.pasto ? 'vec3( 1.1, 0.95, 0.38 )' : 'vec3( 0.92, 0.95, 0.40 )'} * ( contra * ${o.k.toFixed(2)} + envu ) * som; }
+        reflectedLight.directDiffuse += directionalLights[ 0 ].color * pow( diffuseColor.rgb, vec3( 0.86 ) ) * ${o.pasto ? 'vec3( 1.1, 0.95, 0.38 )' : o.flor ? 'vec3( 1.0, 0.86, 0.86 )' : 'vec3( 0.92, 0.95, 0.40 )'} * ( contra * ${o.k.toFixed(2)} + envu ) * som; }
       #endif`);
     if (pcss) f = f.replace('#include <shadowmap_pars_fragment>', `#define G12_NB ${hi ? 6 : 4}\n#define G12_NP ${hi ? 9 : 6}\n` + THREE.ShaderChunk.shadowmap_pars_fragment.replace('float getShadow(', 'float g12viejo(').replace('vec2 cubeToUV', G12_SHADOW + '\n\tvec2 cubeToUV'));
     s.fragmentShader = f;
   };
-  m.customProgramCacheKey = () => 'g12hoja' + (o.pasto ? 'p' : 'h') + (hi ? 'h' : 'm') + (pcss ? 's' : ''); return m;
+  m.customProgramCacheKey = () => 'g12hoja' + (o.pasto ? 'p' : o.flor ? 'f' : 'h') + o.k + o.min + (hi ? 'h' : 'm') + (pcss ? 's' : ''); return m;
 }
 function g12SprigTex() {
   return cachedTex('g12rama', () => {
@@ -373,13 +399,14 @@ function g12Olive(seed, W) {
     for (const [u, w] of [[-1, -1], [1, -1], [1, 1], [-1, -1], [1, 1], [-1, 1]]) { v.set(u * s, w * s, 0).applyQuaternion(q); P.push(px + v.x, py + v.y, pz + v.z); Q.push(nn.x, nn.y, nn.z); T.push((u + 1) / 2, (w + 1) / 2); CO.push(lz * (0.92 + am), lz, lz * (0.95 - am)); } }
   const L = new THREE.BufferGeometry(); L.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); L.setAttribute('normal', new THREE.Float32BufferAttribute(Q, 3)); L.setAttribute('uv', new THREE.Float32BufferAttribute(T, 2)); const lm = new THREE.Mesh(L, leaf); L.setAttribute('color', new THREE.Float32BufferAttribute(CO, 3)); lm.userData.noMerge = true; lm.castShadow = true; lm.receiveShadow = hi; g.add(lm); return g;
 }
-const _g12Olive = oliveTree;
-oliveTree = function (r) { const t = _g12Olive(r); const W = G12.building; if (!W || !g12Has(8)) return t; const n = g12Olive(100 + (W._g12k = (W._g12k || 0) + 1) * 17, W); n.rotation.y = W._g12k * 1.7; return n; };
+const _g12Olive = oliveTree, G12_COSTA = ERAS.findIndex((e) => e.id === 'presocraticos');
+oliveTree = function (r) { const t = _g12Olive(r); const W = G12.building; if (!W || !g12Has(8) || (W.idx !== G12_COSTA && (W._g12k || 0) >= 9)) return t; const n = g12Olive(100 + (W._g12k = (W._g12k || 0) + 1) * 17, W); n.rotation.y = W._g12k * 1.7; return n; };
 const _g12NewWorld = newWorld;
 newWorld = function (idx) { const W = _g12NewWorld(idx); G12.building = g12Ok(idx) ? W : null; return W; };
 const _g12Grass = addGrass;
 addGrass = function (W, idx, sp) {
   if (G12.building !== W || !g12Has(8)) return _g12Grass(W, idx, sp);
+  if (idx !== G12_COSTA) return; // en los demás mundos lo pone g12Pasto
   // matas de pasto seco: hojas curvas y finas que se mecen
   const hi = g12Hi(), nb = hi ? 11 : 8, P = [], N = [], C = [], r = mulberry32(8);
   for (let b = 0; b < nb; b++) { const a = r() * TAU, R = r() * 0.16, x = Math.cos(a) * R, z = Math.sin(a) * R, h = 0.38 + r() * 0.42, cu = 0.12 + r() * 0.26, w = 0.013 + r() * 0.008, dx = Math.cos(a + (r() - 0.5)), dz = Math.sin(a + (r() - 0.5)), sx = -dz, sz = dx; const pt = (t, s) => [x + dx * cu * t * t + sx * s * w * (1 - t * 0.85), h * t * (1 - 0.18 * t * t), z + dz * cu * t * t + sz * s * w * (1 - t * 0.85)];
@@ -425,7 +452,7 @@ const G12Rays = {
     const fade = smooth01((f - 0.15) / 0.4) * smooth01((1.7 - Math.max(Math.abs(_g12p.x), Math.abs(_g12p.y))) / 0.7), sc = W.sky.material.uniforms.sunCol.value; if (fade <= 0.01 || sc.r < 0.05) return;
     this.u.s.value.set(_g12p.x * 0.5 + 0.5, _g12p.y * 0.5 + 0.5); this.u.asp.value = camera.aspect; this.u.t.value = rb.texture; r.setRenderTarget(this.a); this.q1.render(r);
     this.u2.t.value = this.a.texture; this.u2.L.value = 0.34; r.setRenderTarget(this.b); this.q2.render(r); this.u2.t.value = this.b.texture; this.u2.L.value = 0.9; r.setRenderTarget(this.a); this.q2.render(r);
-    g.uRays.value = this.a.texture; g.uRk.value = fade * 0.30; },
+    g.uRays.value = this.a.texture; g.uRk.value = fade * 0.30 * W._g12rayos; },
   dispose() {},
 };
 composer.insertPass(G12Rays, 1); // después de dibujar la escena
@@ -448,17 +475,20 @@ composer.insertPass(G12Rays, 1); // después de dibujar la escena
 // ---------------------------------------------------------------- entrada, salida y cada cuadro
 function g12Leave() {
   for (const m of G12.patched) { delete m.onBeforeCompile; delete m.customProgramCacheKey; delete m.userData.g12p; m.needsUpdate = true; }
-  G12.patched = []; for (const j of G12.junk) j.dispose(); G12.junk = []; G12.W = null; G12Rays.enabled = false; const g = grade.uniforms; g.uRk.value = 0; g.uCine.value = 0; g.uRays.value = null;
+  G12.patched = []; for (const j of G12.junk) j.dispose(); G12.junk = []; G12.W = null; G12.costa = false; G12Rays.enabled = false; const g = grade.uniforms; g.uRk.value = 0; g.uCine.value = 0; g.uRays.value = null;
 }
 function g12Enter(W) {
-  G12.building = null; if (!g12Ok(W.idx)) return; const U = g12Uniforms(); G12.W = W; const h = (n) => (g12Has(n) ? 1 : 0);
+  G12.building = null; if (!g12Ok(W.idx)) return; const U = g12Uniforms(); G12.W = W; G12.costa = ERAS[W.idx].id === 'presocraticos'; const h = (n) => (g12Has(n) ? 1 : 0);
   U.uK.value.set(h(2), h(3), h(4), h(1)); U.uT.value = 0;
-  if (g12Has(1)) { g12Terrain(W); g12Rocks(W); }
-  if (g12Has(7)) g12Water(W);
+  if (G12.costa) {
+    U.uSea.value = G12.sea; U.uNv.value.set(999, 0, 0.5, 0); U.uAr.value.set(0.52, 0.36, 0.21);
+    if (g12Has(1)) { g12Terrain(W); g12Rocks(W); }
+    if (g12Has(7)) g12Water(W);
+  } else g12Mundo(W, h);
   g12BakeAO(W); g12Dress(W);
   if (g12Has(9)) g12Dust(W);
   if (g12Has(5) && W.clouds) W.clouds.visible = false;
-  G12Rays.enabled = g12Has(10); grade.uniforms.uCine.value = h(12);
+  const c = g12Cfg(W.idx); W._g12rayos = c.rayos; G12Rays.enabled = g12Has(10) && c.rayos > 0; grade.uniforms.uCine.value = h(12) * c.cine;
 }
 {
   const _load = loadWorld;
@@ -466,14 +496,14 @@ function g12Enter(W) {
   const _q = applyQuality;
   applyQuality = function () { // si el equipo va lento y la calidad baja en plena partida, se apaga lo que más cuesta
     const r = _q.apply(this, arguments); const W = G12.W; if (!W || W !== world) return r;
-    const baja = G.settings.quality === 'low'; if (W._g12sea) W._g12sea.m.material.uniforms.uB.value = baja ? 1 : 0; G12Rays.enabled = !baja && g12Has(10); if (!baja && W.groundMesh) W.groundMesh.material.envMapIntensity = 1; return r;
+    const baja = G.settings.quality === 'low'; if (W._g12sea) W._g12sea.m.material.uniforms.uB.value = baja ? 1 : 0; G12Rays.enabled = !baja && g12Has(10) && W._g12rayos > 0; if (!baja && W.groundMesh) W.groundMesh.material.envMapIntensity = 1; return r;
   };
   // primer paso del dibujo: aquí la cámara ya es la definitiva (primera o tercera persona, mapa o paseo)
   composer.insertPass({ enabled: true, needsSwap: false, clear: false, renderToScreen: false, setSize() {}, dispose() {}, render() {
     const W = G12.W; if (W && W === world) try {
       const t = performance.now() / 1000, d = Math.min(0.05, Math.max(0, t - (G12.t || t))); G12.t = t; const U = G12.u; U.uT.value += d;
       U.uWet.value = typeof Clima !== 'undefined' && Clima.wx === 'rain' ? Clima.wk : Math.max(0, U.uWet.value - d * 0.02); // llovió: queda mojado y se seca de a poco
-      if (g12Has(5)) { if (W.horizon) W.horizon.visible = false; if (W.clouds) W.clouds.visible = false; }
+      if (g12Has(5)) { if (W.horizon) g12Horizonte(W); if (W.clouds) W.clouds.visible = false; }
       if (W._realDone && W.groundMesh && W.groundMesh.material.envMapIntensity < 1) W.groundMesh.material.envMapIntensity = 1;
       if (W.sun) { W._g12sol = W._g12sol || W.theme.sunInt; U.uDia.value = 0.22 + 0.78 * clamp(W.sun.intensity / W._g12sol, 0, 1); }
       g12DustTick(W, d); g12Reflect(W);
